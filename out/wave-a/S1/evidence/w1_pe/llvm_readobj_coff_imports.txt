@@ -1,0 +1,127 @@
+
+File: C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys
+Format: COFF-x86-64
+Arch: x86_64
+AddressSize: 64bit
+Import {
+  Name: NDIS.SYS
+  ImportLookupTableRVA: 0x2161B8
+  ImportAddressTableRVA: 0xD3010
+  Symbol: NdisSetEvent (478)
+  Symbol: NdisResetEvent (467)
+  Symbol: NdisWaitEvent (512)
+  Symbol: NdisReadConfiguration (448)
+  Symbol: NdisCloseConfiguration (64)
+  Symbol: NdisOpenConfigurationEx (424)
+  Symbol: NdisFreeNetBufferList (167)
+  Symbol: NdisAllocateNetBufferAndNetBufferList (24)
+  Symbol: NdisAllocateMdl (19)
+  Symbol: NdisFreeMdl (162)
+  Symbol: NdisWriteConfiguration (538)
+  Symbol: NdisMIndicateStatusEx (341)
+  Symbol: NdisGetVersion (213)
+  Symbol: NdisMDeregisterWdiMiniportDriver (319)
+  Symbol: NdisFreeMemory (163)
+  Symbol: NdisInitializeEvent (259)
+  Symbol: NdisAllocateTimerObject (38)
+  Symbol: NdisSetTimerObject (490)
+  Symbol: NdisCancelTimerObject (48)
+  Symbol: NdisFreeTimerObject (179)
+  Symbol: NdisMSleep (393)
+  Symbol: NdisAllocateIoWorkItem (18)
+  Symbol: NdisQueueIoWorkItem (446)
+  Symbol: NdisFreeIoWorkItem (161)
+  Symbol: NdisMOidRequestComplete (350)
+  Symbol: NdisMRegisterWdiMiniportDriver (374)
+  Symbol: NdisAllocateNetBufferListPool (27)
+  Symbol: NdisFreeNetBufferListPool (169)
+  Symbol: NdisMIndicateReceiveNetBufferLists (338)
+  Symbol: NdisAllocateMemoryWithTag (21)
+  Symbol: NdisAllocateMemoryWithTagPriority (22)
+  Symbol: NdisMGetDeviceProperty (328)
+}
+Import {
+  Name: ntoskrnl.exe
+  ImportLookupTableRVA: 0x216300
+  ImportAddressTableRVA: 0xD3158
+  Symbol: ExFreePool (201)
+  Symbol: MmMapLockedPagesSpecifyCache (1434)
+  Symbol: RtlTimeToTimeFields (2381)
+  Symbol: KeQueryTimeIncrement (1226)
+  Symbol: ExSystemTimeToLocalTime (308)
+  Symbol: RtlRandomEx (2320)
+  Symbol: RtlInitAnsiString (2166)
+  Symbol: RtlInitUnicodeString (2175)
+  Symbol: IoGetDeviceProperty (820)
+  Symbol: RtlFreeUnicodeString (2115)
+  Symbol: ZwCreateFile (2709)
+  Symbol: ZwOpenFile (2775)
+  Symbol: ZwQueryInformationFile (2817)
+  Symbol: ZwReadFile (2844)
+  Symbol: ZwWriteFile (2915)
+  Symbol: ZwClose (2697)
+  Symbol: KeDelayExecutionThread (1104)
+  Symbol: KeInitializeEvent (1155)
+  Symbol: KeSetEvent (1285)
+  Symbol: ExAllocatePoolWithTag (163)
+  Symbol: ExFreePoolWithTag (202)
+  Symbol: ExpInterlockedPushEntrySList (347)
+  Symbol: MmBuildMdlForNonPagedPool (1382)
+  Symbol: PsCreateSystemThread (1760)
+  Symbol: PsTerminateSystemThread (1929)
+  Symbol: IoAllocateIrp (706)
+  Symbol: IoAllocateMdl (708)
+  Symbol: IoFreeIrp (794)
+  Symbol: IoFreeMdl (797)
+  Symbol: IoReuseIrp (941)
+  Symbol: ObReferenceObjectByHandle (1635)
+  Symbol: ObfDereferenceObject (1651)
+  Symbol: KeInitializeDpc (1151)
+  Symbol: KeInitializeTimer (1165)
+  Symbol: KeCancelTimer (1089)
+  Symbol: KeReadStateTimer (1237)
+  Symbol: KeSetTimer (1301)
+  Symbol: KeFlushQueuedDpcs (1129)
+  Symbol: KeClearEvent (1094)
+  Symbol: KeInitializeSemaphore (1162)
+  Symbol: KeReleaseSemaphore (1253)
+  Symbol: KeSetPriorityThread (1293)
+  Symbol: KeLowerIrql (1193)
+  Symbol: KfRaiseIrql (1330)
+  Symbol: RtlCopyUnicodeString (2012)
+  Symbol: DbgPrintEx (94)
+  Symbol: RtlUnicodeToMultiByteN (2402)
+  Symbol: RtlAnsiCharToUnicodeChar (1954)
+  Symbol: MmBadPointer (1381)
+  Symbol: RtlAssert (1967)
+  Symbol: KeReleaseSpinLock (1254)
+  Symbol: KeAcquireSpinLockRaiseToDpc (1071)
+  Symbol: KeInitializeSpinLock (1163)
+  Symbol: KeWaitForSingleObject (1328)
+  Symbol: KeReleaseMutex (1251)
+  Symbol: KeInitializeMutex (1159)
+  Symbol: DbgPrint (93)
+  Symbol: RtlAnsiStringToUnicodeString (1956)
+}
+Import {
+  Name: NETIO.SYS
+  ImportLookupTableRVA: 0x2162C0
+  ImportAddressTableRVA: 0xD3118
+  Symbol: WskReleaseProviderNPI (552)
+  Symbol: WskCaptureProviderNPI (548)
+}
+Import {
+  Name: HAL.dll
+  ImportLookupTableRVA: 0x2161A8
+  ImportAddressTableRVA: 0xD3000
+  Symbol: KeStallExecutionProcessor (85)
+}
+Import {
+  Name: WDFLDR.SYS
+  ImportLookupTableRVA: 0x2162D8
+  ImportAddressTableRVA: 0xD3130
+  Symbol: WdfVersionUnbindClass (9)
+  Symbol: WdfVersionBind (6)
+  Symbol: WdfVersionUnbind (8)
+  Symbol: WdfVersionBindClass (7)
+}

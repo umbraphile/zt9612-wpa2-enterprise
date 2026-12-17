@@ -1,0 +1,158 @@
+
+TimeCreated      : 17.12.2026 15:41:49
+Id               : 11000
+LevelDisplayName : Сведения
+Message          : Связь с беспроводной сетью запущена.
+                   
+                   Сетевой адаптер: USB 802.11AX Wireless Adapter
+                   GUID интерфейса: {28de1034-4fcc-4d07-ba1b-7c5690d5e17a}
+                   Локальный MAC-адрес: 90:DE:80:5E:05:E6
+                   SSID сети: IKBFU-WiFi
+                   Тип BSS: Infrastructure
+                   Проверка подлинности: WPA2-Enterprise
+                   Шифрование: AES-GCMP-128
+                   802.1X включено: Yes
+                   
+
+TimeCreated      : 17.12.2026 15:41:49
+Id               : 8000
+LevelDisplayName : Сведения
+Message          : Служба автонастройки WLAN начала подключение к беспроводной сети.
+                   
+                   Сетевой адаптер: USB 802.11AX Wireless Adapter
+                   GUID интерфейса: {28de1034-4fcc-4d07-ba1b-7c5690d5e17a}
+                   Режим подключения: Автоматическое подключение с использованием профиля
+                   Имя профиля: IKBFU-WiFi
+                   SSID: IKBFU-WiFi
+                   Тип BSS: Infrastructure
+                   
+
+TimeCreated      : 17.12.2026 15:41:38
+Id               : 8002
+LevelDisplayName : Ошибка
+Message          : Службе автонастройки беспроводной сети не удалось подключиться к беспроводной сети.
+                   
+                   Сетевой адаптер: USB 802.11AX Wireless Adapter
+                   GUID интерфейса: {28de1034-4fcc-4d07-ba1b-7c5690d5e17a}
+                   Режим подключения: Автоматическое подключение с использованием профиля
+                   Имя профиля: IKBFU-WiFi
+                   SSID: IKBFU-WiFi
+                   Тип BSS: Infrastructure
+                   Причина сбоя:Драйвер отключен при согласовании параметров сети.
+                   RSSI: 255
+                   
+
+TimeCreated      : 17.12.2026 15:41:34
+Id               : 11000
+LevelDisplayName : Сведения
+Message          : Связь с беспроводной сетью запущена.
+                   
+                   Сетевой адаптер: USB 802.11AX Wireless Adapter
+                   GUID интерфейса: {28de1034-4fcc-4d07-ba1b-7c5690d5e17a}
+                   Локальный MAC-адрес: 90:DE:80:5E:05:E6
+                   SSID сети: IKBFU-WiFi
+                   Тип BSS: Infrastructure
+                   Проверка подлинности: WPA2-Enterprise
+                   Шифрование: AES-GCMP-128
+                   802.1X включено: Yes
+                   
+
+TimeCreated      : 17.12.2026 15:41:34
+Id               : 8000
+LevelDisplayName : Сведения
+Message          : Служба автонастройки WLAN начала подключение к беспроводной сети.
+                   
+                   Сетевой адаптер: USB 802.11AX Wireless Adapter
+                   GUID интерфейса: {28de1034-4fcc-4d07-ba1b-7c5690d5e17a}
+                   Режим подключения: Автоматическое подключение с использованием профиля
+                   Имя профиля: IKBFU-WiFi
+                   SSID: IKBFU-WiFi
+                   Тип BSS: Infrastructure
+                   
+
+TimeCreated      : 17.12.2026 15:41:28
+Id               : 8002
+LevelDisplayName : Ошибка
+Message          : Службе автонастройки беспроводной сети не удалось подключиться к беспроводной сети.
+                   
+                   Сетевой адаптер: USB 802.11AX Wireless Adapter
+                   GUID интерфейса: {28de1034-4fcc-4d07-ba1b-7c5690d5e17a}
+                   Режим подключения: Автоматическое подключение с использованием профиля
+                   Имя профиля: IKBFU-WiFi
+                   SSID: IKBFU-WiFi
+                   Тип BSS: Infrastructure
+                   Причина сбоя:Драйвер отключен при согласовании параметров сети.
+                   RSSI: 255
+                   
+
+TimeCreated      : 17.12.2026 15:41:24
+Id               : 11000
+LevelDisplayName : Сведения
+Message          : Связь с беспроводной сетью запущена.
+                   
+                   Сетевой адаптер: USB 802.11AX Wireless Adapter
+                   GUID интерфейса: {28de1034-4fcc-4d07-ba1b-7c5690d5e17a}
+                   Локальный MAC-адрес: 90:DE:80:5E:05:E6
+                   SSID сети: IKBFU-WiFi
+                   Тип BSS: Infrastructure
+                   Проверка подлинности: WPA2-Enterprise
+                   Шифрование: AES-GCMP-128
+                   802.1X включено: Yes
+                   
+
+TimeCreated      : 17.12.2026 15:41:24
+Id               : 8000
+LevelDisplayName : Сведения
+Message          : Служба автонастройки WLAN начала подключение к беспроводной сети.
+                   
+                   Сетевой адаптер: USB 802.11AX Wireless Adapter
+                   GUID интерфейса: {28de1034-4fcc-4d07-ba1b-7c5690d5e17a}
+                   Режим подключения: Автоматическое подключение с использованием профиля
+                   Имя профиля: IKBFU-WiFi
+                   SSID: IKBFU-WiFi
+                   Тип BSS: Infrastructure
+                   
+
+TimeCreated      : 17.12.2026 15:41:23
+Id               : 8002
+LevelDisplayName : Ошибка
+Message          : Службе автонастройки беспроводной сети не удалось подключиться к беспроводной сети.
+                   
+                   Сетевой адаптер: USB 802.11AX Wireless Adapter
+                   GUID интерфейса: {28de1034-4fcc-4d07-ba1b-7c5690d5e17a}
+                   Режим подключения: Подключение вручную с использованием профиля
+                   Имя профиля: IKBFU-WiFi
+                   SSID: IKBFU-WiFi
+                   Тип BSS: Infrastructure
+                   Причина сбоя:Указанная сеть недоступна.
+                   RSSI: 255
+                   
+
+TimeCreated      : 17.12.2026 15:41:19
+Id               : 11000
+LevelDisplayName : Сведения
+Message          : Связь с беспроводной сетью запущена.
+                   
+                   Сетевой адаптер: USB 802.11AX Wireless Adapter
+                   GUID интерфейса: {28de1034-4fcc-4d07-ba1b-7c5690d5e17a}
+                   Локальный MAC-адрес: 90:DE:80:5E:05:E6
+                   SSID сети: IKBFU-WiFi
+                   Тип BSS: Infrastructure
+                   Проверка подлинности: WPA2-Enterprise
+                   Шифрование: AES-GCMP-128
+                   802.1X включено: Yes
+                   
+
+TimeCreated      : 17.12.2026 15:41:19
+Id               : 8000
+LevelDisplayName : Сведения
+Message          : Служба автонастройки WLAN начала подключение к беспроводной сети.
+                   
+                   Сетевой адаптер: USB 802.11AX Wireless Adapter
+                   GUID интерфейса: {28de1034-4fcc-4d07-ba1b-7c5690d5e17a}
+                   Режим подключения: Подключение вручную с использованием профиля
+                   Имя профиля: IKBFU-WiFi
+                   SSID: IKBFU-WiFi
+                   Тип BSS: Infrastructure
+                   
+

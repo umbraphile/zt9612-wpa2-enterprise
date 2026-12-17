@@ -1,0 +1,68 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+14007f85c:     	mov	rax, rsp
+14007f85f:     	mov	qword ptr [rax + 0x8], rbx
+14007f863:     	mov	qword ptr [rax + 0x10], rbp
+14007f867:     	mov	qword ptr [rax + 0x18], rsi
+14007f86b:     	mov	qword ptr [rax + 0x20], rdi
+14007f86f:     	push	r14
+14007f871:     	sub	rsp, 0x20
+14007f875:     	mov	rdi, qword ptr [rcx + 0x230]
+14007f87c:     	mov	rsi, r8
+14007f87f:     	mov	rbx, rdx
+14007f882:     	cmp	r8, 0x2
+14007f886:     	jae	0x14007f8aa <.text+0x7e8aa>
+14007f888:     	lea	r9, [rip + 0x49241]     # 0x1400c8ad0 <.text+0xc7ad0>
+14007f88f:     	mov	r8d, 0xaf
+14007f895:     	lea	rdx, [rip + 0x491c4]    # 0x1400c8a60 <.text+0xc7a60>
+14007f89c:     	lea	rcx, [rip + 0x291bd]    # 0x1400a8a60 <.text+0xa7a60>
+14007f8a3:     	call	0x1400a7a71 <.text+0xa6a71>
+14007f8a8:     	jmp	0x14007f922 <.text+0x7e922>
+14007f8aa:     	movzx	eax, word ptr [rdx]
+14007f8ad:     	mov	r14d, 0xfc
+14007f8b3:     	movzx	ecx, ax
+14007f8b6:     	and	cx, r14w
+14007f8ba:     	lea	edx, [r14 - 0x4c]
+14007f8be:     	cmp	cx, dx
+14007f8c1:     	jne	0x14007f8d0 <.text+0x7e8d0>
+14007f8c3:     	mov	rdx, rbx
+14007f8c6:     	mov	rcx, rdi
+14007f8c9:     	call	0x14008520c <.text+0x8420c>
+14007f8ce:     	jmp	0x14007f922 <.text+0x7e922>
+14007f8d0:     	mov	edx, 0xc0
+14007f8d5:     	cmp	cx, dx
+14007f8d8:     	jne	0x14007f8fd <.text+0x7e8fd>
+14007f8da:     	lea	rdx, [rbx + 0x10]
+14007f8de:     	mov	rcx, rdi
+14007f8e1:     	call	0x140084f18 <.text+0x83f18>
+14007f8e6:     	test	al, al
+14007f8e8:     	jne	0x14007f8fa <.text+0x7e8fa>
+14007f8ea:     	mov	r8, rsi
+14007f8ed:     	mov	rdx, rbx
+14007f8f0:     	mov	rcx, rdi
+14007f8f3:     	call	0x14007f1b4 <.text+0x7e1b4>
+14007f8f8:     	jmp	0x14007f922 <.text+0x7e922>
+14007f8fa:     	movzx	eax, word ptr [rbx]
+14007f8fd:     	and	al, r14b
+14007f900:     	cmp	al, -0x60
+14007f902:     	jne	0x14007f922 <.text+0x7e922>
+14007f904:     	lea	rdx, [rbx + 0x10]
+14007f908:     	mov	rcx, rdi
+14007f90b:     	call	0x140084f18 <.text+0x83f18>
+14007f910:     	test	al, al
+14007f912:     	jne	0x14007f922 <.text+0x7e922>
+14007f914:     	mov	r8, rsi
+14007f917:     	mov	rdx, rbx
+14007f91a:     	mov	rcx, rdi
+14007f91d:     	call	0x14007f2fc <.text+0x7e2fc>
+14007f922:     	mov	rbx, qword ptr [rsp + 0x30]
+14007f927:     	mov	rbp, qword ptr [rsp + 0x38]
+14007f92c:     	mov	rsi, qword ptr [rsp + 0x40]
+14007f931:     	mov	rdi, qword ptr [rsp + 0x48]
+14007f936:     	add	rsp, 0x20
+14007f93a:     	pop	r14
+14007f93c:     	ret

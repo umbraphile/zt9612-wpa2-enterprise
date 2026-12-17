@@ -1,0 +1,112 @@
+==============================================================================
+sign_install_dryrun.log — WAVE C, сгенерирован 2026-12-17 18:47:28 +0200
+Хост: DESKTOP-2KT8AHN (Windows 11 x64); все запуски БЕЗ прав администратора
+==============================================================================
+
+### 1. Проверка синтаксиса PowerShell 7 (7.5.0) — [Parser]::ParseFile
+7.5.0  ParseFile(C:/Users/osakadrift/wifi6-re/tools/sign_install.ps1): errors=0, tokens=5205
+TOTAL PARSE ERRORS: 0
+exit=0
+7.5.0  ParseFile(C:/Users/osakadrift/wifi6-re/dist/uninstall_patched.ps1): errors=0, tokens=153
+TOTAL PARSE ERRORS: 0
+exit=0
+
+### 2. Проверка синтаксиса Windows PowerShell 5.1 — [Parser]::ParseFile
+5.1.26100.2161  ParseFile(C:\Users\osakadrift\wifi6-re\tools\sign_install.ps1): errors=0, tokens=5205
+TOTAL PARSE ERRORS: 0
+exit=0
+5.1.26100.2161  ParseFile(C:\Users\osakadrift\wifi6-re\dist\uninstall_patched.ps1): errors=0, tokens=153
+TOTAL PARSE ERRORS: 0
+exit=0
+
+### 3. tools/sign_install.ps1 -WhatIf (PowerShell 7, БЕЗ администратора) — полный вывод
+[2026-12-17 18:47:32] INFO  ==============================================================================
+[2026-12-17 18:47:32] INFO  sign_install.ps1  Rollback=False WhatIf=True
+[2026-12-17 18:47:32] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 7.5.0 (Core)
+[2026-12-17 18:47:32] INFO  Корень репозитория: C:\Users\osakadrift\wifi6-re
+[2026-12-17 18:47:32] INFO  Журнал: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_install_whatif.log
+[2026-12-17 18:47:33] INFO  Проверка: администратор=НЕТ; Secure Boot=UEFISecureBootEnabled=0; testsigning активен=False (источник CodeIntegrity); sys есть=True; inf есть=True; cat есть=True
+[2026-12-17 18:47:33] INFO  Проверка: dist\sys sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:47:33] INFO  Проверка: dist\sys подписан нашим сертификатом=False; INF DriverVer=12/17/2026,22.52.6.816->True; INF CatalogFile=usbwifi_ndis650_patched.cat->True
+[2026-12-17 18:47:33] INFO  ==================== ПЛАН УСТАНОВКИ (-WhatIf). Ничего не выполняется. ====================
+[2026-12-17 18:47:33] INFO  Права администратора     : нет (реальный запуск требует администратора)
+[2026-12-17 18:47:33] INFO  Secure Boot (реестр)     : UEFISecureBootEnabled=0
+[2026-12-17 18:47:33] INFO  testsigning сейчас       : активно=False; источник=CodeIntegrity; CodeIntegrityOptions=0x2001
+[2026-12-17 18:47:33] INFO  dist\usbwifi_ndis650.sys : есть=True; sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:47:33] INFO                             ожидается sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d; подписан нашим сертификатом=False
+[2026-12-17 18:47:33] INFO  dist\usbwifi_ndis650.inf : есть=True; DriverVer=12/17/2026,22.52.6.816: True; CatalogFile=usbwifi_ndis650_patched.cat: True
+[2026-12-17 18:47:33] INFO  dist\usbwifi_ndis650_patched.cat   : есть=True
+[2026-12-17 18:47:33] INFO  Существующий сертификат  : нет (будет создан)
+[2026-12-17 18:47:33] INFO  prior_state.json         : есть=False (C:\Users\osakadrift\wifi6-re\out\wave-c\prior_state.json)
+[2026-12-17 18:47:33] INFO  Файлы журнала/отчётов    : C:\Users\osakadrift\wifi6-re\out\wave-c
+[2026-12-17 18:47:33] INFO  Шаги установки:
+[2026-12-17 18:47:33] INFO    1. Проверки: администратор; Secure Boot=0 (при 1 — остановка, код 3); наличие dist\usbwifi_ndis650.sys/.inf/usbwifi_ndis650_patched.cat; INF DriverVer=12/17/2026,22.52.6.816, CatalogFile=usbwifi_ndis650_patched.cat; sha256(sys)=e539ccf59fa336ef...
+[2026-12-17 18:47:33] INFO    2. Сертификат кода подписи 'CN=ZT9612 Test Patch' (FriendlyName ZT9612-Test-Patch, KeyUsage DigitalSignature) в Cert:\CurrentUser\My: создать, если нет, иначе переиспользовать
+[2026-12-17 18:47:33] INFO       экспорт открытой части -> C:\Users\osakadrift\wifi6-re\dist\ZT9612-Test-Patch.cer; временный PFX со случайным паролем -> %TEMP%, удаляется после подписи
+[2026-12-17 18:47:33] INFO    3. импорт .cer в Cert:\LocalMachine\Root и Cert:\LocalMachine\TrustedPublisher (если отпечатка ещё нет)
+[2026-12-17 18:47:33] INFO    4. signtool sign /fd sha256 (без метки времени): C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650.sys, C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650_patched.cat
+[2026-12-17 18:47:33] INFO    5. signtool verify /pa /v для каталога и .sys (вывод в журнал)
+[2026-12-17 18:47:33] INFO    6. сохранить состояние ДО установки в C:\Users\osakadrift\wifi6-re\out\wave-c\prior_state.json (если файла ещё нет); bcdedit /set testsigning on
+[2026-12-17 18:47:33] INFO    7. если testsigning НЕ активен в текущей загрузке -> сообщение «требуется перезагрузка», код выхода 10 (этап 1/2)
+[2026-12-17 18:47:33] INFO    8. (этап 2/2, после перезагрузки) pnputil /add-driver C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650.inf /install
+[2026-12-17 18:47:33] INFO    9. отчёты: pnputil /enum-drivers -> C:\Users\osakadrift\wifi6-re\out\wave-c\after_install_enum_drivers.txt; Get-PnpDevice по USB\VID_350B&PID_9612*; netsh wlan show drivers -> C:\Users\osakadrift\wifi6-re\out\wave-c\after_install_show_drivers.txt
+[2026-12-17 18:47:33] INFO   10. итог, код выхода 0
+[2026-12-17 18:47:33] INFO  РЕЖИМ -WhatIf: никаких изменений не внесено. Код выхода: 0
+exit=0
+
+### 4. tools/sign_install.ps1 -Rollback -WhatIf (PowerShell 7, БЕЗ администратора) — полный вывод
+[2026-12-17 18:47:33] INFO  ==============================================================================
+[2026-12-17 18:47:33] INFO  sign_install.ps1  Rollback=True WhatIf=True
+[2026-12-17 18:47:33] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 7.5.0 (Core)
+[2026-12-17 18:47:33] INFO  Корень репозитория: C:\Users\osakadrift\wifi6-re
+[2026-12-17 18:47:33] INFO  Журнал: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_install_whatif.log
+[2026-12-17 18:47:34] INFO  Проверка: администратор=НЕТ; Secure Boot=UEFISecureBootEnabled=0; testsigning активен=False (источник CodeIntegrity); sys есть=True; inf есть=True; cat есть=True
+[2026-12-17 18:47:34] INFO  Проверка: dist\sys sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:47:34] INFO  Проверка: dist\sys подписан нашим сертификатом=False; INF DriverVer=12/17/2026,22.52.6.816->True; INF CatalogFile=usbwifi_ndis650_patched.cat->True
+[2026-12-17 18:47:34] INFO  ==================== ПЛАН ОТКАТА (-Rollback -WhatIf). Ничего не выполняется. ====================
+[2026-12-17 18:47:34] INFO  Права администратора     : нет (реальный запуск требует администратора)
+[2026-12-17 18:47:34] INFO  Secure Boot (реестр)     : UEFISecureBootEnabled=0
+[2026-12-17 18:47:34] INFO  testsigning сейчас       : активно=False; источник=CodeIntegrity; CodeIntegrityOptions=0x2001
+[2026-12-17 18:47:34] INFO  dist\usbwifi_ndis650.sys : есть=True; sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:47:34] INFO                             ожидается sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d; подписан нашим сертификатом=False
+[2026-12-17 18:47:34] INFO  dist\usbwifi_ndis650.inf : есть=True; DriverVer=12/17/2026,22.52.6.816: True; CatalogFile=usbwifi_ndis650_patched.cat: True
+[2026-12-17 18:47:34] INFO  dist\usbwifi_ndis650_patched.cat   : есть=True
+[2026-12-17 18:47:34] INFO  Существующий сертификат  : нет (будет создан)
+[2026-12-17 18:47:34] INFO  prior_state.json         : есть=False (C:\Users\osakadrift\wifi6-re\out\wave-c\prior_state.json)
+[2026-12-17 18:47:34] INFO  Файлы журнала/отчётов    : C:\Users\osakadrift\wifi6-re\out\wave-c
+[2026-12-17 18:47:34] INFO  Шаги отката:
+[2026-12-17 18:47:34] INFO    1. pnputil /enum-drivers -> найти пакеты с исходным именем usbwifi_ndis650.inf и версией 22.52.6.816 (пакет поставщика 22.52.6.815 не трогается)
+[2026-12-17 18:47:34] INFO    2. для каждого найденного пакета: pnputil /delete-driver oemNNN.inf /uninstall /force
+[2026-12-17 18:47:34] INFO    3. bcdedit /set testsigning off (или значение testsigning_stored_bcdedit из prior_state.json, если было on)
+[2026-12-17 18:47:34] INFO    4. удалить сертификат CN=ZT9612 Test Patch по отпечатку из Cert:\LocalMachine\Root, Cert:\LocalMachine\TrustedPublisher, Cert:\CurrentUser\My
+[2026-12-17 18:47:34] INFO    5. напечатать итог, код выхода 0
+[2026-12-17 18:47:34] INFO  РЕЖИМ -WhatIf: никаких изменений не внесено. Код выхода: 0
+exit=0
+
+### 5. dist/uninstall_patched.ps1 -WhatIf (PowerShell 7, БЕЗ администратора) — первые 10 строк
+Обёртка отката: запускаю "C:\Users\osakadrift\wifi6-re\tools\sign_install.ps1 -Rollback"
+[2026-12-17 18:47:34] INFO  ==============================================================================
+[2026-12-17 18:47:34] INFO  sign_install.ps1  Rollback=True WhatIf=True
+[2026-12-17 18:47:34] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 7.5.0 (Core)
+[2026-12-17 18:47:34] INFO  Корень репозитория: C:\Users\osakadrift\wifi6-re
+[2026-12-17 18:47:34] INFO  Журнал: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_install_whatif.log
+[2026-12-17 18:47:35] INFO  Проверка: администратор=НЕТ; Secure Boot=UEFISecureBootEnabled=0; testsigning активен=False (источник CodeIntegrity); sys есть=True; inf есть=True; cat есть=True
+[2026-12-17 18:47:35] INFO  Проверка: dist\sys sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:47:35] INFO  Проверка: dist\sys подписан нашим сертификатом=False; INF DriverVer=12/17/2026,22.52.6.816->True; INF CatalogFile=usbwifi_ndis650_patched.cat->True
+[2026-12-17 18:47:35] INFO  ==================== ПЛАН ОТКАТА (-Rollback -WhatIf). Ничего не выполняется. ====================
+exit=0
+
+### 6. tools/sign_install.ps1 БЕЗ -WhatIf, БЕЗ администратора -> отказ с кодом 2 до любых изменений
+[2026-12-17 18:47:35] INFO  Проверка: dist\sys sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:47:35] INFO  Проверка: dist\sys подписан нашим сертификатом=False; INF DriverVer=12/17/2026,22.52.6.816->True; INF CatalogFile=usbwifi_ndis650_patched.cat->True
+[2026-12-17 18:47:35] ERROR ОШИБКА: требуются права администратора. Запустите PowerShell «от имени администратора» и повторите.
+[2026-12-17 18:47:35] INFO  Код выхода: 2
+exit=2
+(прямой запуск 'powershell -File tools\sign_install.ps1' без админа ранее дал тот же код: 2)
+
+### 7. Контроль: dist не изменён этими запусками, prior_state.json не создан
+e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d *dist/usbwifi_ndis650.sys
+eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9 *dist/usbwifi_ndis650.inf
+fe90ff4971e225c24c289f721ae0353c01aa2ebc744d79e10eb965ee3548af0f *dist/usbwifi_ndis650_patched.cat
+prior_state.json существует? Нет
+Журнал: out/wave-c/sign_install_whatif.log (UTF-8, тот же текст плана; реальные запуски пишут в sign_install.log)

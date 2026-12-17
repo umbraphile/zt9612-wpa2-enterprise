@@ -1,0 +1,142 @@
+== cab1
+   NDIS.SYS 32
+   NTOSKRNL.EXE 58
+   NETIO.SYS 2
+   HAL.DLL 1
+   WDFLDR.SYS 4
+== cab2
+   NDIS.SYS 32
+   NTOSKRNL.EXE 57
+   NETIO.SYS 2
+   HAL.DLL 6
+   WDFLDR.SYS 4
+== cab3
+   NDIS.SYS 35
+   NTOSKRNL.EXE 53
+   HAL.DLL 1
+   WDFLDR.SYS 4
+== cab4
+   NDIS.SYS 35
+   NTOSKRNL.EXE 54
+   HAL.DLL 4
+   WDFLDR.SYS 4
+
+### DLL NDIS.SYS
+  cab1: n=32 unique_vs_cab1=0 missing_vs_cab1=0
+  cab2: n=32 unique_vs_cab1=0 missing_vs_cab1=0
+  cab3: n=35 unique_vs_cab1=7 missing_vs_cab1=4
+  cab4: n=35 unique_vs_cab1=7 missing_vs_cab1=4
+  names only in cab1 (all DLL): ['NdisAllocateMemoryWithTag', 'NdisMDeregisterWdiMiniportDriver', 'NdisMRegisterWdiMiniportDriver', 'NdisWriteConfiguration']
+  names only in cab3: ['NdisMAllocatePort', 'NdisMDeregisterMiniportDriver', 'NdisMFreePort', 'NdisMNetPnPEvent', 'NdisMRegisterMiniportDriver', 'NdisMSendNetBufferListsComplete', 'NdisMSetMiniportAttributes']
+  names only in cab2: []
+  names only in cab1 vs cab2: []
+
+### DLL NTOSKRNL.EXE
+  cab1: n=58 unique_vs_cab1=0 missing_vs_cab1=0
+  cab2: n=57 unique_vs_cab1=4 missing_vs_cab1=5
+  cab3: n=53 unique_vs_cab1=1 missing_vs_cab1=6
+  cab4: n=54 unique_vs_cab1=4 missing_vs_cab1=8
+  names only in cab1 (all DLL): ['DbgPrintEx', 'KeInitializeSemaphore', 'KeInitializeSpinLock', 'KeLowerIrql', 'KeReleaseSemaphore', 'KfRaiseIrql']
+  names only in cab3: ['KeBugCheckEx']
+  names only in cab2: ['InterlockedPushEntrySList', 'KeQuerySystemTime', 'KeTickCount', 'RtlUnwind']
+  names only in cab1 vs cab2: ['ExpInterlockedPushEntrySList', 'KeAcquireSpinLockRaiseToDpc', 'KeLowerIrql', 'KeReleaseSpinLock', 'KfRaiseIrql']
+
+### DLL NETIO.SYS
+  cab1: n=2 unique_vs_cab1=0 missing_vs_cab1=0
+  cab2: n=2 unique_vs_cab1=0 missing_vs_cab1=0
+  cab3: n=0 unique_vs_cab1=0 missing_vs_cab1=2
+  cab4: n=0 unique_vs_cab1=0 missing_vs_cab1=2
+  names only in cab1 (all DLL): ['WskCaptureProviderNPI', 'WskReleaseProviderNPI']
+  names only in cab3: []
+  names only in cab2: []
+  names only in cab1 vs cab2: []
+
+### DLL HAL.DLL
+  cab1: n=1 unique_vs_cab1=0 missing_vs_cab1=0
+  cab2: n=6 unique_vs_cab1=5 missing_vs_cab1=0
+  cab3: n=1 unique_vs_cab1=0 missing_vs_cab1=0
+  cab4: n=4 unique_vs_cab1=3 missing_vs_cab1=0
+  names only in cab1 (all DLL): []
+  names only in cab3: []
+  names only in cab2: ['KeGetCurrentIrql', 'KfAcquireSpinLock', 'KfLowerIrql', 'KfRaiseIrql', 'KfReleaseSpinLock']
+  names only in cab1 vs cab2: []
+
+### DLL WDFLDR.SYS
+  cab1: n=4 unique_vs_cab1=0 missing_vs_cab1=0
+  cab2: n=4 unique_vs_cab1=0 missing_vs_cab1=0
+  cab3: n=4 unique_vs_cab1=0 missing_vs_cab1=0
+  cab4: n=4 unique_vs_cab1=0 missing_vs_cab1=0
+  names only in cab1 (all DLL): []
+  names only in cab3: []
+  names only in cab2: []
+  names only in cab1 vs cab2: []
+
+=== NDIS.SYS import list cab1:
+   NdisAllocateIoWorkItem
+   NdisAllocateMdl
+   NdisAllocateMemoryWithTag
+   NdisAllocateMemoryWithTagPriority
+   NdisAllocateNetBufferAndNetBufferList
+   NdisAllocateNetBufferListPool
+   NdisAllocateTimerObject
+   NdisCancelTimerObject
+   NdisCloseConfiguration
+   NdisFreeIoWorkItem
+   NdisFreeMdl
+   NdisFreeMemory
+   NdisFreeNetBufferList
+   NdisFreeNetBufferListPool
+   NdisFreeTimerObject
+   NdisGetVersion
+   NdisInitializeEvent
+   NdisMDeregisterWdiMiniportDriver
+   NdisMGetDeviceProperty
+   NdisMIndicateReceiveNetBufferLists
+   NdisMIndicateStatusEx
+   NdisMOidRequestComplete
+   NdisMRegisterWdiMiniportDriver
+   NdisMSleep
+   NdisOpenConfigurationEx
+   NdisQueueIoWorkItem
+   NdisReadConfiguration
+   NdisResetEvent
+   NdisSetEvent
+   NdisSetTimerObject
+   NdisWaitEvent
+   NdisWriteConfiguration
+=== NDIS.SYS import list cab3:
+   NdisAllocateIoWorkItem
+   NdisAllocateMdl
+   NdisAllocateMemoryWithTagPriority
+   NdisAllocateNetBufferAndNetBufferList
+   NdisAllocateNetBufferListPool
+   NdisAllocateTimerObject
+   NdisCancelTimerObject
+   NdisCloseConfiguration
+   NdisFreeIoWorkItem
+   NdisFreeMdl
+   NdisFreeMemory
+   NdisFreeNetBufferList
+   NdisFreeNetBufferListPool
+   NdisFreeTimerObject
+   NdisGetVersion
+   NdisInitializeEvent
+   NdisMAllocatePort
+   NdisMDeregisterMiniportDriver
+   NdisMFreePort
+   NdisMGetDeviceProperty
+   NdisMIndicateReceiveNetBufferLists
+   NdisMIndicateStatusEx
+   NdisMNetPnPEvent
+   NdisMOidRequestComplete
+   NdisMRegisterMiniportDriver
+   NdisMSendNetBufferListsComplete
+   NdisMSetMiniportAttributes
+   NdisMSleep
+   NdisOpenConfigurationEx
+   NdisQueueIoWorkItem
+   NdisReadConfiguration
+   NdisResetEvent
+   NdisSetEvent
+   NdisSetTimerObject
+   NdisWaitEvent

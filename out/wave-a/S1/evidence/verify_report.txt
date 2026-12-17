@@ -1,0 +1,142 @@
+== sha256 / size ==
+cab1 {"sha": "b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4", "size": 1091048, "machine": "0x8664", "tds": 1781189633, "imagebase": "0x140000000", "soi": "0x219000", "entry": "0xa7b00", "checksum": "0x110612", "subsys": 1, "osver": [10, 0], "subver": [10, 0], "nsec": 7, "dllchars": "0x4160"}
+cab2 {"sha": "12f89a032eaf294ad595681e3c779d4f8057aae4c3fc24b9e8b9f0d594b57cdf", "size": 1011208, "machine": "0x14c", "tds": 1781189739, "imagebase": "0x400000", "soi": "0x1cc000", "entry": "0xa3d50", "checksum": "0x103038", "subsys": 1, "osver": [10, 0], "subver": [10, 0], "nsec": 6, "dllchars": "0x4140"}
+cab3 {"sha": "f723a6a68c223bf23ca9337b500b42d6385aec19cb05745569068a2ea08753ba", "size": 919584, "machine": "0x8664", "tds": 1781189844, "imagebase": "0x140000000", "soi": "0x1f1000", "entry": "0x11a0", "checksum": "0xee10c", "subsys": 1, "osver": [10, 0], "subver": [6, 1], "nsec": 7, "dllchars": "0x4160"}
+cab4 {"sha": "7d25884b7ca30b85e7f30be124ffcb94745b6510764fe64a90a295ab41913d4f", "size": 875552, "machine": "0x14c", "tds": 1781189933, "imagebase": "0x400000", "soi": "0x1af000", "entry": "0x1140", "checksum": "0xe005f", "subsys": 1, "osver": [10, 0], "subver": [6, 1], "nsec": 6, "dllchars": "0x4540"}
+all sha match SHA256_IN: True
+
+== target sections ==
+.text 0x1000 0xd11d1 0x400 0xd1200 0x68000020
+.rdata 0xd3000 0x10fec 0xd1600 0x11000 0x48000040
+.data 0xe4000 0x129bb4 0xe2600 0x1a000 0xc8000040
+.pdata 0x20e000 0x6810 0xfc600 0x6a00 0x48000040
+PAGE 0x215000 0xec0 0x103000 0x1000 0x60000020
+INIT 0x216000 0xd5a 0x104000 0xe00 0x62000020
+.reloc 0x217000 0x1034 0x104e00 0x1200 0x42000040
+dirs: {'IMAGE_DIRECTORY_ENTRY_IMPORT': ('0x216130', '0x78'), 'IMAGE_DIRECTORY_ENTRY_EXCEPTION': ('0x20e000', '0x6810'), 'IMAGE_DIRECTORY_ENTRY_SECURITY': ('0x106000', '0x45e8'), 'IMAGE_DIRECTORY_ENTRY_BASERELOC': ('0x217000', '0x1034'), 'IMAGE_DIRECTORY_ENTRY_DEBUG': ('0xdf1a0', '0x38'), 'IMAGE_DIRECTORY_ENTRY_LOAD_CONFIG': ('0xdf1e0', '0x118'), 'IMAGE_DIRECTORY_ENTRY_IAT': ('0xd3000', '0x330')}
+
+== imports ==
+NDIS.SYS 32 ['NdisSetEvent', 'NdisResetEvent', 'NdisWaitEvent', 'NdisReadConfiguration', 'NdisCloseConfiguration']
+ntoskrnl.exe 58 ['ExFreePool', 'MmMapLockedPagesSpecifyCache', 'RtlTimeToTimeFields', 'KeQueryTimeIncrement', 'ExSystemTimeToLocalTime']
+NETIO.SYS 2 ['WskReleaseProviderNPI', 'WskCaptureProviderNPI']
+HAL.dll 1 ['KeStallExecutionProcessor']
+WDFLDR.SYS 4 ['WdfVersionUnbindClass', 'WdfVersionBind', 'WdfVersionUnbind', 'WdfVersionBindClass']
+total funcs: 97
+
+== exports/resources ==
+has export dir: False
+has resource dir: False
+
+== debug dir ==
+debug rva/size: 0xdf1a0 0x38 file_off 0xdd7a0
+0 type 2 size 0x9d rawptr 0xdda74 ts 0x6a2acc01
+   sig b'RSDS' guid_raw f3bb434fb715274ba1bdf381bd61fcd0 age 1 pdb D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\ndis650\usbwifi_ndis650\x64\Release\usbwifi_ndis650.pdb
+1 type 13 size 0x218 rawptr 0xddb14 ts 0x6a2acc01
+
+== pdb strings in file ==
+0xdda8c D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\ndis650\usbwifi_ndis650\x64\Release\usbwifi_ndis650.pdb
+
+== entry disasm (first 8 insns) ==
+0x1400a7b00 mov qword ptr [rsp + 8], rbx
+0x1400a7b05 push rdi
+0x1400a7b06 sub rsp, 0x20
+0x1400a7b0a mov rbx, rdx
+0x1400a7b0d mov rdi, rcx
+0x1400a7b10 call 0x1402160d0
+0x1400a7b15 mov rdx, rbx
+0x1400a7b18 mov rcx, rdi
+0x1400a7b1b call 0x1400a7b2c
+0x1400a7b20 mov rbx, qword ptr [rsp + 0x30]
+
+== W3 tables check ==
+-- TASK base 0xfc4b0 stride 0xa8 count 16 file_off 0xfaab0
+0 0xfc4b0 class 1 id 0xe4400001 name OID_WDI_TASK_OPEN handler_va 0x140092150 handler_rva 0x92150 in_text True aligned16 True
+1 0xfc558 class 1 id 0xe4400002 name OID_WDI_TASK_CLOSE handler_va 0x140091470 handler_rva 0x91470 in_text True aligned16 True
+2 0xfc600 class 1 id 0xe4400004 name OID_WDI_TASK_SCAN handler_va 0x1400921f0 handler_rva 0x921f0 in_text True aligned16 True
+3 0xfc6a8 class 1 id 0xe4400006 name OID_WDI_TASK_CONNECT handler_va 0x1400914a0 handler_rva 0x914a0 in_text True aligned16 True
+4 0xfc750 class 1 id 0xe4400007 name OID_WDI_TASK_DOT11_RESET handler_va 0x140091fe0 handler_rva 0x91fe0 in_text True aligned16 True
+5 0xfc7f8 class 1 id 0xe4400008 name OID_WDI_TASK_DISCONNECT handler_va 0x140091eb0 handler_rva 0x91eb0 in_text True aligned16 True
+6 0xfc8a0 class 1 id 0xe440000b name OID_WDI_TASK_SET_RADIO_STATE handler_va 0x140092a10 handler_rva 0x92a10 in_text True aligned16 True
+7 0xfc948 class 1 id 0xe440000c name OID_WDI_TASK_CREATE_PORT handler_va 0x140091af0 handler_rva 0x91af0 in_text True aligned16 True
+8 0xfc9f0 class 1 id 0xe440000d name OID_WDI_TASK_DELETE_PORT handler_va 0x140091d10 handler_rva 0x91d10 in_text True aligned16 True
+9 0xfca98 class 1 id 0xe440000e name OID_WDI_TASK_START_AP handler_va 0x140092ad0 handler_rva 0x92ad0 in_text True aligned16 True
+10 0xfcb40 class 1 id 0xe440000f name OID_WDI_TASK_STOP_AP handler_va 0x140092bb0 handler_rva 0x92bb0 in_text True aligned16 True
+11 0xfcbe8 class 1 id 0xe4400011 name OID_WDI_TASK_SEND_AP_ASSOCIATION_RESPONSE handler_va 0x1400927c0 handler_rva 0x927c0 in_text True aligned16 True
+12 0xfcc90 class 1 id 0xe440005a name OID_WDI_TASK_CHANGE_OPERATION_MODE handler_va 0x140091290 handler_rva 0x91290 in_text True aligned16 True
+13 0xfcd38 class 1 id 0xe4400064 name OID_WDI_TASK_ROAM handler_va 0x140092180 handler_rva 0x92180 in_text True aligned16 True
+14 0xfcde0 class 1 id 0xe4400066 name OID_WDI_TASK_SEND_REQUEST_ACTION_FRAME handler_va 0x1400928a0 handler_rva 0x928a0 in_text True aligned16 True
+15 0xfce88 class 1 id 0xe4400069 name OID_WDI_TASK_SEND_RESPONSE_ACTION_FRAME handler_va 0x140092990 handler_rva 0x92990 in_text True aligned16 True
+-- OID base 0xfcf30 stride 0x80 count 27 file_off 0xfb530
+0 0xfcf30 class 2 id 0xe440001d name OID_WDI_SET_ADD_CIPHER_KEYS handler_va 0x14008eb30 handler_rva 0x8eb30 in_text True aligned16 True
+1 0xfcfb0 class 2 id 0xe440001e name OID_WDI_SET_DELETE_CIPHER_KEYS handler_va 0x1400901d0 handler_rva 0x901d0 in_text True aligned16 True
+2 0xfd030 class 2 id 0xe440001f name OID_WDI_SET_DEFAULT_KEY_ID handler_va 0x140090160 handler_rva 0x90160 in_text True aligned16 True
+3 0xfd0b0 class 2 id 0xe4400020 name OID_WDI_SET_CONNECTION_QUALITY handler_va 0x140090040 handler_rva 0x90040 in_text True aligned16 True
+4 0xfd130 class 2 id 0xe440004e name OID_WDI_GET_AUTO_POWER_SAVE handler_va 0x14008e2c0 handler_rva 0x8e2c0 in_text True aligned16 True
+5 0xfd1b0 class 2 id 0xe4400022 name OID_WDI_GET_STATISTICS handler_va 0x14008e590 handler_rva 0x8e590 in_text True aligned16 True
+6 0xfd230 class 2 id 0xe4400024 name OID_WDI_SET_RECEIVE_PACKET_FILTER handler_va 0x140090950 handler_rva 0x90950 in_text True aligned16 True
+7 0xfd2b0 class 2 id 0xe4400025 name OID_WDI_GET_ADAPTER_CAPABILITIES handler_va 0x14008e100 handler_rva 0x8e100 in_text True aligned16 True
+8 0xfd330 class 2 id 0xe4400029 name OID_WDI_SET_NETWORK_LIST_OFFLOAD handler_va 0x140090420 handler_rva 0x90420 in_text True aligned16 True
+9 0xfd3b0 class 2 id 0xe440002e name OID_WDI_SET_RECEIVE_COALESCING handler_va 0x1400908e0 handler_rva 0x908e0 in_text True aligned16 True
+10 0xfd430 class 2 id 0xe440001c name OID_WDI_SET_PRIVACY_EXEMPTION_LIST handler_va 0x140090560 handler_rva 0x90560 in_text True aligned16 True
+11 0xfd4b0 class 2 id 0xe4400013 name OID_WDI_SET_POWER_STATE handler_va 0x140090490 handler_rva 0x90490 in_text True aligned16 True
+12 0xfd530 class 2 id 0xe440004b name OID_WDI_ABORT_TASK handler_va 0x14008df50 handler_rva 0x8df50 in_text True aligned16 True
+13 0xfd5b0 class 2 id 0xe440004f name OID_WDI_SET_ADD_WOL_PATTERN handler_va 0x14008f8e0 handler_rva 0x8f8e0 in_text True aligned16 True
+14 0xfd630 class 2 id 0xe4400050 name OID_WDI_SET_REMOVE_WOL_PATTERN handler_va 0x140090e10 handler_rva 0x90e10 in_text True aligned16 True
+15 0xfd6b0 class 2 id 0xe4400051 name OID_WDI_SET_MULTICAST_LIST handler_va 0x1400902b0 handler_rva 0x902b0 in_text True aligned16 True
+16 0xfd730 class 2 id 0xe4400052 name OID_WDI_SET_ADD_PM_PROTOCOL_OFFLOAD handler_va 0x140092c70 handler_rva 0x92c70 in_text True aligned16 True
+17 0xfd7b0 class 2 id 0xe4400053 name OID_WDI_SET_REMOVE_PM_PROTOCOL_OFFLOAD handler_va 0x140092ce0 handler_rva 0x92ce0 in_text True aligned16 True
+18 0xfd830 class 2 id 0xe4400055 name OID_WDI_SET_ADAPTER_CONFIGURATION handler_va 0x14008ea80 handler_rva 0x8ea80 in_text True aligned16 True
+19 0xfd8b0 class 2 id 0xe4400056 name OID_WDI_GET_RECEIVE_COALESCING_MATCH_COUNT handler_va 0x14008e520 handler_rva 0x8e520 in_text True aligned16 True
+20 0xfd930 class 2 id 0xe4400059 name OID_WDI_SET_ADVERTISEMENT_INFORMATION handler_va 0x14008f950 handler_rva 0x8f950 in_text True aligned16 True
+21 0xfd9b0 class 2 id 0xe440005d name OID_WDI_IHV_REQUEST handler_va 0x14008ea10 handler_rva 0x8ea10 in_text True aligned16 True
+22 0xfda30 class 2 id 0xe440006c name OID_WDI_GET_NEXT_ACTION_FRAME_DIALOG_TOKEN handler_va 0x14008e3a0 handler_rva 0x8e3a0 in_text True aligned16 True
+23 0xfdab0 class 2 id 0xe440002f name OID_WDI_GET_BSS_ENTRY_LIST handler_va 0x14008e330 handler_rva 0x8e330 in_text True aligned16 True
+24 0xfdb30 class 2 id 0xe440007f name OID_WDI_SET_FAST_BSS_TRANSITION_PARAMETERS handler_va 0x140090240 handler_rva 0x90240 in_text True aligned16 True
+25 0xfdbb0 class 2 id 0xe4400087 name OID_WDI_SET_SAE_AUTH_PARAMS handler_va 0x140090e80 handler_rva 0x90e80 in_text True aligned16 True
+26 0xfdc30 class 2 id 0xe4400083 name OID_WDI_DEVICE_SERVICE_COMMAND handler_va 0x14008e080 handler_rva 0x8e080 in_text True aligned16 True
+task/oid boundary: 0xfcf30 ==  0xfcf30 end oid 0xfdcb0
+next dword after oid table: 0x400d77d0 prev dword before task base: 0x0
+
+== dispatcher 0x95ab8 disasm ==
+0x140095ab8 xor eax, eax
+0x140095aba lea r8, [rip + 0x669f3]
+0x140095ac1 mov edx, eax
+0x140095ac3 mov r9d, ecx
+0x140095ac6 cmp r9d, dword ptr [r8]
+0x140095ac9 je 0x140095b00
+0x140095acb inc edx
+0x140095acd add r8, 0xa8
+0x140095ad4 cmp edx, 0x10
+0x140095ad7 jb 0x140095ac6
+0x140095ad9 lea rcx, [rip + 0x67454]
+0x140095ae0 cmp r9d, dword ptr [rcx]
+0x140095ae3 je 0x140095af3
+0x140095ae5 inc eax
+0x140095ae7 sub rcx, -0x80
+0x140095aeb cmp eax, 0x1b
+0x140095aee jb 0x140095ae0
+0x140095af0 xor eax, eax
+0x140095af2 ret 
+
+== strings_wdi.tsv verify ==
+header: ['file_off', 'rva_if_in_section', 'sec', 'byte_len', 'string'] data rows: 489
+rows checked: 489 bad: 0
+bytes occurrences WDI_: 492  token matches WDI_[A-Za-z0-9_]+: 489
+utf16 WDI marker count: 0
+sections distribution:
+Counter({'.rdata': 338, '.text': 108, '.data': 43})
+
+== INF check ==
+DriverVer 0xd4 DriverVer = 06/11/2026,22.52.6.815
+PnpLockdown 0xa0 PnpLockdown = 1
+CatalogFile 0xb1 CatalogFile	= usbwifi_ndis650.cat
+VID_350B&PID_ 0x282 VID_350B&PID_9612&REV_0200
+WirelessMode_24G 0xd71 WirelessMode_24G,			ParamDesc,		0,	"%WirelessMode_24G%"
+WirelessMode_5G 0xeed WirelessMode_5G,			ParamDesc,		0,	"%WirelessMode_5G%"
+USBMode 0xc39 USBMode,		  ParamDesc,  0, "%USBMode%"
+HeMcsMap 0x10a0 HeMcsMap,			ParamDesc,		0,	"%HeMcsMap%"
+Vht24gOn 0x11a3 Vht24gOn,			ParamDesc,		0,	"%Vht24gOn%"
+KmdfLibraryVersion 0x1842 KmdfLibraryVersion = 1.15
+DriverPackageDisplayName ABSENT 
+inf sha: 44b7d676b61d47c63a6b255ff634f61224d62d779e5c3b00e104b89ce56a46ea
+cat sha: 0c0ccd2d7604a2443e508ae800f364828ad9f31349456ef704a512a0245e5aa4

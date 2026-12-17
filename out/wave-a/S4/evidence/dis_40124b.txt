@@ -1,0 +1,448 @@
+0x0040124b (file 0x00064b)  eb8a             jmp 0x4011d7                        ; VA 0x4011d7
+0x0040124d (file 0x00064d)  8d855cffffff     lea eax, [ebp - 0xa4]             
+0x00401253 (file 0x000653)  50               push eax                          
+0x00401254 (file 0x000654)  68e8f04100       push 0x41f0e8                       ; STR 'SYSTEM\\CurrentControlSet\\Control\\Network\\{4D36E972-E325-11CE-BFC1-08002BE10318}\\{%s}\\Connection'
+0x00401259 (file 0x000659)  6800020000       push 0x200                        
+0x0040125e (file 0x00065e)  8d8d5cebffff     lea ecx, [ebp - 0x14a4]           
+0x00401264 (file 0x000664)  51               push ecx                          
+0x00401265 (file 0x000665)  e846130000       call 0x4025b0                       ; VA 0x4025b0
+0x0040126a (file 0x00066a)  83c410           add esp, 0x10                     
+0x0040126d (file 0x00066d)  8d95f4eaffff     lea edx, [ebp - 0x150c]           
+0x00401273 (file 0x000673)  52               push edx                          
+0x00401274 (file 0x000674)  6819000200       push 0x20019                      
+0x00401279 (file 0x000679)  6a00             push 0                            
+0x0040127b (file 0x00067b)  8d855cebffff     lea eax, [ebp - 0x14a4]           
+0x00401281 (file 0x000681)  50               push eax                          
+0x00401282 (file 0x000682)  6802000080       push 0x80000002                   
+0x00401287 (file 0x000687)  ff150c804100     call dword ptr [0x41800c]           ; IMPORT RegOpenKeyExW
+0x0040128d (file 0x00068d)  898554ebffff     mov dword ptr [ebp - 0x14ac], eax 
+0x00401293 (file 0x000693)  83bd54ebffff00   cmp dword ptr [ebp - 0x14ac], 0   
+0x0040129a (file 0x00069a)  7405             je 0x4012a1                         ; VA 0x4012a1
+0x0040129c (file 0x00069c)  e9a9feffff       jmp 0x40114a                        ; VA 0x40114a
+0x004012a1 (file 0x0006a1)  6800040000       push 0x400                        
+0x004012a6 (file 0x0006a6)  6a00             push 0                            
+0x004012a8 (file 0x0006a8)  8d8d5cf9ffff     lea ecx, [ebp - 0x6a4]            
+0x004012ae (file 0x0006ae)  51               push ecx                          
+0x004012af (file 0x0006af)  e8ec340000       call 0x4047a0                       ; VA 0x4047a0
+0x004012b4 (file 0x0006b4)  83c40c           add esp, 0xc                      
+0x004012b7 (file 0x0006b7)  c785d8eaffff00040000 mov dword ptr [ebp - 0x1528], 0x400
+0x004012c1 (file 0x0006c1)  8d95d8eaffff     lea edx, [ebp - 0x1528]           
+0x004012c7 (file 0x0006c7)  52               push edx                          
+0x004012c8 (file 0x0006c8)  8d855cf9ffff     lea eax, [ebp - 0x6a4]            
+0x004012ce (file 0x0006ce)  50               push eax                          
+0x004012cf (file 0x0006cf)  8d8dd4eaffff     lea ecx, [ebp - 0x152c]           
+0x004012d5 (file 0x0006d5)  51               push ecx                          
+0x004012d6 (file 0x0006d6)  6a00             push 0                            
+0x004012d8 (file 0x0006d8)  68ccf04100       push 0x41f0cc                       ; STR 'PnPInstanceId'
+0x004012dd (file 0x0006dd)  8b95f4eaffff     mov edx, dword ptr [ebp - 0x150c] 
+0x004012e3 (file 0x0006e3)  52               push edx                          
+0x004012e4 (file 0x0006e4)  ff1508804100     call dword ptr [0x418008]           ; IMPORT RegQueryValueExW
+0x004012ea (file 0x0006ea)  898554ebffff     mov dword ptr [ebp - 0x14ac], eax 
+0x004012f0 (file 0x0006f0)  8b85f4eaffff     mov eax, dword ptr [ebp - 0x150c] 
+0x004012f6 (file 0x0006f6)  50               push eax                          
+0x004012f7 (file 0x0006f7)  ff1510804100     call dword ptr [0x418010]           ; IMPORT RegCloseKey
+0x004012fd (file 0x0006fd)  83bd54ebffff00   cmp dword ptr [ebp - 0x14ac], 0   
+0x00401304 (file 0x000704)  0f85f5060000     jne 0x4019ff                        ; VA 0x4019ff
+0x0040130a (file 0x00070a)  83bdd4eaffff01   cmp dword ptr [ebp - 0x152c], 1   
+0x00401311 (file 0x000711)  0f85e8060000     jne 0x4019ff                        ; VA 0x4019ff
+0x00401317 (file 0x000717)  c785fceaffff00000000 mov dword ptr [ebp - 0x1504], 0   
+0x00401321 (file 0x000721)  c7854cebffff00000000 mov dword ptr [ebp - 0x14b4], 0   
+0x0040132b (file 0x00072b)  eb0f             jmp 0x40133c                        ; VA 0x40133c
+0x0040132d (file 0x00072d)  8b8d4cebffff     mov ecx, dword ptr [ebp - 0x14b4] 
+0x00401333 (file 0x000733)  83c101           add ecx, 1                        
+0x00401336 (file 0x000736)  898d4cebffff     mov dword ptr [ebp - 0x14b4], ecx 
+0x0040133c (file 0x00073c)  8b954cebffff     mov edx, dword ptr [ebp - 0x14b4] 
+0x00401342 (file 0x000742)  3b95f8eaffff     cmp edx, dword ptr [ebp - 0x1508] 
+0x00401348 (file 0x000748)  7d4a             jge 0x401394                        ; VA 0x401394
+0x0040134a (file 0x00074a)  8b854cebffff     mov eax, dword ptr [ebp - 0x14b4] 
+0x00401350 (file 0x000750)  c1e007           shl eax, 7                        
+0x00401353 (file 0x000753)  8d8c055cefffff   lea ecx, [ebp + eax - 0x10a4]     
+0x0040135a (file 0x00075a)  51               push ecx                          
+0x0040135b (file 0x00075b)  8d955cf9ffff     lea edx, [ebp - 0x6a4]            
+0x00401361 (file 0x000761)  52               push edx                          
+0x00401362 (file 0x000762)  e899350000       call 0x404900                       ; VA 0x404900
+0x00401367 (file 0x000767)  83c408           add esp, 8                        
+0x0040136a (file 0x00076a)  85c0             test eax, eax                     
+0x0040136c (file 0x00076c)  7424             je 0x401392                         ; VA 0x401392
+0x0040136e (file 0x00076e)  68a8f14100       push 0x41f1a8                       ; STR 'MI_'
+0x00401373 (file 0x000773)  8d855cf9ffff     lea eax, [ebp - 0x6a4]            
+0x00401379 (file 0x000779)  50               push eax                          
+0x0040137a (file 0x00077a)  e881350000       call 0x404900                       ; VA 0x404900
+0x0040137f (file 0x00077f)  83c408           add esp, 8                        
+0x00401382 (file 0x000782)  85c0             test eax, eax                     
+0x00401384 (file 0x000784)  750c             jne 0x401392                        ; VA 0x401392
+0x00401386 (file 0x000786)  c785fceaffff01000000 mov dword ptr [ebp - 0x1504], 1   
+0x00401390 (file 0x000790)  eb02             jmp 0x401394                        ; VA 0x401394
+0x00401392 (file 0x000792)  eb99             jmp 0x40132d                        ; VA 0x40132d
+0x00401394 (file 0x000794)  83bdfceaffff00   cmp dword ptr [ebp - 0x1504], 0   
+0x0040139b (file 0x00079b)  0f845e060000     je 0x4019ff                         ; VA 0x4019ff
+0x004013a1 (file 0x0007a1)  c7850cebffff01000000 mov dword ptr [ebp - 0x14f4], 1   
+0x004013ab (file 0x0007ab)  c785bceaffff00000000 mov dword ptr [ebp - 0x1544], 0   
+0x004013b5 (file 0x0007b5)  c785b8eaffff00000000 mov dword ptr [ebp - 0x1548], 0   
+0x004013bf (file 0x0007bf)  833decfb410000   cmp dword ptr [0x41fbec], 0         ; VA 0x41fbec
+0x004013c6 (file 0x0007c6)  0f8502050000     jne 0x4018ce                        ; VA 0x4018ce
+0x004013cc (file 0x0007cc)  833d08fd410000   cmp dword ptr [0x41fd08], 0         ; VA 0x41fd08
+0x004013d3 (file 0x0007d3)  0f84f5040000     je 0x4018ce                         ; VA 0x4018ce
+0x004013d9 (file 0x0007d9)  c78534ebffff00000000 mov dword ptr [ebp - 0x14cc], 0   
+0x004013e3 (file 0x0007e3)  8d8d34ebffff     lea ecx, [ebp - 0x14cc]           
+0x004013e9 (file 0x0007e9)  51               push ecx                          
+0x004013ea (file 0x0007ea)  6a00             push 0                            
+0x004013ec (file 0x0007ec)  8b9550ebffff     mov edx, dword ptr [ebp - 0x14b0] 
+0x004013f2 (file 0x0007f2)  52               push edx                          
+0x004013f3 (file 0x0007f3)  a1dcfb4100       mov eax, dword ptr [0x41fbdc]       ; VA 0x41fbdc
+0x004013f8 (file 0x0007f8)  50               push eax                          
+0x004013f9 (file 0x0007f9)  e884130000       call 0x402782                       ; VA 0x402782
+0x004013fe (file 0x0007fe)  898520ebffff     mov dword ptr [ebp - 0x14e0], eax 
+0x00401404 (file 0x000804)  83bd20ebffff00   cmp dword ptr [ebp - 0x14e0], 0   
+0x0040140b (file 0x00080b)  7405             je 0x401412                         ; VA 0x401412
+0x0040140d (file 0x00080d)  e938fdffff       jmp 0x40114a                        ; VA 0x40114a
+0x00401412 (file 0x000812)  c78504ebffff00000000 mov dword ptr [ebp - 0x14fc], 0   
+0x0040141c (file 0x00081c)  c785c8eaffff00000000 mov dword ptr [ebp - 0x1538], 0   
+0x00401426 (file 0x000826)  c78540ebffff00000000 mov dword ptr [ebp - 0x14c0], 0   
+0x00401430 (file 0x000830)  eb0f             jmp 0x401441                        ; VA 0x401441
+0x00401432 (file 0x000832)  8b8d40ebffff     mov ecx, dword ptr [ebp - 0x14c0] 
+0x00401438 (file 0x000838)  83c101           add ecx, 1                        
+0x0040143b (file 0x00083b)  898d40ebffff     mov dword ptr [ebp - 0x14c0], ecx 
+0x00401441 (file 0x000841)  8b9534ebffff     mov edx, dword ptr [ebp - 0x14cc] 
+0x00401447 (file 0x000847)  8b8540ebffff     mov eax, dword ptr [ebp - 0x14c0] 
+0x0040144d (file 0x00084d)  3b02             cmp eax, dword ptr [edx]          
+0x0040144f (file 0x00084f)  0f8dea000000     jge 0x40153f                        ; VA 0x40153f
+0x00401455 (file 0x000855)  698d40ebffff04020000 imul ecx, dword ptr [ebp - 0x14c0], 0x204
+0x0040145f (file 0x00085f)  8b9534ebffff     mov edx, dword ptr [ebp - 0x14cc] 
+0x00401465 (file 0x000865)  8d440a08         lea eax, [edx + ecx + 8]          
+0x00401469 (file 0x000869)  50               push eax                          
+0x0040146a (file 0x00086a)  8d8d5cfdffff     lea ecx, [ebp - 0x2a4]            
+0x00401470 (file 0x000870)  51               push ecx                          
+0x00401471 (file 0x000871)  e816450000       call 0x40598c                       ; VA 0x40598c
+0x00401476 (file 0x000876)  83c408           add esp, 8                        
+0x00401479 (file 0x000879)  c78530ebffff00000000 mov dword ptr [ebp - 0x14d0], 0   
+0x00401483 (file 0x000883)  c785cceaffff04000000 mov dword ptr [ebp - 0x1534], 4   
+0x0040148d (file 0x00088d)  c785d0eaffff00000000 mov dword ptr [ebp - 0x1530], 0   
+0x00401497 (file 0x000897)  8d95d0eaffff     lea edx, [ebp - 0x1530]           
+0x0040149d (file 0x00089d)  52               push edx                          
+0x0040149e (file 0x00089e)  8d85cceaffff     lea eax, [ebp - 0x1534]           
+0x004014a4 (file 0x0008a4)  50               push eax                          
+0x004014a5 (file 0x0008a5)  8d8d30ebffff     lea ecx, [ebp - 0x14d0]           
+0x004014ab (file 0x0008ab)  51               push ecx                          
+0x004014ac (file 0x0008ac)  6a00             push 0                            
+0x004014ae (file 0x0008ae)  699540ebffff04020000 imul edx, dword ptr [ebp - 0x14c0], 0x204
+0x004014b8 (file 0x0008b8)  8b8534ebffff     mov eax, dword ptr [ebp - 0x14cc] 
+0x004014be (file 0x0008be)  8d4c1008         lea ecx, [eax + edx + 8]          
+0x004014c2 (file 0x0008c2)  51               push ecx                          
+0x004014c3 (file 0x0008c3)  8b9550ebffff     mov edx, dword ptr [ebp - 0x14b0] 
+0x004014c9 (file 0x0008c9)  52               push edx                          
+0x004014ca (file 0x0008ca)  a1dcfb4100       mov eax, dword ptr [0x41fbdc]       ; VA 0x41fbdc
+0x004014cf (file 0x0008cf)  50               push eax                          
+0x004014d0 (file 0x0008d0)  e8a7120000       call 0x40277c                       ; VA 0x40277c
+0x004014d5 (file 0x0008d5)  898520ebffff     mov dword ptr [ebp - 0x14e0], eax 
+0x004014db (file 0x0008db)  83bd20ebffff00   cmp dword ptr [ebp - 0x14e0], 0   
+0x004014e2 (file 0x0008e2)  7405             je 0x4014e9                         ; VA 0x4014e9
+0x004014e4 (file 0x0008e4)  e949ffffff       jmp 0x401432                        ; VA 0x401432
+0x004014e9 (file 0x0008e9)  68f0fb4100       push 0x41fbf0                       ; VA 0x41fbf0
+0x004014ee (file 0x0008ee)  8b8d30ebffff     mov ecx, dword ptr [ebp - 0x14d0] 
+0x004014f4 (file 0x0008f4)  51               push ecx                          
+0x004014f5 (file 0x0008f5)  e866050000       call 0x401a60                       ; VA 0x401a60
+0x004014fa (file 0x0008fa)  83c408           add esp, 8                        
+0x004014fd (file 0x0008fd)  85c0             test eax, eax                     
+0x004014ff (file 0x0008ff)  742d             je 0x40152e                         ; VA 0x40152e
+0x00401501 (file 0x000901)  8d955cfdffff     lea edx, [ebp - 0x2a4]            
+0x00401507 (file 0x000907)  52               push edx                          
+0x00401508 (file 0x000908)  e81e440000       call 0x40592b                       ; VA 0x40592b
+0x0040150d (file 0x00090d)  83c404           add esp, 4                        
+0x00401510 (file 0x000910)  8985c8eaffff     mov dword ptr [ebp - 0x1538], eax 
+0x00401516 (file 0x000916)  c78504ebffff01000000 mov dword ptr [ebp - 0x14fc], 1   
+0x00401520 (file 0x000920)  8b8530ebffff     mov eax, dword ptr [ebp - 0x14d0] 
+0x00401526 (file 0x000926)  50               push eax                          
+0x00401527 (file 0x000927)  e85c120000       call 0x402788                       ; VA 0x402788
+0x0040152c (file 0x00092c)  eb11             jmp 0x40153f                        ; VA 0x40153f
+0x0040152e (file 0x00092e)  8b8d30ebffff     mov ecx, dword ptr [ebp - 0x14d0] 
+0x00401534 (file 0x000934)  51               push ecx                          
+0x00401535 (file 0x000935)  e84e120000       call 0x402788                       ; VA 0x402788
+0x0040153a (file 0x00093a)  e9f3feffff       jmp 0x401432                        ; VA 0x401432
+0x0040153f (file 0x00093f)  83bd04ebffff00   cmp dword ptr [ebp - 0x14fc], 0   
+0x00401546 (file 0x000946)  0f8482030000     je 0x4018ce                         ; VA 0x4018ce
+0x0040154c (file 0x00094c)  833d0cfd410000   cmp dword ptr [0x41fd0c], 0         ; VA 0x41fd0c
+0x00401553 (file 0x000953)  0f8475030000     je 0x4018ce                         ; VA 0x4018ce
+0x00401559 (file 0x000959)  c78514ebffff00000000 mov dword ptr [ebp - 0x14ec], 0   
+0x00401563 (file 0x000963)  6a00             push 0                            
+0x00401565 (file 0x000965)  6a00             push 0                            
+0x00401567 (file 0x000967)  6a00             push 0                            
+0x00401569 (file 0x000969)  8b9550ebffff     mov edx, dword ptr [ebp - 0x14b0] 
+0x0040156f (file 0x00096f)  52               push edx                          
+0x00401570 (file 0x000970)  a1dcfb4100       mov eax, dword ptr [0x41fbdc]       ; VA 0x41fbdc
+0x00401575 (file 0x000975)  50               push eax                          
+0x00401576 (file 0x000976)  e8ef110000       call 0x40276a                       ; VA 0x40276a
+0x0040157b (file 0x00097b)  68f4010000       push 0x1f4                        
+0x00401580 (file 0x000980)  ff154c804100     call dword ptr [0x41804c]           ; IMPORT Sleep
+0x00401586 (file 0x000986)  c7851cebffff00000000 mov dword ptr [ebp - 0x14e4], 0   
+0x00401590 (file 0x000990)  8d8d1cebffff     lea ecx, [ebp - 0x14e4]           
+0x00401596 (file 0x000996)  51               push ecx                          
+0x00401597 (file 0x000997)  6a00             push 0                            
+0x00401599 (file 0x000999)  6a00             push 0                            
+0x0040159b (file 0x00099b)  8b9550ebffff     mov edx, dword ptr [ebp - 0x14b0] 
+0x004015a1 (file 0x0009a1)  52               push edx                          
+0x004015a2 (file 0x0009a2)  a1dcfb4100       mov eax, dword ptr [0x41fbdc]       ; VA 0x41fbdc
+0x004015a7 (file 0x0009a7)  50               push eax                          
+0x004015a8 (file 0x0009a8)  e8c3110000       call 0x402770                       ; VA 0x402770
+0x004015ad (file 0x0009ad)  c7852cebffff00000000 mov dword ptr [ebp - 0x14d4], 0   
+0x004015b7 (file 0x0009b7)  eb0f             jmp 0x4015c8                        ; VA 0x4015c8
+0x004015b9 (file 0x0009b9)  8b8d2cebffff     mov ecx, dword ptr [ebp - 0x14d4] 
+0x004015bf (file 0x0009bf)  83c101           add ecx, 1                        
+0x004015c2 (file 0x0009c2)  898d2cebffff     mov dword ptr [ebp - 0x14d4], ecx 
+0x004015c8 (file 0x0009c8)  8b951cebffff     mov edx, dword ptr [ebp - 0x14e4] 
+0x004015ce (file 0x0009ce)  8b852cebffff     mov eax, dword ptr [ebp - 0x14d4] 
+0x004015d4 (file 0x0009d4)  3b02             cmp eax, dword ptr [edx]          
+0x004015d6 (file 0x0009d6)  0f8384000000     jae 0x401660                        ; VA 0x401660
+0x004015dc (file 0x0009dc)  698d2cebffff74020000 imul ecx, dword ptr [ebp - 0x14d4], 0x274
+0x004015e6 (file 0x0009e6)  8b951cebffff     mov edx, dword ptr [ebp - 0x14e4] 
+0x004015ec (file 0x0009ec)  8d440a08         lea eax, [edx + ecx + 8]          
+0x004015f0 (file 0x0009f0)  898518ebffff     mov dword ptr [ebp - 0x14e8], eax 
+0x004015f6 (file 0x0009f6)  8b8d18ebffff     mov ecx, dword ptr [ebp - 0x14e8] 
+0x004015fc (file 0x0009fc)  8b9100020000     mov edx, dword ptr [ecx + 0x200]  
+0x00401602 (file 0x000a02)  3b15f0fc4100     cmp edx, dword ptr [0x41fcf0]       ; VA 0x41fcf0
+0x00401608 (file 0x000a08)  7614             jbe 0x40161e                        ; VA 0x40161e
+0x0040160a (file 0x000a0a)  8b8518ebffff     mov eax, dword ptr [ebp - 0x14e8] 
+0x00401610 (file 0x000a10)  8b8800020000     mov ecx, dword ptr [eax + 0x200]  
+0x00401616 (file 0x000a16)  898d00ebffff     mov dword ptr [ebp - 0x1500], ecx 
+0x0040161c (file 0x000a1c)  eb0c             jmp 0x40162a                        ; VA 0x40162a
+0x0040161e (file 0x000a1e)  8b15f0fc4100     mov edx, dword ptr [0x41fcf0]       ; VA 0x41fcf0
+0x00401624 (file 0x000a24)  899500ebffff     mov dword ptr [ebp - 0x1500], edx 
+0x0040162a (file 0x000a2a)  8b8500ebffff     mov eax, dword ptr [ebp - 0x1500] 
+0x00401630 (file 0x000a30)  50               push eax                          
+0x00401631 (file 0x000a31)  68f0fb4100       push 0x41fbf0                       ; VA 0x41fbf0
+0x00401636 (file 0x000a36)  8b8d18ebffff     mov ecx, dword ptr [ebp - 0x14e8] 
+0x0040163c (file 0x000a3c)  81c104020000     add ecx, 0x204                    
+0x00401642 (file 0x000a42)  51               push ecx                          
+0x00401643 (file 0x000a43)  e8c91c0000       call 0x403311                       ; VA 0x403311
+0x00401648 (file 0x000a48)  83c40c           add esp, 0xc                      
+0x0040164b (file 0x000a4b)  85c0             test eax, eax                     
+0x0040164d (file 0x000a4d)  750c             jne 0x40165b                        ; VA 0x40165b
+0x0040164f (file 0x000a4f)  c78514ebffff01000000 mov dword ptr [ebp - 0x14ec], 1   
+0x00401659 (file 0x000a59)  eb05             jmp 0x401660                        ; VA 0x401660
+0x0040165b (file 0x000a5b)  e959ffffff       jmp 0x4015b9                        ; VA 0x4015b9
+0x00401660 (file 0x000a60)  83bd14ebffff00   cmp dword ptr [ebp - 0x14ec], 0   
+0x00401667 (file 0x000a67)  7505             jne 0x40166e                        ; VA 0x40166e
+0x00401669 (file 0x000a69)  e9f5feffff       jmp 0x401563                        ; STR 'jjj'
+0x0040166e (file 0x000a6e)  c7050cfd410000000000 mov dword ptr [0x41fd0c], 0         ; VA 0x41fd0c
+0x00401678 (file 0x000a78)  c78528ebffff00000000 mov dword ptr [ebp - 0x14d8], 0   
+0x00401682 (file 0x000a82)  ba01000000       mov edx, 1                        
+0x00401687 (file 0x000a87)  85d2             test edx, edx                     
+0x00401689 (file 0x000a89)  0f843f020000     je 0x4018ce                         ; VA 0x4018ce
+0x0040168f (file 0x000a8f)  8b8528ebffff     mov eax, dword ptr [ebp - 0x14d8] 
+0x00401695 (file 0x000a95)  83c001           add eax, 1                        
+0x00401698 (file 0x000a98)  898528ebffff     mov dword ptr [ebp - 0x14d8], eax 
+0x0040169e (file 0x000a9e)  33c9             xor ecx, ecx                      
+0x004016a0 (file 0x000aa0)  898ddceaffff     mov dword ptr [ebp - 0x1524], ecx 
+0x004016a6 (file 0x000aa6)  898de0eaffff     mov dword ptr [ebp - 0x1520], ecx 
+0x004016ac (file 0x000aac)  898de4eaffff     mov dword ptr [ebp - 0x151c], ecx 
+0x004016b2 (file 0x000ab2)  898de8eaffff     mov dword ptr [ebp - 0x1518], ecx 
+0x004016b8 (file 0x000ab8)  898deceaffff     mov dword ptr [ebp - 0x1514], ecx 
+0x004016be (file 0x000abe)  898df0eaffff     mov dword ptr [ebp - 0x1510], ecx 
+0x004016c4 (file 0x000ac4)  c785dceaffff00000000 mov dword ptr [ebp - 0x1524], 0   
+0x004016ce (file 0x000ace)  8d955cfdffff     lea edx, [ebp - 0x2a4]            
+0x004016d4 (file 0x000ad4)  8995e0eaffff     mov dword ptr [ebp - 0x1520], edx 
+0x004016da (file 0x000ada)  c785e4eaffff00000000 mov dword ptr [ebp - 0x151c], 0   
+0x004016e4 (file 0x000ae4)  c785e8eaffff00000000 mov dword ptr [ebp - 0x1518], 0   
+0x004016ee (file 0x000aee)  c785eceaffff03000000 mov dword ptr [ebp - 0x1514], 3   
+0x004016f8 (file 0x000af8)  c785f0eaffff00000000 mov dword ptr [ebp - 0x1510], 0   
+0x00401702 (file 0x000b02)  6a00             push 0                            
+0x00401704 (file 0x000b04)  8d85dceaffff     lea eax, [ebp - 0x1524]           
+0x0040170a (file 0x000b0a)  50               push eax                          
+0x0040170b (file 0x000b0b)  8b8d50ebffff     mov ecx, dword ptr [ebp - 0x14b0] 
+0x00401711 (file 0x000b11)  51               push ecx                          
+0x00401712 (file 0x000b12)  8b15dcfb4100     mov edx, dword ptr [0x41fbdc]       ; VA 0x41fbdc
+0x00401718 (file 0x000b18)  52               push edx                          
+0x00401719 (file 0x000b19)  e858100000       call 0x402776                       ; VA 0x402776
+0x0040171e (file 0x000b1e)  898554ebffff     mov dword ptr [ebp - 0x14ac], eax 
+0x00401724 (file 0x000b24)  83bd54ebffff00   cmp dword ptr [ebp - 0x14ac], 0   
+0x0040172b (file 0x000b2b)  0f8598010000     jne 0x4018c9                        ; VA 0x4018c9
+0x00401731 (file 0x000b31)  83bd28ebffff03   cmp dword ptr [ebp - 0x14d8], 3   
+0x00401738 (file 0x000b38)  7e3d             jle 0x401777                        ; VA 0x401777
+0x0040173a (file 0x000b3a)  a1f0fc4100       mov eax, dword ptr [0x41fcf0]       ; VA 0x41fcf0
+0x0040173f (file 0x000b3f)  50               push eax                          
+0x00401740 (file 0x000b40)  6a00             push 0                            
+0x00401742 (file 0x000b42)  68f0fb4100       push 0x41fbf0                       ; VA 0x41fbf0
+0x00401747 (file 0x000b47)  e854300000       call 0x4047a0                       ; VA 0x4047a0
+0x0040174c (file 0x000b4c)  83c40c           add esp, 0xc                      
+0x0040174f (file 0x000b4f)  c70504fd410000000000 mov dword ptr [0x41fd04], 0         ; VA 0x41fd04
+0x00401759 (file 0x000b59)  c705f0fc410000000000 mov dword ptr [0x41fcf0], 0         ; VA 0x41fcf0
+0x00401763 (file 0x000b63)  c70508fd410000000000 mov dword ptr [0x41fd08], 0         ; VA 0x41fd08
+0x0040176d (file 0x000b6d)  e95c010000       jmp 0x4018ce                        ; VA 0x4018ce
+0x00401772 (file 0x000b72)  e952010000       jmp 0x4018c9                        ; VA 0x4018c9
+0x00401777 (file 0x000b77)  6a32             push 0x32                         
+0x00401779 (file 0x000b79)  ff154c804100     call dword ptr [0x41804c]           ; IMPORT Sleep
+0x0040177f (file 0x000b7f)  8d8dc4eaffff     lea ecx, [ebp - 0x153c]           
+0x00401785 (file 0x000b85)  51               push ecx                          
+0x00401786 (file 0x000b86)  8d9558ebffff     lea edx, [ebp - 0x14a8]           
+0x0040178c (file 0x000b8c)  52               push edx                          
+0x0040178d (file 0x000b8d)  8d8510ebffff     lea eax, [ebp - 0x14f0]           
+0x00401793 (file 0x000b93)  50               push eax                          
+0x00401794 (file 0x000b94)  6a00             push 0                            
+0x00401796 (file 0x000b96)  6a07             push 7                            
+0x00401798 (file 0x000b98)  8b8d50ebffff     mov ecx, dword ptr [ebp - 0x14b0] 
+0x0040179e (file 0x000b9e)  51               push ecx                          
+0x0040179f (file 0x000b9f)  8b15dcfb4100     mov edx, dword ptr [0x41fbdc]       ; VA 0x41fbdc
+0x004017a5 (file 0x000ba5)  52               push edx                          
+0x004017a6 (file 0x000ba6)  e8b90f0000       call 0x402764                       ; VA 0x402764
+0x004017ab (file 0x000bab)  898554ebffff     mov dword ptr [ebp - 0x14ac], eax 
+0x004017b1 (file 0x000bb1)  83bd54ebffff00   cmp dword ptr [ebp - 0x14ac], 0   
+0x004017b8 (file 0x000bb8)  0f85cd000000     jne 0x40188b                        ; VA 0x40188b
+0x004017be (file 0x000bbe)  8b8558ebffff     mov eax, dword ptr [ebp - 0x14a8] 
+0x004017c4 (file 0x000bc4)  833801           cmp dword ptr [eax], 1            
+0x004017c7 (file 0x000bc7)  741a             je 0x4017e3                         ; VA 0x4017e3
+0x004017c9 (file 0x000bc9)  8b8d58ebffff     mov ecx, dword ptr [ebp - 0x14a8] 
+0x004017cf (file 0x000bcf)  833905           cmp dword ptr [ecx], 5            
+0x004017d2 (file 0x000bd2)  740f             je 0x4017e3                         ; VA 0x4017e3
+0x004017d4 (file 0x000bd4)  8b9558ebffff     mov edx, dword ptr [ebp - 0x14a8] 
+0x004017da (file 0x000bda)  833a07           cmp dword ptr [edx], 7            
+0x004017dd (file 0x000bdd)  0f85a8000000     jne 0x40188b                        ; VA 0x40188b
+0x004017e3 (file 0x000be3)  8b8550ebffff     mov eax, dword ptr [ebp - 0x14b0] 
+0x004017e9 (file 0x000be9)  8b08             mov ecx, dword ptr [eax]          
+0x004017eb (file 0x000beb)  890d14fe4100     mov dword ptr [0x41fe14], ecx       ; VA 0x41fe14
+0x004017f1 (file 0x000bf1)  8b5004           mov edx, dword ptr [eax + 4]      
+0x004017f4 (file 0x000bf4)  891518fe4100     mov dword ptr [0x41fe18], edx       ; VA 0x41fe18
+0x004017fa (file 0x000bfa)  8b4808           mov ecx, dword ptr [eax + 8]      
+0x004017fd (file 0x000bfd)  890d1cfe4100     mov dword ptr [0x41fe1c], ecx       ; VA 0x41fe1c
+0x00401803 (file 0x000c03)  8b500c           mov edx, dword ptr [eax + 0xc]    
+0x00401806 (file 0x000c06)  891520fe4100     mov dword ptr [0x41fe20], edx       ; VA 0x41fe20
+0x0040180c (file 0x000c0c)  a110fe4100       mov eax, dword ptr [0x41fe10]       ; VA 0x41fe10
+0x00401811 (file 0x000c11)  50               push eax                          
+0x00401812 (file 0x000c12)  6a00             push 0                            
+0x00401814 (file 0x000c14)  6810fd4100       push 0x41fd10                       ; VA 0x41fd10
+0x00401819 (file 0x000c19)  e8822f0000       call 0x4047a0                       ; VA 0x4047a0
+0x0040181e (file 0x000c1e)  83c40c           add esp, 0xc                      
+0x00401821 (file 0x000c21)  8b8d58ebffff     mov ecx, dword ptr [ebp - 0x14a8] 
+0x00401827 (file 0x000c27)  8b9108020000     mov edx, dword ptr [ecx + 0x208]  
+0x0040182d (file 0x000c2d)  52               push edx                          
+0x0040182e (file 0x000c2e)  8b8558ebffff     mov eax, dword ptr [ebp - 0x14a8] 
+0x00401834 (file 0x000c34)  050c020000       add eax, 0x20c                    
+0x00401839 (file 0x000c39)  50               push eax                          
+0x0040183a (file 0x000c3a)  6810fd4100       push 0x41fd10                       ; VA 0x41fd10
+0x0040183f (file 0x000c3f)  e8dc290000       call 0x404220                       ; VA 0x404220
+0x00401844 (file 0x000c44)  83c40c           add esp, 0xc                      
+0x00401847 (file 0x000c47)  8b8d58ebffff     mov ecx, dword ptr [ebp - 0x14a8] 
+0x0040184d (file 0x000c4d)  8b9108020000     mov edx, dword ptr [ecx + 0x208]  
+0x00401853 (file 0x000c53)  891510fe4100     mov dword ptr [0x41fe10], edx       ; VA 0x41fe10
+0x00401859 (file 0x000c59)  8b8558ebffff     mov eax, dword ptr [ebp - 0x14a8] 
+0x0040185f (file 0x000c5f)  8b882c020000     mov ecx, dword ptr [eax + 0x22c]  
+0x00401865 (file 0x000c65)  890d24fe4100     mov dword ptr [0x41fe24], ecx       ; VA 0x41fe24
+0x0040186b (file 0x000c6b)  c70528fe410001000000 mov dword ptr [0x41fe28], 1         ; VA 0x41fe28
+0x00401875 (file 0x000c75)  c7853cebffff01000000 mov dword ptr [ebp - 0x14c4], 1   
+0x0040187f (file 0x000c7f)  8b9558ebffff     mov edx, dword ptr [ebp - 0x14a8] 
+0x00401885 (file 0x000c85)  52               push edx                          
+0x00401886 (file 0x000c86)  e8fd0e0000       call 0x402788                       ; VA 0x402788
+0x0040188b (file 0x000c8b)  83bd3cebffff00   cmp dword ptr [ebp - 0x14c4], 0   
+0x00401892 (file 0x000c92)  7435             je 0x4018c9                         ; VA 0x4018c9
+0x00401894 (file 0x000c94)  a1f0fc4100       mov eax, dword ptr [0x41fcf0]       ; VA 0x41fcf0
+0x00401899 (file 0x000c99)  50               push eax                          
+0x0040189a (file 0x000c9a)  6a00             push 0                            
+0x0040189c (file 0x000c9c)  68f0fb4100       push 0x41fbf0                       ; VA 0x41fbf0
+0x004018a1 (file 0x000ca1)  e8fa2e0000       call 0x4047a0                       ; VA 0x4047a0
+0x004018a6 (file 0x000ca6)  83c40c           add esp, 0xc                      
+0x004018a9 (file 0x000ca9)  c70504fd410000000000 mov dword ptr [0x41fd04], 0         ; VA 0x41fd04
+0x004018b3 (file 0x000cb3)  c705f0fc410000000000 mov dword ptr [0x41fcf0], 0         ; VA 0x41fcf0
+0x004018bd (file 0x000cbd)  c70508fd410000000000 mov dword ptr [0x41fd08], 0         ; VA 0x41fd08
+0x004018c7 (file 0x000cc7)  eb05             jmp 0x4018ce                        ; VA 0x4018ce
+0x004018c9 (file 0x000cc9)  e9b4fdffff       jmp 0x401682                        ; VA 0x401682
+0x004018ce (file 0x000cce)  c78508ebffff01000000 mov dword ptr [ebp - 0x14f8], 1   
+0x004018d8 (file 0x000cd8)  83bd3cebffff00   cmp dword ptr [ebp - 0x14c4], 0   
+0x004018df (file 0x000cdf)  0f8518010000     jne 0x4019fd                        ; VA 0x4019fd
+0x004018e5 (file 0x000ce5)  8d8dc4eaffff     lea ecx, [ebp - 0x153c]           
+0x004018eb (file 0x000ceb)  51               push ecx                          
+0x004018ec (file 0x000cec)  8d9558ebffff     lea edx, [ebp - 0x14a8]           
+0x004018f2 (file 0x000cf2)  52               push edx                          
+0x004018f3 (file 0x000cf3)  8d8510ebffff     lea eax, [ebp - 0x14f0]           
+0x004018f9 (file 0x000cf9)  50               push eax                          
+0x004018fa (file 0x000cfa)  6a00             push 0                            
+0x004018fc (file 0x000cfc)  6a07             push 7                            
+0x004018fe (file 0x000cfe)  8b8d50ebffff     mov ecx, dword ptr [ebp - 0x14b0] 
+0x00401904 (file 0x000d04)  51               push ecx                          
+0x00401905 (file 0x000d05)  8b15dcfb4100     mov edx, dword ptr [0x41fbdc]       ; VA 0x41fbdc
+0x0040190b (file 0x000d0b)  52               push edx                          
+0x0040190c (file 0x000d0c)  e8530e0000       call 0x402764                       ; VA 0x402764
+0x00401911 (file 0x000d11)  898554ebffff     mov dword ptr [ebp - 0x14ac], eax 
+0x00401917 (file 0x000d17)  83bd54ebffff00   cmp dword ptr [ebp - 0x14ac], 0   
+0x0040191e (file 0x000d1e)  0f85d9000000     jne 0x4019fd                        ; VA 0x4019fd
+0x00401924 (file 0x000d24)  8b8558ebffff     mov eax, dword ptr [ebp - 0x14a8] 
+0x0040192a (file 0x000d2a)  833801           cmp dword ptr [eax], 1            
+0x0040192d (file 0x000d2d)  741a             je 0x401949                         ; VA 0x401949
+0x0040192f (file 0x000d2f)  8b8d58ebffff     mov ecx, dword ptr [ebp - 0x14a8] 
+0x00401935 (file 0x000d35)  833905           cmp dword ptr [ecx], 5            
+0x00401938 (file 0x000d38)  740f             je 0x401949                         ; VA 0x401949
+0x0040193a (file 0x000d3a)  8b9558ebffff     mov edx, dword ptr [ebp - 0x14a8] 
+0x00401940 (file 0x000d40)  833a07           cmp dword ptr [edx], 7            
+0x00401943 (file 0x000d43)  0f85a8000000     jne 0x4019f1                        ; VA 0x4019f1
+0x00401949 (file 0x000d49)  8b8550ebffff     mov eax, dword ptr [ebp - 0x14b0] 
+0x0040194f (file 0x000d4f)  8b08             mov ecx, dword ptr [eax]          
+0x00401951 (file 0x000d51)  890d14fe4100     mov dword ptr [0x41fe14], ecx       ; VA 0x41fe14
+0x00401957 (file 0x000d57)  8b5004           mov edx, dword ptr [eax + 4]      
+0x0040195a (file 0x000d5a)  891518fe4100     mov dword ptr [0x41fe18], edx       ; VA 0x41fe18
+0x00401960 (file 0x000d60)  8b4808           mov ecx, dword ptr [eax + 8]      
+0x00401963 (file 0x000d63)  890d1cfe4100     mov dword ptr [0x41fe1c], ecx       ; VA 0x41fe1c
+0x00401969 (file 0x000d69)  8b500c           mov edx, dword ptr [eax + 0xc]    
+0x0040196c (file 0x000d6c)  891520fe4100     mov dword ptr [0x41fe20], edx       ; VA 0x41fe20
+0x00401972 (file 0x000d72)  a110fe4100       mov eax, dword ptr [0x41fe10]       ; VA 0x41fe10
+0x00401977 (file 0x000d77)  50               push eax                          
+0x00401978 (file 0x000d78)  6a00             push 0                            
+0x0040197a (file 0x000d7a)  6810fd4100       push 0x41fd10                       ; VA 0x41fd10
+0x0040197f (file 0x000d7f)  e81c2e0000       call 0x4047a0                       ; VA 0x4047a0
+0x00401984 (file 0x000d84)  83c40c           add esp, 0xc                      
+0x00401987 (file 0x000d87)  8b8d58ebffff     mov ecx, dword ptr [ebp - 0x14a8] 
+0x0040198d (file 0x000d8d)  8b9108020000     mov edx, dword ptr [ecx + 0x208]  
+0x00401993 (file 0x000d93)  52               push edx                          
+0x00401994 (file 0x000d94)  8b8558ebffff     mov eax, dword ptr [ebp - 0x14a8] 
+0x0040199a (file 0x000d9a)  050c020000       add eax, 0x20c                    
+0x0040199f (file 0x000d9f)  50               push eax                          
+0x004019a0 (file 0x000da0)  6810fd4100       push 0x41fd10                       ; VA 0x41fd10
+0x004019a5 (file 0x000da5)  e876280000       call 0x404220                       ; VA 0x404220
+0x004019aa (file 0x000daa)  83c40c           add esp, 0xc                      
+0x004019ad (file 0x000dad)  8b8d58ebffff     mov ecx, dword ptr [ebp - 0x14a8] 
+0x004019b3 (file 0x000db3)  8b9108020000     mov edx, dword ptr [ecx + 0x208]  
+0x004019b9 (file 0x000db9)  891510fe4100     mov dword ptr [0x41fe10], edx       ; VA 0x41fe10
+0x004019bf (file 0x000dbf)  8b8558ebffff     mov eax, dword ptr [ebp - 0x14a8] 
+0x004019c5 (file 0x000dc5)  8b882c020000     mov ecx, dword ptr [eax + 0x22c]  
+0x004019cb (file 0x000dcb)  890d24fe4100     mov dword ptr [0x41fe24], ecx       ; VA 0x41fe24
+0x004019d1 (file 0x000dd1)  c70528fe410001000000 mov dword ptr [0x41fe28], 1         ; VA 0x41fe28
+0x004019db (file 0x000ddb)  c7853cebffff01000000 mov dword ptr [ebp - 0x14c4], 1   
+0x004019e5 (file 0x000de5)  8b9558ebffff     mov edx, dword ptr [ebp - 0x14a8] 
+0x004019eb (file 0x000deb)  52               push edx                          
+0x004019ec (file 0x000dec)  e8970d0000       call 0x402788                       ; VA 0x402788
+0x004019f1 (file 0x000df1)  8b8558ebffff     mov eax, dword ptr [ebp - 0x14a8] 
+0x004019f7 (file 0x000df7)  50               push eax                          
+0x004019f8 (file 0x000df8)  e88b0d0000       call 0x402788                       ; VA 0x402788
+0x004019fd (file 0x000dfd)  eb05             jmp 0x401a04                        ; VA 0x401a04
+0x004019ff (file 0x000dff)  e946f7ffff       jmp 0x40114a                        ; VA 0x40114a
+0x00401a04 (file 0x000e04)  83bd0cebffff00   cmp dword ptr [ebp - 0x14f4], 0   
+0x00401a0b (file 0x000e0b)  750a             jne 0x401a17                        ; VA 0x401a17
+0x00401a0d (file 0x000e0d)  c7050cfd410001000000 mov dword ptr [0x41fd0c], 1         ; VA 0x41fd0c
+0x00401a17 (file 0x000e17)  8b8d08ebffff     mov ecx, dword ptr [ebp - 0x14f8] 
+0x00401a1d (file 0x000e1d)  890decfb4100     mov dword ptr [0x41fbec], ecx       ; VA 0x41fbec
+0x00401a23 (file 0x000e23)  6a00             push 0                            
+0x00401a25 (file 0x000e25)  8b15dcfb4100     mov edx, dword ptr [0x41fbdc]       ; VA 0x41fbdc
+0x00401a2b (file 0x000e2b)  52               push edx                          
+0x00401a2c (file 0x000e2c)  e8270d0000       call 0x402758                       ; VA 0x402758
+0x00401a31 (file 0x000e31)  8b8524ebffff     mov eax, dword ptr [ebp - 0x14dc] 
+0x00401a37 (file 0x000e37)  50               push eax                          
+0x00401a38 (file 0x000e38)  e84b0d0000       call 0x402788                       ; VA 0x402788
+0x00401a3d (file 0x000e3d)  8b853cebffff     mov eax, dword ptr [ebp - 0x14c4] 
+0x00401a43 (file 0x000e43)  8b4dfc           mov ecx, dword ptr [ebp - 4]      
+0x00401a46 (file 0x000e46)  33cd             xor ecx, ebp                      
+0x00401a48 (file 0x000e48)  e8410d0000       call 0x40278e                       ; VA 0x40278e
+0x00401a4d (file 0x000e4d)  8be5             mov esp, ebp                      
+0x00401a4f (file 0x000e4f)  5d               pop ebp                           
+0x00401a50 (file 0x000e50)  c3               ret                               
+0x00401a51 (file 0x000e51)  cc               int3                              
+0x00401a52 (file 0x000e52)  cc               int3                              
+0x00401a53 (file 0x000e53)  cc               int3                              
+0x00401a54 (file 0x000e54)  cc               int3                              
+0x00401a55 (file 0x000e55)  cc               int3                              
+0x00401a56 (file 0x000e56)  cc               int3                              
+0x00401a57 (file 0x000e57)  cc               int3                              
+0x00401a58 (file 0x000e58)  cc               int3                              
+0x00401a59 (file 0x000e59)  cc               int3                              
+0x00401a5a (file 0x000e5a)  cc               int3                              
+0x00401a5b (file 0x000e5b)  cc               int3                              
+0x00401a5c (file 0x000e5c)  cc               int3                              
+0x00401a5d (file 0x000e5d)  cc               int3                              
+0x00401a5e (file 0x000e5e)  cc               int3                              
+0x00401a5f (file 0x000e5f)  cc               int3                              

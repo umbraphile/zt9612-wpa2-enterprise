@@ -1,0 +1,115 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+140095a6c:     	sub	rsp, 0x28
+140095a70:     	cmp	r8d, 0x1
+140095a74:     	jne	0x140095aaf <.text+0x94aaf>
+140095a76:     	cmp	byte ptr [rdx + 0x7c], 0x0
+140095a7a:     	je	0x140095aaf <.text+0x94aaf>
+140095a7c:     	cmp	byte ptr [rcx + 0x1c], 0x0
+140095a80:     	je	0x140095aaf <.text+0x94aaf>
+140095a82:     	test	byte ptr [rip + 0x665c7], 0x8 # 0x1400fc050
+140095a89:     	je	0x140095aab <.text+0x94aab>
+140095a8b:     	cmp	dword ptr [rip + 0x665b6], 0x3 # 0x1400fc048
+140095a92:     	jb	0x140095aab <.text+0x94aab>
+140095a94:     	lea	r8, [rdx + 0x8]
+140095a98:     	lea	rdx, [rip + 0x12fb1]    # 0x1400a8a50 <.text+0xa7a50>
+140095a9f:     	lea	rcx, [rip + 0x3a8ca]    # 0x1400d0370 <.text+0xcf370>
+140095aa6:     	call	0x1400a7a71 <.text+0xa6a71>
+140095aab:     	xor	al, al
+140095aad:     	jmp	0x140095ab1 <.text+0x94ab1>
+140095aaf:     	mov	al, 0x1
+140095ab1:     	add	rsp, 0x28
+140095ab5:     	ret
+140095ab6:     	int3
+140095ab7:     	int3
+140095ab8:     	xor	eax, eax
+140095aba:     	lea	r8, [rip + 0x669f3]     # 0x1400fc4b4
+140095ac1:     	mov	edx, eax
+140095ac3:     	mov	r9d, ecx
+140095ac6:     	cmp	r9d, dword ptr [r8]
+140095ac9:     	je	0x140095b00 <.text+0x94b00>
+140095acb:     	inc	edx
+140095acd:     	add	r8, 0xa8
+140095ad4:     	cmp	edx, 0x10
+140095ad7:     	jb	0x140095ac6 <.text+0x94ac6>
+140095ad9:     	lea	rcx, [rip + 0x67454]    # 0x1400fcf34
+140095ae0:     	cmp	r9d, dword ptr [rcx]
+140095ae3:     	je	0x140095af3 <.text+0x94af3>
+140095ae5:     	inc	eax
+140095ae7:     	sub	rcx, -0x80
+140095aeb:     	cmp	eax, 0x1b
+140095aee:     	jb	0x140095ae0 <.text+0x94ae0>
+140095af0:     	xor	eax, eax
+140095af2:     	ret
+140095af3:     	shl	rax, 0x7
+140095af7:     	lea	rcx, [rip + 0x67432]    # 0x1400fcf30
+140095afe:     	jmp	0x140095b10 <.text+0x94b10>
+140095b00:     	mov	eax, edx
+140095b02:     	lea	rcx, [rip + 0x669a7]    # 0x1400fc4b0
+140095b09:     	imul	rax, rax, 0xa8
+140095b10:     	add	rax, rcx
+140095b13:     	ret
+140095b14:     	mov	eax, dword ptr [rdx]
+140095b16:     	cmp	eax, 0x1
+140095b19:     	jne	0x140095b34 <.text+0x94b34>
+140095b1b:     	cmp	byte ptr [rcx + 0x8a8], 0x0
+140095b22:     	jne	0x140095b2c <.text+0x94b2c>
+140095b24:     	lea	rax, [rcx + 0x198]
+140095b2b:     	ret
+140095b2c:     	lea	rax, [rcx + 0x6a8]
+140095b33:     	ret
+140095b34:     	cmp	eax, 0x2
+140095b37:     	jne	0x140095b41 <.text+0x94b41>
+140095b39:     	lea	rax, [rcx + 0x398]
+140095b40:     	ret
+140095b41:     	xor	eax, eax
+140095b43:     	ret
+140095b44:     	mov	qword ptr [rsp + 0x8], rbx
+140095b49:     	push	rdi
+140095b4a:     	sub	rsp, 0x30
+140095b4e:     	cmp	qword ptr [rcx], 0x0
+140095b52:     	mov	rbx, rcx
+140095b55:     	je	0x140095bc2 <.text+0x94bc2>
+140095b57:     	lea	rdi, [rip + 0x39942]    # 0x1400cf4a0 <.text+0xce4a0>
+140095b5e:     	mov	qword ptr [rsp + 0x28], rdi
+140095b63:     	lea	r9, [rip + 0x39956]     # 0x1400cf4c0 <.text+0xce4c0>
+140095b6a:     	lea	r8, [rip + 0x399bf]     # 0x1400cf530 <.text+0xce530>
+140095b71:     	mov	dword ptr [rsp + 0x20], 0x352
+140095b79:     	lea	rdx, [rip + 0x12ed0]    # 0x1400a8a50 <.text+0xa7a50>
+140095b80:     	lea	rcx, [rip + 0x2ebd9]    # 0x1400c4760 <.text+0xc3760>
+140095b87:     	call	0x1400a7a71 <.text+0xa6a71>
+140095b8c:     	mov	r9, qword ptr [rbx]
+140095b8f:     	lea	rdx, [rip + 0x12eba]    # 0x1400a8a50 <.text+0xa7a50>
+140095b96:     	mov	r8, rdi
+140095b99:     	lea	rcx, [rip + 0x399b0]    # 0x1400cf550 <.text+0xce550>
+140095ba0:     	call	0x1400a7a71 <.text+0xa6a71>
+140095ba5:     	xor	r9d, r9d
+140095ba8:     	lea	rdx, [rip + 0x39911]    # 0x1400cf4c0 <.text+0xce4c0>
+140095baf:     	mov	r8d, 0x352
+140095bb5:     	lea	rcx, [rip + 0x2ec04]    # 0x1400c47c0 <.text+0xc37c0>
+140095bbc:     	call	qword ptr [rip + 0x3d71e] # 0x1400d32e0
+140095bc2:     	mov	rcx, qword ptr [rbx + 0x8]
+140095bc6:     	test	rcx, rcx
+140095bc9:     	je	0x140095c07 <.text+0x94c07>
+140095bcb:     	mov	edx, dword ptr [rbx + 0x10]
+140095bce:     	call	0x140089b80 <.text+0x88b80>
+140095bd3:     	and	qword ptr [rbx + 0x8], 0x0
+140095bd8:     	and	qword ptr [rbx + 0x10], 0x0
+140095bdd:     	and	qword ptr [rbx + 0x18], 0x0
+140095be2:     	test	byte ptr [rip + 0x66467], 0x8 # 0x1400fc050
+140095be9:     	je	0x140095c07 <.text+0x94c07>
+140095beb:     	cmp	dword ptr [rip + 0x66456], 0x4 # 0x1400fc048
+140095bf2:     	jb	0x140095c07 <.text+0x94c07>
+140095bf4:     	lea	rdx, [rip + 0x12e55]    # 0x1400a8a50 <.text+0xa7a50>
+140095bfb:     	lea	rcx, [rip + 0x3998e]    # 0x1400cf590 <.text+0xce590>
+140095c02:     	call	0x1400a7a71 <.text+0xa6a71>
+140095c07:     	mov	rbx, qword ptr [rsp + 0x40]
+140095c0c:     	add	rsp, 0x30
+140095c10:     	pop	rdi
+140095c11:     	ret
+140095c12:     	int3
+140095c13:     	int3

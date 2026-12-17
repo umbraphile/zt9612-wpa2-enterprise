@@ -1,0 +1,82 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+140077044:     	sub	edx, 0x1
+140077047:     	je	0x140077088 <.text+0x76088>
+140077049:     	sub	edx, 0x1
+14007704c:     	je	0x140077081 <.text+0x76081>
+14007704e:     	sub	edx, 0x1
+140077051:     	je	0x14007707a <.text+0x7607a>
+140077053:     	sub	edx, 0x1
+140077056:     	je	0x140077088 <.text+0x76088>
+140077058:     	sub	edx, 0x2
+14007705b:     	je	0x14007707a <.text+0x7607a>
+14007705d:     	sub	edx, 0x1
+140077060:     	je	0x140077088 <.text+0x76088>
+140077062:     	sub	edx, 0x1
+140077065:     	je	0x140077073 <.text+0x76073>
+140077067:     	cmp	edx, 0x1
+14007706a:     	je	0x140077073 <.text+0x76073>
+14007706c:     	mov	dword ptr [rcx], 0x8
+140077072:     	ret
+140077073:     	mov	dword ptr [rcx], 0x4
+140077079:     	ret
+14007707a:     	mov	dword ptr [rcx], 0x3
+140077080:     	ret
+140077081:     	mov	dword ptr [rcx], 0x1
+140077087:     	ret
+140077088:     	and	dword ptr [rcx], 0x0
+14007708b:     	ret
+14007708c:     	mov	eax, 0x100
+140077091:     	mov	r8d, edx
+140077094:     	cmp	edx, eax
+140077096:     	jg	0x140077141 <.text+0x76141>
+14007709c:     	je	0x140077139 <.text+0x76139>
+1400770a2:     	cmp	edx, 0x8
+1400770a5:     	jg	0x1400770f8 <.text+0x760f8>
+1400770a7:     	je	0x1400770f0 <.text+0x760f0>
+1400770a9:     	sub	edx, 0x1
+1400770ac:     	je	0x140077160 <.text+0x76160>
+1400770b2:     	sub	edx, 0x1
+1400770b5:     	je	0x1400770e8 <.text+0x760e8>
+1400770b7:     	sub	edx, 0x2
+1400770ba:     	je	0x1400770e0 <.text+0x760e0>
+1400770bc:     	sub	edx, 0x1
+1400770bf:     	je	0x1400770d5 <.text+0x760d5>
+1400770c1:     	cmp	edx, 0x1
+1400770c4:     	jne	0x14007714a <.text+0x7614a>
+1400770ca:     	mov	dword ptr [rcx], 0xfac06
+1400770d0:     	jmp	0x140077166 <.text+0x76166>
+1400770d5:     	mov	dword ptr [rcx], 0xfac05
+1400770db:     	jmp	0x140077166 <.text+0x76166>
+1400770e0:     	mov	dword ptr [rcx], 0xfac04
+1400770e6:     	jmp	0x140077166 <.text+0x76166>
+1400770e8:     	mov	dword ptr [rcx], 0xfac02
+1400770ee:     	jmp	0x140077166 <.text+0x76166>
+1400770f0:     	mov	dword ptr [rcx], 0xfac08
+1400770f6:     	jmp	0x140077166 <.text+0x76166>
+1400770f8:     	sub	edx, 0x9
+1400770fb:     	je	0x140077131 <.text+0x76131>
+1400770fd:     	sub	edx, 0x1
+140077100:     	je	0x140077129 <.text+0x76129>
+140077102:     	sub	edx, 0x1
+140077105:     	je	0x140077121 <.text+0x76121>
+140077107:     	sub	edx, 0x1
+14007710a:     	je	0x140077119 <.text+0x76119>
+14007710c:     	cmp	edx, 0x1
+14007710f:     	jne	0x14007714a <.text+0x7614a>
+140077111:     	mov	dword ptr [rcx], 0xfac0d
+140077117:     	jmp	0x140077166 <.text+0x76166>
+140077119:     	mov	dword ptr [rcx], 0xfac0c
+14007711f:     	jmp	0x140077166 <.text+0x76166>
+140077121:     	mov	dword ptr [rcx], 0xfac0b
+140077127:     	jmp	0x140077166 <.text+0x76166>
+140077129:     	mov	dword ptr [rcx], 0xfac0a
+14007712f:     	jmp	0x140077166 <.text+0x76166>
+140077131:     	mov	dword ptr [rcx], 0xfac09
+140077137:     	jmp	0x140077166 <.text+0x76166>
+140077139:     	mov	dword ptr [rcx], 0xfac00
+14007713f:     	jmp	0x140077166 <.text+0x76166>

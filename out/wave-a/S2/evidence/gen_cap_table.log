@@ -1,0 +1,10 @@
+binary: C:\Users\osakadrift\wifi6-re\cabs\cab1\usbwifi_ndis650.sys
+sha256: b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4
+image_base: 0x140000000 sections: 7
+code_checks: 16 ok
+tlv_name_checks: 8 ok
+descriptor checks ok: 15 top-level records, 6 station-attribute records
+all_array_locations: 16 verified
+wrote C:\Users\osakadrift\wifi6-re\out\wave-a\S2\cap_table.json (48766 bytes)
+entries: 7 ; static arrays: 3 ; all_array_locations: 16
+answers: wpa2_enterprise=True, wpa3_enterprise=False, sae=True, owe=False, gcmp_256=False, ccmp_256=False, bip_gmac_256=False, wpa3_192bit=False

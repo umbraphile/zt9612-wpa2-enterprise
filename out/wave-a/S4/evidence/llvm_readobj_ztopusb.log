@@ -1,0 +1,230 @@
+
+File: C:/Users/osakadrift/wifi6-re/cabs/cab0/Ztopusbswsrvc.exe
+Format: COFF-i386
+Arch: i386
+AddressSize: 32bit
+ImageFileHeader {
+  Machine: IMAGE_FILE_MACHINE_I386 (0x14C)
+  SectionCount: 5
+  TimeDateStamp: 2026-04-29 05:59:28 (0x69F19E40)
+  PointerToSymbolTable: 0x0
+  SymbolCount: 0
+  StringTableSize: 0
+  OptionalHeaderSize: 224
+  Characteristics [ (0x102)
+    IMAGE_FILE_32BIT_MACHINE (0x100)
+    IMAGE_FILE_EXECUTABLE_IMAGE (0x2)
+  ]
+}
+ImageOptionalHeader {
+  Magic: 0x10B
+  MajorLinkerVersion: 14
+  MinorLinkerVersion: 29
+  SizeOfCode: 90624
+  SizeOfInitializedData: 39936
+  SizeOfUninitializedData: 0
+  AddressOfEntryPoint: 0x2A12
+  BaseOfCode: 0x1000
+  BaseOfData: 0x18000
+  ImageBase: 0x400000
+  SectionAlignment: 4096
+  FileAlignment: 512
+  MajorOperatingSystemVersion: 5
+  MinorOperatingSystemVersion: 1
+  MajorImageVersion: 0
+  MinorImageVersion: 0
+  MajorSubsystemVersion: 5
+  MinorSubsystemVersion: 1
+  SizeOfImage: 147456
+  SizeOfHeaders: 1024
+  CheckSum: 0x2D506
+  Subsystem: IMAGE_SUBSYSTEM_WINDOWS_CUI (0x3)
+  Characteristics [ (0x8140)
+    IMAGE_DLL_CHARACTERISTICS_DYNAMIC_BASE (0x40)
+    IMAGE_DLL_CHARACTERISTICS_NX_COMPAT (0x100)
+    IMAGE_DLL_CHARACTERISTICS_TERMINAL_SERVER_AWARE (0x8000)
+  ]
+  SizeOfStackReserve: 1048576
+  SizeOfStackCommit: 4096
+  SizeOfHeapReserve: 1048576
+  SizeOfHeapCommit: 4096
+  NumberOfRvaAndSize: 16
+  DataDirectory {
+    ExportTableRVA: 0x0
+    ExportTableSize: 0x0
+    ImportTableRVA: 0x1E3D4
+    ImportTableSize: 0x78
+    ResourceTableRVA: 0x21000
+    ResourceTableSize: 0x1E8
+    ExceptionTableRVA: 0x0
+    ExceptionTableSize: 0x0
+    CertificateTableRVA: 0x1F400
+    CertificateTableSize: 0x29D0
+    BaseRelocationTableRVA: 0x22000
+    BaseRelocationTableSize: 0x11B4
+    DebugRVA: 0x1DACC
+    DebugSize: 0x54
+    ArchitectureRVA: 0x0
+    ArchitectureSize: 0x0
+    GlobalPtrRVA: 0x0
+    GlobalPtrSize: 0x0
+    TLSTableRVA: 0x0
+    TLSTableSize: 0x0
+    LoadConfigTableRVA: 0x1DB20
+    LoadConfigTableSize: 0x40
+    BoundImportRVA: 0x0
+    BoundImportSize: 0x0
+    IATRVA: 0x18000
+    IATSize: 0x1A4
+    DelayImportDescriptorRVA: 0x0
+    DelayImportDescriptorSize: 0x0
+    CLRRuntimeHeaderRVA: 0x0
+    CLRRuntimeHeaderSize: 0x0
+    ReservedRVA: 0x0
+    ReservedSize: 0x0
+  }
+}
+DOSHeader {
+  Magic: MZ
+  UsedBytesInTheLastPage: 144
+  FileSizeInPages: 3
+  NumberOfRelocationItems: 0
+  HeaderSizeInParagraphs: 4
+  MinimumExtraParagraphs: 0
+  MaximumExtraParagraphs: 65535
+  InitialRelativeSS: 0
+  InitialSP: 184
+  Checksum: 0
+  InitialIP: 0
+  InitialRelativeCS: 0
+  AddressOfRelocationTable: 64
+  OverlayNumber: 0
+  OEMid: 0
+  OEMinfo: 0
+  AddressOfNewExeHeader: 256
+}
+Import {
+  Name: KERNEL32.dll
+  ImportLookupTableRVA: 0x1E468
+  ImportAddressTableRVA: 0x1801C
+  Symbol: UnmapViewOfFile (1238)
+  Symbol: lstrcpyA (1351)
+  Symbol: lstrcatA (1342)
+  Symbol: OpenFileMappingA (888)
+  Symbol: MapViewOfFile (855)
+  Symbol: GetWindowsDirectoryA (686)
+  Symbol: GetFullPathNameA (504)
+  Symbol: WideCharToMultiByte (1297)
+  Symbol: WriteConsoleW (1316)
+  Symbol: GetTickCount (659)
+  Symbol: GetLocalTime (515)
+  Symbol: CloseHandle (82)
+  Symbol: Sleep (1202)
+  Symbol: GetLastError (514)
+  Symbol: ReadConsoleW (958)
+  Symbol: ReadFile (960)
+  Symbol: SetEndOfFile (1107)
+  Symbol: SetFilePointerEx (1127)
+  Symbol: HeapReAlloc (722)
+  Symbol: HeapSize (724)
+  Symbol: GetConsoleMode (428)
+  Symbol: GetConsoleCP (410)
+  Symbol: FlushFileBuffers (343)
+  Symbol: CreateFileW (143)
+  Symbol: GetProcessHeap (586)
+  Symbol: SetStdHandle (1159)
+  Symbol: LCMapStringW (813)
+  Symbol: CompareStringW (100)
+  Symbol: SetEnvironmentVariableA (1110)
+  Symbol: FreeEnvironmentStringsW (353)
+  Symbol: GetEnvironmentStringsW (474)
+  Symbol: GetCPInfo (370)
+  Symbol: GetOEMCP (567)
+  Symbol: UnhandledExceptionFilter (1235)
+  Symbol: SetUnhandledExceptionFilter (1189)
+  Symbol: GetCurrentProcess (448)
+  Symbol: TerminateProcess (1216)
+  Symbol: IsProcessorFeaturePresent (772)
+  Symbol: QueryPerformanceCounter (935)
+  Symbol: GetCurrentProcessId (449)
+  Symbol: GetCurrentThreadId (453)
+  Symbol: GetSystemTimeAsFileTime (633)
+  Symbol: InitializeSListHead (743)
+  Symbol: IsDebuggerPresent (768)
+  Symbol: GetStartupInfoW (611)
+  Symbol: GetModuleHandleW (536)
+  Symbol: RtlUnwind (1048)
+  Symbol: SetLastError (1139)
+  Symbol: EnterCriticalSection (238)
+  Symbol: LeaveCriticalSection (825)
+  Symbol: DeleteCriticalSection (209)
+  Symbol: InitializeCriticalSectionAndSpinCount (739)
+  Symbol: TlsAlloc (1221)
+  Symbol: TlsGetValue (1223)
+  Symbol: TlsSetValue (1224)
+  Symbol: TlsFree (1222)
+  Symbol: FreeLibrary (354)
+  Symbol: GetProcAddress (581)
+  Symbol: LoadLibraryExW (830)
+  Symbol: RaiseException (945)
+  Symbol: GetStdHandle (612)
+  Symbol: WriteFile (1317)
+  Symbol: GetModuleFileNameA (531)
+  Symbol: MultiByteToWideChar (871)
+  Symbol: ExitProcess (281)
+  Symbol: GetModuleHandleExW (535)
+  Symbol: GetCommandLineA (390)
+  Symbol: GetCommandLineW (391)
+  Symbol: GetACP (360)
+  Symbol: GetStringTypeW (617)
+  Symbol: HeapFree (719)
+  Symbol: HeapAlloc (715)
+  Symbol: GetFileType (499)
+  Symbol: FindClose (302)
+  Symbol: FindFirstFileExA (307)
+  Symbol: FindNextFileA (323)
+  Symbol: IsValidCodePage (778)
+  Symbol: DecodePointer (202)
+}
+Import {
+  Name: ADVAPI32.dll
+  ImportLookupTableRVA: 0x1E44C
+  ImportAddressTableRVA: 0x18000
+  Symbol: SetServiceStatus (704)
+  Symbol: RegisterServiceCtrlHandlerA (645)
+  Symbol: RegQueryValueExW (622)
+  Symbol: RegOpenKeyExW (609)
+  Symbol: RegCloseKey (560)
+  Symbol: StartServiceCtrlDispatcherA (711)
+}
+Import {
+  Name: ole32.dll
+  ImportLookupTableRVA: 0x1E5E8
+  ImportAddressTableRVA: 0x1819C
+  Symbol: StringFromGUID2 (377)
+}
+Import {
+  Name: Wlanapi.dll
+  ImportLookupTableRVA: 0x1E5BC
+  ImportAddressTableRVA: 0x18170
+  Symbol: WlanGetProfileList (14)
+  Symbol: WlanGetProfile (12)
+  Symbol: WlanConnect (2)
+  Symbol: WlanGetAvailableNetworkList (8)
+  Symbol: WlanScan (36)
+  Symbol: WlanQueryInterface (30)
+  Symbol: WlanEnumInterfaces (5)
+  Symbol: WlanCloseHandle (1)
+  Symbol: WlanOpenHandle (28)
+  Symbol: WlanFreeMemory (7)
+}
+Import {
+  Name: SETUPAPI.dll
+  ImportLookupTableRVA: 0x1E5A4
+  ImportAddressTableRVA: 0x18158
+  Symbol: SetupGetStringFieldA (490)
+  Symbol: SetupFindNextLine (450)
+  Symbol: SetupFindFirstLineA (448)
+  Symbol: SetupCloseInfFile (265)
+  Symbol: SetupOpenInfFileA (522)
+}

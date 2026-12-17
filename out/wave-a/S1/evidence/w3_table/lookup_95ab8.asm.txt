@@ -1,0 +1,33 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+140095ab8:     	xor	eax, eax
+140095aba:     	lea	r8, [rip + 0x669f3]     # 0x1400fc4b4
+140095ac1:     	mov	edx, eax
+140095ac3:     	mov	r9d, ecx
+140095ac6:     	cmp	r9d, dword ptr [r8]
+140095ac9:     	je	0x140095b00 <.text+0x94b00>
+140095acb:     	inc	edx
+140095acd:     	add	r8, 0xa8
+140095ad4:     	cmp	edx, 0x10
+140095ad7:     	jb	0x140095ac6 <.text+0x94ac6>
+140095ad9:     	lea	rcx, [rip + 0x67454]    # 0x1400fcf34
+140095ae0:     	cmp	r9d, dword ptr [rcx]
+140095ae3:     	je	0x140095af3 <.text+0x94af3>
+140095ae5:     	inc	eax
+140095ae7:     	sub	rcx, -0x80
+140095aeb:     	cmp	eax, 0x1b
+140095aee:     	jb	0x140095ae0 <.text+0x94ae0>
+140095af0:     	xor	eax, eax
+140095af2:     	ret
+140095af3:     	shl	rax, 0x7
+140095af7:     	lea	rcx, [rip + 0x67432]    # 0x1400fcf30
+140095afe:     	jmp	0x140095b10 <.text+0x94b10>
+140095b00:     	mov	eax, edx
+140095b02:     	lea	rcx, [rip + 0x669a7]    # 0x1400fc4b0
+140095b09:     	imul	rax, rax, 0xa8
+140095b10:     	add	rax, rcx
+140095b13:     	ret

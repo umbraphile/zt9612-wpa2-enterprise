@@ -1,0 +1,666 @@
+MAIN	0x8A6FF	0x8B2FF	0x4	ascii	ztop
+MAIN	0xA7870	0xA8470	0xE	ascii	rwnx_ops_start
+MAIN	0xA78A0	0xA84A0	0x2F	ascii	test_bit(RWNX_DEV_STARTED, &rwnx_hw->drv_flags)
+MAIN	0xA78D0	0xA84D0	0x4D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_main.c
+MAIN	0xA7920	0xA8520	0xD	ascii	rwnx_ops_stop
+MAIN	0xA7930	0xA8530	0x16	ascii	rwnx_ops_add_interface
+MAIN	0xA79E0	0xA85E0	0x19	ascii	rwnx_ops_remove_interface
+MAIN	0xA7A50	0xA8650	0x16	ascii	ztop_ops_sta_rc_update
+MAIN	0xA7A70	0xA8670	0x10	ascii	rwnx_ops_conf_tx
+MAIN	0xA7A90	0xA8690	0x10	ascii	rwnx_ops_sta_add
+MAIN	0xA7B00	0xA8700	0x13	ascii	rwnx_ops_sta_remove
+MAIN	0xA7B20	0xA8720	0xE	ascii	rwnx_ops_flush
+MAIN	0xA7B30	0xA8730	0x31	ascii	[%s][CRIT]%s: bypassing (RWNX_DEV_RESTARTING set)
+MAIN	0xA7B70	0xA8770	0xF	ascii	rwnx_ops_config
+MAIN	0xA7BC0	0xA87C0	0x19	ascii	rwnx_ops_bss_info_changed
+MAIN	0xA7C20	0xA8820	0x19	ascii	rwnx_ops_configure_filter
+MAIN	0xA7C70	0xA8870	0x10	ascii	rwnx_ops_set_key
+MAIN	0xA7CA0	0xA88A0	0x15	ascii	rwnx_ops_ampdu_action
+MAIN	0xA7CC0	0xA88C0	0x5F	ascii	(ZTOP_MAC_CB->ba_add(rwnx_hw, BA_AGMT_RX, rwnx_sta->sta_idx, tid, buf_size, *ssn, &ba_add_cfm))
+MAIN	0xA7D90	0xA8990	0x19	ascii	rwnx_ops_sw_scan_complete
+NOIS	0xA7DE0	0xA89E0	0x23	ascii	[%s][ERR]pkt trace: skb addr %p %s 
+MAIN	0xA7E50	0xA8A50	0x4	ascii	ZTOP
+MAIN	0xA7EE0	0xA8AE0	0x16	ascii	rwnx_ops_sw_scan_start
+MAIN	0xA7F00	0xA8B00	0x10	ascii	rwnx_ops_hw_scan
+MAIN	0xA7F30	0xA8B30	0x17	ascii	rwnx_ops_cancel_hw_scan
+MAIN	0xA7F50	0xA8B50	0x14	ascii	rwnx_ops_add_chanctx
+MAIN	0xA7F80	0xA8B80	0x17	ascii	rwnx_ops_remove_chanctx
+MAIN	0xA7FA0	0xA8BA0	0x17	ascii	rwnx_ops_change_chanctx
+MAIN	0xA7FC0	0xA8BC0	0x1A	ascii	rwnx_ops_remain_on_channel
+MAIN	0xA7FE0	0xA8BE0	0x21	ascii	rwnx_ops_cancel_remain_on_channel
+MAIN	0xA8010	0xA8C10	0x1B	ascii	rwnx_ops_assign_vif_chanctx
+MAIN	0xA8030	0xA8C30	0x11	ascii	rwnx_vif->chanctx
+MAIN	0xA8050	0xA8C50	0x1D	ascii	rwnx_ops_unassign_vif_chanctx
+MAIN	0xA8070	0xA8C70	0x12	ascii	!rwnx_vif->chanctx
+MAIN	0xA8090	0xA8C90	0x1B	ascii	rwnx_ops_switch_vif_chanctx
+MAIN	0xA80B0	0xA8CB0	0x17	ascii	rwnx_ops_mgd_prepare_tx
+MAIN	0xA80D0	0xA8CD0	0x10	ascii	rwnx_ops_set_tim
+MAIN	0xA80F0	0xA8CF0	0xD	ascii	rwnx_set_vers
+MAIN	0xA8110	0xA8D10	0xC	ascii	ztop_none_rc
+MAIN	0xA8260	0xA8E60	0x12	ascii	rwnx_mac80211_init
+MAIN	0xA8330	0xA8F30	0x10	ascii	rwnx_register_hw
+MAIN	0xA83B0	0xA8FB0	0x14	ascii	rwnx_mac80211_deinit
+MAIN	0xA8410	0xA9010	0x12	ascii	rwnx_unregister_hw
+MAIN	0xA8430	0xA9030	0xF	ascii	rwnx_restart_hw
+MAIN	0xA8470	0xA9070	0x31	ascii	[%s][CRIT]%s: Couldn't reset the LMAC .. aborting
+MAIN	0xA84B0	0xA90B0	0x15	ascii	rwnx_handle_dynparams
+MAIN	0xA84D0	0xA90D0	0x1B	ascii	rwnx_rx_chan_pre_switch_ind
+MAIN	0xA84F0	0xA90F0	0x17	ascii	rwnx_rx_chan_switch_ind
+MAIN	0xA8510	0xA9110	0x21	ascii	rwnx_rx_remain_on_channel_exp_ind
+MAIN	0xA8570	0xA9170	0x14	ascii	rwnx_rx_prm_tbtt_ind
+MAIN	0xA8590	0xA9190	0x15	ascii	rwnx_rx_scan_done_ind
+MAIN	0xA85B0	0xA91B0	0x15	ascii	rwnx_rx_dbg_error_ind
+MAIN	0xA85D0	0xA91D0	0x44	ascii	[%s][ERR]fw is assert !!, wl ram will dump to /tmp/wf_fw_ram.bin_xxx
+MAIN	0xA8620	0xA9220	0x1C	ascii	rwnx_rx_dbg_sample_data_dump
+MAIN	0xA8640	0xA9240	0x2F	ascii	[%s][ERR][cmd_mgr_run_callback] rwnx_hw is null
+MAIN	0xA8680	0xA9280	0xD	ascii	rwnx_send_msg
+MAIN	0xA86C0	0xA92C0	0xF	ascii	rwnx_send_reset
+MAIN	0xA86D0	0xA92D0	0xF	ascii	rwnx_send_start
+MAIN	0xA86E0	0xA92E0	0x1B	ascii	ztop_send_dbg_data_dump_cfm
+MAIN	0xA8700	0xA9300	0x4F	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_msg_tx.c
+MAIN	0xA8780	0xA9380	0x15	ascii	rwnx_send_version_req
+MAIN	0xA87A0	0xA93A0	0x5B	ascii	[%s][INFO]lmac:%u, mac1:%u, mac2:%u, phy1:%u, phy2:%u, max_sta:%u, max_vif:%u, features:%#x
+MAIN	0xA8800	0xA9400	0x10	ascii	rwnx_send_add_if
+MAIN	0xA8820	0xA9420	0x13	ascii	rwnx_send_remove_if
+NOIS	0xA8880	0xA9480	0x3B	ascii	[%s][ERR]phy idx[%d] is invalid, Number of phy interface %d
+MAIN	0xA88C0	0xA94C0	0x11	ascii	rwnx_send_key_add
+MAIN	0xA8940	0xA9540	0x11	ascii	rwnx_send_key_del
+MAIN	0xA8960	0xA9560	0xD	ascii	rwnx_send_roc
+MAIN	0xA8970	0xA9570	0x14	ascii	rwnx_send_cancel_roc
+MAIN	0xA8990	0xA9590	0x13	ascii	rwnx_send_set_power
+MAIN	0xA89B0	0xA95B0	0x15	ascii	rwnx_send_set_mu_edca
+MAIN	0xA89D0	0xA95D0	0x12	ascii	rwnx_send_set_edca
+MAIN	0xA89F0	0xA95F0	0x15	ascii	ztop_send_usb_re_enum
+NOIS	0xA8A40	0xA9640	0x25	ascii	[%s][INFO]send trace_switch[%u] to FW
+MAIN	0xA8A70	0xA9670	0x1C	ascii	ztop_send_get_tracelog_level
+NOIS	0xA8A90	0xA9690	0x30	ascii	[%s][ERR]get tracelog level fail, fw return [%d]
+MAIN	0xA8AD0	0xA96D0	0x1C	ascii	ztop_send_set_tracelog_level
+MAIN	0xA8AF0	0xA96F0	0x1D	ascii	ztop_send_get_tracelog_statis
+MAIN	0xA8B10	0xA9710	0x15	ascii	ztop_send_get_fw_stat
+MAIN	0xA8B30	0xA9730	0x1A	ascii	ztop_send_get_fw_build_ver
+MAIN	0xA8B80	0xA9780	0x16	ascii	ztop_send_set_trx_mode
+MAIN	0xA8BA0	0xA97A0	0x10	ascii	ztop_msg_sta_add
+MAIN	0xA8C10	0xA9810	0x11	ascii	rwnx_send_sta_add
+MAIN	0xA8C30	0xA9830	0x11	ascii	rwnx_send_sta_del
+MAIN	0xA8C50	0xA9850	0x14	ascii	rwnx_send_set_filter
+MAIN	0xA8CB0	0xA98B0	0x15	ascii	rwnx_send_add_chanctx
+MAIN	0xA8D50	0xA9950	0x15	ascii	rwnx_send_del_chanctx
+MAIN	0xA8D70	0xA9970	0x16	ascii	rwnx_send_link_chanctx
+MAIN	0xA8D90	0xA9990	0x18	ascii	rwnx_send_unlink_chanctx
+MAIN	0xA8DB0	0xA99B0	0x18	ascii	rwnx_send_update_chanctx
+MAIN	0xA8DD0	0xA99D0	0x17	ascii	rwnx_send_sched_chanctx
+MAIN	0xA8DF0	0xA99F0	0x12	ascii	rwnx_send_dtim_req
+MAIN	0xA8E10	0xA9A10	0x10	ascii	rwnx_send_set_br
+MAIN	0xA8E30	0xA9A30	0x18	ascii	rwnx_send_set_beacon_int
+MAIN	0xA8E50	0xA9A50	0x13	ascii	rwnx_send_set_bssid
+MAIN	0xA8E70	0xA9A70	0x17	ascii	rwnx_send_set_vif_state
+MAIN	0xA8E90	0xA9A90	0x12	ascii	rwnx_send_set_mode
+MAIN	0xA8EB0	0xA9AB0	0x12	ascii	rwnx_send_set_idle
+MAIN	0xA8ED0	0xA9AD0	0x15	ascii	rwnx_send_set_ps_mode
+MAIN	0xA8EF0	0xA9AF0	0x18	ascii	rwnx_send_set_ps_options
+MAIN	0xA8F10	0xA9B10	0x16	ascii	rwnx_send_set_slottime
+MAIN	0xA8F30	0xA9B30	0x10	ascii	rwnx_send_ba_add
+MAIN	0xA8F50	0xA9B50	0x10	ascii	rwnx_send_ba_del
+MAIN	0xA8F70	0xA9B70	0x12	ascii	rwnx_send_scan_req
+MAIN	0xA8F90	0xA9B90	0x19	ascii	rwnx_send_scan_cancel_req
+MAIN	0xA8FB0	0xA9BB0	0x18	ascii	rwnx_send_scan_state_req
+MAIN	0xA8FD0	0xA9BD0	0x1B	ascii	rwnx_send_sw_scan_start_req
+MAIN	0xA8FF0	0xA9BF0	0x19	ascii	rwnx_send_sw_scan_end_req
+MAIN	0xA9010	0xA9C10	0x14	ascii	rwnx_send_tim_update
+MAIN	0xA9030	0xA9C30	0x17	ascii	rwnx_send_set_bss_color
+MAIN	0xA9050	0xA9C50	0x1D	ascii	ztop_send_rx_pkt_trace_change
+MAIN	0xA9070	0xA9C70	0x17	ascii	ztop_send_rx_nss_change
+MAIN	0xA9090	0xA9C90	0x17	ascii	rwnx_send_sta_rc_update
+MAIN	0xA90B0	0xA9CB0	0x20	ascii	rwnx_send_dbg_set_mod_filter_req
+MAIN	0xA90E0	0xA9CE0	0x20	ascii	rwnx_send_dbg_set_sev_filter_req
+MAIN	0xA9110	0xA9D10	0x16	ascii	rwnx_send_cfg_rssi_req
+MAIN	0xA9130	0xA9D30	0x11	ascii	ztop_twt_send_msg
+MAIN	0xA9150	0xA9D50	0x18	ascii	ztop_send_power_down_msg
+MAIN	0xA9170	0xA9D70	0x1D	ascii	ztop_send_set_rx_soft_agg_req
+MAIN	0xA9280	0xA9E80	0x4C	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_txq.c
+MAIN	0xA92D0	0xA9ED0	0x11	ascii	rwnx_ipc_tx_drain
+MAIN	0xA93A0	0xA9FA0	0x5D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\adapter\ztop_skbuff.h
+MAIN	0xA9410	0xAA010	0x10	ascii	ztop_inc_tx_stat
+MAIN	0xA9430	0xAA030	0x57	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\tx\ztop_tx_user_cmd.h
+MAIN	0xA9490	0xAA090	0x10	ascii	ztop_get_tx_stat
+MAIN	0xA9540	0xAA140	0x4B	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\ztop_tx.c
+NOIS	0xA9840	0xAA440	0x37	ascii	[%s][ERR]dev[%s]: try to send oversize[%u] skb, drop it
+MAIN	0xA9880	0xAA480	0xB	ascii	ztop_ops_tx
+NOIS	0xA98C0	0xAA4C0	0x2E	ascii	[%s][ERR]pkt trace current skb addr %p, seq %u
+MAIN	0xA9920	0xAA520	0x56	ascii	[%s][INFO][%s][SN:%04d]tx vip frame_type:%d to %pM([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)
+MAIN	0xA9980	0xAA580	0x31	ascii	[%s][INFO][%s]tx key frame_type: %s(sn:%u) to %pM
+MAIN	0xA99C0	0xAA5C0	0x31	ascii	[%s][WARN][%s]tx key frame_type: %s(sn:%u) to %pM
+MAIN	0xA9A00	0xAA600	0x2D	ascii	[%s][WARN][%s]tx frame_type: %s(sn:%u) to %pM
+MAIN	0xA9A90	0xAA690	0x10	ascii	ztop_dev_tx_init
+MAIN	0xA9AB0	0xAA6B0	0x29	ascii	[%s][INFO]dev:[%s id:%u], ztop tx init ok
+MAIN	0xA9AE0	0xAA6E0	0x12	ascii	ztop_dev_tx_deinit
+MAIN	0xA9B00	0xAA700	0x14	ascii	rwnx_configfile_init
+NOIS	0xA9B60	0xAA760	0x1B	ascii	[%s][DBG]trace_switch is %u
+NOIS	0xA9C40	0xAA840	0x1C	ascii	[%s][DBG]trace_ip_addr is %s
+NOIS	0xA9DC0	0xAA9C0	0x4A	ascii	[%s][ERR]dev:%s rx hif len[%u] add its headsize[%u] is over the rx_len[%u]
+MAIN	0xA9F10	0xAAB10	0x15	ascii	ztop_dev_rx_buf_alloc
+MAIN	0xA9F30	0xAAB30	0x4E	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rx\ztop_rx.c
+MAIN	0xAA080	0xAAC80	0x10	ascii	ztop_dev_rx_init
+MAIN	0xAA0D0	0xAACD0	0x29	ascii	[%s][INFO]dev:[%s id:%u], ztop rx init ok
+MAIN	0xAA100	0xAAD00	0xC	ascii	ztop_rx_init
+MAIN	0xAA130	0xAAD30	0xE	ascii	ztop_rx_deinit
+NOIS	0xAA180	0xAAD80	0x32	ascii	[%s][WARN]mpdu cnt in a rx buf is over the max[%u]
+MAIN	0xAA220	0xAAE20	0x53	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rx\ztop_rx_data.c
+NOIS	0xAA4D0	0xAB0D0	0x39	ascii	[%s][ERR]mpdu_cnt[%u] is over the max rx soft agg cnt[%u]
+MAIN	0xAA510	0xAB110	0xC	ascii	ztop_rx_work
+MAIN	0xAA5E0	0xAB1E0	0x16	ascii	ztop_reset_dev_rx_stat
+MAIN	0xAA600	0xAB200	0x57	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rx\ztop_rx_user_cmd.c
+MAIN	0xAA8D0	0xAB4D0	0x17	ascii	fw_rx_free_size:     %d
+MAIN	0xAA8E9	0xAB4E9	0x17	ascii	fw_rx_free_size_min: %d
+MAIN	0xAA910	0xAB510	0x11	ascii	ztop_rx_data_stat
+MAIN	0xAA930	0xAB530	0x5E	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rx\ztop_rx_data_statistics.c
+NOIS	0xAA9B0	0xAB5B0	0x1B	ascii	[%s][ERR]bad rf version:%#x
+NOIS	0xAA9D0	0xAB5D0	0x31	ascii	[%s][ERR]read reg[%#x] fail, when get agc version
+MAIN	0xAACE0	0xAB8E0	0x4E	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\fw\ztop_fw.c
+MAIN	0xAAD90	0xAB990	0x26	ascii	[%s][DBG]my checksum is %#x, fw_len=%u
+MAIN	0xAAEF0	0xABAF0	0xC	ascii	fw_files_pre
+MAIN	0xAAF70	0xABB70	0x14	ascii	fw_files_buf_release
+NOIS	0xAB130	0xABD30	0x18	ascii	[%s][INFO]rf version: %u
+NOIS	0xAB170	0xABD70	0x22	ascii	[%s][ERR]get agc load version fail
+NOIS	0xAB1A0	0xABDA0	0x19	ascii	[%s][INFO]agc_version:%#x
+NOIS	0xAB5C0	0xAC1C0	0x23	ascii	[%s][INFO]rom version: V%d.%d.%d.%d
+MAIN	0xAB6D0	0xAC2D0	0x37	ascii	[%s][ERR]left size[%u] is small than [%u]fw_header size
+MAIN	0xAB740	0xAC340	0x23	ascii	[%s][ERR]set lmac fw text addr fail
+MAIN	0xAB770	0xAC370	0x20	ascii	[%s][ERR]write lmac fw text fail
+NOIS	0xAB920	0xAC520	0x33	ascii	[%s][INFO]fw[%u] pack version:%x, offset:%u, len:%u
+MAIN	0xAB960	0xAC560	0x1C	ascii	combined_fw_download_and_run
+NOIS	0xAB980	0xAC580	0x46	ascii	[%s][ERR]fw[%u] offset[%u] add len[%u] is over the total file size[%u]
+MAIN	0xAB9D0	0xAC5D0	0x2B	ascii	[%s][INFO]fw_file_header.firmware_type 0x%x
+MAIN	0xABA70	0xAC670	0x10	ascii	ztop_fw_download
+NOIS	0xABC00	0xAC800	0xC	ascii	trace_switch
+NOIS	0xABC50	0xAC850	0xF	ascii	trace_server_ip
+NOIS	0xAC320	0xACF20	0x31	ascii	[%s][ERR]user cmd:%s is over the max param cnt:%u
+MAIN	0xAC640	0xAD240	0x1F	ascii	ztop_dump_device_pc_cmd_handler
+MAIN	0xAC6E0	0xAD2E0	0x20	ascii	ztop_dump_device_ram_cmd_handler
+MAIN	0xAC880	0xAD480	0x5F	ascii	[%s][INFO]support cmd: msg / sideroad / hcidma {dev_id} / fw_stat {dev_id} / hci_reset {dev_id}
+MAIN	0xAC8F0	0xAD4F0	0x17	ascii	ztop_hcidma_stat_handle
+MAIN	0xAC970	0xAD570	0x18	ascii	ztop_fw_core_stat_handle
+MAIN	0xAC990	0xAD590	0x18	ascii	ztop_fw_build_ver_handle
+MAIN	0xAC9B0	0xAD5B0	0x25	ascii	[%s][ERR]fw_build_ver alloc mem fail 
+MAIN	0xAC9E0	0xAD5E0	0x15	ascii	ztop_hci_reset_handle
+MAIN	0xAD240	0xADE40	0x2B	ascii	[%s][ERR]ztop_ipc_cmd_handler error cmd:%d.
+NOIS	0xAD270	0xADE70	0x48	ascii	[%s][ERR]pkt trace: set tx trace bit %d current bit %d is add %d dir %d 
+NOIS	0xAD2C0	0xADEC0	0x81	ascii	[%s][ERR]pkt trace:icmp info pkt addr: %p, dev name %s, ip_addr %u.%u.%u.%u, icmp_type %d, seq_num %u, check_sum %u, imcp_code %d
+NOIS	0xAD350	0xADF50	0xBB	ascii	[%s][ERR]pkt trace: tcp info pkt addr: %p, dev name %s, src addr %u.%u.%u.%u, des addr %u.%u.%u.%u, src port %u, des port %u, tcp flag %u, seq_num %u, check_sum %u, ack_num %u, window %u 
+NOIS	0xAD410	0xAE010	0x8E	ascii	[%s][ERR]pkt trace: udp info pkt addr: %p, dev name %s, src addr %u.%u.%u.%u, des addr %u.%u.%u.%u, source %u, dest %u, check_sum %u, len %u, 
+MAIN	0xAD5E0	0xAE1E0	0x18	ascii	ztop_rrm_rate_cfg_handle
+MAIN	0xAD600	0xAE200	0x1B	ascii	[%s][ERR]%s rwnx_hw is NULL
+MAIN	0xAD730	0xAE330	0x54	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rrm\ztop_rrm_cmd.c
+MAIN	0xAD810	0xAE410	0x1B	ascii	ztop_rrm_scen_upload_handle
+MAIN	0xAD8F0	0xAE4F0	0x1B	ascii	ztop_rrm_debug_level_handle
+MAIN	0xADA00	0xAE600	0x1A	ascii	ztop_rrm_legacy_rate_parse
+MAIN	0xAE140	0xAED40	0x1A	ascii	ztop_rrm_fec_coding_handle
+MAIN	0xAE210	0xAEE10	0x14	ascii	ztop_rrm_stbc_handle
+MAIN	0xAE290	0xAEE90	0x1A	ascii	ztop_rrm_back_press_handle
+MAIN	0xAE3C0	0xAEFC0	0x1C	ascii	ztop_rrm_ntx_antanset_handle
+MAIN	0xAE540	0xAF140	0x16	ascii	ztop_rrm_gi_ltf_handle
+MAIN	0xAE6C0	0xAF2C0	0x1E	ascii	ztop_rrm_prot_ctrl_mode_handle
+MAIN	0xAE7F0	0xAF3F0	0x18	ascii	ztop_rrm_tpc_code_handle
+MAIN	0xAE8D0	0xAF4D0	0x1A	ascii	ztop_rrm_edca_scene_handle
+MAIN	0xAE9B0	0xAF5B0	0x18	ascii	ztop_rrm_edca_cfg_handle
+MAIN	0xAEB20	0xAF720	0x18	ascii	ztop_rrm_sr_scene_handle
+MAIN	0xAEF20	0xAFB20	0x1B	ascii	ztop_rrm_dump_sta_rate_info
+MAIN	0xAF190	0xAFD90	0x19	ascii	ztop_rrm_dump_info_handle
+MAIN	0xAF310	0xAFF10	0x16	ascii	ztop_rrm_sr_cfg_handle
+MAIN	0xAF600	0xB0200	0x19	ascii	ztop_rrm_ampdu_dur_handle
+MAIN	0xAF960	0xB0560	0x36	ascii	[%s][DBG]rrm ztop_rrm_cmd_common_cfg_handler params:%s
+MAIN	0xAF9A0	0xB05A0	0x1D	ascii	ztop_rrm_cfg_macbyp_tx_handle
+MAIN	0xAFA00	0xB0600	0x2D	ascii	[%s][ERR]rrm ztop_rrm_cfg_cmd_handler err cmd
+MAIN	0xAFBC0	0xB07C0	0x15	ascii	ztop_none_rc_register
+MAIN	0xAFC00	0xB0800	0x17	ascii	ztop_none_rc_unregister
+MAIN	0xAFC80	0xB0880	0x14	ascii	ztop_rrm_rx_info_get
+MAIN	0xAFCE0	0xB08E0	0x1E	ascii	ztop_rrm_trx_throughput_update
+MAIN	0xAFD00	0xB0900	0x50	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rrm\ztop_rrm.c
+MAIN	0xAFDD0	0xB09D0	0x1D	ascii	ztop_rrm_edca_scene_data_send
+MAIN	0xB0250	0xB0E50	0x1F	ascii	ztop_rrm_edca_scene_recognition
+MAIN	0xB0270	0xB0E70	0x55	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rrm\ztop_rrm_edca.c
+NOIS	0xB0310	0xB0F10	0x3D	ascii	[%s][DBG][DBG]~~~~~idle scene,recover default edca value~~~~~
+MAIN	0xB0460	0xB1060	0x19	ascii	ztop_rrm_sr_scene_handler
+MAIN	0xB0480	0xB1080	0x53	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rrm\ztop_rrm_sr.c
+MAIN	0xB05D0	0xB11D0	0x60	ascii	[%s][INFO][%s][SN:%04d]rx vip frame_type:%d to %pM from %pM ([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)
+MAIN	0xB0640	0xB1240	0x3A	ascii	[%s][WARN][%s]rx key frame_type: %s(sn:%u) to %pM from %pM
+MAIN	0xB0680	0xB1280	0x1B	ascii	ztop_twt_setup_params_parse
+MAIN	0xB0790	0xB1390	0x15	ascii	ztop_twt_setup_handle
+MAIN	0xB0870	0xB1470	0x18	ascii	ztop_twt_teardown_handle
+MAIN	0xB0910	0xB1510	0x3F	ascii	[%s][ERR]send twt teardown request to lmac:error[%d]status[%d].
+MAIN	0xB0960	0xB1560	0x18	ascii	ztop_twt_read_tsf_handle
+MAIN	0xB0A60	0xB1660	0x21	ascii	ztop_twt_setup_rx_simulate_handle
+MAIN	0xB0D20	0xB1920	0x2D	ascii	[%s][ERR]send twt setup message to lmac fail.
+MAIN	0xB0FE0	0xB1BE0	0x2B	ascii	[%s][ERR]ztop_twt_cmd_handler error cmd:%d.
+MAIN	0xB1010	0xB1C10	0x21	ascii	rwnx_rx_twt_change_txq_status_ind
+MAIN	0xB10E0	0xB1CE0	0x3B	ascii	[%s][ERR]send twt setup request to lmac:ret[%d] status[%d].
+MAIN	0xB1250	0xB1E50	0x15	ascii	ztop_rx_twt_s1g_setup
+MAIN	0xB1270	0xB1E70	0x54	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\feature\ztop_twt.c
+MAIN	0xB1350	0xB1F50	0x27	ascii	[%s][ERR]ztop_btcoex_sw_en_handler fail
+MAIN	0xB1380	0xB1F80	0x2A	ascii	[%s][ERR]ztop_btcoex_dump_handler req null
+MAIN	0xB13B0	0xB1FB0	0x26	ascii	[%s][ERR]ztop_btcoex_dump_handler fail
+MAIN	0xB1440	0xB2040	0x42	ascii	[%s][ERR]btcoex ztop_btcoex_cfg_cmd_handler cant found chip, id %d
+MAIN	0xB14C0	0xB20C0	0x33	ascii	[%s][ERR]btcoex ztop_btcoex_cfg_cmd_handler err cmd
+MAIN	0xB1500	0xB2100	0x37	ascii	[%s][ERR]btcoex ztop_btcoex_cfg_cmd_handler handler err
+MAIN	0xB16B0	0xB22B0	0x67	ascii	[%s][DBG]always set ok. frame_cnt:%u, frame_len:%u, on:%u, agg:%u, mpdu_cnt%u, txdelay:%u, data_type:%d
+MAIN	0xB1C70	0xB2870	0x9	ascii	frame_len
+MAIN	0xB1C80	0xB2880	0x33	ascii	[%s][ERR]trx macbyp_tx param frame_len value error.
+MAIN	0xB1CC0	0xB28C0	0x9	ascii	frame_gap
+MAIN	0xB1CD0	0xB28D0	0x33	ascii	[%s][ERR]trx macbyp_tx param frame_gap value error.
+NOIS	0xB1F00	0xB2B00	0x15	ascii	[%s][ERR]ace not cfg.
+MAIN	0xB1F80	0xB2B80	0xD	ascii	frame_ok: %u.
+MAIN	0xB1F90	0xB2B90	0xE	ascii	frame_bad: %u.
+MAIN	0xB2030	0xB2C30	0x18	ascii	ztop_trx_test_cfg_handle
+MAIN	0xB20F0	0xB2CF0	0x5C	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\feature\ztop_feature_cmd.c
+MAIN	0xB2250	0xB2E50	0x1C	ascii	ztop_feature_vif_info_handle
+MAIN	0xB2400	0xB3000	0x1B	ascii	ztop_feature_m2s_cmd_handle
+MAIN	0xB2480	0xB3080	0x1C	ascii	ztop_feature_sta_info_handle
+MAIN	0xB24D0	0xB30D0	0x1E	ascii	ztop_feature_ad9361_cmd_handle
+NOIS	0xB25F0	0xB31F0	0x28	ascii	[%s][ERR]pkt trace can not get spec dev 
+MAIN	0xB2620	0xB3220	0x1D	ascii	ztop_feature_pkt_trace_handle
+MAIN	0xB2640	0xB3240	0x1D	ascii	ztop_feature_p2p_noa_cmd_send
+MAIN	0xB2690	0xB3290	0x1F	ascii	ztop_feature_p2p_noa_cmd_handle
+MAIN	0xB2700	0xB3300	0x20	ascii	ztop_feature_p2p_margin_cmd_send
+MAIN	0xB2760	0xB3360	0x22	ascii	ztop_feature_p2p_margin_cmd_handle
+MAIN	0xB27A0	0xB33A0	0x1B	ascii	ztop_feature_p2p_cmd_handle
+MAIN	0xB28E0	0xB34E0	0x21	ascii	ztop_feature_sta_param_set_handle
+MAIN	0xB2990	0xB3590	0x14	ascii	ztop_msg_ad9361_read
+MAIN	0xB2A60	0xB3660	0x15	ascii	ztop_msg_ad9361_write
+MAIN	0xB2C20	0xB3820	0x2F	ascii	[%s][ERR]ztop_feature_cmd_handler error cmd:%d.
+MAIN	0xB2DC0	0xB39C0	0x17	ascii	ztop_dbg_sta_add_remove
+MAIN	0xB2E60	0xB3A60	0x50	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\msg\ztop_msg.c
+NOIS	0xB3210	0xB3E10	0x39	ascii	[%s][WARN]%s msg payload len[%u] is over cfm buf size[%u]
+MAIN	0xB3440	0xB4040	0x10	ascii	ztop_send_fw_msg
+NOIS	0xB3490	0xB4090	0x38	ascii	[%s][ERR]msg payload len[%u] is over the left rx len[%u]
+MAIN	0xB3550	0xB4150	0xF	ascii	rwnx_rx_cmd_msg
+MAIN	0xB3560	0xB4160	0x21	ascii	[%s][DBG]>>> rwnx_recv_ack id[%u]
+MAIN	0xB35C0	0xB41C0	0x21	ascii	[%s][DBG]>>> rwnx_recv_cfm id[%u]
+MAIN	0xB3620	0xB4220	0x21	ascii	[%s][DBG]>>> rwnx_recv_ind id[%u]
+MAIN	0xB36B0	0xB42B0	0x11	ascii	ztop_dev_msg_init
+MAIN	0xB36D0	0xB42D0	0x13	ascii	ztop_dev_msg_deinit
+MAIN	0xB36F0	0xB42F0	0x19	ascii	ztop_dev_pending_msg_wake
+NOIS	0xB3860	0xB4460	0x25	ascii	[%s][ERR]alloc btrom version msg fail
+NOIS	0xB3890	0xB4490	0x23	ascii	[%s][ERR]btrom version req msg fail
+NOIS	0xB3C00	0xB4800	0x1F	ascii	[%s][ERR]alloc get ver msg fail
+NOIS	0xB3C30	0xB4830	0x19	ascii	[%s][ERR]get ver msg fail
+MAIN	0xB3C50	0xB4850	0x10	ascii	ztop_msg_get_ver
+MAIN	0xB3C70	0xB4870	0x55	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\msg\ztop_msg_func.c
+MAIN	0xB4350	0xB4F50	0x10	ascii	ztop_msg_key_add
+MAIN	0xB43E0	0xB4FE0	0x14	ascii	ztop_msg_sta_add_new
+MAIN	0xB45E0	0xB51E0	0x21	ascii	[%s][DBG]ztop_msg_ba_reset finish
+NOIS	0xB4610	0xB5210	0x24	ascii	[%s][ERR]alloc trace_switch msg fail
+NOIS	0xB4640	0xB5240	0x22	ascii	[%s][ERR]trace_switch req msg fail
+NOIS	0xB47F0	0xB53F0	0x2E	ascii	[%s][ERR]reg read size[%u] is over the max[%u]
+MAIN	0xB48F0	0xB54F0	0x11	ascii	ztop_msg_reg_read
+MAIN	0xB4960	0xB5560	0x54	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\msg\ztop_msg_dbg.c
+NOIS	0xB49C0	0xB55C0	0x2F	ascii	[%s][ERR]reg write size[%u] is over the max[%u]
+MAIN	0xB4A30	0xB5630	0x12	ascii	ztop_msg_reg_write
+NOIS	0xB4B30	0xB5730	0x2E	ascii	[%s][ERR]mem read size[%u] is over the max[%u]
+NOIS	0xB4C20	0xB5820	0x30	ascii	[%s][ERR]efuse read size[%u] is over the max[%u]
+NOIS	0xB4D20	0xB5920	0x31	ascii	[%s][ERR]efuse write size[%u] is over the max[%u]
+NOIS	0xB4E20	0xB5A20	0x2B	ascii	[%s][ERR]alloc efuse_free_physpace msg fail
+NOIS	0xB4E50	0xB5A50	0x25	ascii	[%s][ERR]efuse_free_physpace msg fail
+NOIS	0xB4E80	0xB5A80	0x2F	ascii	[%s][ERR]efuse_free_physpace msg status[%u] err
+NOIS	0xB4EC0	0xB5AC0	0x2F	ascii	[%s][ERR]efuse get size[%u] is over the max[%u]
+NOIS	0xB4F50	0xB5B50	0x30	ascii	[%s][ERR]efuse get len[%u] is over read size[%u]
+NOIS	0xB4F90	0xB5B90	0x2F	ascii	[%s][ERR]efuse set size[%u] is over the max[%u]
+MAIN	0xB53B0	0xB5FB0	0x17	ascii	ztop_msg_sample_cfg_set
+NOIS	0xB5B90	0xB6790	0x2A	ascii	[%s][ERR]alloc get tracelog level msg fail
+NOIS	0xB5BC0	0xB67C0	0x24	ascii	[%s][ERR]get tracelog level msg fail
+NOIS	0xB5BF0	0xB67F0	0x2A	ascii	[%s][ERR]get tracelog level status[%u] err
+NOIS	0xB5C20	0xB6820	0x2A	ascii	[%s][ERR]alloc set tracelog level msg fail
+NOIS	0xB5C50	0xB6850	0x24	ascii	[%s][ERR]set tracelog level msg fail
+NOIS	0xB5C80	0xB6880	0x2A	ascii	[%s][ERR]set tracelog level status[%u] err
+NOIS	0xB5CB0	0xB68B0	0x2B	ascii	[%s][ERR]alloc get tracelog statis msg fail
+NOIS	0xB5CE0	0xB68E0	0x25	ascii	[%s][ERR]get tracelog statis msg fail
+NOIS	0xB5D10	0xB6910	0x2B	ascii	[%s][ERR]get tracelog statis status[%u] err
+NOIS	0xB5DC0	0xB69C0	0x28	ascii	[%s][ERR]alloc get fw build ver msg fail
+NOIS	0xB5DF0	0xB69F0	0x22	ascii	[%s][ERR]get fw build ver msg fail
+NOIS	0xB5E20	0xB6A20	0x15	ascii	wf fw build version: 
+NOIS	0xB5E40	0xB6A40	0x15	ascii	bt fw build version: 
+MAIN	0xB6090	0xB6C90	0x13	ascii	ztop_inner_msg_init
+MAIN	0xB60B0	0xB6CB0	0xD	ascii	ztop_imsg_thd
+MAIN	0xB60C0	0xB6CC0	0x56	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\msg\ztop_inner_msg.c
+MAIN	0xB6120	0xB6D20	0x15	ascii	ztop_inner_msg_deinit
+MAIN	0xB6270	0xB6E70	0x16	ascii	ztop_fill_sta_req_info
+NOIS	0xB6390	0xB6F90	0x2F	ascii	[%s][ERR]efuse read num[%u] is over the max[%u]
+NOIS	0xB65B0	0xB71B0	0x27	ascii	[%s][ERR]efuse get free physpace failed
+NOIS	0xB65E0	0xB71E0	0x35	ascii	[%s][ERR]alloc mem[size:%u] fail, when efuse physpace
+NOIS	0xB6620	0xB7220	0x1D	ascii	efuse free physpace: %d Bytes
+NOIS	0xB6640	0xB7240	0x20	ascii	[%s][INFO]efuse physpace read ok
+MAIN	0xB7270	0xB7E70	0x5B	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\dev_mgnt\ztop_efuse_cmd.c
+MAIN	0xB7390	0xB7F90	0x16	ascii	ztop_efuse_cmd_handler
+MAIN	0xB8870	0xB9470	0x12	ascii	/tmp/wl_fw_ram.bin
+MAIN	0xB8A70	0xB9670	0x12	ascii	/tmp/bt_fw_ram.bin
+MAIN	0xB8C40	0xB9840	0x17	ascii	ztop_reg_wr_cmd_handler
+MAIN	0xB99C0	0xBA5C0	0x14	ascii	ztop_cal_cmd_handler
+MAIN	0xB9A50	0xBA650	0x16	ascii	ztop_reset_dev_tx_stat
+MAIN	0xB9A70	0xBA670	0x57	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\tx\ztop_tx_user_cmd.c
+MAIN	0xB9BA0	0xBA7A0	0x11	ascii	ztop_tx_data_stat
+MAIN	0xB9BC0	0xBA7C0	0x5E	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\tx\ztop_tx_data_statistics.c
+MAIN	0xB9E10	0xBAA10	0x18	ascii	ztop_trace_host_stat_get
+NOIS	0xB9E30	0xBAA30	0x21	ascii	[%s][ERR]dev[%u] trace log empty!
+MAIN	0xB9E60	0xBAA60	0x1C	ascii	ztop_trace_log_handle_thread
+NOIS	0xB9E80	0xBAA80	0x31	ascii	[%s][WARN]dev[%u] tracelog thread unexpected exit
+NOIS	0xB9EC0	0xBAAC0	0x26	ascii	[%s][WARN]dev[%s] tracelog thread exit
+MAIN	0xB9EF0	0xBAAF0	0x13	ascii	ztop_trace_log_send
+NOIS	0xB9F10	0xBAB10	0x25	ascii	[%s][ERR]unexpected trace log len[%u]
+MAIN	0xB9F40	0xBAB40	0x17	ascii	ztop_trace_log_pre_init
+NOIS	0xB9F60	0xBAB60	0x39	ascii	[%s][INFO]trace log init: dev_id[%d] ip_addr[%s] port[%d]
+NOIS	0xB9FA0	0xBABA0	0x8	ascii	tracelog
+NOIS	0xB9FB0	0xBABB0	0x38	ascii	[%s][WARN]trace log online&offline all fail, close trace
+MAIN	0xB9FF0	0xBABF0	0xF	ascii	ztop_log_thd/%d
+MAIN	0xBA000	0xBAC00	0x56	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\log\ztop_trace_log.c
+MAIN	0xBA060	0xBAC60	0x18	ascii	ztop_trace_log_post_init
+MAIN	0xBA080	0xBAC80	0x19	ascii	ztop_trace_log_pre_deinit
+MAIN	0xBA0A0	0xBACA0	0x13	ascii	ztop_com_log_handle
+NOIS	0xBA1D0	0xBADD0	0x28	ascii	get cur_trace_sn[%u] trace_lost_nums[%u]
+MAIN	0xBA270	0xBAE70	0x15	ascii	ztop_trace_log_handle
+NOIS	0xBA290	0xBAE90	0x49	ascii	[%s][ERR]can not parse valid trace log list command from input params:%s.
+MAIN	0xBA2E0	0xBAEE0	0x15	ascii	ztop_debug_log_handle
+MAIN	0xBA320	0xBAF20	0x18	ascii	[%s][ERR]rwnx_hw is NULL
+MAIN	0xBA3D0	0xBAFD0	0x2B	ascii	[%s][ERR]ztop_log_cmd_handler error cmd:%d.
+NOIS	0xBA400	0xBB000	0x57	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\wifi_mgr\chan_utils.c
+MAIN	0xBA660	0xBB260	0x5C	ascii	[%s][WARN]chip status is fw_exception_try_reset, chip status is saved, here skip release dev
+NOIS	0xBAD40	0xBB940	0x37	ascii	[%s][ERR]driver tx_buf[%u] is bigger than chip side[%u]
+NOIS	0xBAD80	0xBB980	0x2D	ascii	[%s][INFO]driver tx_buf[%u] and chip side[%u]
+NOIS	0xBADB0	0xBB9B0	0x35	ascii	[%s][ERR]driver rx_buf[%u] is less than chip side[%u]
+NOIS	0xBADF0	0xBB9F0	0x2D	ascii	[%s][INFO]driver rx_buf[%u] and chip side[%u]
+MAIN	0xBAE20	0xBBA20	0x8	ascii	fw_reset
+MAIN	0xBAE30	0xBBA30	0x24	ascii	[%s][ERR]dev:%s rwnx_send_reset fail
+NOIS	0xBAE60	0xBBA60	0x1E	ascii	[%s][ERR]send version req fail
+NOIS	0xBAED0	0xBBAD0	0x20	ascii	[%s][ERR]trace log pre init fail
+NOIS	0xBAFE0	0xBBBE0	0x1C	ascii	[%s][ERR]trace log init fail
+MAIN	0xBB060	0xBBC60	0x28	ascii	[%s][ERR]dev_id[%d] rwnx_send_reset fail
+MAIN	0xBB320	0xBBF20	0x19	ascii	ztop_dev_hb_timer_expired
+MAIN	0xBB390	0xBBF90	0x10	ascii	ztop_dev_hb_init
+MAIN	0xBB3E0	0xBBFE0	0x4E	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\hw\ztop_chip_hb.c
+MAIN	0xBB430	0xBC030	0x12	ascii	ztop_dev_hb_deinit
+NOIS	0xBB450	0xBC050	0x36	ascii	[%s][ERR]invalid out pipes number[%u], over the max:%u
+NOIS	0xBB760	0xBC360	0x2A	ascii	[%s][INFO]no chipcfg support usb interface
+MAIN	0xBB810	0xBC410	0x4E	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\hw\usb\ztop_usb.c
+NOIS	0xBB9A0	0xBC5A0	0x29	ascii	[%s][ERR]high_thd[%u] is over the max[%u]
+NOIS	0xBBA60	0xBC660	0x49	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\hw\hif\hif.c
+NOIS	0xBC2A0	0xBCEA0	0x4A	ascii	[%s][ERR]dev[%s] tx_buf_size[%u] is over the tx_agg_max_len[%u], check it!
+MAIN	0xBC3F0	0xBCFF0	0xE	ascii	ztop_tx_thd/%d
+MAIN	0xBC430	0xBD030	0x11	ascii	ztop_hif_dev_init
+MAIN	0xBC450	0xBD050	0x13	ascii	ztop_hif_dev_deinit
+NOIS	0xBC4B0	0xBD0B0	0x2C	ascii	[%s][ERR]invalid q[%d], over the max idx[%d]
+MAIN	0xBC7C0	0xBD3C0	0xD	ascii	ztop_hif_stat
+NOIS	0xBC7D0	0xBD3D0	0x54	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\hw\hif\hif_statistics.c
+NOIS	0xBC8B0	0xBD4B0	0x61	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\cfg80211.h
+NOIS	0xBC930	0xBD530	0x64	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ieee80211_i.h
+NOIS	0xBC9F0	0xBD5F0	0x61	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\sta_info.h
+NOIS	0xBCB60	0xBD760	0x5C	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\cfg.c
+NOIS	0xBCC40	0xBD840	0x38	ascii	[ERR]%s: Failed check-sdata-in-driver check, flags: 0x%x
+NOIS	0xBCE50	0xBDA50	0x63	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\driver-ops.h
+NOIS	0xBCFB0	0xBDBB0	0x5D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\main.c
+NOIS	0xBD160	0xBDD60	0x80	ascii	!ops->tx || !ops->start || !ops->stop || !ops->config || !ops->add_interface || !ops->remove_interface || !ops->configure_filter
+NOIS	0xBD400	0xBE000	0x6F	ascii	local->hw.wiphy->interface_modes & BIT(NL80211_IFTYPE_NAN) && (!local->ops->start_nan || !local->ops->stop_nan)
+NOIS	0xBD5F0	0xBE1F0	0x32	ascii	dev %s Failed to add default virtual iface. ret %d
+NOIS	0xBD650	0xBE250	0x5C	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ocb.c
+NOIS	0xBD6B0	0xBE2B0	0x5D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\rate.c
+NOIS	0xBD760	0xBE360	0x64	ascii	[DBG]%s: no overlap between basic rates (0x%x) and user mask (0x%x on band %d) - clearing the latter
+MAIN	0xBD970	0xBE570	0x4A	ascii	status->flag & RX_FLAG_MACTIME_START && status->flag & RX_FLAG_MACTIME_END
+NOIS	0xBD9E0	0xBE5E0	0x5D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\scan.c
+NOIS	0xBDAC0	0xBE6C0	0x5F	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\status.c
+NOIS	0xBDB40	0xBE740	0x14	ascii	!ctx->driver_present
+NOIS	0xBDB80	0xBE780	0x5D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\util.c
+NOIS	0xBDC90	0xBE890	0x1D	ascii	not enough space for preq IEs
+NOIS	0xBDCE0	0xBE8E0	0x24	ascii	not enough space for preq custom IEs
+NOIS	0xBDED0	0xBEAD0	0x3C	ascii	[INFO]%s: HE is not advertised on (on %d MHz), expect issues
+NOIS	0xBE050	0xBEC50	0x38	ascii	ctx->replace_state == IEEE80211_CHANCTX_WILL_BE_REPLACED
+NOIS	0xBE090	0xBEC90	0x5A	ascii	ctx->replace_state == IEEE80211_CHANCTX_REPLACES_OTHER && !list_empty(&ctx->assigned_vifs)
+NOIS	0xBE1C0	0xBEDC0	0x5F	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\agg-tx.c
+NOIS	0xBE3D0	0xBEFD0	0x5D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\chan.c
+NOIS	0xBE5A0	0xBF1A0	0x11	ascii	!ctx->replace_ctx
+NOIS	0xBE5C0	0xBF1C0	0x45	ascii	ctx->replace_ctx->replace_state != IEEE80211_CHANCTX_WILL_BE_REPLACED
+NOIS	0xBE610	0xBF210	0x24	ascii	ctx->replace_ctx->replace_ctx != ctx
+NOIS	0xBE680	0xBF280	0x3A	ascii	new_ctx->replace_state == IEEE80211_CHANCTX_REPLACES_OTHER
+NOIS	0xBE710	0xBF310	0x2E	ascii	ieee80211_add_chanctx(local, ctx->replace_ctx)
+NOIS	0xBE740	0xBF340	0x5F	ascii	dev %s channel context reservation cannot be finalized because some interfaces aren't switching
+NOIS	0xBE850	0xBF450	0x2E	ascii	ieee80211_vif_has_in_place_reservation( sdata)
+NOIS	0xBE910	0xBF510	0x3C	ascii	new_ctx->replace_state == IEEE80211_CHANCTX_WILL_BE_REPLACED
+NOIS	0xBE970	0xBF570	0x35	ascii	dev %s depending in-place reservation failed (err=%d)
+NOIS	0xBEA60	0xBF660	0x5E	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\iface.c
+MAIN	0xBECB0	0xBF8B0	0x3A	ascii	hdr->frame_control & cpu_to_le16(IEEE80211_STYPE_NULLFUNC)
+NOIS	0xBED30	0xBF930	0x23	ascii	frame for unexpected interface type
+NOIS	0xBEEC0	0xBFAC0	0x63	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\offchannel.c
+NOIS	0xBF060	0xBFC60	0x57	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\cfg80211\core.h
+NOIS	0xBF120	0xBFD20	0x5C	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\reg.c
+NOIS	0xBF260	0xBFE60	0x5C	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\vht.c
+NOIS	0xBF310	0xBFF10	0x5C	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\wpa.c
+NOIS	0xBF4D0	0xC00D0	0x63	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\driver-ops.c
+NOIS	0xBF6F0	0xC02F0	0x18	ascii	!old_ctx->driver_present
+NOIS	0xBF710	0xC0310	0x86	ascii	(mode == CHANCTX_SWMODE_SWAP_CONTEXTS && new_ctx->driver_present) || (mode == CHANCTX_SWMODE_REASSIGN_VIF && !new_ctx->driver_present)
+NOIS	0xBF7A0	0xC03A0	0x5B	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ht.c
+NOIS	0xBF850	0xC0450	0x5C	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\key.c
+NOIS	0xBF8B0	0xC04B0	0x69	ascii	(key->conf.flags & IEEE80211_KEY_FLAG_PUT_IV_SPACE) && (key->conf.flags & IEEE80211_KEY_FLAG_GENERATE_IV)
+NOIS	0xBF920	0xC0520	0x6C	ascii	(key->conf.flags & IEEE80211_KEY_FLAG_PUT_MIC_SPACE) && (key->conf.flags & IEEE80211_KEY_FLAG_GENERATE_MMIC)
+NOIS	0xBFA10	0xC0610	0x3F	ascii	[WARN]Rekeying PTK for STA %pM but driver can't safely do that.
+NOIS	0xBFDC0	0xC09C0	0x5D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\mlme.c
+NOIS	0xC00D0	0xC0CD0	0x3A	ascii	[INFO]%s: driver post channel switch failed, disconnecting
+NOIS	0xC0200	0xC0E00	0x42	ascii	[INFO]%s: driver doesn't support chan-switch with channel contexts
+NOIS	0xC02F0	0xC0EF0	0x43	ascii	[DBG]%s: Limiting TX power to %d (%d - %d) dBm as advertised by %pM
+NOIS	0xC0340	0xC0F40	0x39	ascii	[DBG]%s: Limiting TX power to %d dBm as advertised by %pM
+MAIN	0xC0500	0xC1100	0x10	ascii	tx && !frame_buf
+MAIN	0xC0740	0xC1340	0x1D	ascii	CLASS2_FRAME_FROM_NONAUTH_STA
+MAIN	0xC0760	0xC1360	0x1E	ascii	CLASS3_FRAME_FROM_NONASSOC_STA
+NOIS	0xC08C0	0xC14C0	0x12	ascii	UNSUPP_RSN_VERSION
+NOIS	0xC1400	0xC2000	0x3B	ascii	[INFO]%s: AP advertised VHT without HT, disabling HT/VHT/HE
+NOIS	0xC1770	0xC2370	0x6D	ascii	(sdata->vif.driver_flags & IEEE80211_VIF_SUPPORTS_UAPSD) && ieee80211_hw_check(&local->hw, PS_NULLFUNC_STACK)
+NOIS	0xC1A50	0xC2650	0x5B	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\pm.c
+NOIS	0xC1B20	0xC2720	0x5B	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\rx.c
+NOIS	0xC1DB0	0xC29B0	0x61	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\sta_info.c
+NOIS	0xC1E50	0xC2A50	0x14	ascii	&sta->drv_deliver_wk
+NOIS	0xC2110	0xC2D10	0x60	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\fq_impl.h
+NOIS	0xC21E0	0xC2DE0	0x5B	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\tx.c
+NOIS	0xC27D0	0xC33D0	0x5C	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\wep.c
+NOIS	0xC2860	0xC3460	0x5D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\adapter\usb_adapter.c
+NOIS	0xC2B3E	0xC373E	0x1B	ascii	rx_os_urb_overflow_err:  %u
+NOIS	0xC3990	0xC4590	0x2A	ascii	[%s][ERROR][USB] Unknown USB version: %04x
+NOIS	0xC39C0	0xC45C0	0x26	ascii	[%s][USB] usb version: %04x, speed: %u
+MAIN	0xC4130	0xC4D30	0x5D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\adapter\ztop_netdev.c
+MAIN	0xC4260	0xC4E60	0x5D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\adapter\ztop_skbuff.c
+NOIS	0xC42D0	0xC4ED0	0xE	ascii	skb_over_panic
+MAIN	0xC4450	0xC5050	0x5B	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\adapter\ztop_file.c
+MAIN	0xC44D0	0xC50D0	0x25	ascii	[%s][DBG]ztop_getfullpath filename %S
+MAIN	0xC4520	0xC5120	0x25	utf16le	\??\C:\Program Files (x86)\ZTOPMICRO\
+MAIN	0xC45A0	0xC51A0	0x26	ascii	[%s][INFO][log] get cur_time_str [%s] 
+MAIN	0xC4890	0xC5490	0x5D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\adapter\ztop_socket.c
+NOIS	0xC4990	0xC5590	0x22	ascii	[%s][ERR]trace socket data invalid
+MAIN	0xC4B20	0xC5720	0x5F	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\adapter\ztop_wireless.c
+NOIS	0xC5270	0xC5E70	0x4D	ascii	[%s][ERR]Unable to Open Configuration. Will revert to defaults for all values
+NOIS	0xC52E0	0xC5EE0	0x44	ascii	[%s][DBG]Report failure of reading registry. Will revert to defaults
+NOIS	0xC5330	0xC5F30	0x49	ascii	[%s][ERR]A bad value %d read from registry. Reverting to default value %d
+NOIS	0xC5380	0xC5F80	0x45	ascii	[%s][ERR]Unable to read from registry. Reverting to default value: %d
+NOIS	0xC5470	0xC6070	0x24	ascii	[%s][INFO]TraceSwitch:            %d
+MAIN	0xC5980	0xC6580	0xD	ascii	ztop_dev_stop
+MAIN	0xC59B0	0xC65B0	0xE	ascii	ztop_dev_start
+MAIN	0xC5C40	0xC6840	0x1E	ascii	[%s]ztop_dev_init fail. ret %d
+MAIN	0xC5C60	0xC6860	0x1F	ascii	[%s]ztop_dev_start fail. ret %d
+NOIS	0xC6290	0xC6E90	0x4B	ascii	[%s][ERR]Remove STA %02x:%02x:%02x:%02x:%02x:%02xfrom driver failed, ret %d
+NOIS	0xC68ED	0xC74ED	0xA	ascii	version %d
+NOIS	0xC6910	0xC7510	0x2B	ascii	[%s][DBG]Unsupported WMM IE Subtype/Version
+NOIS	0xC6B10	0xC7710	0x2B	ascii	[%s][ERR]Could not add STA to kernel driver
+NOIS	0xC7320	0xC7F20	0x94	ascii	[%s][DBG]MGMT: Ignore management frame while interface is not enabled (SA=%02x:%02x:%02x:%02x:%02x:%02x DA=%02x:%02x:%02x:%02x:%02x:%02x subtype=%u)
+MAIN	0xC7760	0xC8360	0xA	ascii	ap_mlme_wk
+NOIS	0xC7800	0xC8400	0x60	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\cfg80211\cfg80211_core.c
+NOIS	0xC7E60	0xC8A60	0x60	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\cfg80211\cfg80211_mlme.c
+NOIS	0xC7F10	0xC8B10	0x36	ascii	[%s][DBG]cfg80211: SA Query timed out or driver unload
+NOIS	0xC8110	0xC8D10	0x60	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\cfg80211\cfg80211_scan.c
+NOIS	0xC8530	0xC9130	0x5F	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\cfg80211\cfg80211_sme.c
+MAIN	0xC85B0	0xC91B0	0x14	ascii	cfg80211_sme_rx_auth
+MAIN	0xC8620	0xC9220	0x1A	ascii	cfg80211_sme_rx_assoc_resp
+NOIS	0xC8900	0xC9500	0x37	ascii	[%s]WirelessModeCapa 0x%x pNdisCommon->NdisVersion 0x%x
+NOIS	0xC8AB0	0xC96B0	0x64	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\common\N6\Ndis6Common.c
+NOIS	0xC90D0	0xC9CD0	0x20	ascii	[%s]bServiceDiscoveryEnabled: %d
+NOIS	0xC9100	0xC9D00	0x25	ascii	[%s]bClientDiscoverabilityEnabled: %d
+NOIS	0xC91E0	0xC9DE0	0x1A	ascii	[%s]WPSVersionsEnabled: %d
+NOIS	0xC99B0	0xCA5B0	0x61	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\common\N6\NdisComm.c
+NOIS	0xC9A20	0xCA620	0x33	ascii	RTIsListEmpty(&(GlobalRtDriverContext.AdapterList))
+NOIS	0xC9A60	0xCA660	0x33	ascii	[%s]GlobalRtDriverContext.AdapterList is not empty!
+NOIS	0xC9AA0	0xCA6A0	0x40	ascii	RTIsListEmpty(&(GlobalRtDriverContext.NdisContext.IoDeviceList))
+NOIS	0xC9B40	0xCA740	0x10	ascii	NdisVersion 0x%x
+NOIS	0xC9B60	0xCA760	0x67	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\common\N6\NdisMultiPorts.c
+NOIS	0xC9DF0	0xCA9F0	0x68	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\common\N6\NdisPlatformDef.c
+NOIS	0xCA610	0xCB210	0x36	ascii	[%s]driver is halted pRtThread(%s) cannot schedule !!!
+NOIS	0xCA9C0	0xCB5C0	0x61	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\common\N6\NdisPort.c
+NOIS	0xCB7F0	0xCC3F0	0x39	ascii	[%s]==> NP_HelperHandleMiniportRestart(), DriverState(%d)
+NOIS	0xCB830	0xCC430	0x39	ascii	[%s]<== NP_HelperHandleMiniportRestart(), DriverState(%d)
+NOIS	0xCB870	0xCC470	0x31	ascii	[%s]==> NP_HandleMiniportPause(), DriverState(%d)
+NOIS	0xCB8B0	0xCC4B0	0x31	ascii	[%s]<== NP_HandleMiniportPause(), DriverState(%d)
+MAIN	0xCC0E0	0xCCCE0	0x25	ascii	====> ztopdrvEvtDevicePrepareHardware
+MAIN	0xCC180	0xCCD80	0x25	ascii	<==== ztopdrvEvtDevicePrepareHardware
+NOIS	0xCD850	0xCE450	0x25	ascii	WDI_OID_SET_ADVERTISEMENT_INFORMATION
+NOIS	0xCDA00	0xCE600	0x28	ascii	WDI_OID_SET_ADVERTISEMENT_INFORMATION():
+NOIS	0xCDA31	0xCE631	0x3C	ascii	WDI_OID_SET_ADVERTISEMENT_INFORMATION(): AdditionalBeaconIEs
+NOIS	0xCDA71	0xCE671	0x43	ascii	WDI_OID_SET_ADVERTISEMENT_INFORMATION(): AdditionalProbeResponseIEs
+NOIS	0xCDAC1	0xCE6C1	0x49	ascii	WDI_OID_SET_ADVERTISEMENT_INFORMATION(): AdditionalProbeRequestDefaultIEs
+MAIN	0xCDB30	0xCE730	0x2A	ascii	WDI_OID_GET_NEXT_ACTION_FRAME_DIALOG_TOKEN
+MAIN	0xCDB60	0xCE760	0x3E	ascii	[%s]WDI_OID_GET_NEXT_ACTION_FRAME_DIALOG_TOKEN returns: 0x%08X
+NOIS	0xCE8C0	0xCF4C0	0x68	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\ndis650\wdi\WDI_Extension.c
+NOIS	0xCED80	0xCF980	0x14	ascii	OidHandle_VerifyTask
+NOIS	0xCEDA0	0xCF9A0	0x37	ascii	[%s]%s(): No entry in completion list!!! Verify fail!!!
+NOIS	0xCF030	0xCFC30	0x41	ascii	[%s][ERROR]OidHandle_Complete:OidHandle_VerifyTask() return FALSE
+NOIS	0xCFC60	0xD0860	0x31	ascii	[%s][WDI], NDIS Version >= NDIS_VERSION_BASE_6_50
+NOIS	0xCFCA0	0xD08A0	0x30	ascii	[%s][WDI], NDIS Version < NDIS_VERSION_BASE_6_50
+NOIS	0xD0390	0xD0F90	0x29	ascii	[%s][Rx Thread] Driver is going to unload
+NOIS	0xD04E0	0xD10E0	0x66	ascii	[%s][WARNING]Driver change Rx control state to Prepare Stop mode for port %d and will be stopped later
+NOIS	0xD0550	0xD1150	0x44	ascii	[%s][WARNING]Driver change Rx control state to stop mode for port %d
+NOIS	0xD05A0	0xD11A0	0x68	ascii	[%s][WARNING]Driver change Rx control state to Prepare Stop mode for all ports and will be stopped later
+NOIS	0xD0610	0xD1210	0x46	ascii	[%s][WARNING]Driver change Rx control state to stop mode for all ports
+MAIN	0xD07D0	0xD13D0	0x28	ascii	[%s]upload_frame_cnt=%d , first_nbl=0x%x
+MAIN	0xD08F0	0xD14F0	0x25	ascii	[%s]====> Wdi_Rx_Resume_Pause_Timer()
+MAIN	0xD0920	0xD1520	0x25	ascii	[%s]<==== Wdi_Rx_Resume_Pause_Timer()
+NOIS	0xD09B0	0xD15B0	0x64	ascii	[%s][WARNING]Driver change Rx control state to stop mode and stop to notify Rx manager data in queue
+NOIS	0xD0A20	0xD1620	0x35	ascii	[%s][WARNING]Driver call RxStopConfirm for Rx manager
+MAIN	0xD0FF0	0xD1BF0	0x22	ascii	[%s]ap ztop_dev_start fail. ret %d
+MAIN	0xD2778	0xD4178	0x15	ascii	MM_SET_PS_OPTIONS_REQ
+MAIN	0xD2790	0xD4190	0x15	ascii	MM_SET_PS_OPTIONS_CFM
+MAIN	0xD27F8	0xD41F8	0x12	ascii	MM_SET_P2P_NOA_REQ
+MAIN	0xD2810	0xD4210	0x14	ascii	MM_SET_P2P_OPPPS_REQ
+MAIN	0xD2828	0xD4228	0x12	ascii	MM_SET_P2P_NOA_CFM
+MAIN	0xD2840	0xD4240	0x14	ascii	MM_SET_P2P_OPPPS_CFM
+NOIS	0xD2910	0xD4310	0x13	ascii	MM_TRACE_SWTICH_REQ
+NOIS	0xD2928	0xD4328	0x13	ascii	MM_TRACE_SWTICH_CFM
+MAIN	0xD2940	0xD4340	0x1A	ascii	MM_GET_TRACE_LOG_LEVEL_REQ
+MAIN	0xD2960	0xD4360	0x1A	ascii	MM_GET_TRACE_LOG_LEVEL_CFM
+MAIN	0xD2980	0xD4380	0x1A	ascii	MM_SET_TRACE_LOG_LEVEL_REQ
+MAIN	0xD29A0	0xD43A0	0x1A	ascii	MM_SET_TRACE_LOG_LEVEL_CFM
+MAIN	0xD29C0	0xD43C0	0x1B	ascii	MM_GET_TRACE_LOG_STATIS_REQ
+MAIN	0xD29E0	0xD43E0	0x1B	ascii	MM_GET_TRACE_LOG_STATIS_CFM
+MAIN	0xD2A00	0xD4400	0xE	ascii	MM_FW_INIT_REQ
+MAIN	0xD2A10	0xD4410	0xE	ascii	MM_FW_INIT_CFM
+MAIN	0xD2A20	0xD4420	0x12	ascii	MM_SET_SUSPEND_REQ
+MAIN	0xD2A38	0xD4438	0x12	ascii	MM_SET_SUSPEND_CFM
+MAIN	0xD2A80	0xD4480	0x12	ascii	MM_GET_FW_STAT_REQ
+MAIN	0xD2A98	0xD4498	0x12	ascii	MM_GET_FW_STAT_CFM
+NOIS	0xD3900	0xD5300	0xE	ascii	MM_VERSION_REQ
+NOIS	0xD3910	0xD5310	0xE	ascii	MM_VERSION_CFM
+MAIN	0xD39B0	0xD53B0	0x11	ascii	MM_SET_FILTER_REQ
+MAIN	0xD39C8	0xD53C8	0x11	ascii	MM_SET_FILTER_CFM
+MAIN	0xD39E0	0xD53E0	0x12	ascii	MM_SET_CHANNEL_REQ
+MAIN	0xD39F8	0xD53F8	0x12	ascii	MM_SET_CHANNEL_CFM
+MAIN	0xD3A10	0xD5410	0xF	ascii	MM_SET_DTIM_REQ
+MAIN	0xD3A20	0xD5420	0xF	ascii	MM_SET_DTIM_CFM
+MAIN	0xD3A30	0xD5430	0x15	ascii	MM_SET_BEACON_INT_REQ
+MAIN	0xD3A48	0xD5448	0x15	ascii	MM_SET_BEACON_INT_CFM
+MAIN	0xD3A60	0xD5460	0x16	ascii	MM_SET_BASIC_RATES_REQ
+MAIN	0xD3A78	0xD5478	0x16	ascii	MM_SET_BASIC_RATES_CFM
+MAIN	0xD3A90	0xD5490	0x10	ascii	MM_SET_BSSID_REQ
+MAIN	0xD3AA8	0xD54A8	0x10	ascii	MM_SET_BSSID_CFM
+MAIN	0xD3AC0	0xD54C0	0xF	ascii	MM_SET_EDCA_REQ
+MAIN	0xD3AD0	0xD54D0	0xF	ascii	MM_SET_EDCA_CFM
+MAIN	0xD3AE0	0xD54E0	0xF	ascii	MM_SET_MODE_REQ
+MAIN	0xD3AF0	0xD54F0	0xF	ascii	MM_SET_MODE_CFM
+MAIN	0xD3B00	0xD5500	0x14	ascii	MM_SET_VIF_STATE_REQ
+MAIN	0xD3B18	0xD5518	0x14	ascii	MM_SET_VIF_STATE_CFM
+MAIN	0xD3B30	0xD5530	0x13	ascii	MM_SET_SLOTTIME_REQ
+MAIN	0xD3B48	0xD5548	0x13	ascii	MM_SET_SLOTTIME_CFM
+MAIN	0xD3B60	0xD5560	0xF	ascii	MM_SET_IDLE_REQ
+MAIN	0xD3B70	0xD5570	0xF	ascii	MM_SET_IDLE_CFM
+MAIN	0xD3C30	0xD5630	0x10	ascii	MM_SET_POWER_REQ
+MAIN	0xD3C48	0xD5648	0x10	ascii	MM_SET_POWER_CFM
+MAIN	0xD3C78	0xD5678	0x12	ascii	MM_SET_PS_MODE_REQ
+MAIN	0xD3C90	0xD5690	0x12	ascii	MM_SET_PS_MODE_CFM
+MAIN	0xD3E68	0xD5868	0xD	ascii	rx_fw_pkt_cnt
+NOIS	0xD3F08	0xD5908	0xD	ascii	dhcp_discover
+NOIS	0xD3FF0	0xD59F0	0x13	ascii	rx_len_over_bufsize
+MAIN	0xD4550	0xD5F50	0x7	ascii	fw_stat
+MAIN	0xD4558	0xD5F58	0xC	ascii	fw_build_ver
+MAIN	0xD4668	0xD6068	0x11	ascii	ztop ops tx enter
+MAIN	0xD4A10	0xD6410	0xC	ascii	ztop_none_rc
+NOIS	0xD4B00	0xD6500	0x9	ascii	pkt_trace
+MAIN	0xD4B10	0xD6510	0x8	ascii	frame_tx
+NOIS	0xD4B90	0xD6590	0x8	ascii	physpace
+NOIS	0xD4E78	0xD6878	0x8	ascii	tracelog
+MAIN	0xD4EA0	0xD68A0	0x32	utf16le	\??\C:\Program Files (x86)\ZTOPMICRO\zt9611_fw.bin
+MAIN	0xD4F10	0xD6910	0x36	utf16le	\??\C:\Program Files (x86)\ZTOPMICRO\rwnx_settings.ini
+MAIN	0xD4F80	0xD6980	0x32	utf16le	\??\C:\Program Files (x86)\ZTOPMICRO\zt9612_fw.bin
+MAIN	0xD4FF0	0xD69F0	0x34	utf16le	\??\C:\Program Files (x86)\ZTOPMICRO\ztop_custom.ini
+MAIN	0xD5064	0xD6A64	0x6	ascii	zt9612
+MAIN	0xD5070	0xD6A70	0x7	ascii	zt9612U
+MAIN	0xD5078	0xD6A78	0x7	ascii	zt9612S
+MAIN	0xD5080	0xD6A80	0x7	ascii	zt9612E
+MAIN	0xD5088	0xD6A88	0x7	ascii	zt9612D
+MAIN	0xD5090	0xD6A90	0x7	ascii	zt9612T
+MAIN	0xD5098	0xD6A98	0xB	ascii	zt9612UV10C
+MAIN	0xD50A8	0xD6AA8	0x7	ascii	zt9612Y
+NOIS	0xD5B08	0xD7508	0xB	utf16le	TraceSwitch
+NOIS	0xDA880	0xDC280	0x19	ascii	WDI_TLV_P2P_DISCOVER_MODE
+NOIS	0xDA8A0	0xDC2A0	0x26	ascii	WDI_TLV_P2P_DISCOVERY_CHANNEL_SETTINGS
+MAIN	0xDA8C8	0xDC2C8	0x1D	ascii	WDI_TLV_P2P_SERVICE_NAME_HASH
+NOIS	0xDA8E8	0xDC2E8	0x2F	ascii	WDI_TLV_P2P_SERVICE_INFORMATION_DISCOVERY_ENTRY
+NOIS	0xDA918	0xDC318	0x34	ascii	WDI_TLV_P2P_ASP2_SERVICE_INFORMATION_DISCOVERY_ENTRY
+NOIS	0xDA978	0xDC378	0x24	ascii	WDI_TLV_P2P_BACKGROUND_DISCOVER_MODE
+MAIN	0xDAA60	0xDC460	0x30	ascii	WDI_TLV_P2P_SEND_ACTION_REQUEST_FRAME_PARAMETERS
+NOIS	0xDAAE8	0xDC4E8	0x2C	ascii	WDI_TLV_P2P_PROVISION_DISCOVERY_REQUEST_INFO
+MAIN	0xDAB30	0xDC530	0x2C	ascii	WDI_TLV_P2P_ACTION_FRAME_RESPONSE_PARAMETERS
+NOIS	0xDABE8	0xDC5E8	0x2D	ascii	WDI_TLV_P2P_PROVISION_DISCOVERY_RESPONSE_INFO
+MAIN	0xDAC18	0xDC618	0x26	ascii	WDI_TLV_P2P_INCOMING_FRAME_INFORMATION
+MAIN	0xDAE50	0xDC850	0x1F	ascii	WDI_TLV_ADAPTER_RESUME_REQUIRED
+NOIS	0xDB020	0xDCA20	0x1C	ascii	WDI_TLV_INTERFACE_ATTRIBUTES
+MAIN	0xDB398	0xDCD98	0x24	ascii	WDI_TLV_P2P_SEND_ACTION_FRAME_RESULT
+NOIS	0xDB918	0xDD318	0x1F	ascii	WDI_TLV_P2P_ADVERTISED_SERVICES
+MAIN	0xDB998	0xDD398	0x2C	ascii	WDI_TLV_SEND_ACTION_FRAME_REQUEST_PARAMETERS
+MAIN	0xDB9C8	0xDD3C8	0x19	ascii	WDI_TLV_ACTION_FRAME_BODY
+MAIN	0xDBA08	0xDD408	0x2D	ascii	WDI_TLV_SEND_ACTION_FRAME_RESPONSE_PARAMETERS
+NOIS	0xDC188	0xDDB88	0x1C	ascii	WDI_TLV_P2P_ADVERTISEMENT_ID
+MAIN	0xDC208	0xDDC08	0x1E	ascii	WDI_TLV_P2P_INSTANCE_NAME_HASH
+NOIS	0xDC228	0xDDC28	0x24	ascii	WDI_TLV_P2P_ADVERTISED_SERVICE_ENTRY
+NOIS	0xDC250	0xDDC50	0x29	ascii	WDI_TLV_P2P_ASP2_ADVERTISED_SERVICE_ENTRY
+NOIS	0xDC280	0xDDC80	0x23	ascii	WDI_TLV_P2P_ADVERTISED_PREFIX_ENTRY
+NOIS	0xDC398	0xDDD98	0x24	ascii	WDI_TLV_P2P_DISCOVERED_SERVICE_ENTRY
+NOIS	0xDC470	0xDDE70	0x32	ascii	WDI_TLV_P2P_PROVISION_DISCOVERY_REQUEST_PARAMETERS
+NOIS	0xDC520	0xDDF20	0x33	ascii	WDI_TLV_P2P_PROVISION_DISCOVERY_RESPONSE_PARAMETERS
+MAIN	0xDC5F0	0xDDFF0	0x25	ascii	WDI_TLV_P2P_INCOMING_FRAME_PARAMETERS
+MAIN	0xDC618	0xDE018	0x1C	ascii	WDI_TLV_P2P_ACTION_FRAME_IES
+MAIN	0xDC638	0xDE038	0x23	ascii	WDI_TLV_ACTION_FRAME_DEVICE_CONTEXT
+MAIN	0xDC6E8	0xDE0E8	0x2F	ascii	WDI_TLV_P2P_SEND_ACTION_FRAME_RESULT_PARAMETERS
+NOIS	0xDC9E8	0xDE3E8	0x22	ascii	WDI_TLV_P2P_INTERFACE_ADDRESS_LIST
+NOIS	0xDCAF0	0xDE4F0	0x1E	ascii	WDI_TLV_INTERFACE_CAPABILITIES
+NOIS	0xDCB10	0xDE510	0x18	ascii	WDI_TLV_FIRMWARE_VERSION
+NOIS	0xDD3A8	0xDEDA8	0x26	ascii	DriverEntry failed 0x%x for driver %wZ
+NOIS	0xDD3D0	0xDEDD0	0xA5	ascii	FxStubInitTypes: invalid driver image, the address of symbol __KMDF_TYPE_INIT_START 0x%p is greater than the address of symbol __KMDF_TYPE_INIT_END 0x%p, status 0x%x
+NOIS	0xDD4F0	0xDEEF0	0xA9	ascii	FxStubBindClasses: invalid driver image, the address of symbol __KMDF_CLASS_BIND_START 0x%p is greater than the address of symbol __KMDF_CLASS_BIND_END 0x%p, status 0x%x
+NOIS	0xDD5A0	0xDEFA0	0x28	ascii	FxStubBindClasses: invalid driver image.
+NOIS	0xDD5C9	0xDEFC9	0x34	ascii	Not enough space for WDF_CLASS_BIND_INFO.Size field.
+NOIS	0xDD670	0xDF070	0x28	ascii	FxStubBindClasses: invalid driver image.
+NOIS	0xDD699	0xDF099	0x29	ascii	Not enough space for WDF_CLASS_BIND_INFO.
+NOIS	0xDD740	0xDF140	0x5C	ascii	FxStubBindClasses: VersionBindClass WDF_CLASS_BIND_INFO 0x%p, class %S, returned status 0x%x
+NOIS	0xDDA8C	0xDF48C	0x84	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\ndis650\usbwifi_ndis650\x64\Release\usbwifi_ndis650.pdb
+NOIS	0xFBF38	0xFD938	0x25	ascii	OID_WDI_SET_ADVERTISEMENT_INFORMATION
+MAIN	0xFC038	0xFDA38	0x2A	ascii	OID_WDI_GET_NEXT_ACTION_FRAME_DIALOG_TOKEN
+MAIN	0x103A60	0x215A60	0x5D	ascii	D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\adapter\ztop_socket.c
+MAIN	0x103AC0	0x215AC0	0x4	ascii	ZTOP
+MAIN	0x103E60	0x215E60	0x2D	ascii	==============ztop Device Create=============
+MAIN	0x103E90	0x215E90	0x2E	ascii	==============ztop Driver Cleanup=============
+MAIN	0x104100	0x216100	0x2C	ascii	==============ztop Driver Entry=============
+NOIS	0x10461A	0x21661A	0xE	ascii	NdisGetVersion
+NOIS	0x10462C	0x21662C	0x20	ascii	NdisMDeregisterWdiMiniportDriver
+NOIS	0x104752	0x216752	0x1E	ascii	NdisMRegisterWdiMiniportDriver
+NOIS	0x104CFC	0x216CFC	0xE	ascii	WdfVersionBind
+NOIS	0x104D0E	0x216D0E	0x10	ascii	WdfVersionUnbind
+NOIS	0x104D22	0x216D22	0x13	ascii	WdfVersionBindClass
+NOIS	0x104D38	0x216D38	0x15	ascii	WdfVersionUnbindClass

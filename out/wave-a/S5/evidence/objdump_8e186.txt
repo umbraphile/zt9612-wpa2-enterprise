@@ -1,0 +1,12 @@
+
+cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+14008e180: 54                          	push	rsp
+14008e181: 24 40                       	and	al, 0x40
+14008e183: 48 8b cb                    	mov	rcx, rbx
+14008e186: e8 1d f5 ff ff              	call	0x14008d6a8 <.text+0x8c6a8>
+14008e18b: 4c 8b 43 08                 	mov	r8, qword ptr [rbx + 0x8]
+14008e18f: 48 8d 44 24 38              	lea	rax, [rsp + 0x38]

@@ -1,0 +1,4364 @@
+[
+ {
+  "string": "[%s][WARN]listv200 unsupport usb re_enum!",
+  "file_offset": 690704,
+  "rva": 693776,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][INFO][MGMT Sn:%d] fc:0x%04x reported ACK status=%d",
+  "file_offset": 693712,
+  "rva": 696784,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]unsupport decryption type-->%d",
+  "file_offset": 697392,
+  "rva": 700464,
+  "section": ".text"
+ },
+ {
+  "string": "narrow_band_support",
+  "file_offset": 704176,
+  "rva": 707248,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][INFO]support cmd: msg / sideroad / hcidma {dev_id} / fw_stat {dev_id} / hci_reset {dev_id}",
+  "file_offset": 706688,
+  "rva": 709760,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]pkt trace: tcp info pkt addr: %p, dev name %s, src addr %u.%u.%u.%u, des addr %u.%u.%u.%u, src port %u, des port %u, tcp flag %u, seq_num %u, check_sum %u, ack_num %u, window %u ",
+  "file_offset": 709456,
+  "rva": 712528,
+  "section": ".text"
+ },
+ {
+  "string": "proportion of channel busy time info",
+  "file_offset": 716865,
+  "rva": 719937,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]TWT_setup can not support control=%u.",
+  "file_offset": 725280,
+  "rva": 728352,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]TWT Responder not supported.",
+  "file_offset": 725344,
+  "rva": 728416,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]TWT Grouping not supported.",
+  "file_offset": 725392,
+  "rva": 728464,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]TWT Alternate not supported.",
+  "file_offset": 725440,
+  "rva": 728512,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]TWT Dictate not supported.",
+  "file_offset": 725488,
+  "rva": 728560,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]TWT Reject not supported.",
+  "file_offset": 725536,
+  "rva": 728608,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]TWT_teardown can not support twt_flow=%u.",
+  "file_offset": 725712,
+  "rva": 728784,
+  "section": ".text"
+ },
+ {
+  "string": "trx statistics param unsupported.",
+  "file_offset": 727584,
+  "rva": 730656,
+  "section": ".text"
+ },
+ {
+  "string": "     he_supported:%d, vht_supported:%d, ht_supported:%d, bandwidth:%dM, mfp_enable:%s",
+  "file_offset": 729843,
+  "rva": 732915,
+  "section": ".text"
+ },
+ {
+  "string": "     he_supported:%d, vht_supported:%d, ht_supported:%d, bandwidth:%dM, mfp_enable:%s",
+  "file_offset": 730020,
+  "rva": 733092,
+  "section": ".text"
+ },
+ {
+  "string": "auth",
+  "file_offset": 732512,
+  "rva": 735584,
+  "section": ".text"
+ },
+ {
+  "string": "deauth",
+  "file_offset": 732560,
+  "rva": 735632,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]vif type[%u] not support, fix it to type_sta",
+  "file_offset": 736784,
+  "rva": 739856,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]efuse get unsupported subcmd",
+  "file_offset": 750288,
+  "rva": 753360,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]efuse set unsupported subcmd",
+  "file_offset": 750432,
+  "rva": 753504,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]ctrl mp param unsupported",
+  "file_offset": 750784,
+  "rva": 753856,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]ctrl sample param on/off/dump unsupported",
+  "file_offset": 753376,
+  "rva": 756448,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARN]bw:%s is unsupported, fix it to 20m[%u]",
+  "file_offset": 754304,
+  "rva": 757376,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]bw_up_low:%s is unsupported",
+  "file_offset": 754480,
+  "rva": 757552,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]ctrl channel no supported 2G band",
+  "file_offset": 754528,
+  "rva": 757600,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]2G band dont support %u bw",
+  "file_offset": 754576,
+  "rva": 757648,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]ctrl channel no supported 5G band",
+  "file_offset": 754624,
+  "rva": 757696,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]2g bw:%u is not supported yet",
+  "file_offset": 754720,
+  "rva": 757792,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]bw:%u is not supported yet",
+  "file_offset": 754768,
+  "rva": 757840,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]reg_type: %s not support .",
+  "file_offset": 755392,
+  "rva": 758464,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]rf_ctrl ctrl_type param unsupported",
+  "file_offset": 757024,
+  "rva": 760096,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]cal rf_gain param gain_type unsupported",
+  "file_offset": 757344,
+  "rva": 760416,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]cal detect_value param path_type unsupported",
+  "file_offset": 758288,
+  "rva": 761360,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]cal detect_value param det_pos unsupported",
+  "file_offset": 758400,
+  "rva": 761472,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]cal rf_tpc unsupported now",
+  "file_offset": 758656,
+  "rva": 761728,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]dbb_ctrl ctrl_type param unsupported",
+  "file_offset": 760144,
+  "rva": 763216,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][INFO]trace log init: dev_id[%d] ip_addr[%s] port[%d]",
+  "file_offset": 761696,
+  "rva": 764768,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][INFO]chip %s usb not support chip reset",
+  "file_offset": 767792,
+  "rva": 770864,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][INFO]no chipcfg support usb interface",
+  "file_offset": 767840,
+  "rva": 770912,
+  "section": ".text"
+ },
+ {
+  "string": "sdata->vif.type == NL80211_IFTYPE_P2P_DEVICE || sdata->vif.type == NL80211_IFTYPE_NAN || (sdata->vif.type == NL80211_IFTYPE_MONITOR && !sdata->vif.mu_mimo_owner && !(changed & BSS_CHANGED_TXPOWER))",
+  "file_offset": 773824,
+  "rva": 776896,
+  "section": ".text"
+ },
+ {
+  "string": "no supported rates for sta %pM (0x%x, band %d) in rate_mask 0x%x with flags 0x%x",
+  "file_offset": 776176,
+  "rva": 779248,
+  "section": ".text"
+ },
+ {
+  "string": "test_sta_flag(sta, WLAN_STA_INSERTED)",
+  "file_offset": 780784,
+  "rva": 783856,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: BSS %pM switches to unsupported channel (%d MHz), disconnecting",
+  "file_offset": 782720,
+  "rva": 785792,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: AP %pM changed bandwidth in a way we can't support - disconnect",
+  "file_offset": 786208,
+  "rva": 789280,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: AP %pM switches to unsupported channel (%d.%03d MHz, width:%d, CF1/2: %d.%03d/%d MHz), disconnecting",
+  "file_offset": 786704,
+  "rva": 789776,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: driver doesn't support chan-switch with channel contexts",
+  "file_offset": 786944,
+  "rva": 790016,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: authenticated",
+  "file_offset": 787840,
+  "rva": 790912,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: failed moving %pM to auth",
+  "file_offset": 787904,
+  "rva": 790976,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: %pM unexpected authentication state: alg %d (expected %d) transact %d (expected %d)",
+  "file_offset": 787952,
+  "rva": 791024,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: %pM denied authentication (status %d)",
+  "file_offset": 788048,
+  "rva": 791120,
+  "section": ".text"
+ },
+ {
+  "string": "invalid auth alg %d",
+  "file_offset": 788112,
+  "rva": 791184,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: SAE peer confirmed",
+  "file_offset": 788144,
+  "rva": 791216,
+  "section": ".text"
+ },
+ {
+  "string": "PREV_AUTH_NOT_VALID",
+  "file_offset": 788176,
+  "rva": 791248,
+  "section": ".text"
+ },
+ {
+  "string": "DEAUTH_LEAVING",
+  "file_offset": 788208,
+  "rva": 791280,
+  "section": ".text"
+ },
+ {
+  "string": "CLASS2_FRAME_FROM_NONAUTH_STA",
+  "file_offset": 788288,
+  "rva": 791360,
+  "section": ".text"
+ },
+ {
+  "string": "STA_REQ_ASSOC_WITHOUT_AUTH",
+  "file_offset": 788384,
+  "rva": 791456,
+  "section": ".text"
+ },
+ {
+  "string": "DISASSOC_BAD_POWER",
+  "file_offset": 788416,
+  "rva": 791488,
+  "section": ".text"
+ },
+ {
+  "string": "INVALID_GROUP_CIPHER",
+  "file_offset": 788592,
+  "rva": 791664,
+  "section": ".text"
+ },
+ {
+  "string": "INVALID_PAIRWISE_CIPHER",
+  "file_offset": 788624,
+  "rva": 791696,
+  "section": ".text"
+ },
+ {
+  "string": "CIPHER_SUITE_REJECTED",
+  "file_offset": 788768,
+  "rva": 791840,
+  "section": ".text"
+ },
+ {
+  "string": "QSTA_CIPHER_NOT_SUPP",
+  "file_offset": 789008,
+  "rva": 792080,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: deauthenticated from %pM (Reason: %u=%s)",
+  "file_offset": 789456,
+  "rva": 792528,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: deauthenticated from %pM while associating (Reason: %u=%s)",
+  "file_offset": 789520,
+  "rva": 792592,
+  "section": ".text"
+ },
+ {
+  "string": "!auth_data",
+  "file_offset": 790912,
+  "rva": 793984,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: authentication with %02x:%02x:%02x:%02x:%02x:%02x timed out",
+  "file_offset": 790928,
+  "rva": 794000,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: send auth to %02x:%02x:%02x:%02x:%02x:%02x (try %d/%d)",
+  "file_offset": 791008,
+  "rva": 794080,
+  "section": ".text"
+ },
+ {
+  "string": "!ifmgd->auth_data && !ifmgd->assoc_data",
+  "file_offset": 791712,
+  "rva": 794784,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: disconnect from AP %pM for new auth to %pM",
+  "file_offset": 792064,
+  "rva": 795136,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: authenticate with %02x:%02x:%02x:%02x:%02x:%02x",
+  "file_offset": 792128,
+  "rva": 795200,
+  "section": ".text"
+ },
+ {
+  "string": "dev %s disabling HT/VHT/HE as WMM/QoS is not supported by the AP",
+  "file_offset": 792304,
+  "rva": 795376,
+  "section": ".text"
+ },
+ {
+  "string": "U-APSD not supported with HW_PS_NULLFUNC_STACK",
+  "file_offset": 792544,
+  "rva": 795616,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: aborting authentication with %02x:%02x:%02x:%02x:%02x:%02x by local choice (Reason: %u=%s)",
+  "file_offset": 792800,
+  "rva": 795872,
+  "section": ".text"
+ },
+ {
+  "string": "[INFO]%s: deauthenticating from %pM by local choice (Reason: %u=%s)",
+  "file_offset": 792992,
+  "rva": 796064,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERROR][USB] WdfDeviceMiniportCreate failed %x",
+  "file_offset": 800832,
+  "rva": 803904,
+  "section": ".text"
+ },
+ {
+  "string": "IsDefaultAdapter(dev->Adapter) || portnum != 0",
+  "file_offset": 803216,
+  "rva": 806288,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARN]windows unsupport socket",
+  "file_offset": 805216,
+  "rva": 808288,
+  "section": ".text"
+ },
+ {
+  "string": "ids[n_ids - 1] == WLAN_EID_EXTENSION",
+  "file_offset": 805920,
+  "rva": 808992,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][INFO]auth=%d, uni=%d, multi=%d, mfp=%d",
+  "file_offset": 806864,
+  "rva": 809936,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][INFO]the auth algo no need fill ie, auth=%d",
+  "file_offset": 806912,
+  "rva": 809984,
+  "section": ".text"
+ },
+ {
+  "string": "===> WLAN_CIPHER_SUITE_WEP40 or WLAN_CIPHER_SUITE_WEP104",
+  "file_offset": 807136,
+  "rva": 810208,
+  "section": ".text"
+ },
+ {
+  "string": "===> WLAN_CIPHER_SUITE_CCMP",
+  "file_offset": 807200,
+  "rva": 810272,
+  "section": ".text"
+ },
+ {
+  "string": "===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)",
+  "file_offset": 807232,
+  "rva": 810304,
+  "section": ".text"
+ },
+ {
+  "string": "===> WLAN_CIPHER_SUITE_TKIP",
+  "file_offset": 807296,
+  "rva": 810368,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]ops->deauth faile!",
+  "file_offset": 807424,
+  "rva": 810496,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]SAESemaphore released",
+  "file_offset": 807456,
+  "rva": 810528,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]Report failure of reading registry. Will revert to defaults",
+  "file_offset": 807648,
+  "rva": 810720,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]Error: Unsupported AlgorithmId %u",
+  "file_offset": 808544,
+  "rva": 811616,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]set control port failed authorized %d",
+  "file_offset": 809296,
+  "rva": 812368,
+  "section": ".text"
+ },
+ {
+  "string": "[DBG]IHV_CreatePort %s(%p) ok",
+  "file_offset": 809488,
+  "rva": 812560,
+  "section": ".text"
+ },
+ {
+  "string": "[DBG]IHV_DeletePort %s(%p)",
+  "file_offset": 809520,
+  "rva": 812592,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]IHV_CreatePort fail. ret %d",
+  "file_offset": 810160,
+  "rva": 813232,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]IHV_CreatePort mac addr %02x:%02x:%02x:%02x:%02x:%02x",
+  "file_offset": 810208,
+  "rva": 813280,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]DrvIFIndicateMgmt:iftype %d not support",
+  "file_offset": 810480,
+  "rva": 813552,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]STA %02x:%02x:%02x:%02x:%02x:%02x sent probe request without SSID or supported rates element",
+  "file_offset": 811744,
+  "rva": 814816,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]Failed to send deauth",
+  "file_offset": 812256,
+  "rva": 815328,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][INFO]authentication reply: STA=%02x:%02x:%02x:%02x:%02x:%02x auth_alg=%d auth_transaction=%d resp=%d (IE len=%lu) (dbg=%s)",
+  "file_offset": 812336,
+  "rva": 815408,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]send_auth_reply: send failed",
+  "file_offset": 812480,
+  "rva": 815552,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]handle_auth - too short payload (len=%lu)",
+  "file_offset": 812528,
+  "rva": 815600,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]authentication: STA=%02x:%02x:%02x:%02x:%02x:%02x auth_alg=%d auth_transaction=%d status_code=%d wep=%d%s seq_ctrl=0x%x%s",
+  "file_offset": 812624,
+  "rva": 815696,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]Unsupported authentication algorithm (%d)",
+  "file_offset": 812768,
+  "rva": 815840,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]Station %02x:%02x:%02x:%02x:%02x:%02x not allowed to authenticate",
+  "file_offset": 812832,
+  "rva": 815904,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]Drop repeated authentication frame seq_ctrl=0x%x",
+  "file_offset": 812912,
+  "rva": 815984,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]authentication OK (open system)",
+  "file_offset": 813008,
+  "rva": 816080,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]unsupported auth alg %d",
+  "file_offset": 813056,
+  "rva": 816128,
+  "section": ".text"
+ },
+ {
+  "string": "handle-auth",
+  "file_offset": 813104,
+  "rva": 816176,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]Unsupported WMM IE Subtype/Version",
+  "file_offset": 813328,
+  "rva": 816400,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]No supported rates element in AssocReq",
+  "file_offset": 813504,
+  "rva": 816576,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]Invalid supported rates element length %d+%d",
+  "file_offset": 813568,
+  "rva": 816640,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][INFO]Add associated STA %02x:%02x:%02x:%02x:%02x:%02x (added_unassoc=%d auth_alg=%u reassoc=%d flags=%x",
+  "file_offset": 813888,
+  "rva": 816960,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]Station tried to associate before authentication (aid=%d flags=0x%x)",
+  "file_offset": 814912,
+  "rva": 817984,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]handle_deauth - too short payload (len=%lu)",
+  "file_offset": 815392,
+  "rva": 818464,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][INFO]deauthentication: STA=%02x:%02x:%02x:%02x:%02x:%02x reason_code=%d",
+  "file_offset": 815456,
+  "rva": 818528,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]Station %02x:%02x:%02x:%02x:%02x:%02x trying to deauthenticate, but it is not authenticated",
+  "file_offset": 815536,
+  "rva": 818608,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]STA = %02x:%02x:%02x:%02x:%02x:%02x deauthenticated",
+  "file_offset": 815648,
+  "rva": 818720,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]mgmt::auth",
+  "file_offset": 816144,
+  "rva": 819216,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]mgmt::deauth",
+  "file_offset": 816272,
+  "rva": 819344,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][DBG]%s, %d, STA %02x:%02x:%02x:%02x:%02x:%02x time out, deauth",
+  "file_offset": 816784,
+  "rva": 819856,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]Unsupport evt %d",
+  "file_offset": 816912,
+  "rva": 819984,
+  "section": ".text"
+ },
+ {
+  "string": "ops->auth && (!ops->assoc || !ops->deauth || !ops->disassoc)",
+  "file_offset": 817328,
+  "rva": 820400,
+  "section": ".text"
+ },
+ {
+  "string": "band == NL80211_BAND_6GHZ && (sband->ht_cap.ht_supported || sband->vht_cap.vht_supported)",
+  "file_offset": 818368,
+  "rva": 821440,
+  "section": ".text"
+ },
+ {
+  "string": "!rdev->ops->auth",
+  "file_offset": 820496,
+  "rva": 823568,
+  "section": ".text"
+ },
+ {
+  "string": "cfg80211_sme_rx_auth",
+  "file_offset": 820656,
+  "rva": 823728,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERR]%s, reauth timeout",
+  "file_offset": 820688,
+  "rva": 823760,
+  "section": ".text"
+ },
+ {
+  "string": "SAE: Unexpected auth transaction number: %u",
+  "file_offset": 820720,
+  "rva": 823792,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERROR]N6SdioAllocateNative80211MIBs(): failed to allocate pDot11SupportedPhyTypes",
+  "file_offset": 821296,
+  "rva": 824368,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_InsertDataInQueue fail. pNetBufferList=%p",
+  "file_offset": 821664,
+  "rva": 824736,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]N6CWaitForReturnPacket(): wait for un-returned packet [portNum:%d](%d)",
+  "file_offset": 821728,
+  "rva": 824800,
+  "section": ".text"
+ },
+ {
+  "string": "uNumberOfTimerHandled == pPortCommonInfo->uNumberOfInsertedTimerRes",
+  "file_offset": 822320,
+  "rva": 825392,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]pPortCommonInfo->uNumberOfAllocatedTimers = %d !",
+  "file_offset": 822608,
+  "rva": 825680,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]pPortCommonInfo->uNumberOfAllocatedTimers: %d",
+  "file_offset": 822752,
+  "rva": 825824,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]pPortCommonInfo->uNumberOfReleasedTimers: %d",
+  "file_offset": 822816,
+  "rva": 825888,
+  "section": ".text"
+ },
+ {
+  "string": "pPortCommonInfo->uNumberOfAllocatedTimers == pPortCommonInfo->uNumberOfReleasedTimers",
+  "file_offset": 822880,
+  "rva": 825952,
+  "section": ".text"
+ },
+ {
+  "string": "N6C_ResetWifiDirectPorts",
+  "file_offset": 823264,
+  "rva": 826336,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]( Reset to WFD Device Port)",
+  "file_offset": 823296,
+  "rva": 826368,
+  "section": ".text"
+ },
+ {
+  "string": "N6C_ResetWifiDirectPorts(): ",
+  "file_offset": 823344,
+  "rva": 826416,
+  "section": ".text"
+ },
+ {
+  "string": "Device Port Address: ",
+  "file_offset": 823376,
+  "rva": 826448,
+  "section": ".text"
+ },
+ {
+  "string": "[%s](Win8 Reset to WFD Client Port)",
+  "file_offset": 823408,
+  "rva": 826480,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING] Unknown P2P_ROLE: PortRole: %d",
+  "file_offset": 823456,
+  "rva": 826528,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]bConcurrentOperationSupported: %d",
+  "file_offset": 823600,
+  "rva": 826672,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]bIntraBSSDistributionSupported: 0x%0X",
+  "file_offset": 823904,
+  "rva": 826976,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]bCrossConnectionSupported: 0x%0X",
+  "file_offset": 823952,
+  "rva": 827024,
+  "section": ".text"
+ },
+ {
+  "string": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\common\\N6\\NdisMultiPorts.c",
+  "file_offset": 826208,
+  "rva": 829280,
+  "section": ".text"
+ },
+ {
+  "string": "MultiPortChangeExtAdapterActiveState",
+  "file_offset": 826400,
+  "rva": 829472,
+  "section": ".text"
+ },
+ {
+  "string": "pMultiPort->bActiveAdapter != bActive",
+  "file_offset": 826448,
+  "rva": 829520,
+  "section": ".text"
+ },
+ {
+  "string": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\common\\N6\\NdisPort.c",
+  "file_offset": 829888,
+  "rva": 832960,
+  "section": ".text"
+ },
+ {
+  "string": "pNdisCommon->PendedRequest == pPortHelper->pCreateDeleteOID",
+  "file_offset": 830176,
+  "rva": 833248,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]NP_CompletePendingCreateDeleteMacOidRequest(): CreateDeleteMac OID shall also be the same in NdisCommon and PortHelper!!",
+  "file_offset": 830240,
+  "rva": 833312,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING]Number of existing ports exceed max supported. Failing new port creation",
+  "file_offset": 830704,
+  "rva": 833776,
+  "section": ".text"
+ },
+ {
+  "string": "pPortHelper->pCreateDeleteOID",
+  "file_offset": 830992,
+  "rva": 834064,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING]The port number (%d) being passed in is invalid",
+  "file_offset": 831520,
+  "rva": 834592,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERROR] NP_CreateMac(), NP_HandleMiniportPause() FAIL!!!",
+  "file_offset": 832464,
+  "rva": 835536,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]UE pass down NdisPortNumber:%d",
+  "file_offset": 832688,
+  "rva": 835760,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERROR]Allocate Ndis Port fail",
+  "file_offset": 832736,
+  "rva": 835808,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Created a new Port ",
+  "file_offset": 832784,
+  "rva": 835856,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERROR] NP_CreateMac(), NP_HelperHandleMiniportRestart() FAIL!!!",
+  "file_offset": 832816,
+  "rva": 835888,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING]HelperPortHandleMiniportRestart failed",
+  "file_offset": 832896,
+  "rva": 835968,
+  "section": ".text"
+ },
+ {
+  "string": "[%s] NP_CreateMac(), before NP_HelperActivateNdisPort().",
+  "file_offset": 833056,
+  "rva": 836128,
+  "section": ".text"
+ },
+ {
+  "string": "[%s] NP_CreateMac(), after NP_HelperActivateNdisPort().",
+  "file_offset": 833120,
+  "rva": 836192,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]HelperPortHandleMiniportPause failed 0x%x",
+  "file_offset": 833296,
+  "rva": 836368,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]HelperPortHandleMiniportRestart failed 0x%x",
+  "file_offset": 833344,
+  "rva": 836416,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Deleted the Mac with port number %d",
+  "file_offset": 833392,
+  "rva": 836464,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]==> NP_HelperHandleMiniportRestart(), DriverState(%d)",
+  "file_offset": 833520,
+  "rva": 836592,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]<== NP_HelperHandleMiniportRestart(), DriverState(%d)",
+  "file_offset": 833584,
+  "rva": 836656,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]==> NP_HandleMiniportPause(), DriverState(%d)",
+  "file_offset": 833648,
+  "rva": 836720,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]<== NP_HandleMiniportPause(), DriverState(%d)",
+  "file_offset": 833712,
+  "rva": 836784,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]===>NP_ChangePortTypeByOpMode(): Port Number: %d",
+  "file_offset": 833776,
+  "rva": 836848,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]===>NP_ChangePortTypeByOpMode(): MP_PORT_TYPE: newPortType %d,  DOT11_CURRENT_OPERATION_MODE: newOpMode %d",
+  "file_offset": 833840,
+  "rva": 836912,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Failed to pause port %d to change Op Mode. Status = 0x%08x",
+  "file_offset": 833952,
+  "rva": 837024,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Unknown Port Type Observed:  dot11OpMode->uCurrentOpMode %d!",
+  "file_offset": 834016,
+  "rva": 837088,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Failed to restart port %d after change of Op Mode. Status = 0x%08x",
+  "file_offset": 834096,
+  "rva": 837168,
+  "section": ".text"
+ },
+ {
+  "string": "NP_ChangePortTypeByOpMode",
+  "file_offset": 834176,
+  "rva": 837248,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]<=== %s: MP_PORT_TYPE: pNdis62Common->PortType: %d, P2P_ROLE: pP2PInfo->Role: %d",
+  "file_offset": 834208,
+  "rva": 837280,
+  "section": ".text"
+ },
+ {
+  "string": "ncAllocatePortSpecificComponent",
+  "file_offset": 834304,
+  "rva": 837376,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERROR]ncAllocatePortSpecificComponent(): failed to allocate memory for pNdis62Common.",
+  "file_offset": 834336,
+  "rva": 837408,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERROR]ncAllocatePortSpecificComponent(): failed to allocate memory for mib_info.",
+  "file_offset": 834432,
+  "rva": 837504,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]===>ncFreePortSpecificComponent()",
+  "file_offset": 834528,
+  "rva": 837600,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]<===ncFreePortSpecificComponent()",
+  "file_offset": 834576,
+  "rva": 837648,
+  "section": ".text"
+ },
+ {
+  "string": "ncAllocatePortCommonComponent",
+  "file_offset": 834624,
+  "rva": 837696,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERROR]ncAllocatePortCommonComponent(): failed to allocate memory for the HELPER structure.",
+  "file_offset": 834656,
+  "rva": 837728,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]ncAllocatePortCommonComponent(): WorkItem Creation Failure.",
+  "file_offset": 834832,
+  "rva": 837904,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]===>NC_AllocatePortResource()",
+  "file_offset": 834912,
+  "rva": 837984,
+  "section": ".text"
+ },
+ {
+  "string": "NC_AllocatePortResource",
+  "file_offset": 834960,
+  "rva": 838032,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERROR]%s: ncAllocatePortCommonComponent: Failure!",
+  "file_offset": 834992,
+  "rva": 838064,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERROR]%s: ncAllocatePortSpecificComponent: Failure!",
+  "file_offset": 835056,
+  "rva": 838128,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]<===NC_AllocatePortResource()",
+  "file_offset": 835120,
+  "rva": 838192,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]===>NC_FreePortResource()",
+  "file_offset": 835168,
+  "rva": 838240,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]<===NC_FreePortResource()",
+  "file_offset": 835200,
+  "rva": 838272,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Not Support WDI_OID_TASK_OPEN",
+  "file_offset": 836048,
+  "rva": 839120,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Not Support WDI_OID_TASK_CLOSE",
+  "file_offset": 836096,
+  "rva": 839168,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_SCAN",
+  "file_offset": 836144,
+  "rva": 839216,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_SCAN(): ",
+  "file_offset": 836272,
+  "rva": 839344,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][ERROR]unsupport scan type %d",
+  "file_offset": 836608,
+  "rva": 839680,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_CONNECT",
+  "file_offset": 836752,
+  "rva": 839824,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]##### Adapter: 0x%p (port_num:%d) #####",
+  "file_offset": 836784,
+  "rva": 839856,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_CONNECT():",
+  "file_offset": 837152,
+  "rva": 840224,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_ROAM",
+  "file_offset": 837408,
+  "rva": 840480,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_DOT11_RESET",
+  "file_offset": 837440,
+  "rva": 840512,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]##### Adapter: 0x%x (port_num:%d) #####",
+  "file_offset": 837472,
+  "rva": 840544,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_DISCONNECT",
+  "file_offset": 837520,
+  "rva": 840592,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_OID_TASK_DISCONNECT Reason: 0x%08X",
+  "file_offset": 837568,
+  "rva": 840640,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_OID_TASK_DISCONNECT returns: 0x%08X",
+  "file_offset": 837616,
+  "rva": 840688,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_SET_RADIO_STATE",
+  "file_offset": 837664,
+  "rva": 840736,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_CREATE_PORT",
+  "file_offset": 837696,
+  "rva": 840768,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]NdisPortNumber:%d OpModeMask: 0x%08X",
+  "file_offset": 837728,
+  "rva": 840800,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_DELETE_PORT",
+  "file_offset": 837840,
+  "rva": 840912,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_START_AP",
+  "file_offset": 837936,
+  "rva": 841008,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_OID_TASK_START_AP returns: 0x%08X",
+  "file_offset": 837968,
+  "rva": 841040,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_STOP_AP",
+  "file_offset": 838016,
+  "rva": 841088,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_OID_TASK_STOP_AP returns: 0x%08X",
+  "file_offset": 838048,
+  "rva": 841120,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_SEND_AP_ASSOCIATION_RESPONSE",
+  "file_offset": 838096,
+  "rva": 841168,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_CHANGE_OPERATION_MODE",
+  "file_offset": 838208,
+  "rva": 841280,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_OID_TASK_CHANGE_OPERATION_MODE Adapter: 0x%p",
+  "file_offset": 838256,
+  "rva": 841328,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_SEND_REQUEST_ACTION_FRAME",
+  "file_offset": 838384,
+  "rva": 841456,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_OID_TASK_SEND_REQUEST_ACTION_FRAME! Chan:%d PostACKDwellTime:%d DA:%x-%x-%x-%x-%x-%x",
+  "file_offset": 838432,
+  "rva": 841504,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_TASK_SEND_RESPONSE_ACTION_FRAME",
+  "file_offset": 838528,
+  "rva": 841600,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_ADD_CIPHER_KEYS",
+  "file_offset": 838576,
+  "rva": 841648,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_ADD_CIPHER_KEYS(): ",
+  "file_offset": 838608,
+  "rva": 841680,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_TLV_PEER_MAC_ADDRESS(): ",
+  "file_offset": 838640,
+  "rva": 841712,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_TLV_CIPHER_KEY_ID 0x%x",
+  "file_offset": 838672,
+  "rva": 841744,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_TLV_CIPHER_KEY_TYPE_INFO cipherAlgo 0x%x direction 0x%x static_key 0x%x cipherType 0x%x ",
+  "file_offset": 838704,
+  "rva": 841776,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_ADD_CIPHER_KEYS():",
+  "file_offset": 838816,
+  "rva": 841888,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_CCMP_KEY",
+  "file_offset": 838848,
+  "rva": 841920,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_TKIP_KEY_INFO",
+  "file_offset": 838944,
+  "rva": 842016,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_BIP_KEY",
+  "file_offset": 839024,
+  "rva": 842096,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]IHV_Common_Set_Add_Cipher_Keys(): WDI_CIPHER_ALGO_WEP40",
+  "file_offset": 839056,
+  "rva": 842128,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]IHV_Common_Set_Add_Cipher_Keys(): WDI_CIPHER_ALGO_WEP104",
+  "file_offset": 839120,
+  "rva": 842192,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_WEP_KEY",
+  "file_offset": 839184,
+  "rva": 842256,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CIPHER_KEY_TYPE_PAIRWISE_KEY",
+  "file_offset": 839216,
+  "rva": 842288,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CIPHER_KEY_TYPE_GROUP_KEY",
+  "file_offset": 839264,
+  "rva": 842336,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CIPHER_KEY_TYPE_IGTK",
+  "file_offset": 839296,
+  "rva": 842368,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_DELETE_CIPHER_KEYS",
+  "file_offset": 839408,
+  "rva": 842480,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_DEFAULT_KEY_ID",
+  "file_offset": 839440,
+  "rva": 842512,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_CONNECTION_QUALITY",
+  "file_offset": 839472,
+  "rva": 842544,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_GET_AUTO_POWER_SAVE",
+  "file_offset": 839728,
+  "rva": 842800,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_RECEIVE_PACKET_FILTER",
+  "file_offset": 839760,
+  "rva": 842832,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_GET_ADAPTER_CAPABILITIES",
+  "file_offset": 840784,
+  "rva": 843856,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_NETWORK_LIST_OFFLOAD",
+  "file_offset": 841008,
+  "rva": 844080,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_RECEIVE_COALESCING",
+  "file_offset": 841056,
+  "rva": 844128,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]sizeof(WDI_MESSAGE_HEADER) %d, InputBufferLength: %d",
+  "file_offset": 841088,
+  "rva": 844160,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_PRIVACY_EXEMPTION_LIST():",
+  "file_offset": 841152,
+  "rva": 844224,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_POWER_STATE",
+  "file_offset": 841264,
+  "rva": 844336,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_ABORT_TASK",
+  "file_offset": 841344,
+  "rva": 844416,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Wdi_Abort_Task(): Cancel Oid:%04x, TransactionId:%04x, PortId:%d",
+  "file_offset": 841440,
+  "rva": 844512,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_ADD_WOL_PATTERN",
+  "file_offset": 841520,
+  "rva": 844592,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_REMOVE_WOL_PATTERN",
+  "file_offset": 841552,
+  "rva": 844624,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_MULTICAST_LIST",
+  "file_offset": 841584,
+  "rva": 844656,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_WDI_SET_ADD_PM_PROTOCOL_OFFLOAD",
+  "file_offset": 841616,
+  "rva": 844688,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_WDI_SET_REMOVE_PM_PROTOCOL_OFFLOAD",
+  "file_offset": 841664,
+  "rva": 844736,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_ADAPTER_CONFIGURATION",
+  "file_offset": 841712,
+  "rva": 844784,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_GET_RECEIVE_COALESCING_MATCH_COUNT",
+  "file_offset": 841760,
+  "rva": 844832,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_ADVERTISEMENT_INFORMATION",
+  "file_offset": 841808,
+  "rva": 844880,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_ADVERTISEMENT_INFORMATION():",
+  "file_offset": 842240,
+  "rva": 845312,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_ADVERTISEMENT_INFORMATION(): AdditionalBeaconIEs",
+  "file_offset": 842289,
+  "rva": 845361,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_ADVERTISEMENT_INFORMATION(): AdditionalProbeResponseIEs",
+  "file_offset": 842353,
+  "rva": 845425,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_ADVERTISEMENT_INFORMATION(): AdditionalProbeRequestDefaultIEs",
+  "file_offset": 842433,
+  "rva": 845505,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_IHV_REQUEST",
+  "file_offset": 842512,
+  "rva": 845584,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_GET_NEXT_ACTION_FRAME_DIALOG_TOKEN",
+  "file_offset": 842544,
+  "rva": 845616,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_OID_GET_NEXT_ACTION_FRAME_DIALOG_TOKEN returns: 0x%08X",
+  "file_offset": 842592,
+  "rva": 845664,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_GET_BSS_ENTRY_LIST",
+  "file_offset": 842656,
+  "rva": 845728,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_FAST_BSS_TRANSITION_PARAMETERS",
+  "file_offset": 842688,
+  "rva": 845760,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_GET_STATISTICS",
+  "file_offset": 842736,
+  "rva": 845808,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CANCEL_OID_TASK_SCAN",
+  "file_offset": 842992,
+  "rva": 846064,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CANCEL_OID_TASK_CONNECT",
+  "file_offset": 843024,
+  "rva": 846096,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CANCEL_OID_TASK_START_AP",
+  "file_offset": 843056,
+  "rva": 846128,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CANCEL_OID_TASK_SEND_AP_ASSOCIATION_RESPONSE",
+  "file_offset": 843088,
+  "rva": 846160,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CANCEL_OID_TASK_SEND_REQUEST_ACTION_FRAME",
+  "file_offset": 843152,
+  "rva": 846224,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CANCEL_OID_TASK_SEND_RESPONSE_ACTION_FRAME",
+  "file_offset": 843200,
+  "rva": 846272,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_PRE_M4_OID_TASK_SCAN",
+  "file_offset": 843248,
+  "rva": 846320,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_SET_SAE_AUTH_PARAMS",
+  "file_offset": 843280,
+  "rva": 846352,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]====> WDI_SAE_REQUEST_TYPE_COMMIT_REQUEST",
+  "file_offset": 843312,
+  "rva": 846384,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][SAE] Unsupported GroupID: %d",
+  "file_offset": 843360,
+  "rva": 846432,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]====> WDI_SAE_REQUEST_TYPE_CONFIRM_REQUEST",
+  "file_offset": 843408,
+  "rva": 846480,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][SAE] Invalid SAERequestType: %d, SAEStatus: %d",
+  "file_offset": 843456,
+  "rva": 846528,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][SAE] SAERequestType: %d, SAEStatus: %d",
+  "file_offset": 843520,
+  "rva": 846592,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][SAE] Invalid SAERequestType: %d",
+  "file_offset": 843568,
+  "rva": 846640,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_OID_DEVICE_SERVICE_COMMAND",
+  "file_offset": 843616,
+  "rva": 846688,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING]WDI_CompletePendingTasks: Failed to complete task for OID %x, status: 0x%08X",
+  "file_offset": 843648,
+  "rva": 846720,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]invalid deauth/disassociation len: %u",
+  "file_offset": 843888,
+  "rva": 846960,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]wdi_GetAvailablePeer: Port %d associate the addres [%2x:%2x:%2x:%2x:%2x:%2x] at Peer %d",
+  "file_offset": 844320,
+  "rva": 847392,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CMD_ChangeOpModeComplete",
+  "file_offset": 844416,
+  "rva": 847488,
+  "section": ".text"
+ },
+ {
+  "string": "WDI register WDI miniport! Status 0x%x",
+  "file_offset": 844448,
+  "rva": 847520,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CMD_CreatePortComplete",
+  "file_offset": 844848,
+  "rva": 847920,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_CMD_CreatePortComplete: portNumber:%d",
+  "file_offset": 844880,
+  "rva": 847952,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CMD_DeletePortComplete",
+  "file_offset": 844928,
+  "rva": 848000,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_AddGroupPeer",
+  "file_offset": 844960,
+  "rva": 848032,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_AddGroupPeer: create group peer %d for port %d",
+  "file_offset": 844992,
+  "rva": 848064,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING]WDI_AddGroupPeer: there is no available group peer for port %d",
+  "file_offset": 845056,
+  "rva": 848128,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_DeleteGroupPeer",
+  "file_offset": 845136,
+  "rva": 848208,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING]wdi_FindPeerByAddr: Cannot find group peer of port %d",
+  "file_offset": 845168,
+  "rva": 848240,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_DeleteGroupPeer: delete group peer %d of port %d, Status: %d",
+  "file_offset": 845248,
+  "rva": 848320,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_AddDatapathPeer",
+  "file_offset": 845328,
+  "rva": 848400,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_DeleteDatapathPeer",
+  "file_offset": 845360,
+  "rva": 848432,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_DeleteDatapathPeer: Find the addres [%2x:%2x:%2x:%2x:%2x:%2x] associated at Peer %d",
+  "file_offset": 845504,
+  "rva": 848576,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_DeleteDatapathPeer: delete peer %d, Status: %d",
+  "file_offset": 845600,
+  "rva": 848672,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_CMD_ResetComplete",
+  "file_offset": 845664,
+  "rva": 848736,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_DOT11_RESET_REQUEST",
+  "file_offset": 845696,
+  "rva": 848768,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Adapter = %p, Port = %d, PortType = %d",
+  "file_offset": 845728,
+  "rva": 848800,
+  "section": ".text"
+ },
+ {
+  "string": "Failed to register miniport with NDIS. Status = 0x%x",
+  "file_offset": 845808,
+  "rva": 848880,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_Initialize(), status 0x%x",
+  "file_offset": 845872,
+  "rva": 848944,
+  "section": ".text"
+ },
+ {
+  "string": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\wdi\\WDI_Extension.c",
+  "file_offset": 846016,
+  "rva": 849088,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Transport TASK TargetAdapter to Port(%d)",
+  "file_offset": 847632,
+  "rva": 850704,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]OidHandle_Complete start to indicate M4. Oid:0x%x Port:%d TransactionId:0x%x",
+  "file_offset": 848096,
+  "rva": 851168,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Async:Transport TASK %s TargetAdapter to Port(%d)",
+  "file_offset": 848512,
+  "rva": 851584,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Async:Transport Property TargetAdapter to Port(%d)",
+  "file_offset": 848752,
+  "rva": 851824,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Sync:Transport TASK TargetAdapter to Port(%d)",
+  "file_offset": 848912,
+  "rva": 851984,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Transport PROPERTY TargetAdapter to Port(%d)",
+  "file_offset": 849072,
+  "rva": 852144,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING]NDIS6.0 ~ NDIS6.4 OID: Unsupport!!",
+  "file_offset": 850704,
+  "rva": 853776,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]===> N6PciDirectOidRequest(): to port %u",
+  "file_offset": 850752,
+  "rva": 853824,
+  "section": ".text"
+ },
+ {
+  "string": "Wdi_TalTxRxAddPort",
+  "file_offset": 851696,
+  "rva": 854768,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WDI], Wdi_TalTxRxAddPort() PortId:%d  OpMode:%x",
+  "file_offset": 851728,
+  "rva": 854800,
+  "section": ".text"
+ },
+ {
+  "string": "Wdi_TalTxRxDeletePort",
+  "file_offset": 851792,
+  "rva": 854864,
+  "section": ".text"
+ },
+ {
+  "string": "Wdi_TalTxRxSetPortOpMode",
+  "file_offset": 851824,
+  "rva": 854896,
+  "section": ".text"
+ },
+ {
+  "string": "Wdi_TalTxRxResetPort",
+  "file_offset": 851856,
+  "rva": 854928,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WDI] N6_Wdi_HangDiagnose() Miniport:%p level:%d BufferSize:%d",
+  "file_offset": 852384,
+  "rva": 855456,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_DeInitRxQueue() ==> ",
+  "file_offset": 853008,
+  "rva": 856080,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_DeInitRxQueue() <== ",
+  "file_offset": 853088,
+  "rva": 856160,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]stop rx at Port_ID %d",
+  "file_offset": 853136,
+  "rva": 856208,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING]Cannot find Port Id(%d)",
+  "file_offset": 853168,
+  "rva": 856240,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING]Driver change Rx control state to Prepare Stop mode for port %d and will be stopped later",
+  "file_offset": 853216,
+  "rva": 856288,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING]Driver change Rx control state to stop mode for port %d",
+  "file_offset": 853328,
+  "rva": 856400,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING]Driver change Rx control state to Prepare Stop mode for all ports and will be stopped later",
+  "file_offset": 853408,
+  "rva": 856480,
+  "section": ".text"
+ },
+ {
+  "string": "[%s][WARNING]Driver change Rx control state to stop mode for all ports",
+  "file_offset": 853520,
+  "rva": 856592,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Wdi_RxFlush() at Port_ID %d",
+  "file_offset": 853616,
+  "rva": 856688,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]restart rx at Port_ID %d",
+  "file_offset": 853680,
+  "rva": 856752,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_FreeRxFrame",
+  "file_offset": 854016,
+  "rva": 857088,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_FreeRxFrame: pNetBufferList is NULL",
+  "file_offset": 854032,
+  "rva": 857104,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_FreeRxFrame: free NBL = 0x%x ",
+  "file_offset": 854080,
+  "rva": 857152,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_InsertDataInQueue: Port %d, PeerId %d",
+  "file_offset": 854208,
+  "rva": 857280,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_NotifyDataInQueue: PeerId %d, ExTid %d",
+  "file_offset": 854768,
+  "rva": 857840,
+  "section": ".text"
+ },
+ {
+  "string": "WDI_NotifyDataInQueue",
+  "file_offset": 854816,
+  "rva": 857888,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]Wdi_TxDataSend(), PortId=0x%x, PeerId=0x%x",
+  "file_offset": 855072,
+  "rva": 858144,
+  "section": ".text"
+ },
+ {
+  "string": "[%s]WDI_CompletePacket() ==>",
+  "file_offset": 855456,
+  "rva": 858528,
+  "section": ".text"
+ },
+ {
+  "string": "GenerateWdiIndicationSaeAuthParamsNeeded failed with status 0x%08X",
+  "file_offset": 857136,
+  "rva": 860208,
+  "section": ".text"
+ },
+ {
+  "string": "MM_POWER_DOWN_REQ",
+  "file_offset": 862800,
+  "rva": 869456,
+  "section": ".rdata"
+ },
+ {
+  "string": "MM_POWER_DOWN_CFM",
+  "file_offset": 862824,
+  "rva": 869480,
+  "section": ".rdata"
+ },
+ {
+  "string": "MM_SET_POWER_REQ",
+  "file_offset": 867376,
+  "rva": 874032,
+  "section": ".rdata"
+ },
+ {
+  "string": "MM_SET_POWER_CFM",
+  "file_offset": 867400,
+  "rva": 874056,
+  "section": ".rdata"
+ },
+ {
+  "string": "eapol_1_4",
+  "file_offset": 868168,
+  "rva": 874824,
+  "section": ".rdata"
+ },
+ {
+  "string": "eapol_2_4",
+  "file_offset": 868184,
+  "rva": 874840,
+  "section": ".rdata"
+ },
+ {
+  "string": "eapol_3_4",
+  "file_offset": 868200,
+  "rva": 874856,
+  "section": ".rdata"
+ },
+ {
+  "string": "eapol_4_4",
+  "file_offset": 868216,
+  "rva": 874872,
+  "section": ".rdata"
+ },
+ {
+  "string": "eapol_group_1_2",
+  "file_offset": 868232,
+  "rva": 874888,
+  "section": ".rdata"
+ },
+ {
+  "string": "eapol_group_2_2",
+  "file_offset": 868248,
+  "rva": 874904,
+  "section": ".rdata"
+ },
+ {
+  "string": "deauth",
+  "file_offset": 868276,
+  "rva": 874932,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BSSID",
+  "file_offset": 894968,
+  "rva": 901624,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SSID",
+  "file_offset": 894984,
+  "rva": 901640,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_VENDOR_SPECIFIC_IE",
+  "file_offset": 895000,
+  "rva": 901656,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SCAN_MODE",
+  "file_offset": 895032,
+  "rva": 901688,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SCAN_DWELL_TIME",
+  "file_offset": 895056,
+  "rva": 901712,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BAND_CHANNEL",
+  "file_offset": 895080,
+  "rva": 901736,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_DISCOVER_MODE",
+  "file_offset": 895104,
+  "rva": 901760,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_DISCOVERY_CHANNEL_SETTINGS",
+  "file_offset": 895136,
+  "rva": 901792,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SERVICE_NAME_HASH",
+  "file_offset": 895176,
+  "rva": 901832,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SERVICE_INFORMATION_DISCOVERY_ENTRY",
+  "file_offset": 895208,
+  "rva": 901864,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_ASP2_SERVICE_INFORMATION_DISCOVERY_ENTRY",
+  "file_offset": 895256,
+  "rva": 901912,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_INCLUDE_LISTEN_CHANNEL",
+  "file_offset": 895312,
+  "rva": 901968,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_BACKGROUND_DISCOVER_MODE",
+  "file_offset": 895352,
+  "rva": 902008,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_DEVICE_FILTER_LIST",
+  "file_offset": 895392,
+  "rva": 902048,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CONNECT_PARAMETERS",
+  "file_offset": 895424,
+  "rva": 902080,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CONNECT_BSS_ENTRY",
+  "file_offset": 895456,
+  "rva": 902112,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DOT11_RESET_PARAMETERS",
+  "file_offset": 895488,
+  "rva": 902144,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CONFIGURED_MAC_ADDRESS",
+  "file_offset": 895520,
+  "rva": 902176,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DISCONNECT_PARAMETERS",
+  "file_offset": 895552,
+  "rva": 902208,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SEND_ACTION_REQUEST_FRAME_PARAMETERS",
+  "file_offset": 895584,
+  "rva": 902240,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_GO_NEGOTIATION_REQUEST_INFO",
+  "file_offset": 895640,
+  "rva": 902296,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_INVITATION_REQUEST_INFO",
+  "file_offset": 895680,
+  "rva": 902336,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_PROVISION_DISCOVERY_REQUEST_INFO",
+  "file_offset": 895720,
+  "rva": 902376,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BSS_ENTRY",
+  "file_offset": 895768,
+  "rva": 902424,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_ACTION_FRAME_RESPONSE_PARAMETERS",
+  "file_offset": 895792,
+  "rva": 902448,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_GO_NEGOTIATION_RESPONSE_INFO",
+  "file_offset": 895840,
+  "rva": 902496,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_GO_NEGOTIATION_CONFIRMATION_INFO",
+  "file_offset": 895888,
+  "rva": 902544,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_INVITATION_RESPONSE_INFO",
+  "file_offset": 895936,
+  "rva": 902592,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_PROVISION_DISCOVERY_RESPONSE_INFO",
+  "file_offset": 895976,
+  "rva": 902632,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_INCOMING_FRAME_INFORMATION",
+  "file_offset": 896024,
+  "rva": 902680,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_RADIO_STATE_PARAMETERS",
+  "file_offset": 896064,
+  "rva": 902720,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CREATE_PORT_PARAMETERS",
+  "file_offset": 896096,
+  "rva": 902752,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CREATE_PORT_MAC_ADDRESS",
+  "file_offset": 896128,
+  "rva": 902784,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DELETE_PORT_PARAMETERS",
+  "file_offset": 896160,
+  "rva": 902816,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_START_AP_PARAMETERS",
+  "file_offset": 896192,
+  "rva": 902848,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_AUTH_ALGO_LIST",
+  "file_offset": 896224,
+  "rva": 902880,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_MULTICAST_CIPHER_ALGO_LIST",
+  "file_offset": 896248,
+  "rva": 902904,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_UNICAST_CIPHER_ALGO_LIST",
+  "file_offset": 896288,
+  "rva": 902944,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_CHANNEL_NUMBER",
+  "file_offset": 896328,
+  "rva": 902984,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_AP_BAND_CHANNEL",
+  "file_offset": 896360,
+  "rva": 903016,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ASSOCIATION_RESPONSE_PARAMETERS",
+  "file_offset": 896384,
+  "rva": 903040,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_INCOMING_ASSOCIATION_REQUEST_INFO",
+  "file_offset": 896424,
+  "rva": 903080,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_WFD_ASSOCIATION_STATUS",
+  "file_offset": 896472,
+  "rva": 903128,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_POWER_STATE",
+  "file_offset": 896504,
+  "rva": 903160,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ENABLE_WAKE_EVENTS",
+  "file_offset": 896528,
+  "rva": 903184,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SET_POWER_DX_REASON",
+  "file_offset": 896560,
+  "rva": 903216,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ADAPTER_RESUME_REQUIRED",
+  "file_offset": 896592,
+  "rva": 903248,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_LISTEN_STATE",
+  "file_offset": 896624,
+  "rva": 903280,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_LISTEN_DURATION",
+  "file_offset": 896656,
+  "rva": 903312,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PRIVACY_EXEMPTION_ENTRY",
+  "file_offset": 896688,
+  "rva": 903344,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SET_CIPHER_KEY_INFO",
+  "file_offset": 896720,
+  "rva": 903376,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DELETE_CIPHER_KEY_INFO",
+  "file_offset": 896752,
+  "rva": 903408,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DEFAULT_TX_KEY_ID_PARAMETERS",
+  "file_offset": 896784,
+  "rva": 903440,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CONNECTION_QUALITY_PARAMETERS",
+  "file_offset": 896824,
+  "rva": 903480,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_LOW_LATENCY_CONNECTION_QUALITY_PARAMETERS",
+  "file_offset": 896864,
+  "rva": 903520,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_MAC_STATISTICS",
+  "file_offset": 896920,
+  "rva": 903576,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PHY_STATISTICS",
+  "file_offset": 896944,
+  "rva": 903600,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PACKET_FILTER_PARAMETERS",
+  "file_offset": 896968,
+  "rva": 903624,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_COMMUNICATION_CONFIGURATION_ATTRIBUTES",
+  "file_offset": 897008,
+  "rva": 903664,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_INTERFACE_ATTRIBUTES",
+  "file_offset": 897056,
+  "rva": 903712,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_STATION_ATTRIBUTES",
+  "file_offset": 897088,
+  "rva": 903744,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_AP_ATTRIBUTES",
+  "file_offset": 897120,
+  "rva": 903776,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_VIRTUALIZATION_ATTRIBUTES",
+  "file_offset": 897144,
+  "rva": 903800,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_ATTRIBUTES",
+  "file_offset": 897184,
+  "rva": 903840,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DATAPATH_ATTRIBUTES",
+  "file_offset": 897208,
+  "rva": 903864,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BAND_INFO",
+  "file_offset": 897240,
+  "rva": 903896,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PHY_INFO",
+  "file_offset": 897264,
+  "rva": 903920,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PM_CAPABILITIES",
+  "file_offset": 897288,
+  "rva": 903944,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_COUNTRY_REGION_LIST",
+  "file_offset": 897312,
+  "rva": 903968,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_RECEIVE_COALESCING_CAPABILITIES",
+  "file_offset": 897344,
+  "rva": 904000,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TCP_OFFLOAD_CAPABILITIES",
+  "file_offset": 897384,
+  "rva": 904040,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SUPPORTED_GUIDS",
+  "file_offset": 897424,
+  "rva": 904080,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_OS_POWER_MANAGEMENT_FEATURES",
+  "file_offset": 897448,
+  "rva": 904104,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_NETWORK_LIST_OFFLOAD_PARAMETERS",
+  "file_offset": 897488,
+  "rva": 904144,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SET_RECEIVE_COALESCING",
+  "file_offset": 897528,
+  "rva": 904184,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DISASSOCIATION_INDICATION_PARAMETERS",
+  "file_offset": 897560,
+  "rva": 904216,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DISCONNECT_DEAUTH_FRAME",
+  "file_offset": 897608,
+  "rva": 904264,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DISCONNECT_DISASSOCIATION_FRAME",
+  "file_offset": 897640,
+  "rva": 904296,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DISASSOCIATION_PARAMETERS",
+  "file_offset": 897680,
+  "rva": 904336,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ROAMING_NEEDED_PARAMETERS",
+  "file_offset": 897720,
+  "rva": 904376,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_LINK_STATE_CHANGE_PARAMETERS",
+  "file_offset": 897760,
+  "rva": 904416,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_INDICATION_WAKE_REASON",
+  "file_offset": 897800,
+  "rva": 904456,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_INDICATION_WAKE_PACKET",
+  "file_offset": 897832,
+  "rva": 904488,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_INDICATION_WAKE_PACKET_PATTERN_ID",
+  "file_offset": 897864,
+  "rva": 904520,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TKIP_MIC_FAILURE_INFO",
+  "file_offset": 897912,
+  "rva": 904568,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SEND_ACTION_FRAME_RESULT",
+  "file_offset": 897944,
+  "rva": 904600,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_RADIO_STATE",
+  "file_offset": 897984,
+  "rva": 904640,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PORT_ATTRIBUTES",
+  "file_offset": 898008,
+  "rva": 904664,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_INDICATION_STOP_AP",
+  "file_offset": 898032,
+  "rva": 904688,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_INDICATION_CAN_SUSTAIN_AP",
+  "file_offset": 898064,
+  "rva": 904720,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ASSOCIATION_RESPONSE_RESULT_PARAMETERS",
+  "file_offset": 898104,
+  "rva": 904760,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ASSOCIATION_RESPONSE_FRAME",
+  "file_offset": 898152,
+  "rva": 904808,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BEACON_IES",
+  "file_offset": 898192,
+  "rva": 904848,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PHY_TYPE_LIST",
+  "file_offset": 898216,
+  "rva": 904872,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ASSOCIATION_RESULT",
+  "file_offset": 898240,
+  "rva": 904896,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_GET_AUTO_POWER_SAVE",
+  "file_offset": 898272,
+  "rva": 904928,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_WAKE_PACKET_BITMAP_PATTERN",
+  "file_offset": 898304,
+  "rva": 904960,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_WAKE_PACKET_MAGIC_PACKET",
+  "file_offset": 898344,
+  "rva": 905000,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_WAKE_PACKET_IPv4_TCP_SYNC",
+  "file_offset": 898384,
+  "rva": 905040,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_WAKE_PACKET_IPv6_TCP_SYNC",
+  "file_offset": 898424,
+  "rva": 905080,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_WAKE_PACKET_EAPOL_REQUEST_ID_MESSAGE",
+  "file_offset": 898464,
+  "rva": 905120,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_WAKE_PACKET_PATTERN_REMOVE",
+  "file_offset": 898512,
+  "rva": 905168,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_MULTICAST_LIST",
+  "file_offset": 898552,
+  "rva": 905208,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PM_PROTOCOL_OFFLOAD_IPv4ARP",
+  "file_offset": 898576,
+  "rva": 905232,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PM_PROTOCOL_OFFLOAD_IPv6NS",
+  "file_offset": 898616,
+  "rva": 905272,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PM_PROTOCOL_OFFLOAD_80211RSN_REKEY",
+  "file_offset": 898656,
+  "rva": 905312,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PM_PROTOCOL_OFFLOAD_REMOVE",
+  "file_offset": 898704,
+  "rva": 905360,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_CHANNEL_INDICATE_REASON",
+  "file_offset": 898744,
+  "rva": 905400,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_AP_BAND_INFORMATION",
+  "file_offset": 898784,
+  "rva": 905440,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_CHANNEL_LIST_ATTRIBUTE",
+  "file_offset": 898816,
+  "rva": 905472,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_LISTEN_CHANNEL",
+  "file_offset": 898856,
+  "rva": 905512,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_UNREACHABLE_DETECTION_THRESHOLD",
+  "file_offset": 898888,
+  "rva": 905544,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_GO_INTERNAL_RESET_POLICY",
+  "file_offset": 898928,
+  "rva": 905584,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BAND_ID_LIST",
+  "file_offset": 898968,
+  "rva": 905624,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_LINK_QUALITY_BAR_MAP",
+  "file_offset": 898992,
+  "rva": 905648,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ADAPTER_NLO_SCAN_MODE",
+  "file_offset": 899024,
+  "rva": 905680,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PLDR_SUPPORT",
+  "file_offset": 899056,
+  "rva": 905712,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_COALESCING_FILTER_MATCH_COUNT",
+  "file_offset": 899080,
+  "rva": 905736,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SET_CLEAR_RECEIVE_COALESCING",
+  "file_offset": 899120,
+  "rva": 905776,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PM_PROTOCOL_OFFLOAD_GET",
+  "file_offset": 899160,
+  "rva": 905816,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ADDITIONAL_IES",
+  "file_offset": 899192,
+  "rva": 905848,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_DEVICE_INFO",
+  "file_offset": 899216,
+  "rva": 905872,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_DEVICE_CAPABILITY",
+  "file_offset": 899240,
+  "rva": 905896,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_GROUP_OWNER_CAPABILITY",
+  "file_offset": 899272,
+  "rva": 905928,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SECONDARY_DEVICE_TYPE_LIST",
+  "file_offset": 899312,
+  "rva": 905968,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_ADVERTISED_SERVICES",
+  "file_offset": 899352,
+  "rva": 906008,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_OPERATION_MODE",
+  "file_offset": 899384,
+  "rva": 906040,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_IHV_DATA",
+  "file_offset": 899408,
+  "rva": 906064,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ASSOCIATION_PARAMETERS_REQUESTED_TYPE",
+  "file_offset": 899432,
+  "rva": 906088,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SEND_ACTION_FRAME_REQUEST_PARAMETERS",
+  "file_offset": 899480,
+  "rva": 906136,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ACTION_FRAME_BODY",
+  "file_offset": 899528,
+  "rva": 906184,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BSS_ENTRY_CHANNEL_INFO",
+  "file_offset": 899560,
+  "rva": 906216,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SEND_ACTION_FRAME_RESPONSE_PARAMETERS",
+  "file_offset": 899592,
+  "rva": 906248,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_NEXT_DIALOG_TOKEN",
+  "file_offset": 899640,
+  "rva": 906296,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_WPS_ENABLED",
+  "file_offset": 899672,
+  "rva": 906328,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_IHV_TASK_DEVICE_CONTEXT",
+  "file_offset": 899696,
+  "rva": 906352,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FTM_REQUEST_TIMEOUT",
+  "file_offset": 899728,
+  "rva": 906384,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FTM_TARGET_BSS_ENTRY",
+  "file_offset": 899760,
+  "rva": 906416,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FTM_RESPONSE",
+  "file_offset": 899792,
+  "rva": 906448,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_IHV_TASK_REQUEST_PARAMETERS",
+  "file_offset": 899816,
+  "rva": 906472,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CANCEL_PARAMETERS",
+  "file_offset": 899856,
+  "rva": 906512,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TCP_SET_OFFLOAD_PARAMETERS",
+  "file_offset": 899888,
+  "rva": 906544,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TCP_RSC_STATISTICS_PARAMETERS",
+  "file_offset": 899928,
+  "rva": 906584,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SET_ENCAPSULATION_OFFLOAD_V4_PARAMETERS",
+  "file_offset": 899968,
+  "rva": 906624,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SET_ENCAPSULATION_OFFLOAD_V6_PARAMETERS",
+  "file_offset": 900016,
+  "rva": 906672,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FT_AUTH_REQUEST",
+  "file_offset": 900064,
+  "rva": 906720,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FT_AUTH_RESPONSE",
+  "file_offset": 900088,
+  "rva": 906744,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_STATUS",
+  "file_offset": 900120,
+  "rva": 906776,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FT_RSNIE",
+  "file_offset": 900136,
+  "rva": 906792,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FT_MDE",
+  "file_offset": 900160,
+  "rva": 906816,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FT_FTE",
+  "file_offset": 900176,
+  "rva": 906832,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_INDICATION_TYPE",
+  "file_offset": 900192,
+  "rva": 906848,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_COMMIT_RESPONSE",
+  "file_offset": 900224,
+  "rva": 906880,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_CONFIRM_RESPONSE",
+  "file_offset": 900256,
+  "rva": 906912,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_STATUS",
+  "file_offset": 900288,
+  "rva": 906944,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_REQUEST_TYPE",
+  "file_offset": 900312,
+  "rva": 906968,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_COMMIT_REQUEST",
+  "file_offset": 900344,
+  "rva": 907000,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_CONFIRM_REQUEST",
+  "file_offset": 900376,
+  "rva": 907032,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_NEIGHBOR_REPORT_ENTRY",
+  "file_offset": 900408,
+  "rva": 907064,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DEVICE_SERVICE_GUID_LIST",
+  "file_offset": 900440,
+  "rva": 907096,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DEVICE_SERVICE_PARAMS_GUID",
+  "file_offset": 900480,
+  "rva": 907136,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DEVICE_SERVICE_PARAMS_OPCODE",
+  "file_offset": 900520,
+  "rva": 907176,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DEVICE_SERVICE_PARAMS_DATA_BLOB",
+  "file_offset": 900560,
+  "rva": 907216,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PM_PROTOCOL_RSN_OFFLOAD_KEYS",
+  "file_offset": 900600,
+  "rva": 907256,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST1",
+  "file_offset": 900640,
+  "rva": 907296,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST2",
+  "file_offset": 900656,
+  "rva": 907312,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST3",
+  "file_offset": 900672,
+  "rva": 907328,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST4",
+  "file_offset": 900688,
+  "rva": 907344,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST5",
+  "file_offset": 900704,
+  "rva": 907360,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST6",
+  "file_offset": 900720,
+  "rva": 907376,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST7",
+  "file_offset": 900736,
+  "rva": 907392,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST8",
+  "file_offset": 900752,
+  "rva": 907408,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST9",
+  "file_offset": 900768,
+  "rva": 907424,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST10",
+  "file_offset": 900784,
+  "rva": 907440,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST11",
+  "file_offset": 900800,
+  "rva": 907456,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST12",
+  "file_offset": 900816,
+  "rva": 907472,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST13",
+  "file_offset": 900832,
+  "rva": 907488,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST14",
+  "file_offset": 900848,
+  "rva": 907504,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST15",
+  "file_offset": 900864,
+  "rva": 907520,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST16",
+  "file_offset": 900880,
+  "rva": 907536,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST17",
+  "file_offset": 900896,
+  "rva": 907552,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST18",
+  "file_offset": 900912,
+  "rva": 907568,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST19",
+  "file_offset": 900928,
+  "rva": 907584,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST20",
+  "file_offset": 900944,
+  "rva": 907600,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST21",
+  "file_offset": 900960,
+  "rva": 907616,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST22",
+  "file_offset": 900976,
+  "rva": 907632,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST23",
+  "file_offset": 900992,
+  "rva": 907648,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_TEST24",
+  "file_offset": 901008,
+  "rva": 907664,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ADDITIONAL_BEACON_IES",
+  "file_offset": 901024,
+  "rva": 907680,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ADDITIONAL_PROBE_RESPONSE_IES",
+  "file_offset": 901056,
+  "rva": 907712,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ADDITIONAL_PROBE_REQUEST_DEFAULT_IES",
+  "file_offset": 901096,
+  "rva": 907752,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_DEVICE_INFO_PARAMETERS",
+  "file_offset": 901144,
+  "rva": 907800,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_DEVICE_NAME",
+  "file_offset": 901184,
+  "rva": 907840,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BSSID_INFO",
+  "file_offset": 901208,
+  "rva": 907864,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_OPERATING_CLASS",
+  "file_offset": 901232,
+  "rva": 907888,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CHANNEL_NUMBER",
+  "file_offset": 901256,
+  "rva": 907912,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PHY_TYPE",
+  "file_offset": 901280,
+  "rva": 907936,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SERVICE_NAME",
+  "file_offset": 901304,
+  "rva": 907960,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SERVICE_INFORMATION",
+  "file_offset": 901336,
+  "rva": 907992,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SERVICE_UPDATE_INDICATOR",
+  "file_offset": 901368,
+  "rva": 908024,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SERVICE_TRANSACTION_ID",
+  "file_offset": 901408,
+  "rva": 908064,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_INSTANCE_NAME",
+  "file_offset": 901448,
+  "rva": 908104,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SERVICE_STATUS",
+  "file_offset": 901480,
+  "rva": 908136,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_ADVERTISEMENT_ID",
+  "file_offset": 901512,
+  "rva": 908168,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_CONFIG_METHODS",
+  "file_offset": 901544,
+  "rva": 908200,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SERVICE_TYPE",
+  "file_offset": 901576,
+  "rva": 908232,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SERVICE_TYPE_HASH",
+  "file_offset": 901608,
+  "rva": 908264,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_INSTANCE_NAME_HASH",
+  "file_offset": 901640,
+  "rva": 908296,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_ADVERTISED_SERVICE_ENTRY",
+  "file_offset": 901672,
+  "rva": 908328,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_ASP2_ADVERTISED_SERVICE_ENTRY",
+  "file_offset": 901712,
+  "rva": 908368,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_ADVERTISED_PREFIX_ENTRY",
+  "file_offset": 901760,
+  "rva": 908416,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BANDID",
+  "file_offset": 901800,
+  "rva": 908456,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CHANNEL_INFO_LIST",
+  "file_offset": 901816,
+  "rva": 908472,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_OPERATING_IN_PBSS",
+  "file_offset": 901848,
+  "rva": 908504,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PROBE_RESPONSE_FRAME",
+  "file_offset": 901880,
+  "rva": 908536,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BEACON_FRAME",
+  "file_offset": 901912,
+  "rva": 908568,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BSS_ENTRY_SIGNAL_INFO",
+  "file_offset": 901936,
+  "rva": 908592,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BSS_ENTRY_DEVICE_CONTEXT",
+  "file_offset": 901968,
+  "rva": 908624,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BSS_ENTRY_AGE_INFO",
+  "file_offset": 902008,
+  "rva": 908664,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_DISCOVERED_SERVICE_ENTRY",
+  "file_offset": 902040,
+  "rva": 908696,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_GO_NEGOTIATION_REQUEST_PARAMETERS",
+  "file_offset": 902080,
+  "rva": 908736,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_DEVICE_ADDRESS",
+  "file_offset": 902128,
+  "rva": 908784,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_INVITATION_REQUEST_PARAMETERS",
+  "file_offset": 902160,
+  "rva": 908816,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_GROUP_BSSID",
+  "file_offset": 902208,
+  "rva": 908864,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_GROUP_ID",
+  "file_offset": 902232,
+  "rva": 908888,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_PROVISION_DISCOVERY_REQUEST_PARAMETERS",
+  "file_offset": 902256,
+  "rva": 908912,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_PROVISION_SERVICE_ATTRIBUTES",
+  "file_offset": 902312,
+  "rva": 908968,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_PERSISTENT_GROUP_ID",
+  "file_offset": 902360,
+  "rva": 909016,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SERVICE_SESSION_INFO",
+  "file_offset": 902392,
+  "rva": 909048,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_PROVISION_DISCOVERY_RESPONSE_PARAMETERS",
+  "file_offset": 902432,
+  "rva": 909088,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_GO_NEGOTIATION_RESPONSE_PARAMETERS",
+  "file_offset": 902488,
+  "rva": 909144,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_GO_NEGOTIATION_CONFIRMATION_PARAMETERS",
+  "file_offset": 902536,
+  "rva": 909192,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_INVITATION_RESPONSE_PARAMETERS",
+  "file_offset": 902592,
+  "rva": 909248,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_INCOMING_FRAME_PARAMETERS",
+  "file_offset": 902640,
+  "rva": 909296,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_ACTION_FRAME_IES",
+  "file_offset": 902680,
+  "rva": 909336,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ACTION_FRAME_DEVICE_CONTEXT",
+  "file_offset": 902712,
+  "rva": 909368,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_INCOMING_ASSOCIATION_REQUEST_PARAMETERS",
+  "file_offset": 902752,
+  "rva": 909408,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ASSOCIATION_REQUEST_FRAME",
+  "file_offset": 902800,
+  "rva": 909456,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ASSOCIATION_REQUEST_DEVICE_CONTEXT",
+  "file_offset": 902840,
+  "rva": 909496,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_SEND_ACTION_FRAME_RESULT_PARAMETERS",
+  "file_offset": 902888,
+  "rva": 909544,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CHECKSUM_OFFLOAD_V4_TX_PARAMETERS",
+  "file_offset": 902936,
+  "rva": 909592,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CHECKSUM_OFFLOAD_V4_RX_PARAMETERS",
+  "file_offset": 902984,
+  "rva": 909640,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CHECKSUM_OFFLOAD_V6_TX_PARAMETERS",
+  "file_offset": 903032,
+  "rva": 909688,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CHECKSUM_OFFLOAD_V6_RX_PARAMETERS",
+  "file_offset": 903080,
+  "rva": 909736,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_IPV4_CHECKSUM_OFFLOAD",
+  "file_offset": 903128,
+  "rva": 909784,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_IPV6_CHECKSUM_OFFLOAD",
+  "file_offset": 903160,
+  "rva": 909816,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_IPV4_LSO_V2",
+  "file_offset": 903192,
+  "rva": 909848,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_IPV6_LSO_V2",
+  "file_offset": 903216,
+  "rva": 909872,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CHECKSUM_OFFLOAD_CAPABILITIES",
+  "file_offset": 903240,
+  "rva": 909896,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_LSO_V1_CAPABILITIES",
+  "file_offset": 903280,
+  "rva": 909936,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_LSO_V2_CAPABILITIES",
+  "file_offset": 903312,
+  "rva": 909968,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_RECEIVE_COALESCE_OFFLOAD_CAPABILITIES",
+  "file_offset": 903344,
+  "rva": 910000,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_OFFLOAD_SCOPE",
+  "file_offset": 903392,
+  "rva": 910048,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_STATION_CAPABILITIES",
+  "file_offset": 903416,
+  "rva": 910072,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_UNICAST_ALGORITHM_LIST",
+  "file_offset": 903448,
+  "rva": 910104,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_MULTICAST_DATA_ALGORITHM_LIST",
+  "file_offset": 903480,
+  "rva": 910136,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_MULTICAST_MGMT_ALGORITHM_LIST",
+  "file_offset": 903520,
+  "rva": 910176,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_AP_CAPABILITIES",
+  "file_offset": 903560,
+  "rva": 910216,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_VIRTUALIZATION_CAPABILITIES",
+  "file_offset": 903584,
+  "rva": 910240,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_CAPABILITIES",
+  "file_offset": 903624,
+  "rva": 910280,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_INTERFACE_ADDRESS_LIST",
+  "file_offset": 903656,
+  "rva": 910312,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BAND_CAPABILITIES",
+  "file_offset": 903696,
+  "rva": 910352,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CHANNEL_LIST",
+  "file_offset": 903728,
+  "rva": 910384,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CHANNEL_WIDTH_LIST",
+  "file_offset": 903752,
+  "rva": 910408,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PHY_CAPABILITIES",
+  "file_offset": 903784,
+  "rva": 910440,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PHY_TX_POWER_LEVEL_LIST",
+  "file_offset": 903816,
+  "rva": 910472,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PHY_DATA_RATE_LIST",
+  "file_offset": 903848,
+  "rva": 910504,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_COMMUNICATION_CAPABILITIES",
+  "file_offset": 903880,
+  "rva": 910536,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_INTERFACE_CAPABILITIES",
+  "file_offset": 903920,
+  "rva": 910576,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FIRMWARE_VERSION",
+  "file_offset": 903952,
+  "rva": 910608,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_IHV_NON_WDI_OIDS_LIST",
+  "file_offset": 903984,
+  "rva": 910640,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DATAPATH_CAPABILITIES",
+  "file_offset": 904016,
+  "rva": 910672,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FT_PMKR0NAME",
+  "file_offset": 904048,
+  "rva": 910704,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_FINITE_CYCLIC_GROUP",
+  "file_offset": 904072,
+  "rva": 910728,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_SCALAR",
+  "file_offset": 904104,
+  "rva": 910760,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_ELEMENT",
+  "file_offset": 904128,
+  "rva": 910784,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_ANTI_CLOGGING_TOKEN",
+  "file_offset": 904152,
+  "rva": 910808,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_SEND_CONFIRM",
+  "file_offset": 904184,
+  "rva": 910840,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SAE_CONFIRM",
+  "file_offset": 904216,
+  "rva": 910872,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ACCESS_NETWORK_TYPE",
+  "file_offset": 904240,
+  "rva": 910896,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_HESSID",
+  "file_offset": 904272,
+  "rva": 910928,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_HOTSPOT_INDICATION_ELEMENT",
+  "file_offset": 904288,
+  "rva": 910944,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CONNECTION_SETTINGS",
+  "file_offset": 904328,
+  "rva": 910984,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_HESSID_INFO",
+  "file_offset": 904360,
+  "rva": 911016,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_EXTRA_ASSOCIATION_REQUEST_IES",
+  "file_offset": 904384,
+  "rva": 911040,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_DISALLOWED_BSSIDS_LIST",
+  "file_offset": 904424,
+  "rva": 911080,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ALLOWED_BSSIDS_LIST",
+  "file_offset": 904456,
+  "rva": 911112,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_OWE_DH_IE",
+  "file_offset": 904488,
+  "rva": 911144,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PMKID",
+  "file_offset": 904512,
+  "rva": 911168,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FT_INITIAL_ASSOC_PARAMETERS",
+  "file_offset": 904528,
+  "rva": 911184,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FT_REASSOC_PARAMETERS",
+  "file_offset": 904568,
+  "rva": 911224,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BSS_SELECTION_PARAMETERS",
+  "file_offset": 904600,
+  "rva": 911256,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ASSOCIATION_RESULT_PARAMETERS",
+  "file_offset": 904640,
+  "rva": 911296,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_AUTHENTICATION_RESPONSE_FRAME",
+  "file_offset": 904680,
+  "rva": 911336,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BEACON_PROBE_RESPONSE",
+  "file_offset": 904720,
+  "rva": 911376,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_ETHERTYPE_ENCAP_TABLE",
+  "file_offset": 904752,
+  "rva": 911408,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_TKIP_KEY",
+  "file_offset": 904784,
+  "rva": 911440,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_TKIP_MIC",
+  "file_offset": 904816,
+  "rva": 911472,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_TYPE",
+  "file_offset": 904848,
+  "rva": 911504,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_ALGORITHM",
+  "file_offset": 904872,
+  "rva": 911528,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_RECEIVE_SEQUENCE_COUNT",
+  "file_offset": 904904,
+  "rva": 911560,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_CCMP_KEY",
+  "file_offset": 904952,
+  "rva": 911608,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_GCMP_KEY",
+  "file_offset": 904984,
+  "rva": 911640,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_TKIP_INFO",
+  "file_offset": 905016,
+  "rva": 911672,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_BIP_KEY",
+  "file_offset": 905048,
+  "rva": 911704,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_WEP_KEY",
+  "file_offset": 905080,
+  "rva": 911736,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_IHV_KEY",
+  "file_offset": 905112,
+  "rva": 911768,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_GCMP_256_KEY",
+  "file_offset": 905144,
+  "rva": 911800,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_BIP_GMAC_256_KEY",
+  "file_offset": 905176,
+  "rva": 911832,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PROTOCOL_OFFLOAD_ID",
+  "file_offset": 905216,
+  "rva": 911872,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_REPLAY_COUNTER",
+  "file_offset": 905248,
+  "rva": 911904,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_KCK_CONTENT",
+  "file_offset": 905272,
+  "rva": 911928,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_KEK_CONTENT",
+  "file_offset": 905296,
+  "rva": 911952,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_RSN_KEY_INFO",
+  "file_offset": 905320,
+  "rva": 911976,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CONFIGURED_CIPHER_KEY",
+  "file_offset": 905344,
+  "rva": 912000,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_PEER_MAC_ADDRESS",
+  "file_offset": 905376,
+  "rva": 912032,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_ID",
+  "file_offset": 905408,
+  "rva": 912064,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_CIPHER_KEY_TYPE_INFO",
+  "file_offset": 905432,
+  "rva": 912088,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_IS_DIRECTED_PROBE_FOR_HIDDEN_PERMITTED",
+  "file_offset": 905464,
+  "rva": 912120,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_NETWORK_LIST_OFFLOAD_CONFIG",
+  "file_offset": 905512,
+  "rva": 912168,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_SSID_OFFLOAD",
+  "file_offset": 905552,
+  "rva": 912208,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_RECEIVE_COALESCING_CONFIG",
+  "file_offset": 905576,
+  "rva": 912232,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_RECEIVE_FILTER_FIELD",
+  "file_offset": 905616,
+  "rva": 912272,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_WAKE_PACKET_BITMAP_PATTERN_ID",
+  "file_offset": 905648,
+  "rva": 912304,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BITMAP_PATTERN",
+  "file_offset": 905688,
+  "rva": 912344,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_BITMAP_PATTERN_MASK",
+  "file_offset": 905712,
+  "rva": 912368,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_P2P_CHANNEL_ENTRY_LIST",
+  "file_offset": 905744,
+  "rva": 912400,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_REQUEST_LCI_REPORT",
+  "file_offset": 905776,
+  "rva": 912432,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FTM_RESPONSE_STATUS",
+  "file_offset": 905808,
+  "rva": 912464,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_RETRY_AFTER",
+  "file_offset": 905840,
+  "rva": 912496,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FTM_NUMBER_OF_MEASUREMENTS",
+  "file_offset": 905864,
+  "rva": 912520,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FTM_BANDWIDTH_USED",
+  "file_offset": 905904,
+  "rva": 912560,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_RTT",
+  "file_offset": 905936,
+  "rva": 912592,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_RTT_ACCURACY",
+  "file_offset": 905952,
+  "rva": 912608,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_RTT_VARIANCE",
+  "file_offset": 905976,
+  "rva": 912632,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_FTM_PROPAGATION_PROPERTY",
+  "file_offset": 906000,
+  "rva": 912656,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_LCI_REPORT_STATUS",
+  "file_offset": 906040,
+  "rva": 912696,
+  "section": ".rdata"
+ },
+ {
+  "string": "WDI_TLV_LCI_REPORT_BODY",
+  "file_offset": 906072,
+  "rva": 912728,
+  "section": ".rdata"
+ },
+ {
+  "string": "OID_WDI_TASK_OPEN",
+  "file_offset": 1026744,
+  "rva": 1033400,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_CLOSE",
+  "file_offset": 1026912,
+  "rva": 1033568,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_SCAN",
+  "file_offset": 1027080,
+  "rva": 1033736,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_CONNECT",
+  "file_offset": 1027248,
+  "rva": 1033904,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_DOT11_RESET",
+  "file_offset": 1027416,
+  "rva": 1034072,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_DISCONNECT",
+  "file_offset": 1027584,
+  "rva": 1034240,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_SET_RADIO_STATE",
+  "file_offset": 1027752,
+  "rva": 1034408,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_CREATE_PORT",
+  "file_offset": 1027920,
+  "rva": 1034576,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_DELETE_PORT",
+  "file_offset": 1028088,
+  "rva": 1034744,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_START_AP",
+  "file_offset": 1028256,
+  "rva": 1034912,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_STOP_AP",
+  "file_offset": 1028424,
+  "rva": 1035080,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_SEND_AP_ASSOCIATION_RESPONSE",
+  "file_offset": 1028592,
+  "rva": 1035248,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_CHANGE_OPERATION_MODE",
+  "file_offset": 1028760,
+  "rva": 1035416,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_ROAM",
+  "file_offset": 1028928,
+  "rva": 1035584,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_SEND_REQUEST_ACTION_FRAME",
+  "file_offset": 1029096,
+  "rva": 1035752,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_TASK_SEND_RESPONSE_ACTION_FRAME",
+  "file_offset": 1029264,
+  "rva": 1035920,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_ADD_CIPHER_KEYS",
+  "file_offset": 1029432,
+  "rva": 1036088,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_DELETE_CIPHER_KEYS",
+  "file_offset": 1029560,
+  "rva": 1036216,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_DEFAULT_KEY_ID",
+  "file_offset": 1029688,
+  "rva": 1036344,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_CONNECTION_QUALITY",
+  "file_offset": 1029816,
+  "rva": 1036472,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_GET_AUTO_POWER_SAVE",
+  "file_offset": 1029944,
+  "rva": 1036600,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_GET_STATISTICS",
+  "file_offset": 1030072,
+  "rva": 1036728,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_RECEIVE_PACKET_FILTER",
+  "file_offset": 1030200,
+  "rva": 1036856,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_GET_ADAPTER_CAPABILITIES",
+  "file_offset": 1030328,
+  "rva": 1036984,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_NETWORK_LIST_OFFLOAD",
+  "file_offset": 1030456,
+  "rva": 1037112,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_RECEIVE_COALESCING",
+  "file_offset": 1030584,
+  "rva": 1037240,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_PRIVACY_EXEMPTION_LIST",
+  "file_offset": 1030712,
+  "rva": 1037368,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_POWER_STATE",
+  "file_offset": 1030840,
+  "rva": 1037496,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_ABORT_TASK",
+  "file_offset": 1030968,
+  "rva": 1037624,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_ADD_WOL_PATTERN",
+  "file_offset": 1031096,
+  "rva": 1037752,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_REMOVE_WOL_PATTERN",
+  "file_offset": 1031224,
+  "rva": 1037880,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_MULTICAST_LIST",
+  "file_offset": 1031352,
+  "rva": 1038008,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_ADD_PM_PROTOCOL_OFFLOAD",
+  "file_offset": 1031480,
+  "rva": 1038136,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_REMOVE_PM_PROTOCOL_OFFLOAD",
+  "file_offset": 1031608,
+  "rva": 1038264,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_ADAPTER_CONFIGURATION",
+  "file_offset": 1031736,
+  "rva": 1038392,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_GET_RECEIVE_COALESCING_MATCH_COUNT",
+  "file_offset": 1031864,
+  "rva": 1038520,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_ADVERTISEMENT_INFORMATION",
+  "file_offset": 1031992,
+  "rva": 1038648,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_IHV_REQUEST",
+  "file_offset": 1032120,
+  "rva": 1038776,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_GET_NEXT_ACTION_FRAME_DIALOG_TOKEN",
+  "file_offset": 1032248,
+  "rva": 1038904,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_GET_BSS_ENTRY_LIST",
+  "file_offset": 1032376,
+  "rva": 1039032,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_FAST_BSS_TRANSITION_PARAMETERS",
+  "file_offset": 1032504,
+  "rva": 1039160,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_SET_SAE_AUTH_PARAMS",
+  "file_offset": 1032632,
+  "rva": 1039288,
+  "section": ".data"
+ },
+ {
+  "string": "OID_WDI_DEVICE_SERVICE_COMMAND",
+  "file_offset": 1032760,
+  "rva": 1039416,
+  "section": ".data"
+ }
+]

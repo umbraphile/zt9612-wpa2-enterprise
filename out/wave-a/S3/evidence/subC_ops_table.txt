@@ -1,0 +1,5 @@
+--- ops table 0xd6b20 (adapter+0x48948 -> this table; set in 0x7dc98/0x372f1)
+   +0x28 -> 0x140031f20  (used by 0x77290 change_virtual_intf / 0x91290 WDI_OID_TASK_CHANGE_OPERATION_MODE)
+   +0x30 -> 0x1400324b0  (set key; called by 0x77d34 TKIP, 0x77e40 CCMP)
+   +0x88 -> 0x140033a30  ('set control port' -> cfg80211-style change_station; flag 2 = AUTHORIZED)
+--- callers of 0x775ac (scan): 7a5ed(auth=0) 7bb89(handle_deauth,auth=0) 7bd58(handle_disassoc,auth=0) 7d19a(sta cleanup,auth=0) 8f6a8(ADD_CIPHER_KEYS,AP-mode pairwise,auth=1)

@@ -1,0 +1,66 @@
+== 'WDI_OID_TASK_CONNECT' rva=cd090 sec=.text xrefs=2
+    func 914a0-91ae1
+      914d0 lea r15, [rip + 0x3bbb9]
+      91a97 lea r8, [rip + 0x3b5f2]
+== 'WDI_OID_TASK_CONNECT():' rva=cd220 sec=.text xrefs=1
+    func 914a0-91ae1
+      9175f lea rcx, [rip + 0x3baba]
+== 'WDI_OID_TASK_DISCONNECT' rva=cd390 sec=.text xrefs=4
+    func 91eb0-91fd9
+      91ee2 lea r8, [rip + 0x3b4a7]
+      91f0a lea r9, [rip + 0x3b47f]
+      91f63 lea r9, [rip + 0x3b426]
+      91fb1 lea r8, [rip + 0x3b3d8]
+== '[%s]WDI_OID_TASK_DISCONNECT Reason: 0x%08X' rva=cd3c0 sec=.text xrefs=1
+    func 91eb0-91fd9
+      91f2c lea rcx, [rip + 0x3b48d]
+== '[%s]WDI_OID_TASK_DISCONNECT returns: 0x%08X' rva=cd3f0 sec=.text xrefs=1
+    func 91eb0-91fd9
+      91f83 lea rcx, [rip + 0x3b466]
+== 'WDI_OID_SET_ADD_CIPHER_KEYS' rva=cd7b0 sec=.text xrefs=2
+    func 8eb30-8f8da
+      8ebc2 lea r8, [rip + 0x3ebe7]
+      8f71b lea r9, [rip + 0x3e08e]
+== 'WDI_OID_SET_ADD_CIPHER_KEYS(): ' rva=cd7d0 sec=.text xrefs=1
+    func 8eb30-8f8da
+      8ecd8 lea rcx, [rip + 0x3eaf1]
+== 'WDI_OID_SET_ADD_CIPHER_KEYS():' rva=cd8a0 sec=.text xrefs=7
+    func 8eb30-8f8da
+      8ee70 lea rcx, [rip + 0x3ea29]
+      8efac lea rcx, [rip + 0x3e8ed]
+      8f0d2 lea rcx, [rip + 0x3e7c7]
+      8f23a lea rcx, [rip + 0x3e65f]
+      8f36a lea rcx, [rip + 0x3e52f]
+      8f518 lea rcx, [rip + 0x3e381]
+      8f776 lea rcx, [rip + 0x3e123]
+== 'WDI_OID_SET_DELETE_CIPHER_KEYS' rva=cdaf0 sec=.text xrefs=2
+    func 901d0-90233
+      901e6 lea r8, [rip + 0x3d903]
+      90212 lea r8, [rip + 0x3d8d7]
+== 'WDI_OID_SET_CONNECTION_QUALITY' rva=cdb30 sec=.text xrefs=2
+    func 90040-9015f
+      9007f lea r8, [rip + 0x3daaa]
+      90123 lea r8, [rip + 0x3da06]
+== 'WDI_OID_GET_ADAPTER_CAPABILITIES' rva=ce050 sec=.text xrefs=2
+    func 8e100-8e2ba
+      8e164 lea r8, [rip + 0x3fee5]
+      8e27c lea r8, [rip + 0x3fdcd]
+== 'WDI_OID_ABORT_TASK' rva=ce280 sec=.text xrefs=2
+    func 8df50-8e07b
+      8df91 lea r8, [rip + 0x402e8]
+      8e044 lea r8, [rip + 0x40235]
+== 'WDI_OID_GET_BSS_ENTRY_LIST' rva=ce7a0 sec=.text xrefs=2
+    func 8e330-8e393
+      8e346 lea r8, [rip + 0x40453]
+      8e372 lea r8, [rip + 0x40427]
+== 'WDI_OID_SET_FAST_BSS_TRANSITION_PARAMETERS' rva=ce7c0 sec=.text xrefs=2
+    func 90240-902a3
+      90256 lea r8, [rip + 0x3e563]
+      90282 lea r8, [rip + 0x3e537]
+== 'WDI_OID_SET_SAE_AUTH_PARAMS' rva=cea10 sec=.text xrefs=5
+    func 90e80-9128e
+      90e9a lea rbx, [rip + 0x3db6f]
+      90fb8 lea r8, [rip + 0x3da51]
+      910c7 lea rcx, [rip + 0x3d942]
+      911b2 lea r9, [rip + 0x3d857]
+      91212 lea rcx, [rip + 0x3d7f7]

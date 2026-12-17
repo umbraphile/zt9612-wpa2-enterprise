@@ -1,0 +1,24 @@
+ 
+Interface name : Беспроводная сеть 2 
+There are 4 networks currently visible. 
+
+SSID 1 : IKBFU-WiFi
+    Network type            : Infrastructure
+    Authentication          : WPA2-Enterprise
+    Encryption              : CCMP 
+
+SSID 2 : IKBFU-Free
+    Network type            : Infrastructure
+    Authentication          : Open
+    Encryption              : None 
+
+SSID 3 : Keenetic-0618
+    Network type            : Infrastructure
+    Authentication          : WPA2-Personal
+    Encryption              : CCMP 
+
+SSID 4 : 
+    Network type            : Infrastructure
+    Authentication          : WPA2-Personal
+    Encryption              : CCMP 
+

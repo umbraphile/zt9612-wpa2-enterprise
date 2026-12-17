@@ -1,0 +1,287 @@
+decoded len: 219048 ent=6.380 zeros: 49989 = 22.8%
+zero runs >=32: 22
+  img 0x02ca10..0x0337c0 len=28080 (file 0x02ca2c)
+  img 0x002560..0x004000 len=6816 (file 0x00257c)
+  img 0x02c49d..0x02c808 len=875 (file 0x02c4b9)
+  img 0x029f15..0x029fc8 len=179 (file 0x029f31)
+  img 0x02c3f0..0x02c488 len=152 (file 0x02c40c)
+  img 0x034970..0x0349d0 len=96 (file 0x03498c)
+  img 0x035754..0x0357a4 len=80 (file 0x035770)
+  img 0x000c00..0x000c3e len=62 (file 0x000c1c)
+  img 0x02b320..0x02b35c len=60 (file 0x02b33c)
+  img 0x000a0e..0x000a40 len=50 (file 0x000a2a)
+  img 0x028f8e..0x028fc0 len=50 (file 0x028faa)
+  img 0x02b21f..0x02b250 len=49 (file 0x02b23b)
+
+first 96 bytes decoded:
+  img 0000: 97 d1 05 00 93 81 01 c0 73 70 04 30 73 10 00 b0
+  img 0010: 73 10 00 b8 73 10 20 b0 73 10 20 b8 01 00 01 00
+  img 0020: 01 00 01 00 01 00 01 00 01 00 01 00 01 00 01 00
+  img 0030: 01 00 01 00 01 00 01 00 01 00 01 00 01 00 01 00
+  img 0040: 01 00 01 00 01 00 01 00 01 00 01 00 01 00 01 00
+  img 0050: 01 00 01 00 01 00 01 00 01 00 01 00 01 00 01 00
+
+strings >=4: 488   >=6: 157   >=8: 122
+
+--- strings >= 8 (sorted by offset) ---
+img 0x01fa65  file 0x01fa81  C#*u:# e<
+img 0x0292d4  file 0x0292f0  tx_swdesc.c
+img 0x0292e0  file 0x0292fc  txl_buffer.c
+img 0x0292f0  file 0x02930c  txl_cntrl.c
+img 0x029364  file 0x029380  txl_cfm.c
+img 0x029394  file 0x0293b0  txl_frame.c
+img 0x0293a0  file 0x0293bc  txl_agg.c
+img 0x0294f4  file 0x029510  txl_he.c
+img 0x02972b  file 0x029747  arxl_cntrl.c
+img 0x029738  file 0x029754  rxl_hwdesc.c
+img 0x02980f  file 0x02982b  avif_mgmt.c
+img 0x029847  file 0x029863  amm_task.c
+img 0x02991c  file 0x029938  REMOVE_IF
+img 0x029930  file 0x02994c  SET_CHANNEL
+img 0x02993c  file 0x029958  SET_BASIC_RATES
+img 0x02994c  file 0x029968  SET_BEACON_INT
+img 0x02995c  file 0x029978  SET_DTIM
+img 0x029968  file 0x029984  SET_FILTER
+img 0x029974  file 0x029990  SET_BSSID
+img 0x029980  file 0x02999c  SET_EDCA
+img 0x02998c  file 0x0299a8  SET_MU_EDCA
+img 0x029998  file 0x0299b4  SET_UORA
+img 0x0299a4  file 0x0299c0  SET_BSS_COLOR
+img 0x0299b4  file 0x0299d0  SET_TXOP_RTS_THRES
+img 0x0299c8  file 0x0299e4  SET_SLOTTIME
+img 0x0299d8  file 0x0299f4  SET_MODE
+img 0x0299e4  file 0x029a00  SET_VIF_STATE
+img 0x0299f4  file 0x029a10  DBG_TRIGGER
+img 0x029a00  file 0x029a1c  SET_IDLE
+img 0x029a0c  file 0x029a28  FORCE_IDLE
+img 0x029a18  file 0x029a34  SET_POWER
+img 0x029a54  file 0x029a70  BCN_CHANGE
+img 0x029a60  file 0x029a7c  SET_PS_MODE
+img 0x029a6c  file 0x029a88  SET_PS_OPTIONS
+img 0x029a7c  file 0x029a98  BA_RESET
+img 0x029a88  file 0x029aa4  CFG_RSSI
+img 0x029a94  file 0x029ab0  TBTT_MOVE
+img 0x029aa0  file 0x029abc  RD_EFUSE
+img 0x029aac  file 0x029ac8  BUFFER_INFO
+img 0x029ab8  file 0x029ad4  SCAN_STATE
+img 0x029ac4  file 0x029ae0  UPDATE_STA_RC
+img 0x029ad4  file 0x029af0  TRACE_SWITCH
+img 0x029ae4  file 0x029b00  SWITCH_TRX_BUF
+img 0x029af4  file 0x029b10  SET_BTCOEX
+img 0x029d3c  file 0x029d58  mm_timer.c
+img 0x029d48  file 0x029d64  mm_bcn.c
+img 0x029d64  file 0x029d80  hal_machw.c
+img 0x02b1d0  file 0x02b1ec  ke_timer.c
+img 0x02b1dc  file 0x02b1f8  ke_msg.c
+img 0x02b1e8  file 0x02b204  ke_mem.c
+img 0x02b1f4  file 0x02b210  ke_task.c
+img 0x02b250  file 0x02b26c  ke_event.c
+img 0x02b35c  file 0x02b378  co_list.c
+img 0x02b3b8  file 0x02b3d4  dbg_task.c
+img 0x02b3cc  file 0x02b3e8  TX_START
+img 0x02b3e0  file 0x02b3fc  RX_START
+img 0x02b3f4  file 0x02b410  GET_TRX_STAT
+img 0x02b404  file 0x02b420  RESET_TRX_STAT
+img 0x02b414  file 0x02b430  RF_TRX_CTRL
+img 0x02b420  file 0x02b43c  XTAL_FREQ_CAL_SET
+img 0x02b434  file 0x02b450  XTAL_FREQ_CAL_GET
+img 0x02b448  file 0x02b464  TEMP_GET
+img 0x02b454  file 0x02b470  RX_ANT_SET
+img 0x02b460  file 0x02b47c  USB_U3_ENUM
+img 0x02b46c  file 0x02b488  SAMPLE_SET
+img 0x02b478  file 0x02b494  RX_GAIN_FIX
+img 0x02b484  file 0x02b4a0  TSENSOR_SET
+img 0x02b498  file 0x02b4b4  GET_RX_PER
+img 0x02b4a4  file 0x02b4c0  RD_WIFI_REG
+img 0x02b4b0  file 0x02b4cc  WR_WIFI_REG
+img 0x02b4bc  file 0x02b4d8  RD_WIFI_MEM
+img 0x02b4c8  file 0x02b4e4  WR_WIFI_MEM
+img 0x02b4d4  file 0x02b4f0  GET_EFUSE_FREE_PHYSPACE
+img 0x02b4ec  file 0x02b508  RD_LOGIC_EFUSE
+img 0x02b4fc  file 0x02b518  WR_LOGIC_EFUSE
+img 0x02b50c  file 0x02b528  RD_PHYSICAL_EFUSE
+img 0x02b520  file 0x02b53c  WR_PHYSICAL_EFUSE
+img 0x02b534  file 0x02b550  EFUSE_GET
+img 0x02b540  file 0x02b55c  EFUSE_SET
+img 0x02b54c  file 0x02b568  GET_SYS_STAT
+img 0x02b55c  file 0x02b578  RRM_CFG_RATE_INFO
+img 0x02b570  file 0x02b58c  RRM_CFG_FEC_CODING
+img 0x02b584  file 0x02b5a0  RRM_CFG_NTX_ANTANSET
+img 0x02b59c  file 0x02b5b8  RRM_CFG_TPC_CODE
+img 0x02b5b0  file 0x02b5cc  RRM_CFG_PROT_MODE
+img 0x02b5c4  file 0x02b5e0  RRM_CFG_DBG_LEVEL
+img 0x02b5d8  file 0x02b5f4  RRM_CFG_STBC
+img 0x02b5e8  file 0x02b604  RRM_CFG_SR
+img 0x02b5f4  file 0x02b610  RRM_CFG_AMPDU_DUR
+img 0x02b608  file 0x02b624  TRX_TEST_CFG
+img 0x02b618  file 0x02b634  GET_LOG_LEVEL
+img 0x02b628  file 0x02b644  SET_LOG_LEVEL
+img 0x02b638  file 0x02b654  GET_LOG_STATIS
+img 0x02b648  file 0x02b664  GET_FW_STAT
+img 0x02b654  file 0x02b670  GET_FW_BUILD_VER
+img 0x02b668  file 0x02b684  RF_CTRL_MODE
+img 0x02b678  file 0x02b694  RF_GAIN_SET
+img 0x02b684  file 0x02b6a0  RF_SIGNLE_TONE_GEN
+img 0x02b698  file 0x02b6b4  RF_TONE_DETECTOR_PARAM
+img 0x02b6b0  file 0x02b6cc  RF_TONE_DETECTOR_POS
+img 0x02b6c8  file 0x02b6e4  DBB_CTRL_SET
+img 0x02b987  file 0x02b9a3  amacif.c
+img 0x02b998  file 0x02b9b4  macif_usb.c
+img 0x02be3f  file 0x02be5b  arrm_rc.c
+img 0x02beab  file 0x02bec7  arrm_tpc.c
+img 0x02beb8  file 0x02bed4  rrm_rts.c
+img 0x02bee3  file 0x02beff  arrm_txmode.c
+img 0x02bef4  file 0x02bf10  rrm_sr.c
+img 0x02bf00  file 0x02bf1c  rrm_common.c
+img 0x02bf10  file 0x02bf2c  rrm_cfg.c
+img 0x02bfc3  file 0x02bfdf  abtcoex.c
+img 0x02bfd0  file 0x02bfec  rwnx_platform.c
+img 0x02bfe8  file 0x02c004  phy_custom_rf.c
+img 0x02c0ff  file 0x02c11b  azt9612_usb_gadget.c
+img 0x02c11b  file 0x02c137  ahal_usb.c
+img 0x02c3cf  file 0x02c3eb  ahal_ipc.c
+img 0x0337c0  file 0x0337dc  scm_admin Jun 23 2026 22:27:09 0a128eb
+img 0x0348f0  file 0x03490c  Enter interrupt default handler %x
+img 0x03491a  file 0x034936  Un-handled Exception on CPU 0:
+img 0x03493c  file 0x034958  cause: 0x%8x, tval = 0x%8x, epc = 0x%8x
+img 0x0349e4  file 0x034a00  0123456789ABCDEF
+img 0x0349f8  file 0x034a14  0123456789abcdef
+
+--- strings >= 6 sorted by length desc, top 60 ---
+ 39  img 0x03493c  cause: 0x%8x, tval = 0x%8x, epc = 0x%8x
+ 38  img 0x0337c0  scm_admin Jun 23 2026 22:27:09 0a128eb
+ 34  img 0x0348f0  Enter interrupt default handler %x
+ 30  img 0x03491a  Un-handled Exception on CPU 0:
+ 23  img 0x02b4d4  GET_EFUSE_FREE_PHYSPACE
+ 22  img 0x02b698  RF_TONE_DETECTOR_PARAM
+ 20  img 0x02b584  RRM_CFG_NTX_ANTANSET
+ 20  img 0x02b6b0  RF_TONE_DETECTOR_POS
+ 20  img 0x02c0ff  azt9612_usb_gadget.c
+ 18  img 0x0299b4  SET_TXOP_RTS_THRES
+ 18  img 0x02b570  RRM_CFG_FEC_CODING
+ 18  img 0x02b684  RF_SIGNLE_TONE_GEN
+ 17  img 0x02b420  XTAL_FREQ_CAL_SET
+ 17  img 0x02b434  XTAL_FREQ_CAL_GET
+ 17  img 0x02b50c  RD_PHYSICAL_EFUSE
+ 17  img 0x02b520  WR_PHYSICAL_EFUSE
+ 17  img 0x02b55c  RRM_CFG_RATE_INFO
+ 17  img 0x02b5b0  RRM_CFG_PROT_MODE
+ 17  img 0x02b5c4  RRM_CFG_DBG_LEVEL
+ 17  img 0x02b5f4  RRM_CFG_AMPDU_DUR
+ 16  img 0x02b59c  RRM_CFG_TPC_CODE
+ 16  img 0x02b654  GET_FW_BUILD_VER
+ 16  img 0x0349e4  0123456789ABCDEF
+ 16  img 0x0349f8  0123456789abcdef
+ 15  img 0x02993c  SET_BASIC_RATES
+ 15  img 0x02bfd0  rwnx_platform.c
+ 15  img 0x02bfe8  phy_custom_rf.c
+ 14  img 0x02994c  SET_BEACON_INT
+ 14  img 0x029a6c  SET_PS_OPTIONS
+ 14  img 0x029ae4  SWITCH_TRX_BUF
+ 14  img 0x02b404  RESET_TRX_STAT
+ 14  img 0x02b4ec  RD_LOGIC_EFUSE
+ 14  img 0x02b4fc  WR_LOGIC_EFUSE
+ 14  img 0x02b638  GET_LOG_STATIS
+ 13  img 0x0299a4  SET_BSS_COLOR
+ 13  img 0x0299e4  SET_VIF_STATE
+ 13  img 0x029ac4  UPDATE_STA_RC
+ 13  img 0x02b618  GET_LOG_LEVEL
+ 13  img 0x02b628  SET_LOG_LEVEL
+ 13  img 0x02bee3  arrm_txmode.c
+ 12  img 0x0292e0  txl_buffer.c
+ 12  img 0x02972b  arxl_cntrl.c
+ 12  img 0x029738  rxl_hwdesc.c
+ 12  img 0x0299c8  SET_SLOTTIME
+ 12  img 0x029ad4  TRACE_SWITCH
+ 12  img 0x02b3f4  GET_TRX_STAT
+ 12  img 0x02b54c  GET_SYS_STAT
+ 12  img 0x02b5d8  RRM_CFG_STBC
+ 12  img 0x02b608  TRX_TEST_CFG
+ 12  img 0x02b668  RF_CTRL_MODE
+ 12  img 0x02b6c8  DBB_CTRL_SET
+ 12  img 0x02bf00  rrm_common.c
+ 11  img 0x0292d4  tx_swdesc.c
+ 11  img 0x0292f0  txl_cntrl.c
+ 11  img 0x029394  txl_frame.c
+ 11  img 0x02980f  avif_mgmt.c
+ 11  img 0x029930  SET_CHANNEL
+ 11  img 0x02998c  SET_MU_EDCA
+ 11  img 0x0299f4  DBG_TRIGGER
+ 11  img 0x029a60  SET_PS_MODE
+
+--- keyword search on decoded (case-insensitive) ---
+'sae': raw=0 string=0 []
+'wpa3': raw=0 string=0 []
+'802': raw=0 string=0 []
+'1x': raw=1 string=1 [('0x294b8', ',1Xb')]
+'enterprise': raw=0 string=0 []
+'gcmp': raw=0 string=0 []
+'pmk': raw=0 string=0 []
+'owe': raw=1 string=1 [('0x29a18', 'SET_POWER')]
+'suite': raw=0 string=0 []
+'bip': raw=0 string=0 []
+'bip-gmac': raw=0 string=0 []
+'ccmp': raw=0 string=0 []
+'tkip': raw=0 string=0 []
+'auth': raw=0 string=0 []
+'eapol': raw=0 string=0 []
+'rsn': raw=0 string=0 []
+'akm': raw=0 string=0 []
+
+--- tokens ---
+'MM_': 0
+'MM_SET': 0
+'MM_GET': 0
+'SM_': 0
+'LMAC': 0
+'rwnx': 1
+'RWNX': 0
+'Riviera': 0
+'FW': 3
+'wlan': 0
+'WLAN': 0
+'ver': 0
+'VER': 2
+'.c': 43
+
+--- .c filenames ---
+img 0x0292d4  tx_swdesc.c
+img 0x0292e0  txl_buffer.c
+img 0x0292f0  txl_cntrl.c
+img 0x029364  txl_cfm.c
+img 0x029394  txl_frame.c
+img 0x0293a0  txl_agg.c
+img 0x0294f4  txl_he.c
+img 0x02972b  arxl_cntrl.c
+img 0x029738  rxl_hwdesc.c
+img 0x02980f  avif_mgmt.c
+img 0x029847  amm_task.c
+img 0x029d3c  mm_timer.c
+img 0x029d48  mm_bcn.c
+img 0x029d64  hal_machw.c
+img 0x02b1d0  ke_timer.c
+img 0x02b1dc  ke_msg.c
+img 0x02b1e8  ke_mem.c
+img 0x02b1f4  ke_task.c
+img 0x02b250  ke_event.c
+img 0x02b35c  co_list.c
+img 0x02b3b8  dbg_task.c
+img 0x02b987  amacif.c
+img 0x02b998  macif_usb.c
+img 0x02be3f  arrm_rc.c
+img 0x02beab  arrm_tpc.c
+img 0x02beb8  rrm_rts.c
+img 0x02bee3  arrm_txmode.c
+img 0x02bef4  rrm_sr.c
+img 0x02bf00  rrm_common.c
+img 0x02bf10  rrm_cfg.c
+img 0x02bf7b  arrm.c
+img 0x02bfc3  abtcoex.c
+img 0x02bfd0  rwnx_platform.c
+img 0x02bfe8  phy_custom_rf.c
+img 0x02bff8  intc.c
+img 0x02c0ff  azt9612_usb_gadget.c
+img 0x02c11b  ahal_usb.c
+img 0x02c3cf  ahal_ipc.c
+
+--- version-like ---

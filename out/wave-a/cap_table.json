@@ -1,0 +1,1562 @@
+{
+ "source_file": "cabs/cab1/usbwifi_ndis650.sys",
+ "source_sha256": "b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4",
+ "image_base": "0x140000000",
+ "generated_by_script": "out/wave-a/S2/gen_cap_table.py",
+ "answers": {
+  "wpa2_enterprise": {
+   "value": true,
+   "entry": "WDI_TLV_UNICAST_ALGORITHM_LIST @RVA 0xfc090 (pair (6,4) at RVA 0xfc100 / file 0xfa700); same in multicast data @RVA 0xfc140 (file 0xfa740, pair #14 at file 0xfa7b0); mgmt pair (6,6) @RVA 0xfc1f8 (file 0xfa7f8)",
+   "evidence": "WDI_AUTH_ALGO_RSNA=6 documented as 802.1X auth suite type 1 (WPA2-Enterprise), paired with WDI_CIPHER_ALGO_CCMP=4. Present in unicast/multicast data lists: (6,2),(6,4); mgmt: (6,6)."
+  },
+  "wpa3_enterprise": {
+   "value": false,
+   "entry": "auth list @0xfc090 / 0xfc140 / 0xfc1f0 (WDI_TLV_UNICAST_ALGORITHM_LIST / MULTICAST_DATA / MULTICAST_MGMT)",
+   "evidence": "WDI_AUTH_ALGO_WPA3_ENT=11 absent from all three lists (auth values present: [1, 2, 3, 4, 6, 7, 9, 2147483649, 2147483664, 2147483665])."
+  },
+  "sae": {
+   "value": true,
+   "entry": "WDI_TLV_UNICAST_ALGORITHM_LIST pair (9,4) at RVA 0xfc138 / file 0xfa738 (last record, index 21, of array at 0xfc090; same at 0xfc1e8 / file 0xfa7e8); mgmt list pair (9,6) at RVA 0xfc200 / file 0xfa800",
+   "evidence": "WDI_AUTH_ALGO_WPA3_SAE=9 present: unicast/multicast data pair (9,4) and mgmt pair (9,6)."
+  },
+  "owe": {
+   "value": false,
+   "entry": "auth lists @0xfc090 / 0xfc140 / 0xfc1f0",
+   "evidence": "WDI_AUTH_ALGO_OWE=10 absent from all three lists."
+  },
+  "gcmp_256": {
+   "value": false,
+   "entry": "cipher columns of @0xfc090 / 0xfc140 / 0xfc1f0",
+   "evidence": "WDI_CIPHER_ALGO_GCMP_256=0x09 absent from cipher columns; value 9 appears ONLY in auth position (SAE). Cipher values present: [0, 1, 2, 4, 5, 6, 257, 2147483664]."
+  },
+  "ccmp_256": {
+   "value": false,
+   "entry": "cipher columns of @0xfc090 / 0xfc140 / 0xfc1f0",
+   "evidence": "WDI_CIPHER_ALGO_CCMP_256=0x0a absent from cipher columns."
+  },
+  "bip_gmac_256": {
+   "value": false,
+   "entry": "cipher columns of @0xfc090 / 0xfc140 / 0xfc1f0",
+   "evidence": "WDI_CIPHER_ALGO_BIP_GMAC_256=0x0c absent; mgmt cipher column contains only BIP=0x06."
+  },
+  "wpa3_192bit": {
+   "value": false,
+   "entry": "auth lists @0xfc090 / 0xfc140 / 0xfc1f0",
+   "evidence": "WDI_AUTH_ALGO_WPA3_ENT_192=8 absent and GCMP_256=0x09 absent; 192-bit mode requires both."
+  }
+ },
+ "entries": [
+  {
+   "tlv_name": "WDI_TLV_UNICAST_ALGORITHM_LIST",
+   "tlv_type_id": "0x13",
+   "tlv_type_doc": "Microsoft Learn WDI_TLV_UNICAST_ALGORITHM_LIST -> TLV Type 0x13",
+   "container": "nested inside WDI_TLV_STATION_ATTRIBUTES (0x22), which is record[2] of the GET_ADAPTER_CAPABILITIES descriptor 0x1400dae18 (offset 0x80)",
+   "data_file_offset": "0xfa690",
+   "data_rva": "0xfc090",
+   "data_section": ".data",
+   "raw_hex": "0100000000000000070000000400000001000000010000000200000001000000010000000500000002000000050000000100000001010000020000000101000003000000020000000400000002000000060000000200000007000000020000000300000004000000040000000400000006000000040000000100008001000000010000800500000001000080020000000100008004000000100000801000008011000080100000800900000004000000",
+   "element_size": 8,
+   "element_layout": "two little-endian UINT32 per record (u32 auth, u32 cipher); storage in .data is 8 bytes per pair. NOTE: wire format per Microsoft docs is WDI_ALGO_PAIRS = UINT8 auth + UINT8 cipher (2 bytes); the driver stores runtime structs 8-byte strided and the TLV serializer (0xa44b0 via descriptor 0x1400d8778) emits the TLV.",
+   "count": 22,
+   "values": [
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_AUTH_ALGO_80211_OPEN",
+     "role": "auth",
+     "pair_index": 0,
+     "bit_offset": 0
+    },
+    {
+     "raw_uint32": 0,
+     "enum_name": "WDI_CIPHER_ALGO_NONE",
+     "role": "cipher",
+     "pair_index": 0,
+     "bit_offset": 32
+    },
+    {
+     "raw_uint32": 7,
+     "enum_name": "WDI_AUTH_ALGO_RSNA_PSK",
+     "role": "auth",
+     "pair_index": 1,
+     "bit_offset": 64
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_CIPHER_ALGO_CCMP",
+     "role": "cipher",
+     "pair_index": 1,
+     "bit_offset": 96
+    },
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_AUTH_ALGO_80211_OPEN",
+     "role": "auth",
+     "pair_index": 2,
+     "bit_offset": 128
+    },
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_CIPHER_ALGO_WEP40",
+     "role": "cipher",
+     "pair_index": 2,
+     "bit_offset": 160
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_AUTH_ALGO_80211_SHARED_KEY",
+     "role": "auth",
+     "pair_index": 3,
+     "bit_offset": 192
+    },
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_CIPHER_ALGO_WEP40",
+     "role": "cipher",
+     "pair_index": 3,
+     "bit_offset": 224
+    },
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_AUTH_ALGO_80211_OPEN",
+     "role": "auth",
+     "pair_index": 4,
+     "bit_offset": 256
+    },
+    {
+     "raw_uint32": 5,
+     "enum_name": "WDI_CIPHER_ALGO_WEP104",
+     "role": "cipher",
+     "pair_index": 4,
+     "bit_offset": 288
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_AUTH_ALGO_80211_SHARED_KEY",
+     "role": "auth",
+     "pair_index": 5,
+     "bit_offset": 320
+    },
+    {
+     "raw_uint32": 5,
+     "enum_name": "WDI_CIPHER_ALGO_WEP104",
+     "role": "cipher",
+     "pair_index": 5,
+     "bit_offset": 352
+    },
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_AUTH_ALGO_80211_OPEN",
+     "role": "auth",
+     "pair_index": 6,
+     "bit_offset": 384
+    },
+    {
+     "raw_uint32": 257,
+     "enum_name": "WDI_CIPHER_ALGO_WEP",
+     "role": "cipher",
+     "pair_index": 6,
+     "bit_offset": 416
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_AUTH_ALGO_80211_SHARED_KEY",
+     "role": "auth",
+     "pair_index": 7,
+     "bit_offset": 448
+    },
+    {
+     "raw_uint32": 257,
+     "enum_name": "WDI_CIPHER_ALGO_WEP",
+     "role": "cipher",
+     "pair_index": 7,
+     "bit_offset": 480
+    },
+    {
+     "raw_uint32": 3,
+     "enum_name": "WDI_AUTH_ALGO_WPA",
+     "role": "auth",
+     "pair_index": 8,
+     "bit_offset": 512
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_CIPHER_ALGO_TKIP",
+     "role": "cipher",
+     "pair_index": 8,
+     "bit_offset": 544
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_AUTH_ALGO_WPA_PSK",
+     "role": "auth",
+     "pair_index": 9,
+     "bit_offset": 576
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_CIPHER_ALGO_TKIP",
+     "role": "cipher",
+     "pair_index": 9,
+     "bit_offset": 608
+    },
+    {
+     "raw_uint32": 6,
+     "enum_name": "WDI_AUTH_ALGO_RSNA",
+     "role": "auth",
+     "pair_index": 10,
+     "bit_offset": 640
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_CIPHER_ALGO_TKIP",
+     "role": "cipher",
+     "pair_index": 10,
+     "bit_offset": 672
+    },
+    {
+     "raw_uint32": 7,
+     "enum_name": "WDI_AUTH_ALGO_RSNA_PSK",
+     "role": "auth",
+     "pair_index": 11,
+     "bit_offset": 704
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_CIPHER_ALGO_TKIP",
+     "role": "cipher",
+     "pair_index": 11,
+     "bit_offset": 736
+    },
+    {
+     "raw_uint32": 3,
+     "enum_name": "WDI_AUTH_ALGO_WPA",
+     "role": "auth",
+     "pair_index": 12,
+     "bit_offset": 768
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_CIPHER_ALGO_CCMP",
+     "role": "cipher",
+     "pair_index": 12,
+     "bit_offset": 800
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_AUTH_ALGO_WPA_PSK",
+     "role": "auth",
+     "pair_index": 13,
+     "bit_offset": 832
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_CIPHER_ALGO_CCMP",
+     "role": "cipher",
+     "pair_index": 13,
+     "bit_offset": 864
+    },
+    {
+     "raw_uint32": 6,
+     "enum_name": "WDI_AUTH_ALGO_RSNA",
+     "role": "auth",
+     "pair_index": 14,
+     "bit_offset": 896
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_CIPHER_ALGO_CCMP",
+     "role": "cipher",
+     "pair_index": 14,
+     "bit_offset": 928
+    },
+    {
+     "raw_uint32": 2147483649,
+     "enum_name": "IHV-proprietary (in WDI_AUTH_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "auth",
+     "pair_index": 15,
+     "bit_offset": 960
+    },
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_CIPHER_ALGO_WEP40",
+     "role": "cipher",
+     "pair_index": 15,
+     "bit_offset": 992
+    },
+    {
+     "raw_uint32": 2147483649,
+     "enum_name": "IHV-proprietary (in WDI_AUTH_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "auth",
+     "pair_index": 16,
+     "bit_offset": 1024
+    },
+    {
+     "raw_uint32": 5,
+     "enum_name": "WDI_CIPHER_ALGO_WEP104",
+     "role": "cipher",
+     "pair_index": 16,
+     "bit_offset": 1056
+    },
+    {
+     "raw_uint32": 2147483649,
+     "enum_name": "IHV-proprietary (in WDI_AUTH_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "auth",
+     "pair_index": 17,
+     "bit_offset": 1088
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_CIPHER_ALGO_TKIP",
+     "role": "cipher",
+     "pair_index": 17,
+     "bit_offset": 1120
+    },
+    {
+     "raw_uint32": 2147483649,
+     "enum_name": "IHV-proprietary (in WDI_AUTH_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "auth",
+     "pair_index": 18,
+     "bit_offset": 1152
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_CIPHER_ALGO_CCMP",
+     "role": "cipher",
+     "pair_index": 18,
+     "bit_offset": 1184
+    },
+    {
+     "raw_uint32": 2147483664,
+     "enum_name": "IHV-proprietary (in WDI_AUTH_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "auth",
+     "pair_index": 19,
+     "bit_offset": 1216
+    },
+    {
+     "raw_uint32": 2147483664,
+     "enum_name": "IHV-proprietary (in WDI_CIPHER_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "cipher",
+     "pair_index": 19,
+     "bit_offset": 1248
+    },
+    {
+     "raw_uint32": 2147483665,
+     "enum_name": "IHV-proprietary (in WDI_AUTH_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "auth",
+     "pair_index": 20,
+     "bit_offset": 1280
+    },
+    {
+     "raw_uint32": 2147483664,
+     "enum_name": "IHV-proprietary (in WDI_CIPHER_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "cipher",
+     "pair_index": 20,
+     "bit_offset": 1312
+    },
+    {
+     "raw_uint32": 9,
+     "enum_name": "WDI_AUTH_ALGO_WPA3_SAE",
+     "role": "auth",
+     "pair_index": 21,
+     "bit_offset": 1344
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_CIPHER_ALGO_CCMP",
+     "role": "cipher",
+     "pair_index": 21,
+     "bit_offset": 1376
+    }
+   ],
+   "enums_source": "WDI_AUTH_ALGORITHM: https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/dot11wificxtypes/ne-dot11wificxtypes-wdi_auth_algorithm ; WDI_CIPHER_ALGORITHM: https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/dot11wificxtypes/ne-dot11wificxtypes-wdi_cipher_algorithm ; TLV type id: driver switch 0xa54a0 (tlv_name_checks) + https://learn.microsoft.com/en-us/windows-hardware/drivers/network/wdi-tlv-unicast-algorithm-list",
+   "code_rva": "0x8d766",
+   "code_evidence": "0x8d766: lea rcx, [rip+0x6e923] ; -> 0x1400fc090 | 0x8d832: mov dword ptr [rbx+0xc0], r8d (0x16=22) | 0x8d839: mov qword ptr [rbx+0xc8], rcx | counts are set at 0x8d714 (mov r12d,1) then 0x8d75a (lea r8d,[r12+0x15]=22) and 0x8d789 (lea r11d,[r12+2]=3); no call between count computation and store",
+   "is_writable_data": true
+  },
+  {
+   "tlv_name": "WDI_TLV_MULTICAST_DATA_ALGORITHM_LIST",
+   "tlv_type_id": "0x14",
+   "tlv_type_doc": "Microsoft Learn WDI_TLV_MULTICAST_DATA_ALGORITHM_LIST -> TLV Type 0x14",
+   "container": "nested inside WDI_TLV_STATION_ATTRIBUTES (0x22) (descriptor 0x1400d8fc0 record[4], offset 0x58)",
+   "data_file_offset": "0xfa740",
+   "data_rva": "0xfc140",
+   "data_section": ".data",
+   "raw_hex": "0100000000000000070000000400000001000000010000000200000001000000010000000500000002000000050000000100000001010000020000000101000003000000020000000400000002000000060000000200000007000000020000000300000004000000040000000400000006000000040000000100008001000000010000800500000001000080020000000100008004000000100000801000008011000080100000800900000004000000",
+   "element_size": 8,
+   "element_layout": "two little-endian UINT32 per record (u32 auth, u32 cipher); storage in .data is 8 bytes per pair. NOTE: wire format per Microsoft docs is WDI_ALGO_PAIRS = UINT8 auth + UINT8 cipher (2 bytes); the driver stores runtime structs 8-byte strided and the TLV serializer (0xa44b0 via descriptor 0x1400d8778) emits the TLV.",
+   "count": 22,
+   "values": [
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_AUTH_ALGO_80211_OPEN",
+     "role": "auth",
+     "pair_index": 0,
+     "bit_offset": 0
+    },
+    {
+     "raw_uint32": 0,
+     "enum_name": "WDI_CIPHER_ALGO_NONE",
+     "role": "cipher",
+     "pair_index": 0,
+     "bit_offset": 32
+    },
+    {
+     "raw_uint32": 7,
+     "enum_name": "WDI_AUTH_ALGO_RSNA_PSK",
+     "role": "auth",
+     "pair_index": 1,
+     "bit_offset": 64
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_CIPHER_ALGO_CCMP",
+     "role": "cipher",
+     "pair_index": 1,
+     "bit_offset": 96
+    },
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_AUTH_ALGO_80211_OPEN",
+     "role": "auth",
+     "pair_index": 2,
+     "bit_offset": 128
+    },
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_CIPHER_ALGO_WEP40",
+     "role": "cipher",
+     "pair_index": 2,
+     "bit_offset": 160
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_AUTH_ALGO_80211_SHARED_KEY",
+     "role": "auth",
+     "pair_index": 3,
+     "bit_offset": 192
+    },
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_CIPHER_ALGO_WEP40",
+     "role": "cipher",
+     "pair_index": 3,
+     "bit_offset": 224
+    },
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_AUTH_ALGO_80211_OPEN",
+     "role": "auth",
+     "pair_index": 4,
+     "bit_offset": 256
+    },
+    {
+     "raw_uint32": 5,
+     "enum_name": "WDI_CIPHER_ALGO_WEP104",
+     "role": "cipher",
+     "pair_index": 4,
+     "bit_offset": 288
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_AUTH_ALGO_80211_SHARED_KEY",
+     "role": "auth",
+     "pair_index": 5,
+     "bit_offset": 320
+    },
+    {
+     "raw_uint32": 5,
+     "enum_name": "WDI_CIPHER_ALGO_WEP104",
+     "role": "cipher",
+     "pair_index": 5,
+     "bit_offset": 352
+    },
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_AUTH_ALGO_80211_OPEN",
+     "role": "auth",
+     "pair_index": 6,
+     "bit_offset": 384
+    },
+    {
+     "raw_uint32": 257,
+     "enum_name": "WDI_CIPHER_ALGO_WEP",
+     "role": "cipher",
+     "pair_index": 6,
+     "bit_offset": 416
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_AUTH_ALGO_80211_SHARED_KEY",
+     "role": "auth",
+     "pair_index": 7,
+     "bit_offset": 448
+    },
+    {
+     "raw_uint32": 257,
+     "enum_name": "WDI_CIPHER_ALGO_WEP",
+     "role": "cipher",
+     "pair_index": 7,
+     "bit_offset": 480
+    },
+    {
+     "raw_uint32": 3,
+     "enum_name": "WDI_AUTH_ALGO_WPA",
+     "role": "auth",
+     "pair_index": 8,
+     "bit_offset": 512
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_CIPHER_ALGO_TKIP",
+     "role": "cipher",
+     "pair_index": 8,
+     "bit_offset": 544
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_AUTH_ALGO_WPA_PSK",
+     "role": "auth",
+     "pair_index": 9,
+     "bit_offset": 576
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_CIPHER_ALGO_TKIP",
+     "role": "cipher",
+     "pair_index": 9,
+     "bit_offset": 608
+    },
+    {
+     "raw_uint32": 6,
+     "enum_name": "WDI_AUTH_ALGO_RSNA",
+     "role": "auth",
+     "pair_index": 10,
+     "bit_offset": 640
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_CIPHER_ALGO_TKIP",
+     "role": "cipher",
+     "pair_index": 10,
+     "bit_offset": 672
+    },
+    {
+     "raw_uint32": 7,
+     "enum_name": "WDI_AUTH_ALGO_RSNA_PSK",
+     "role": "auth",
+     "pair_index": 11,
+     "bit_offset": 704
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_CIPHER_ALGO_TKIP",
+     "role": "cipher",
+     "pair_index": 11,
+     "bit_offset": 736
+    },
+    {
+     "raw_uint32": 3,
+     "enum_name": "WDI_AUTH_ALGO_WPA",
+     "role": "auth",
+     "pair_index": 12,
+     "bit_offset": 768
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_CIPHER_ALGO_CCMP",
+     "role": "cipher",
+     "pair_index": 12,
+     "bit_offset": 800
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_AUTH_ALGO_WPA_PSK",
+     "role": "auth",
+     "pair_index": 13,
+     "bit_offset": 832
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_CIPHER_ALGO_CCMP",
+     "role": "cipher",
+     "pair_index": 13,
+     "bit_offset": 864
+    },
+    {
+     "raw_uint32": 6,
+     "enum_name": "WDI_AUTH_ALGO_RSNA",
+     "role": "auth",
+     "pair_index": 14,
+     "bit_offset": 896
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_CIPHER_ALGO_CCMP",
+     "role": "cipher",
+     "pair_index": 14,
+     "bit_offset": 928
+    },
+    {
+     "raw_uint32": 2147483649,
+     "enum_name": "IHV-proprietary (in WDI_AUTH_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "auth",
+     "pair_index": 15,
+     "bit_offset": 960
+    },
+    {
+     "raw_uint32": 1,
+     "enum_name": "WDI_CIPHER_ALGO_WEP40",
+     "role": "cipher",
+     "pair_index": 15,
+     "bit_offset": 992
+    },
+    {
+     "raw_uint32": 2147483649,
+     "enum_name": "IHV-proprietary (in WDI_AUTH_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "auth",
+     "pair_index": 16,
+     "bit_offset": 1024
+    },
+    {
+     "raw_uint32": 5,
+     "enum_name": "WDI_CIPHER_ALGO_WEP104",
+     "role": "cipher",
+     "pair_index": 16,
+     "bit_offset": 1056
+    },
+    {
+     "raw_uint32": 2147483649,
+     "enum_name": "IHV-proprietary (in WDI_AUTH_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "auth",
+     "pair_index": 17,
+     "bit_offset": 1088
+    },
+    {
+     "raw_uint32": 2,
+     "enum_name": "WDI_CIPHER_ALGO_TKIP",
+     "role": "cipher",
+     "pair_index": 17,
+     "bit_offset": 1120
+    },
+    {
+     "raw_uint32": 2147483649,
+     "enum_name": "IHV-proprietary (in WDI_AUTH_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "auth",
+     "pair_index": 18,
+     "bit_offset": 1152
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_CIPHER_ALGO_CCMP",
+     "role": "cipher",
+     "pair_index": 18,
+     "bit_offset": 1184
+    },
+    {
+     "raw_uint32": 2147483664,
+     "enum_name": "IHV-proprietary (in WDI_AUTH_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "auth",
+     "pair_index": 19,
+     "bit_offset": 1216
+    },
+    {
+     "raw_uint32": 2147483664,
+     "enum_name": "IHV-proprietary (in WDI_CIPHER_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "cipher",
+     "pair_index": 19,
+     "bit_offset": 1248
+    },
+    {
+     "raw_uint32": 2147483665,
+     "enum_name": "IHV-proprietary (in WDI_AUTH_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "auth",
+     "pair_index": 20,
+     "bit_offset": 1280
+    },
+    {
+     "raw_uint32": 2147483664,
+     "enum_name": "IHV-proprietary (in WDI_CIPHER_ALGO_IHV_START..IHV_END range; numeric name undocumented)",
+     "role": "cipher",
+     "pair_index": 20,
+     "bit_offset": 1312
+    },
+    {
+     "raw_uint32": 9,
+     "enum_name": "WDI_AUTH_ALGO_WPA3_SAE",
+     "role": "auth",
+     "pair_index": 21,
+     "bit_offset": 1344
+    },
+    {
+     "raw_uint32": 4,
+     "enum_name": "WDI_CIPHER_ALGO_CCMP",
+     "role": "cipher",
+     "pair_index": 21,
+     "bit_offset": 1376
+    }
+   ],
+   "enums_source": "WDI_AUTH_ALGORITHM: https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/dot11wificxtypes/ne-dot11wificxtypes-wdi_auth_algorithm ; WDI_CIPHER_ALGORITHM: https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/dot11wificxtypes/ne-dot11wificxtypes-wdi_cipher_algorithm ; TLV type id: driver switch 0xa54a0 (tlv_name_checks) + https://learn.microsoft.com/en-us/windows-hardware/drivers/network/wdi-tlv-multicast-data-algorithm-list",
+   "code_rva": "0x8d772",
+   "code_evidence": "0x8d772: lea rdx, [rip+0x6e9c7] ; -> 0x1400fc140 | 0x8d840: mov dword ptr [rbx+0xd8], r8d (0x16=22) | 0x8d7c8: mov qword ptr [rbx+0xe0], rdx | counts are set at 0x8d714 (mov r12d,1) then 0x8d75a (lea r8d,[r12+0x15]=22) and 0x8d789 (lea r11d,[r12+2]=3); no call between count computation and store",
+   "is_writable_data": true
+  },
+  {
+   "tlv_name": "WDI_TLV_MULTICAST_MGMT_ALGORITHM_LIST",
+   "tlv_type_id": "0x15",
+   "tlv_type_doc": "Microsoft Learn WDI_TLV_MULTICAST_MGMT_ALGORITHM_LIST -> TLV Type 0x15",
+   "container": "nested inside WDI_TLV_STATION_ATTRIBUTES (0x22) (descriptor 0x1400d8fc0 record[5], offset 0x70)",
+   "data_file_offset": "0xfa7f0",
+   "data_rva": "0xfc1f0",
+   "data_section": ".data",
+   "raw_hex": "070000000600000006000000060000000900000006000000",
+   "element_size": 8,
+   "element_layout": "two little-endian UINT32 per record (u32 auth, u32 cipher); storage in .data is 8 bytes per pair. NOTE: wire format per Microsoft docs is WDI_ALGO_PAIRS = UINT8 auth + UINT8 cipher (2 bytes); the driver stores runtime structs 8-byte strided and the TLV serializer (0xa44b0 via descriptor 0x1400d8778) emits the TLV.",
+   "count": 3,
+   "values": [
+    {
+     "raw_uint32": 7,
+     "enum_name": "WDI_AUTH_ALGO_RSNA_PSK",
+     "role": "auth",
+     "pair_index": 0,
+     "bit_offset": 0
+    },
+    {
+     "raw_uint32": 6,
+     "enum_name": "WDI_CIPHER_ALGO_BIP",
+     "role": "cipher",
+     "pair_index": 0,
+     "bit_offset": 32
+    },
+    {
+     "raw_uint32": 6,
+     "enum_name": "WDI_AUTH_ALGO_RSNA",
+     "role": "auth",
+     "pair_index": 1,
+     "bit_offset": 64
+    },
+    {
+     "raw_uint32": 6,
+     "enum_name": "WDI_CIPHER_ALGO_BIP",
+     "role": "cipher",
+     "pair_index": 1,
+     "bit_offset": 96
+    },
+    {
+     "raw_uint32": 9,
+     "enum_name": "WDI_AUTH_ALGO_WPA3_SAE",
+     "role": "auth",
+     "pair_index": 2,
+     "bit_offset": 128
+    },
+    {
+     "raw_uint32": 6,
+     "enum_name": "WDI_CIPHER_ALGO_BIP",
+     "role": "cipher",
+     "pair_index": 2,
+     "bit_offset": 160
+    }
+   ],
+   "enums_source": "WDI_AUTH_ALGORITHM: https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/dot11wificxtypes/ne-dot11wificxtypes-wdi_auth_algorithm ; WDI_CIPHER_ALGORITHM: https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/dot11wificxtypes/ne-dot11wificxtypes-wdi_cipher_algorithm ; TLV type id: driver switch 0xa54a0 (tlv_name_checks) + https://learn.microsoft.com/en-us/windows-hardware/drivers/network/wdi-tlv-multicast-mgmt-algorithm-list",
+   "code_rva": "0x8d7ad",
+   "code_evidence": "0x8d7ad: lea rax, [rip+0x6ea3c] ; -> 0x1400fc1f0 | 0x8d847: mov dword ptr [rbx+0xf0], r11d (3) | 0x8d7cf: mov qword ptr [rbx+0xf8], rax | counts are set at 0x8d714 (mov r12d,1) then 0x8d75a (lea r8d,[r12+0x15]=22) and 0x8d789 (lea r11d,[r12+2]=3); no call between count computation and store",
+   "is_writable_data": true
+  },
+  {
+   "tlv_name": "WDI_TLV_STATION_CAPABILITIES",
+   "tlv_type_id": "0x11",
+   "tlv_type_doc": "Microsoft Learn WDI_TLV_STATION_CAPABILITIES -> TLV Type 0x11",
+   "container": "nested in WDI_TLV_STATION_ATTRIBUTES (0x22); descriptor 0x1400d8f30 records[0..2]",
+   "data_file_offset": null,
+   "data_rva": null,
+   "data_section": null,
+   "raw_hex": null,
+   "element_size": null,
+   "count": 0,
+   "values": [],
+   "enums_source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/network/wdi-tlv-station-capabilities",
+   "code_rva": "0x8d6a8",
+   "code_evidence": "scalar capability fields written as immediates into stack aggregate (rsp+0x40 in 0x8e100, passed as rdx to 0x8d6a8); examples: 0x8d714/r12d=1, 0x8d71a mov dword [rbx+8],0x800, 0x8d733 mov dword [rbx+0x14],0x5dc, 0x8d745 r8d=[r12+5], 0x8d7c1 or dword [rbx+0x80],7. Not a static array; field-level semantic decode not performed here (see docs_citations.md).",
+   "is_writable_data": false
+  },
+  {
+   "tlv_name": "WDI_TLV_AUTH_ALGO_LIST",
+   "tlv_type_id": "0x3c",
+   "tlv_type_doc": "https://learn.microsoft.com/en-us/windows-hardware/drivers/network/wdi-tlv-auth-algo-list",
+   "container": "task parameters (WDI_TASK_START_AP / OID_WDI_TASK_CONNECT-style descriptors); NOT in GET_ADAPTER_CAPABILITIES response",
+   "data_file_offset": null,
+   "data_rva": null,
+   "data_section": null,
+   "raw_hex": null,
+   "element_size": null,
+   "count": 0,
+   "values": [],
+   "enums_source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/network/wdi-tlv-auth-algo-list",
+   "code_rva": "0xa54a0",
+   "code_evidence": "TLV name lookup lea at 0xa583b (maps id 0x3c -> string). Values are supplied at runtime by the OS task structure; no static data array in the driver. Descriptor: task descriptor 0x1400da6e0 record[3] (records@0x1400da620, tid 0x3c off 0x30) and 0x1400d9840 record[7] (records@0x1400d9720, tid 0x3c off 0x68); wrapper 0xa3b20 -> 0xa7234",
+   "is_writable_data": null
+  },
+  {
+   "tlv_name": "WDI_TLV_MULTICAST_CIPHER_ALGO_LIST",
+   "tlv_type_id": "0x3d",
+   "tlv_type_doc": "https://learn.microsoft.com/en-us/windows-hardware/drivers/netcx/wdi-tlv-multicast-cipher-algo-list",
+   "container": "task parameters (WDI_TASK_START_AP / OID_WDI_TASK_CONNECT-style descriptors); NOT in GET_ADAPTER_CAPABILITIES response",
+   "data_file_offset": null,
+   "data_rva": null,
+   "data_section": null,
+   "raw_hex": null,
+   "element_size": null,
+   "count": 0,
+   "values": [],
+   "enums_source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/netcx/wdi-tlv-multicast-cipher-algo-list",
+   "code_rva": "0xa54a0",
+   "code_evidence": "TLV name lookup lea at 0xa5832 (maps id 0x3d -> string). Values are supplied at runtime by the OS task structure; no static data array in the driver. Descriptor: task descriptor 0x1400da6e0 record[4] (tid 0x3d off 0x48) and 0x1400d9840 record[8] (tid 0x3d off 0x80)",
+   "is_writable_data": null
+  },
+  {
+   "tlv_name": "WDI_TLV_UNICAST_CIPHER_ALGO_LIST",
+   "tlv_type_id": "0x3e",
+   "tlv_type_doc": "https://learn.microsoft.com/en-us/windows-hardware/drivers/network/wdi-tlv-unicast-cipher-algo-list",
+   "container": "task parameters (WDI_TASK_START_AP / OID_WDI_TASK_CONNECT-style descriptors); NOT in GET_ADAPTER_CAPABILITIES response",
+   "data_file_offset": null,
+   "data_rva": null,
+   "data_section": null,
+   "raw_hex": null,
+   "element_size": null,
+   "count": 0,
+   "values": [],
+   "enums_source": "https://learn.microsoft.com/en-us/windows-hardware/drivers/network/wdi-tlv-unicast-cipher-algo-list",
+   "code_rva": "0xa54a0",
+   "code_evidence": "TLV name lookup lea at 0xa5829 (maps id 0x3e -> string). Values are supplied at runtime by the OS task structure; no static data array in the driver. Descriptor: task descriptor 0x1400da6e0 record[5] (tid 0x3e off 0x60) and 0x1400d9840 record[9] (tid 0x3e off 0x98)",
+   "is_writable_data": null
+  }
+ ],
+ "all_array_locations": [
+  {
+   "file_offset": "0xe2994",
+   "rva": "0xe4394",
+   "section": ".data",
+   "count": 3,
+   "raw_hex": "010100000200000002000000",
+   "values_uint32": [
+    257,
+    2,
+    2
+   ],
+   "xrefs": [
+    "0x76b20 (.text) mov byte ptr [rip + 0x6d86d] -> RVA 0xe4394",
+    "0x76b5f (.text) movzx eax, byte ptr [rip + 0x6d82e] -> RVA 0xe4394",
+    "0x76afe/0x76bc6 (.text) RIP-rel -> interior RVA 0xe439c (+0x8)"
+   ],
+   "notes": "short run, contains 0x101; not used by capabilities builder",
+   "is_writable_data": true
+  },
+  {
+   "file_offset": "0xe443c",
+   "rva": "0xe5e3c",
+   "section": ".data",
+   "count": 5,
+   "raw_hex": "01000000000000000a0000000000000001000000",
+   "values_uint32": [
+    1,
+    0,
+    10,
+    0,
+    1
+   ],
+   "xrefs": [],
+   "notes": "[1,0,10,0,1]; no xref found",
+   "is_writable_data": true
+  },
+  {
+   "file_offset": "0xe619c",
+   "rva": "0xe7b9c",
+   "section": ".data",
+   "count": 4,
+   "raw_hex": "01000000000000000e0000000c000000",
+   "values_uint32": [
+    1,
+    0,
+    14,
+    12
+   ],
+   "xrefs": [],
+   "notes": "[1,0,14,12]; no xref found",
+   "is_writable_data": true
+  },
+  {
+   "file_offset": "0xfa47c",
+   "rva": "0xfbe7c",
+   "section": ".data",
+   "count": 4,
+   "raw_hex": "01000000020000000100000007000000",
+   "values_uint32": [
+    1,
+    2,
+    1,
+    7
+   ],
+   "xrefs": [
+    "0x5a8c5/0x5a91b (.text) imul edi,[rip+...] -> interior RVA 0xfbe88 (+0xc)",
+    "0x5c5a2/0x5c5b9 (.text) -> interior RVA 0xfbe84/0xfbe80"
+   ],
+   "notes": "[1,2,1,7]; scalar globals, not a list",
+   "is_writable_data": true
+  },
+  {
+   "file_offset": "0xfa58c",
+   "rva": "0xfbf8c",
+   "section": ".data",
+   "count": 4,
+   "raw_hex": "04000000020000000000000002000000",
+   "values_uint32": [
+    4,
+    2,
+    0,
+    2
+   ],
+   "xrefs": [],
+   "notes": "[4,2,0,2]; no xref found",
+   "is_writable_data": true
+  },
+  {
+   "file_offset": "0xfa5b4",
+   "rva": "0xfbfb4",
+   "section": ".data",
+   "count": 4,
+   "raw_hex": "04000000020000000000000002000000",
+   "values_uint32": [
+    4,
+    2,
+    0,
+    2
+   ],
+   "xrefs": [],
+   "notes": "[4,2,0,2]; no xref found",
+   "is_writable_data": true
+  },
+  {
+   "file_offset": "0xfa5dc",
+   "rva": "0xfbfdc",
+   "section": ".data",
+   "count": 4,
+   "raw_hex": "04000000030000000000000003000000",
+   "values_uint32": [
+    4,
+    3,
+    0,
+    3
+   ],
+   "xrefs": [],
+   "notes": "[4,3,0,3]; no xref found",
+   "is_writable_data": true
+  },
+  {
+   "file_offset": "0xfa62c",
+   "rva": "0xfc02c",
+   "section": ".data",
+   "count": 4,
+   "raw_hex": "04000000010000000000000001000000",
+   "values_uint32": [
+    4,
+    1,
+    0,
+    1
+   ],
+   "xrefs": [],
+   "notes": "[4,1,0,1]; no xref found",
+   "is_writable_data": true
+  },
+  {
+   "file_offset": "0xfa67c",
+   "rva": "0xfc07c",
+   "section": ".data",
+   "count": 35,
+   "raw_hex": "0100000000000000000000000000000000000000010000000000000007000000040000000100000001000000020000000100000001000000050000000200000005000000010000000101000002000000010100000300000002000000040000000200000006000000020000000700000002000000030000000400000004000000040000000600000004000000",
+   "values_uint32": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    7,
+    4,
+    1,
+    1,
+    2,
+    1,
+    1,
+    5,
+    2,
+    5,
+    1,
+    257,
+    2,
+    257,
+    3,
+    2,
+    4,
+    2,
+    6,
+    2,
+    7,
+    2,
+    3,
+    4,
+    4,
+    4,
+    6,
+    4
+   ],
+   "xrefs": [
+    "0x8d766 (.text) lea rcx,[rip+0x6e923] -> RVA 0xfc090 (interior +0x14)"
+   ],
+   "notes": "run starts 0x14 before the auth list; from 0xfc090 it is the 22x(u32 auth,u32 cipher) pair table; following globals 0x80000001.. are IHV values",
+   "is_writable_data": true
+  },
+  {
+   "file_offset": "0xfa738",
+   "rva": "0xfc138",
+   "section": ".data",
+   "count": 32,
+   "raw_hex": "0900000004000000010000000000000007000000040000000100000001000000020000000100000001000000050000000200000005000000010000000101000002000000010100000300000002000000040000000200000006000000020000000700000002000000030000000400000004000000040000000600000004000000",
+   "values_uint32": [
+    9,
+    4,
+    1,
+    0,
+    7,
+    4,
+    1,
+    1,
+    2,
+    1,
+    1,
+    5,
+    2,
+    5,
+    1,
+    257,
+    2,
+    257,
+    3,
+    2,
+    4,
+    2,
+    6,
+    2,
+    7,
+    2,
+    3,
+    4,
+    4,
+    4,
+    6,
+    4
+   ],
+   "xrefs": [
+    "0x8d772 (.text) lea rdx,[rip+0x6e9c7] -> RVA 0xfc140 (interior +0x8)"
+   ],
+   "notes": "run starts 0x8 before the multicast data list; from 0xfc140 it is the 22x(u32 auth,u32 cipher) pair table",
+   "is_writable_data": true
+  },
+  {
+   "file_offset": "0xfa7e8",
+   "rva": "0xfc1e8",
+   "section": ".data",
+   "count": 8,
+   "raw_hex": "0900000004000000070000000600000006000000060000000900000006000000",
+   "values_uint32": [
+    9,
+    4,
+    7,
+    6,
+    6,
+    6,
+    9,
+    6
+   ],
+   "xrefs": [
+    "0x8d7ad (.text) lea rax,[rip+0x6ea3c] -> RVA 0xfc1f0 (interior +0x8)"
+   ],
+   "notes": "run starts 0x8 before the mgmt list; from 0xfc1f0 it is the 3x(u32 auth,u32 cipher) pair table",
+   "is_writable_data": true
+  },
+  {
+   "file_offset": "0xd2450",
+   "rva": "0xd3e50",
+   "section": ".rdata",
+   "count": 20,
+   "raw_hex": "0300000002000000010000000000000001000000000000000000000001000000020000000200000003000000030000000100000000000000000000000100000002000000020000000300000003000000",
+   "values_uint32": [
+    3,
+    2,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    2,
+    2,
+    3,
+    3,
+    1,
+    0,
+    0,
+    1,
+    2,
+    2,
+    3,
+    3
+   ],
+   "xrefs": [
+    "0x1290 (.text) lea rax,[rip+0xd2bb9] -> RVA 0xd3e50",
+    "0x1686 (.text) lea rax,[rip+0xd27c3] -> RVA 0xd3e50",
+    "0x8686 (.text) lea r14,[rip+0xcb7d3] -> RVA 0xd3e60 (+0x10)",
+    ".rdata RVA 0xdf598 holds 32-bit RVA dword 0xd3e50"
+   ],
+   "notes": "high xref count; core/auth state tables, not the capabilities list",
+   "is_writable_data": false
+  },
+  {
+   "file_offset": "0xd24c0",
+   "rva": "0xd3ec0",
+   "section": ".rdata",
+   "count": 28,
+   "raw_hex": "0100000002000000030000000500000004000000000000000000000000000000010000000200000004000000030000000f000000070000000e000000060000000d000000050000000c000000040000000b0000000300000008000000000000000a000000020000000900000001000000",
+   "values_uint32": [
+    1,
+    2,
+    3,
+    5,
+    4,
+    0,
+    0,
+    0,
+    1,
+    2,
+    4,
+    3,
+    15,
+    7,
+    14,
+    6,
+    13,
+    5,
+    12,
+    4,
+    11,
+    3,
+    8,
+    0,
+    10,
+    2,
+    9,
+    1
+   ],
+   "xrefs": [
+    "0x2033 (.text) lea rdx,[rip+0xd1e9e] -> RVA 0xd3ed8 (+0x18)",
+    "0x4b87 (.text) lea rcx,[rip+0xcf34a] -> RVA 0xd3ed8 (+0x18)",
+    "0x4c25 (.text) lea rcx,[rip+0xcf2ac] -> RVA 0xd3ed8 (+0x18)"
+   ],
+   "notes": "[1,2,3,5,4] = OPEN/SHARED/WPA/WPA_NONE/WPA_PSK prefix; indexed as dword table, not TLV list",
+   "is_writable_data": false
+  },
+  {
+   "file_offset": "0xd5580",
+   "rva": "0xd6f80",
+   "section": ".rdata",
+   "count": 6,
+   "raw_hex": "020000000300000003000000020000000100000001000000",
+   "values_uint32": [
+    2,
+    3,
+    3,
+    2,
+    1,
+    1
+   ],
+   "xrefs": [
+    "0x35434,0x3cce1,0x42ea6,0x433de,0x43442,0x5bcf5,0x62037,0x62c47,0x65414,0x6ae2c (.text) lea -> RVA 0xd6f80"
+   ],
+   "notes": "[2,3,3,2,1,1]; 10 exact-start lea xrefs; not TLV-list builder",
+   "is_writable_data": false
+  },
+  {
+   "file_offset": "0xd58e4",
+   "rva": "0xd72e4",
+   "section": ".rdata",
+   "count": 4,
+   "raw_hex": "01000000020000000300000000010000",
+   "values_uint32": [
+    1,
+    2,
+    3,
+    256
+   ],
+   "xrefs": [],
+   "notes": "[1,2,3,0x100]",
+   "is_writable_data": false
+  },
+  {
+   "file_offset": "0xd5ba8",
+   "rva": "0xd75a8",
+   "section": ".rdata",
+   "count": 19,
+   "raw_hex": "0b00000000000000020000000a0000000c00000004000000040000000a000000070000000000000000000000040000000a000000030000000000000000000000030000000a00000002000000",
+   "values_uint32": [
+    11,
+    0,
+    2,
+    10,
+    12,
+    4,
+    4,
+    10,
+    7,
+    0,
+    0,
+    4,
+    10,
+    3,
+    0,
+    0,
+    3,
+    10,
+    2
+   ],
+   "xrefs": [
+    "0x7d429 (.text) lea r15,[rip+0x5a178] -> RVA 0xd75a8",
+    "0x7d75e (.text) lea r10,[rip+0x59e6b] -> RVA 0xd75d0 (+0x28)"
+   ],
+   "notes": "misc table; not TLV-list builder",
+   "is_writable_data": false
+  }
+ ],
+ "capability_handler": {
+  "oid": "OID_WDI_GET_ADAPTER_CAPABILITIES",
+  "oid_table_oid_value": "0xe4400025",
+  "oid_table_name_file_offset": "0xfb8b8",
+  "oid_table_name_rva": "0xfd2b8",
+  "handler_ptr_file_offset": "0xfb928",
+  "handler_ptr_rva": "0xfd328",
+  "handler_ptr_value": "0x14008e100",
+  "handler_rva": "0x8e100",
+  "handler_end_rva": "0x8e2ba",
+  "fill_function_rva": "0x8d6a8",
+  "fill_function_end_rva": "0x8db96",
+  "serializer_rva": "0xa2fc8",
+  "descriptor_rva": "0xdae18",
+  "descriptor_records_rva": "0xdacb0",
+  "note": "handler_ptr found by locating OID entry name OID_WDI_GET_ADAPTER_CAPABILITIES and reading qword at name_file_offset+0x70 (verified same +0x70 rule on SET_RECEIVE_PACKET_FILTER and SET_ADD_CIPHER_KEYS)."
+ },
+ "tlv_name_lookup_checks": [
+  {
+   "tlv_id": "0x11",
+   "name": "WDI_TLV_STATION_CAPABILITIES",
+   "lea_rva": "0xa55e2",
+   "bytes": "488d050f8d0300",
+   "target_rva": "0xde2f8"
+  },
+  {
+   "tlv_id": "0x13",
+   "name": "WDI_TLV_UNICAST_ALGORITHM_LIST",
+   "lea_rva": "0xa55d0",
+   "bytes": "488d05418d0300",
+   "target_rva": "0xde318"
+  },
+  {
+   "tlv_id": "0x14",
+   "name": "WDI_TLV_MULTICAST_DATA_ALGORITHM_LIST",
+   "lea_rva": "0xa55c7",
+   "bytes": "488d056a8d0300",
+   "target_rva": "0xde338"
+  },
+  {
+   "tlv_id": "0x15",
+   "name": "WDI_TLV_MULTICAST_MGMT_ALGORITHM_LIST",
+   "lea_rva": "0xa55be",
+   "bytes": "488d059b8d0300",
+   "target_rva": "0xde360"
+  },
+  {
+   "tlv_id": "0x22",
+   "name": "WDI_TLV_STATION_ATTRIBUTES",
+   "lea_rva": "0xa56a9",
+   "bytes": "488d0590730300",
+   "target_rva": "0xdca40"
+  },
+  {
+   "tlv_id": "0x3c",
+   "name": "WDI_TLV_AUTH_ALGO_LIST",
+   "lea_rva": "0xa583b",
+   "bytes": "488d059e6e0300",
+   "target_rva": "0xdc6e0"
+  },
+  {
+   "tlv_id": "0x3d",
+   "name": "WDI_TLV_MULTICAST_CIPHER_ALGO_LIST",
+   "lea_rva": "0xa5832",
+   "bytes": "488d05bf6e0300",
+   "target_rva": "0xdc6f8"
+  },
+  {
+   "tlv_id": "0x3e",
+   "name": "WDI_TLV_UNICAST_CIPHER_ALGO_LIST",
+   "lea_rva": "0xa5829",
+   "bytes": "488d05f06e0300",
+   "target_rva": "0xdc720"
+  }
+ ],
+ "code_checks": [
+  {
+   "rva": "0x8d766",
+   "bytes": "488d0d23e90600",
+   "disassembly": "lea rcx, [rip + 0x6e923]  ; rcx = 0x1400fc090"
+  },
+  {
+   "rva": "0x8d772",
+   "bytes": "488d15c7e90600",
+   "disassembly": "lea rdx, [rip + 0x6e9c7]  ; rdx = 0x1400fc140"
+  },
+  {
+   "rva": "0x8d7ad",
+   "bytes": "488d053cea0600",
+   "disassembly": "lea rax, [rip + 0x6ea3c]  ; rax = 0x1400fc1f0"
+  },
+  {
+   "rva": "0x8d7c8",
+   "bytes": "488993e0000000",
+   "disassembly": "mov qword ptr [rbx + 0xe0], rdx"
+  },
+  {
+   "rva": "0x8d7cf",
+   "bytes": "488983f8000000",
+   "disassembly": "mov qword ptr [rbx + 0xf8], rax"
+  },
+  {
+   "rva": "0x8d832",
+   "bytes": "448983c0000000",
+   "disassembly": "mov dword ptr [rbx + 0xc0], r8d   ; r8d=0x16=22"
+  },
+  {
+   "rva": "0x8d839",
+   "bytes": "48898bc8000000",
+   "disassembly": "mov qword ptr [rbx + 0xc8], rcx   ; ptr unicast list"
+  },
+  {
+   "rva": "0x8d840",
+   "bytes": "448983d8000000",
+   "disassembly": "mov dword ptr [rbx + 0xd8], r8d   ; 22"
+  },
+  {
+   "rva": "0x8d847",
+   "bytes": "44899bf0000000",
+   "disassembly": "mov dword ptr [rbx + 0xf0], r11d  ; r11d=3"
+  },
+  {
+   "rva": "0x8d745",
+   "bytes": "458d442405",
+   "disassembly": "lea r8d, [r12 + 0x5]"
+  },
+  {
+   "rva": "0x8d75a",
+   "bytes": "458d442415",
+   "disassembly": "lea r8d, [r12 + 0x15]  ; r8d = 1+0x15 = 0x16"
+  },
+  {
+   "rva": "0x8d789",
+   "bytes": "458d5c2402",
+   "disassembly": "lea r11d, [r12 + 2]  ; r11d = 3"
+  },
+  {
+   "rva": "0x8d714",
+   "bytes": "41bc01000000",
+   "disassembly": "mov r12d, 0x1"
+  },
+  {
+   "rva": "0x8e186",
+   "bytes": "e81df5ffff",
+   "disassembly": "call 0x14008d6a8  ; fill capabilities aggregate"
+  },
+  {
+   "rva": "0x8e1ac",
+   "bytes": "e8174e0100",
+   "disassembly": "call 0x1400a2fc8  ; serialize aggregate to TLVs"
+  },
+  {
+   "rva": "0xfd328",
+   "bytes": "00e1084001000000",
+   "disassembly": "qword 0x14008e100 (GenerateWdiGetAdapterCapabilities)"
+  }
+ ],
+ "add_reader_descriptor_top": [
+  {
+   "i": 0,
+   "tid": "0x20",
+   "off": "0x4",
+   "subdesc": "0x1400d9230"
+  },
+  {
+   "i": 1,
+   "tid": "0x21",
+   "off": "0x10",
+   "subdesc": "0x1400d9390"
+  },
+  {
+   "i": 2,
+   "tid": "0x22",
+   "off": "0x80",
+   "subdesc": "0x1400d8fc0"
+  },
+  {
+   "i": 3,
+   "tid": "0x23",
+   "off": "0x108",
+   "subdesc": "0x1400d9018"
+  },
+  {
+   "i": 4,
+   "tid": "0x24",
+   "off": "0x158",
+   "subdesc": "0x1400d9040"
+  },
+  {
+   "i": 5,
+   "tid": "0x25",
+   "off": "0x160",
+   "subdesc": "0x1400d9140"
+  },
+  {
+   "i": 6,
+   "tid": "0xb8",
+   "off": "0x1b0",
+   "subdesc": "0x1400d93b8"
+  },
+  {
+   "i": 7,
+   "tid": "0x27",
+   "off": "0x1c8",
+   "subdesc": "0x1400d91b0"
+  },
+  {
+   "i": 8,
+   "tid": "0x26",
+   "off": "0x1e0",
+   "subdesc": "0x1400d9208"
+  },
+  {
+   "i": 9,
+   "tid": "0x42",
+   "off": "0x1f8",
+   "subdesc": "0x1400d8db0"
+  },
+  {
+   "i": 10,
+   "tid": "0x12",
+   "off": "0x230",
+   "subdesc": "0x1400d89e8"
+  },
+  {
+   "i": 11,
+   "tid": "0x9a",
+   "off": "0x248",
+   "subdesc": "0x1400d8e50"
+  },
+  {
+   "i": 12,
+   "tid": "0xca",
+   "off": "0x290",
+   "subdesc": "0x1400d8358"
+  },
+  {
+   "i": 13,
+   "tid": "0x130",
+   "off": "0x328",
+   "subdesc": "0x1400db850"
+  },
+  {
+   "i": 14,
+   "tid": "0x144",
+   "off": "0x340",
+   "subdesc": "0x1400d8e90"
+  }
+ ],
+ "station_attributes_descriptor": [
+  {
+   "i": 0,
+   "tid": "0x11",
+   "off": "0x4",
+   "subdesc": "0x1400d8830"
+  },
+  {
+   "i": 1,
+   "tid": "0x11",
+   "off": "0x1",
+   "subdesc": "0x1400d88d8"
+  },
+  {
+   "i": 2,
+   "tid": "0x11",
+   "off": "0x1",
+   "subdesc": "0x1400d8978"
+  },
+  {
+   "i": 3,
+   "tid": "0x13",
+   "off": "0x40",
+   "subdesc": "0x1400d8778"
+  },
+  {
+   "i": 4,
+   "tid": "0x14",
+   "off": "0x58",
+   "subdesc": "0x1400d8778"
+  },
+  {
+   "i": 5,
+   "tid": "0x15",
+   "off": "0x70",
+   "subdesc": "0x1400d8778"
+  }
+ ],
+ "descriptor_checks": {
+  "capabilities_descriptor": "0x1400dae18 ptr=0x1400dacb0 count=15 size=0x348",
+  "station_attr_descriptor": "0x1400d8fc0 ptr=0x1400d8f30 count=6 size=0x88"
+ },
+ "evidence_files": [
+  "evidence/functions.tsv",
+  "evidence/cap_handler.asm",
+  "evidence/tlv_name_lookup.asm",
+  "evidence/tlv_id_name_map.tsv",
+  "evidence/tlv_strings.tsv",
+  "evidence/docs_citations.md",
+  "evidence/xrefs.md",
+  "evidence/worker1_tlv_builders.json",
+  "evidence/worker2_arrays.json",
+  "evidence/gen_cap_table.log"
+ ],
+ "merged_by": "wave-a worker from out/wave-a/S2/cap_table.json (S2 subagent, verified)",
+ "worker_verification": {
+  "byte_reread": "out/wave-a/evidence/worker_verification.json:byte_reread_arrays",
+  "all_code_byte_checks_ok": true,
+  "counts_confirmed": "22 / 22 / 3 (r12d=1 @0x8d714; r8d=r12+0x15 @0x8d75a; r11d=r12+2 @0x8d789)",
+  "o4_crosscheck": "S5 independent scan: full agreement (out/wave-a/S5/comparison.json)",
+  "dynamic_confirmation": "netsh list of Wave B = 13 named + 6 vendor-defined lines = exactly the 22 pairs (see worker_verification.json:dynamic_confirmation)"
+ },
+ "worker_answers_summary": {
+  "wpa2_enterprise_advertised": true,
+  "wpa3_enterprise_advertised": false,
+  "wpa3_ent_192_advertised": false,
+  "sae_advertised": true,
+  "owe_advertised": false,
+  "gcmp_256_advertised": false,
+  "ccmp_256_advertised": false,
+  "bip_gmac_256_advertised": false,
+  "sae_authentication_supported_flag": true,
+  "mf_p_capable": true,
+  "note": "advertised != working: WPA2-Enterprise is advertised but its connect path is rejected at 0x75b92/0x75cdb"
+ }
+}

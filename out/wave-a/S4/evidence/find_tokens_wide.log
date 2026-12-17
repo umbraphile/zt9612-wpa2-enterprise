@@ -1,0 +1,15 @@
+'PnPInstanceId'                                                                            wide_first=0x1d4cc    count=1
+'</name>'                                                                                  wide_first=0x1d498    count=1
+'<name>'                                                                                   wide_first=0x1d488    count=1
+'MI_'                                                                                      wide_first=0x1d5a8    count=1
+'SYSTEM\\CurrentControlSet\\Control\\Network\\{4D36E972-E325-11CE-BFC1-08002BE10318}\\{%s}\\Connection' wide_first=0x1d4e8    count=1
+'VID_%04X&PID_%04X'                                                                        wide_first=0x1d4a8    count=1
+'Connection'                                                                               wide_first=0x1d592    count=1
+'version'                                                                                  wide_first=NOT_FOUND  count=0
+'usbwifi_ndis'                                                                             wide_first=NOT_FOUND  count=0
+'zt9101d_drv'                                                                              wide_first=NOT_FOUND  count=0
+'Wlan'                                                                                     wide_first=NOT_FOUND  count=0
+'ZTop'                                                                                     wide_first=NOT_FOUND  count=0
+'Bluetooth'                                                                                wide_first=NOT_FOUND  count=0
+'bt'                                                                                       wide_first=NOT_FOUND  count=0
+'BT'                                                                                       wide_first=NOT_FOUND  count=0

@@ -1,0 +1,94 @@
+== copy dist -> sign_test ==
+copy sys sha256: e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+== makecat on the copies ==
+makecat: opened:    sign_test.cdf
+makecat:     attribute: OSAttr
+makecat: processing: <HASH>usbwifi_ndis650.inf
+makecat:     attribute: File
+makecat: processing: <HASH>usbwifi_ndis650.sys
+makecat:     attribute: File
+makecat: Succeeded
+makecat exit: 0
+copy cat sha256: eeb5e1796c72c67ba9d0c94690e41fd3a68ef129c4dfb111c350f719a6a2540b
+== CurrentUser test cert ==
+created new cert
+cert subject : CN=ZT9612 Test Patch
+cert thumb   : 562163A74891BBAEC5E8DF60DE7CAC452433AFEE
+cert EKU     : Подписывание кода (1.3.6.1.5.5.7.3.3)
+cert FriendlyName: ZT9612-Test-Patch
+cer exported : C:\Users\osakadrift\wifi6-re\out\wave-c\sign_test\ZT9612-Test-Patch.cer
+pfx created (random password, not printed): C:\Users\osakadrift\AppData\Local\Temp\zt9612_signtest_7c25e852f07e487f9e48673a431128f8.pfx
+== signtool sign sys copy ==
+signtool: Done Adding Additional Store
+signtool: Successfully signed: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_test\usbwifi_ndis650.sys
+signtool: 
+signtool sign sys exit: 0
+== signtool sign cat copy ==
+signtool: Done Adding Additional Store
+signtool: Successfully signed: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_test\sign_test.cat
+signtool: 
+signtool sign cat exit: 0
+== signtool verify /pa /v sys copy (no trust anchor installed -> expected chain error) ==
+verify-sys: 
+verify-sys: 
+verify-sys: Verifying: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_test\usbwifi_ndis650.sys
+verify-sys: 
+verify-sys: 
+verify-sys: Signature Index: 0 (Primary Signature)
+verify-sys: Hash of file (sha256): 9DB92F7BBD9D79D6DD4E3066731A3AE06BCEDE4468619E7EE24B1FDCCA15C2DC
+verify-sys: 
+verify-sys: Signing Certificate Chain:
+verify-sys:     Issued to: ZT9612 Test Patch
+verify-sys: 
+verify-sys:     Issued by: ZT9612 Test Patch
+verify-sys: 
+verify-sys:     Expires:   Fri Dec 17 18:33:19 2027
+verify-sys: 
+verify-sys:     SHA1 hash: 562163A74891BBAEC5E8DF60DE7CAC452433AFEE
+verify-sys: 
+verify-sys: 
+verify-sys: File is not timestamped.
+verify-sys: 
+verify-sys: 
+verify-sys: Number of files successfully Verified: 0
+verify-sys: 
+verify-sys: Number of warnings: 0
+verify-sys: 
+verify-sys: Number of errors: 1
+verify-sys: 
+verify-sys: SignTool Error: A certificate chain processed, but terminated in a root
+verify-sys: 	certificate which is not trusted by the trust provider.
+signtool verify sys exit: 1
+== signtool verify /pa /v cat copy ==
+verify-cat: 
+verify-cat: 
+verify-cat: Verifying: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_test\sign_test.cat
+verify-cat: 
+verify-cat: 
+verify-cat: Signature Index: 0 (Primary Signature)
+verify-cat: Hash of file (sha256): 6F783681B1626EA525932F01D852EB744872CD2D5F908409B8653DD06EAB5918
+verify-cat: 
+verify-cat: Signing Certificate Chain:
+verify-cat:     Issued to: ZT9612 Test Patch
+verify-cat: 
+verify-cat:     Issued by: ZT9612 Test Patch
+verify-cat: 
+verify-cat:     Expires:   Fri Dec 17 18:33:19 2027
+verify-cat: 
+verify-cat:     SHA1 hash: 562163A74891BBAEC5E8DF60DE7CAC452433AFEE
+verify-cat: 
+verify-cat: 
+verify-cat: File is not timestamped.
+verify-cat: 
+verify-cat: 
+verify-cat: Number of files successfully Verified: 0
+verify-cat: 
+verify-cat: Number of warnings: 0
+verify-cat: 
+verify-cat: Number of errors: 1
+verify-cat: 
+verify-cat: SignTool Error: A certificate chain processed, but terminated in a root
+verify-cat: 	certificate which is not trusted by the trust provider.
+signtool verify cat exit: 1
+pfx deleted: True
+== cert left in CurrentUser\My for crypto check; will be removed after verification ==

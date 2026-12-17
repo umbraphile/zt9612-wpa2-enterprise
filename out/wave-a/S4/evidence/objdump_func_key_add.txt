@@ -1,0 +1,111 @@
+
+cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+1400056a0: 48 8b c4                    	movq	%rsp, %rax
+1400056a3: 48 89 58 08                 	movq	%rbx, 0x8(%rax)
+1400056a7: 48 89 68 10                 	movq	%rbp, 0x10(%rax)
+1400056ab: 48 89 70 18                 	movq	%rsi, 0x18(%rax)
+1400056af: 48 89 78 20                 	movq	%rdi, 0x20(%rax)
+1400056b3: 41 56                       	pushq	%r14
+1400056b5: 48 83 ec 50                 	subq	$0x50, %rsp
+1400056b9: 80 3d 7d ed 0d 00 00        	cmpb	$0x0, 0xded7d(%rip)     # 0x1400e443d
+1400056c0: 41 8a e9                    	movb	%r9b, %bpl
+1400056c3: 41 8a d8                    	movb	%r8b, %bl
+1400056c6: 44 8a f2                    	movb	%dl, %r14b
+1400056c9: 48 8b f1                    	movq	%rcx, %rsi
+1400056cc: 74 1a                       	je	0x1400056e8 <.text+0x46e8>
+1400056ce: 4c 8d 05 7b 33 0a 00        	leaq	0xa337b(%rip), %r8      # 0x1400a8a50 <.text+0xa7a50>
+1400056d5: 48 8d 15 e4 3d 0a 00        	leaq	0xa3de4(%rip), %rdx     # 0x1400a94c0 <.text+0xa84c0>
+1400056dc: 48 8d 0d 9d 2d 0a 00        	leaq	0xa2d9d(%rip), %rcx     # 0x1400a8480 <.text+0xa7480>
+1400056e3: e8 89 23 0a 00              	callq	0x1400a7a71 <.text+0xa6a71>
+1400056e8: 4c 8b 96 88 11 00 00        	movq	0x1188(%rsi), %r10
+1400056ef: 49 8b 42 08                 	movq	0x8(%r10), %rax
+1400056f3: 48 8b 48 10                 	movq	0x10(%rax), %rcx
+1400056f7: f6 41 01 10                 	testb	$0x10, 0x1(%rcx)
+1400056fb: 74 51                       	je	0x14000574e <.text+0x474e>
+1400056fd: 48 8b 84 24 a0 00 00 00     	movq	0xa0(%rsp), %rax
+140005705: 44 8a cd                    	movb	%bpl, %r9b
+140005708: 48 89 44 24 40              	movq	%rax, 0x40(%rsp)
+14000570d: 44 8a c3                    	movb	%bl, %r8b
+140005710: 8a 84 24 98 00 00 00        	movb	0x98(%rsp), %al
+140005717: 41 8a d6                    	movb	%r14b, %dl
+14000571a: 88 44 24 38                 	movb	%al, 0x38(%rsp)
+14000571e: 49 8b ca                    	movq	%r10, %rcx
+140005721: 8a 84 24 90 00 00 00        	movb	0x90(%rsp), %al
+140005728: 88 44 24 30                 	movb	%al, 0x30(%rsp)
+14000572c: 8a 84 24 88 00 00 00        	movb	0x88(%rsp), %al
+140005733: 88 44 24 28                 	movb	%al, 0x28(%rsp)
+140005737: 48 8b 84 24 80 00 00 00     	movq	0x80(%rsp), %rax
+14000573f: 48 89 44 24 20              	movq	%rax, 0x20(%rsp)
+140005744: e8 8b 9f 01 00              	callq	0x14001f6d4 <.text+0x1e6d4>
+140005749: e9 f4 00 00 00              	jmp	0x140005842 <.text+0x4842>
+14000574e: 33 d2                       	xorl	%edx, %edx
+140005750: 8d 4a 24                    	leal	0x24(%rdx), %ecx
+140005753: 44 8d 4a 27                 	leal	0x27(%rdx), %r9d
+140005757: 44 8d 42 64                 	leal	0x64(%rdx), %r8d
+14000575b: e8 48 8a 01 00              	callq	0x14001e1a8 <.text+0x1d1a8>
+140005760: 48 8b f8                    	movq	%rax, %rdi
+140005763: 48 85 c0                    	testq	%rax, %rax
+140005766: 75 08                       	jne	0x140005770 <.text+0x4770>
+140005768: 8d 47 f4                    	leal	-0xc(%rdi), %eax
+14000576b: e9 d2 00 00 00              	jmp	0x140005842 <.text+0x4842>
+140005770: 33 c0                       	xorl	%eax, %eax
+140005772: 0f 57 c0                    	xorps	%xmm0, %xmm0
+140005775: 0f 11 07                    	movups	%xmm0, (%rdi)
+140005778: 0f 11 47 10                 	movups	%xmm0, 0x10(%rdi)
+14000577c: 89 47 20                    	movl	%eax, 0x20(%rdi)
+14000577f: 66 89 47 24                 	movw	%ax, 0x24(%rdi)
+140005783: 88 47 26                    	movb	%al, 0x26(%rdi)
+140005786: 80 fb ff                    	cmpb	$-0x1, %bl
+140005789: 75 09                       	jne	0x140005794 <.text+0x4794>
+14000578b: 8a 84 24 90 00 00 00        	movb	0x90(%rsp), %al
+140005792: 88 07                       	movb	%al, (%rdi)
+140005794: 0f b6 84 24 88 00 00 00     	movzbl	0x88(%rsp), %eax
+14000579c: 48 8d 4f 03                 	leaq	0x3(%rdi), %rcx
+1400057a0: 48 8b 94 24 80 00 00 00     	movq	0x80(%rsp), %rdx
+1400057a8: 44 8b c0                    	movl	%eax, %r8d
+1400057ab: 88 5f 01                    	movb	%bl, 0x1(%rdi)
+1400057ae: 40 88 6f 26                 	movb	%bpl, 0x26(%rdi)
+1400057b2: 44 88 77 24                 	movb	%r14b, 0x24(%rdi)
+1400057b6: 88 47 02                    	movb	%al, 0x2(%rdi)
+1400057b9: e8 02 2a 0a 00              	callq	0x1400a81c0 <.text+0xa71c0>
+1400057be: 44 0f b6 8c 24 98 00 00 00  	movzbl	0x98(%rsp), %r9d
+1400057c7: 44 88 4f 23                 	movb	%r9b, 0x23(%rdi)
+1400057cb: c6 47 25 00                 	movb	$0x0, 0x25(%rdi)
+1400057cf: 80 3d 67 ec 0d 00 00        	cmpb	$0x0, 0xdec67(%rip)     # 0x1400e443d
+1400057d6: 74 48                       	je	0x140005820 <.text+0x4820>
+1400057d8: 0f b6 4f 26                 	movzbl	0x26(%rdi), %ecx
+1400057dc: 4c 8d 05 dd 3c 0a 00        	leaq	0xa3cdd(%rip), %r8      # 0x1400a94c0 <.text+0xa84c0>
+1400057e3: 0f b6 47 02                 	movzbl	0x2(%rdi), %eax
+1400057e7: 48 8d 15 62 32 0a 00        	leaq	0xa3262(%rip), %rdx     # 0x1400a8a50 <.text+0xa7a50>
+1400057ee: 44 0f b6 5f 24              	movzbl	0x24(%rdi), %r11d
+1400057f3: 45 8b d1                    	movl	%r9d, %r10d
+1400057f6: 0f b6 1f                    	movzbl	(%rdi), %ebx
+1400057f9: 44 0f b6 4f 01              	movzbl	0x1(%rdi), %r9d
+1400057fe: 89 44 24 40                 	movl	%eax, 0x40(%rsp)
+140005802: 89 4c 24 38                 	movl	%ecx, 0x38(%rsp)
+140005806: 48 8d 0d d3 3c 0a 00        	leaq	0xa3cd3(%rip), %rcx     # 0x1400a94e0 <.text+0xa84e0>
+14000580d: 44 89 54 24 30              	movl	%r10d, 0x30(%rsp)
+140005812: 44 89 5c 24 28              	movl	%r11d, 0x28(%rsp)
+140005817: 89 5c 24 20                 	movl	%ebx, 0x20(%rsp)
+14000581b: e8 51 22 0a 00              	callq	0x1400a7a71 <.text+0xa6a71>
+140005820: 48 8b 84 24 a0 00 00 00     	movq	0xa0(%rsp), %rax
+140005828: 41 b9 25 00 00 00           	movl	$0x25, %r9d
+14000582e: 48 8b d7                    	movq	%rdi, %rdx
+140005831: 48 89 44 24 20              	movq	%rax, 0x20(%rsp)
+140005836: 48 8b ce                    	movq	%rsi, %rcx
+140005839: 45 8d 41 dc                 	leal	-0x24(%r9), %r8d
+14000583d: e8 b2 01 00 00              	callq	0x1400059f4 <.text+0x49f4>
+140005842: 48 8b 5c 24 60              	movq	0x60(%rsp), %rbx
+140005847: 48 8b 6c 24 68              	movq	0x68(%rsp), %rbp
+14000584c: 48 8b 74 24 70              	movq	0x70(%rsp), %rsi
+140005851: 48 8b 7c 24 78              	movq	0x78(%rsp), %rdi
+140005856: 48 83 c4 50                 	addq	$0x50, %rsp
+14000585a: 41 5e                       	popq	%r14
+14000585c: c3                          	retq
+14000585d: cc                          	int3
+14000585e: cc                          	int3
+14000585f: cc                          	int3

@@ -1,0 +1,69 @@
+
+File: C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys
+Format: COFF-x86-64
+Arch: x86_64
+AddressSize: 64bit
+DebugDirectory [
+  DebugEntry {
+    Characteristics: 0x0
+    TimeDateStamp: 2026-06-11 14:53:53 (0x6A2ACC01)
+    MajorVersion: 0x0
+    MinorVersion: 0x0
+    Type: CodeView (0x2)
+    SizeOfData: 0x9D
+    AddressOfRawData: 0xDF474
+    PointerToRawData: 0xDDA74
+    PDBInfo {
+      PDBSignature: 0x53445352
+      PDBGUID: (F3 BB 43 4F B7 15 27 4B A1 BD F3 81 BD 61 FC D0)
+      PDBAge: 1
+      PDBFileName: D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\ndis650\usbwifi_ndis650\x64\Release\usbwifi_ndis650.pdb
+    }
+  }
+  DebugEntry {
+    Characteristics: 0x0
+    TimeDateStamp: 2026-06-11 14:53:53 (0x6A2ACC01)
+    MajorVersion: 0x0
+    MinorVersion: 0x0
+    Type: POGO (0xD)
+    SizeOfData: 0x218
+    AddressOfRawData: 0xDF514
+    PointerToRawData: 0xDDB14
+    RawData (
+      0000: 00000000 00100000 F06F0A00 2E746578  |.........o...tex|
+      0010: 74246D6E 00000000 F07F0A00 D0000000  |t$mn............|
+      0020: 2E746578 74246D6E 24303000 C0800A00  |.text$mn$00.....|
+      0030: B0030000 2E746578 74246D6E 24323100  |.....text$mn$21.|
+      0040: 70840A00 619D0200 2E746578 74247300  |p...a....text$s.|
+      0050: 00300D00 30030000 2E696461 74612435  |.0..0....idata$5|
+      0060: 00000000 30330D00 10000000 2E303063  |....03.......00c|
+      0070: 66670000 40330D00 100B0000 2E676669  |fg..@3.......gfi|
+      0080: 64730000 503E0D00 A8B40000 2E726461  |ds..P>.......rda|
+      0090: 74610000 F8F20D00 7C010000 2E726461  |ta......|....rda|
+      00A0: 7461242E 74657874 00000000 74F40D00  |ta$.text....t...|
+      00B0: BC020000 2E726461 7461247A 7A7A6462  |.....rdata$zzzdb|
+      00C0: 67000000 30F70D00 BC480000 2E786461  |g...0....H...xda|
+      00D0: 74610000 00400E00 109F0100 2E646174  |ta...@.......dat|
+      00E0: 61000000 10DF0F00 10000000 2E6B6D64  |a............kmd|
+      00F0: 66636C61 73736269 6E642461 00000000  |fclassbind$a....|
+      0100: 20DF0F00 08000000 2E6B6D64 66636C61  | ........kmdfcla|
+      0110: 73736269 6E642463 00000000 28DF0F00  |ssbind$c....(...|
+      0120: 08000000 2E6B6D64 66636C61 73736269  |.....kmdfclassbi|
+      0130: 6E642464 00000000 30DF0F00 10000000  |nd$d....0.......|
+      0140: 2E6B6D64 66747970 65696E69 74246100  |.kmdftypeinit$a.|
+      0150: 40DF0F00 20000000 2E6B6D64 66747970  |@... ....kmdftyp|
+      0160: 65696E69 74246300 60DF0F00 54FC1000  |einit$c.`...T...|
+      0170: 2E627373 00000000 00E02000 10680000  |.bss...... ..h..|
+      0180: 2E706461 74610000 00502100 600A0000  |.pdata...P!.`...|
+      0190: 50414745 00000000 605A2100 60040000  |PAGE....`Z!.`...|
+      01A0: 50414745 24730000 00602100 00010000  |PAGE$s...`!.....|
+      01B0: 494E4954 00000000 00612100 30000000  |INIT.....a!.0...|
+      01C0: 494E4954 24730000 30612100 64000000  |INIT$s..0a!.d...|
+      01D0: 2E696461 74612432 00000000 94612100  |.idata$2.....a!.|
+      01E0: 14000000 2E696461 74612433 00000000  |.....idata$3....|
+      01F0: A8612100 30030000 2E696461 74612434  |.a!.0....idata$4|
+      0200: 00000000 D8642100 82080000 2E696461  |.....d!......ida|
+      0210: 74612436 00000000                    |ta$6....|
+    )
+  }
+]

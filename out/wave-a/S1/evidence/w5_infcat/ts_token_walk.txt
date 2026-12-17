@@ -1,0 +1,391 @@
+FILE ts_token.der 6041 d8ad0c8e4b35660721e61826dd7449f04b46b46446056a07a30a1e5031cc504e
+@0x0000 cls=0 tag=0x30 len=6037 CONSTRUCTED
+  @0x0004 OID 1.2.840.113549.1.7.2  [pkcs7-signedData]
+  @0x000f cls=2 tag=0xa0 len=6022 CONSTRUCTED
+    @0x0013 cls=0 tag=0x30 len=6018 CONSTRUCTED
+      @0x0017 INTEGER len=1 03
+      @0x001a cls=0 tag=0x31 len=15 CONSTRUCTED
+        @0x001c cls=0 tag=0x30 len=13 CONSTRUCTED
+          @0x001e OID 2.16.840.1.101.3.4.2.1  [sha256]
+          @0x0029 cls=0 tag=0x05 len=0 
+      @0x002b cls=0 tag=0x30 len=346 CONSTRUCTED
+        @0x002f OID 1.2.840.113549.1.9.16.1.4  []
+        @0x003c cls=2 tag=0xa0 len=329 CONSTRUCTED
+          @0x0040 OCTETSTRING len=325 30820141020101060a2b0601040184590a03013031300d060960864801650304...
+      @0x0189 cls=2 tag=0xa0 len=4603 CONSTRUCTED
+        @0x018d cls=0 tag=0x30 len=1832 CONSTRUCTED
+          @0x0191 cls=0 tag=0x30 len=1296 CONSTRUCTED
+            @0x0195 cls=2 tag=0xa0 len=3 CONSTRUCTED
+              @0x0197 INTEGER len=1 02
+            @0x019a INTEGER len=19 33000002195eb2d85475f4b18d000100000219
+            @0x01af cls=0 tag=0x30 len=13 CONSTRUCTED
+              @0x01b1 OID 1.2.840.113549.1.1.11  [sha256WithRSAEncryption]
+              @0x01bc cls=0 tag=0x05 len=0 
+            @0x01be cls=0 tag=0x30 len=124 CONSTRUCTED
+              @0x01c0 cls=0 tag=0x31 len=11 CONSTRUCTED
+                @0x01c2 cls=0 tag=0x30 len=9 CONSTRUCTED
+                  @0x01c4 OID 2.5.4.6  []
+                  @0x01c9 PrintableString 'US'
+              @0x01cd cls=0 tag=0x31 len=19 CONSTRUCTED
+                @0x01cf cls=0 tag=0x30 len=17 CONSTRUCTED
+                  @0x01d1 OID 2.5.4.8  []
+                  @0x01d6 PrintableString 'Washington'
+              @0x01e2 cls=0 tag=0x31 len=16 CONSTRUCTED
+                @0x01e4 cls=0 tag=0x30 len=14 CONSTRUCTED
+                  @0x01e6 OID 2.5.4.7  []
+                  @0x01eb PrintableString 'Redmond'
+              @0x01f4 cls=0 tag=0x31 len=30 CONSTRUCTED
+                @0x01f6 cls=0 tag=0x30 len=28 CONSTRUCTED
+                  @0x01f8 OID 2.5.4.10  []
+                  @0x01fd PrintableString 'Microsoft Corporation'
+              @0x0214 cls=0 tag=0x31 len=38 CONSTRUCTED
+                @0x0216 cls=0 tag=0x30 len=36 CONSTRUCTED
+                  @0x0218 OID 2.5.4.3  []
+                  @0x021d PrintableString 'Microsoft Time-Stamp PCA 2010'
+            @0x023c cls=0 tag=0x30 len=30 CONSTRUCTED
+              @0x023e UTCTime 250814184826Z
+              @0x024d UTCTime 261113184826Z
+            @0x025c cls=0 tag=0x30 len=211 CONSTRUCTED
+              @0x025f cls=0 tag=0x31 len=11 CONSTRUCTED
+                @0x0261 cls=0 tag=0x30 len=9 CONSTRUCTED
+                  @0x0263 OID 2.5.4.6  []
+                  @0x0268 PrintableString 'US'
+              @0x026c cls=0 tag=0x31 len=19 CONSTRUCTED
+                @0x026e cls=0 tag=0x30 len=17 CONSTRUCTED
+                  @0x0270 OID 2.5.4.8  []
+                  @0x0275 PrintableString 'Washington'
+              @0x0281 cls=0 tag=0x31 len=16 CONSTRUCTED
+                @0x0283 cls=0 tag=0x30 len=14 CONSTRUCTED
+                  @0x0285 OID 2.5.4.7  []
+                  @0x028a PrintableString 'Redmond'
+              @0x0293 cls=0 tag=0x31 len=30 CONSTRUCTED
+                @0x0295 cls=0 tag=0x30 len=28 CONSTRUCTED
+                  @0x0297 OID 2.5.4.10  []
+                  @0x029c PrintableString 'Microsoft Corporation'
+              @0x02b3 cls=0 tag=0x31 len=45 CONSTRUCTED
+                @0x02b5 cls=0 tag=0x30 len=43 CONSTRUCTED
+                  @0x02b7 OID 2.5.4.11  []
+                  @0x02bc PrintableString 'Microsoft Ireland Operations Limited'
+              @0x02e2 cls=0 tag=0x31 len=39 CONSTRUCTED
+                @0x02e4 cls=0 tag=0x30 len=37 CONSTRUCTED
+                  @0x02e6 OID 2.5.4.11  []
+                  @0x02eb PrintableString 'nShield TSS ESN:401A-05E0-D947'
+              @0x030b cls=0 tag=0x31 len=37 CONSTRUCTED
+                @0x030d cls=0 tag=0x30 len=35 CONSTRUCTED
+                  @0x030f OID 2.5.4.3  []
+                  @0x0314 PrintableString 'Microsoft Time-Stamp Service'
+            @0x0332 cls=0 tag=0x30 len=546 CONSTRUCTED
+              @0x0336 cls=0 tag=0x30 len=13 CONSTRUCTED
+                @0x0338 OID 1.2.840.113549.1.1.1  [rsaEncryption]
+                @0x0343 cls=0 tag=0x05 len=0 
+              @0x0345 cls=0 tag=0x03 len=527 003082020a0282020100a6a148c94933232c692f7434dd698bbb2e06f5821449
+            @0x0558 cls=2 tag=0xa3 len=329 CONSTRUCTED
+              @0x055c cls=0 tag=0x30 len=325 CONSTRUCTED
+                @0x0560 cls=0 tag=0x30 len=29 CONSTRUCTED
+                  @0x0562 OID 2.5.29.14  []
+                  @0x0567 OCTETSTRING len=22 04148068ea391d66ad373a999f5205d5f703ea7af721
+                @0x057f cls=0 tag=0x30 len=31 CONSTRUCTED
+                  @0x0581 OID 2.5.29.35  []
+                  @0x0586 OCTETSTRING len=24 301680149fa7155d005e625d83f4e5d265a71b533519e972
+                @0x05a0 cls=0 tag=0x30 len=95 CONSTRUCTED
+                  @0x05a2 OID 2.5.29.31  []
+                  @0x05a7 OCTETSTRING len=88 30563054a052a050864e687474703a2f2f7777772e6d6963726f736f66742e63...
+                @0x0601 cls=0 tag=0x30 len=108 CONSTRUCTED
+                  @0x0603 OID 1.3.6.1.5.5.7.1.1  []
+                  @0x060d OCTETSTRING len=96 305e305c06082b060105050730028650687474703a2f2f7777772e6d6963726f...
+                @0x066f cls=0 tag=0x30 len=12 CONSTRUCTED
+                  @0x0671 OID 2.5.29.19  []
+                  @0x0676 cls=0 tag=0x01 len=1 ff
+                  @0x0679 OCTETSTRING len=2 3000
+                @0x067d cls=0 tag=0x30 len=22 CONSTRUCTED
+                  @0x067f OID 2.5.29.37  []
+                  @0x0684 cls=0 tag=0x01 len=1 ff
+                  @0x0687 OCTETSTRING len=12 300a06082b06010505070308
+                @0x0695 cls=0 tag=0x30 len=14 CONSTRUCTED
+                  @0x0697 OID 2.5.29.15  []
+                  @0x069c cls=0 tag=0x01 len=1 ff
+                  @0x069f OCTETSTRING len=4 03020780
+          @0x06a5 cls=0 tag=0x30 len=13 CONSTRUCTED
+            @0x06a7 OID 1.2.840.113549.1.1.11  [sha256WithRSAEncryption]
+            @0x06b2 cls=0 tag=0x05 len=0 
+          @0x06b4 cls=0 tag=0x03 len=513 005f1cd564b2d70457e8082093898ecc1d775bedc8af2524dfac76090b93a4d8
+        @0x08b9 cls=0 tag=0x30 len=1905 CONSTRUCTED
+          @0x08bd cls=0 tag=0x30 len=1369 CONSTRUCTED
+            @0x08c1 cls=2 tag=0xa0 len=3 CONSTRUCTED
+              @0x08c3 INTEGER len=1 02
+            @0x08c6 INTEGER len=19 3300000015c5e76b9e029b4999000000000015
+            @0x08db cls=0 tag=0x30 len=13 CONSTRUCTED
+              @0x08dd OID 1.2.840.113549.1.1.11  [sha256WithRSAEncryption]
+              @0x08e8 cls=0 tag=0x05 len=0 
+            @0x08ea cls=0 tag=0x30 len=136 CONSTRUCTED
+              @0x08ed cls=0 tag=0x31 len=11 CONSTRUCTED
+                @0x08ef cls=0 tag=0x30 len=9 CONSTRUCTED
+                  @0x08f1 OID 2.5.4.6  []
+                  @0x08f6 PrintableString 'US'
+              @0x08fa cls=0 tag=0x31 len=19 CONSTRUCTED
+                @0x08fc cls=0 tag=0x30 len=17 CONSTRUCTED
+                  @0x08fe OID 2.5.4.8  []
+                  @0x0903 PrintableString 'Washington'
+              @0x090f cls=0 tag=0x31 len=16 CONSTRUCTED
+                @0x0911 cls=0 tag=0x30 len=14 CONSTRUCTED
+                  @0x0913 OID 2.5.4.7  []
+                  @0x0918 PrintableString 'Redmond'
+              @0x0921 cls=0 tag=0x31 len=30 CONSTRUCTED
+                @0x0923 cls=0 tag=0x30 len=28 CONSTRUCTED
+                  @0x0925 OID 2.5.4.10  []
+                  @0x092a PrintableString 'Microsoft Corporation'
+              @0x0941 cls=0 tag=0x31 len=50 CONSTRUCTED
+                @0x0943 cls=0 tag=0x30 len=48 CONSTRUCTED
+                  @0x0945 OID 2.5.4.3  []
+                  @0x094a PrintableString 'Microsoft Root Certificate Authority 2010'
+            @0x0975 cls=0 tag=0x30 len=30 CONSTRUCTED
+              @0x0977 UTCTime 210930182225Z
+              @0x0986 UTCTime 300930183225Z
+            @0x0995 cls=0 tag=0x30 len=124 CONSTRUCTED
+              @0x0997 cls=0 tag=0x31 len=11 CONSTRUCTED
+                @0x0999 cls=0 tag=0x30 len=9 CONSTRUCTED
+                  @0x099b OID 2.5.4.6  []
+                  @0x09a0 PrintableString 'US'
+              @0x09a4 cls=0 tag=0x31 len=19 CONSTRUCTED
+                @0x09a6 cls=0 tag=0x30 len=17 CONSTRUCTED
+                  @0x09a8 OID 2.5.4.8  []
+                  @0x09ad PrintableString 'Washington'
+              @0x09b9 cls=0 tag=0x31 len=16 CONSTRUCTED
+                @0x09bb cls=0 tag=0x30 len=14 CONSTRUCTED
+                  @0x09bd OID 2.5.4.7  []
+                  @0x09c2 PrintableString 'Redmond'
+              @0x09cb cls=0 tag=0x31 len=30 CONSTRUCTED
+                @0x09cd cls=0 tag=0x30 len=28 CONSTRUCTED
+                  @0x09cf OID 2.5.4.10  []
+                  @0x09d4 PrintableString 'Microsoft Corporation'
+              @0x09eb cls=0 tag=0x31 len=38 CONSTRUCTED
+                @0x09ed cls=0 tag=0x30 len=36 CONSTRUCTED
+                  @0x09ef OID 2.5.4.3  []
+                  @0x09f4 PrintableString 'Microsoft Time-Stamp PCA 2010'
+            @0x0a13 cls=0 tag=0x30 len=546 CONSTRUCTED
+              @0x0a17 cls=0 tag=0x30 len=13 CONSTRUCTED
+                @0x0a19 OID 1.2.840.113549.1.1.1  [rsaEncryption]
+                @0x0a24 cls=0 tag=0x05 len=0 
+              @0x0a26 cls=0 tag=0x03 len=527 003082020a0282020100e4e1a64ce7b472210b79a2cbd72479bd0ed582d3fdee
+            @0x0c39 cls=2 tag=0xa3 len=477 CONSTRUCTED
+              @0x0c3d cls=0 tag=0x30 len=473 CONSTRUCTED
+                @0x0c41 cls=0 tag=0x30 len=18 CONSTRUCTED
+                  @0x0c43 OID 1.3.6.1.4.1.311.21.1  []
+                  @0x0c4e OCTETSTRING len=5 0203010001
+                @0x0c55 cls=0 tag=0x30 len=35 CONSTRUCTED
+                  @0x0c57 OID 1.3.6.1.4.1.311.21.2  []
+                  @0x0c62 OCTETSTRING len=22 04142aa752fe64c49abe82913c463529cf10ff2f04ee
+                @0x0c7a cls=0 tag=0x30 len=29 CONSTRUCTED
+                  @0x0c7c OID 2.5.29.14  []
+                  @0x0c81 OCTETSTRING len=22 04149fa7155d005e625d83f4e5d265a71b533519e972
+                @0x0c99 cls=0 tag=0x30 len=92 CONSTRUCTED
+                  @0x0c9b OID 2.5.29.32  []
+                  @0x0ca0 OCTETSTRING len=85 30533051060c2b0601040182374c837d01013041303f06082b06010505070201...
+                @0x0cf7 cls=0 tag=0x30 len=19 CONSTRUCTED
+                  @0x0cf9 OID 2.5.29.37  []
+                  @0x0cfe OCTETSTRING len=12 300a06082b06010505070308
+                @0x0d0c cls=0 tag=0x30 len=25 CONSTRUCTED
+                  @0x0d0e OID 1.3.6.1.4.1.311.20.2  []
+                  @0x0d19 OCTETSTRING len=12 1e0a00530075006200430041
+                @0x0d27 cls=0 tag=0x30 len=11 CONSTRUCTED
+                  @0x0d29 OID 2.5.29.15  []
+                  @0x0d2e OCTETSTRING len=4 03020186
+                @0x0d34 cls=0 tag=0x30 len=15 CONSTRUCTED
+                  @0x0d36 OID 2.5.29.19  []
+                  @0x0d3b cls=0 tag=0x01 len=1 ff
+                  @0x0d3e OCTETSTRING len=5 30030101ff
+                @0x0d45 cls=0 tag=0x30 len=31 CONSTRUCTED
+                  @0x0d47 OID 2.5.29.35  []
+                  @0x0d4c OCTETSTRING len=24 30168014d5f656cb8fe8a25c6268d13d94905bd7ce9a18c4
+                @0x0d66 cls=0 tag=0x30 len=86 CONSTRUCTED
+                  @0x0d68 OID 2.5.29.31  []
+                  @0x0d6d OCTETSTRING len=79 304d304ba049a0478645687474703a2f2f63726c2e6d6963726f736f66742e63...
+                @0x0dbe cls=0 tag=0x30 len=90 CONSTRUCTED
+                  @0x0dc0 OID 1.3.6.1.5.5.7.1.1  []
+                  @0x0dca OCTETSTRING len=78 304c304a06082b06010505073002863e687474703a2f2f7777772e6d6963726f...
+          @0x0e1a cls=0 tag=0x30 len=13 CONSTRUCTED
+            @0x0e1c OID 1.2.840.113549.1.1.11  [sha256WithRSAEncryption]
+            @0x0e27 cls=0 tag=0x05 len=0 
+          @0x0e29 cls=0 tag=0x03 len=513 009d557dfc2aade12c1f670131245be19e724bfca96fea5c14b63e4e476478b1
+        @0x102e cls=2 tag=0xa1 len=854 CONSTRUCTED
+          @0x1032 cls=0 tag=0x30 len=574 CONSTRUCTED
+            @0x1036 INTEGER len=1 01
+            @0x1039 cls=0 tag=0x30 len=257 CONSTRUCTED
+              @0x103d cls=2 tag=0xa1 len=217 CONSTRUCTED
+                @0x1040 cls=2 tag=0xa4 len=214 CONSTRUCTED
+                  @0x1043 cls=0 tag=0x30 len=211 CONSTRUCTED
+                    @0x1046 cls=0 tag=0x31 len=11 CONSTRUCTED
+                      @0x1048 cls=0 tag=0x30 len=9 CONSTRUCTED
+                        @0x104a OID 2.5.4.6  []
+                        @0x104f PrintableString 'US'
+                    @0x1053 cls=0 tag=0x31 len=19 CONSTRUCTED
+                      @0x1055 cls=0 tag=0x30 len=17 CONSTRUCTED
+                        @0x1057 OID 2.5.4.8  []
+                        @0x105c PrintableString 'Washington'
+                    @0x1068 cls=0 tag=0x31 len=16 CONSTRUCTED
+                      @0x106a cls=0 tag=0x30 len=14 CONSTRUCTED
+                        @0x106c OID 2.5.4.7  []
+                        @0x1071 PrintableString 'Redmond'
+                    @0x107a cls=0 tag=0x31 len=30 CONSTRUCTED
+                      @0x107c cls=0 tag=0x30 len=28 CONSTRUCTED
+                        @0x107e OID 2.5.4.10  []
+                        @0x1083 PrintableString 'Microsoft Corporation'
+                    @0x109a cls=0 tag=0x31 len=45 CONSTRUCTED
+                      @0x109c cls=0 tag=0x30 len=43 CONSTRUCTED
+                        @0x109e OID 2.5.4.11  []
+                        @0x10a3 PrintableString 'Microsoft Ireland Operations Limited'
+                    @0x10c9 cls=0 tag=0x31 len=39 CONSTRUCTED
+                      @0x10cb cls=0 tag=0x30 len=37 CONSTRUCTED
+                        @0x10cd OID 2.5.4.11  []
+                        @0x10d2 PrintableString 'nShield TSS ESN:401A-05E0-D947'
+                    @0x10f2 cls=0 tag=0x31 len=37 CONSTRUCTED
+                      @0x10f4 cls=0 tag=0x30 len=35 CONSTRUCTED
+                        @0x10f6 OID 2.5.4.3  []
+                        @0x10fb PrintableString 'Microsoft Time-Stamp Service'
+              @0x1119 cls=2 tag=0xa2 len=35 CONSTRUCTED
+                @0x111b cls=0 tag=0x0a len=1 01
+                @0x111e cls=0 tag=0x30 len=7 CONSTRUCTED
+                  @0x1120 OID 1.3.14.3.2.26  []
+                @0x1127 cls=0 tag=0x03 len=21 00317629fd6aaa7726f47a78a0acb7f1974227033e
+            @0x113e cls=2 tag=0xa0 len=131 CONSTRUCTED
+              @0x1141 cls=0 tag=0x30 len=128 CONSTRUCTED
+                @0x1144 cls=2 tag=0xa4 len=126 CONSTRUCTED
+                  @0x1146 cls=0 tag=0x30 len=124 CONSTRUCTED
+                    @0x1148 cls=0 tag=0x31 len=11 CONSTRUCTED
+                      @0x114a cls=0 tag=0x30 len=9 CONSTRUCTED
+                        @0x114c OID 2.5.4.6  []
+                        @0x1151 PrintableString 'US'
+                    @0x1155 cls=0 tag=0x31 len=19 CONSTRUCTED
+                      @0x1157 cls=0 tag=0x30 len=17 CONSTRUCTED
+                        @0x1159 OID 2.5.4.8  []
+                        @0x115e PrintableString 'Washington'
+                    @0x116a cls=0 tag=0x31 len=16 CONSTRUCTED
+                      @0x116c cls=0 tag=0x30 len=14 CONSTRUCTED
+                        @0x116e OID 2.5.4.7  []
+                        @0x1173 PrintableString 'Redmond'
+                    @0x117c cls=0 tag=0x31 len=30 CONSTRUCTED
+                      @0x117e cls=0 tag=0x30 len=28 CONSTRUCTED
+                        @0x1180 OID 2.5.4.10  []
+                        @0x1185 PrintableString 'Microsoft Corporation'
+                    @0x119c cls=0 tag=0x31 len=38 CONSTRUCTED
+                      @0x119e cls=0 tag=0x30 len=36 CONSTRUCTED
+                        @0x11a0 OID 2.5.4.3  []
+                        @0x11a5 PrintableString 'Microsoft Time-Stamp PCA 2010'
+            @0x11c4 cls=0 tag=0x30 len=13 CONSTRUCTED
+              @0x11c6 OID 1.2.840.113549.1.1.11  [sha256WithRSAEncryption]
+              @0x11d1 cls=0 tag=0x05 len=0 
+            @0x11d3 INTEGER len=5 00ede70a26
+            @0x11da cls=0 tag=0x30 len=34 CONSTRUCTED
+              @0x11dc GeneralizedTime 20260625020006Z
+              @0x11ed GeneralizedTime 20260626020006Z
+            @0x11fe cls=0 tag=0x30 len=116 CONSTRUCTED
+              @0x1200 cls=0 tag=0x30 len=58 CONSTRUCTED
+                @0x1202 OID 1.3.6.1.4.1.601.10.4.1  []
+                @0x120e cls=0 tag=0x31 len=44 CONSTRUCTED
+                  @0x1210 cls=0 tag=0x30 len=42 CONSTRUCTED
+                    @0x1212 cls=0 tag=0x30 len=10 CONSTRUCTED
+                      @0x1214 INTEGER len=5 00ede70a26
+                      @0x121b INTEGER len=1 00
+                    @0x121e cls=0 tag=0x30 len=7 CONSTRUCTED
+                      @0x1220 INTEGER len=1 00
+                      @0x1223 INTEGER len=2 066a
+                    @0x1227 cls=0 tag=0x30 len=7 CONSTRUCTED
+                      @0x1229 INTEGER len=1 00
+                      @0x122c INTEGER len=2 1284
+                    @0x1230 cls=0 tag=0x30 len=10 CONSTRUCTED
+                      @0x1232 INTEGER len=5 00ede85ba6
+                      @0x1239 INTEGER len=1 00
+              @0x123c cls=0 tag=0x30 len=54 CONSTRUCTED
+                @0x123e OID 1.3.6.1.4.1.601.10.4.2  []
+                @0x124a cls=0 tag=0x31 len=40 CONSTRUCTED
+                  @0x124c cls=0 tag=0x30 len=38 CONSTRUCTED
+                    @0x124e cls=0 tag=0x30 len=12 CONSTRUCTED
+                      @0x1250 OID 1.3.6.1.4.1.601.10.3.2  []
+                    @0x125c cls=2 tag=0xa0 len=10 CONSTRUCTED
+                      @0x125e cls=0 tag=0x30 len=8 CONSTRUCTED
+                        @0x1260 INTEGER len=1 00
+                        @0x1263 INTEGER len=3 07a120
+                    @0x1268 cls=2 tag=0xa1 len=10 CONSTRUCTED
+                      @0x126a cls=0 tag=0x30 len=8 CONSTRUCTED
+                        @0x126c INTEGER len=1 00
+                        @0x126f INTEGER len=3 0186a0
+          @0x1274 cls=0 tag=0x30 len=13 CONSTRUCTED
+            @0x1276 OID 1.2.840.113549.1.1.11  [sha256WithRSAEncryption]
+            @0x1281 cls=0 tag=0x05 len=0 
+          @0x1283 cls=0 tag=0x03 len=257 0018d77906ac3f15f60be79f53201a8e935fbe81759de9e7003a3ba05798dfbc
+      @0x1388 cls=0 tag=0x31 len=1037 CONSTRUCTED
+        @0x138c cls=0 tag=0x30 len=1033 CONSTRUCTED
+          @0x1390 INTEGER len=1 01
+          @0x1393 cls=0 tag=0x30 len=147 CONSTRUCTED
+            @0x1396 cls=0 tag=0x30 len=124 CONSTRUCTED
+              @0x1398 cls=0 tag=0x31 len=11 CONSTRUCTED
+                @0x139a cls=0 tag=0x30 len=9 CONSTRUCTED
+                  @0x139c OID 2.5.4.6  []
+                  @0x13a1 PrintableString 'US'
+              @0x13a5 cls=0 tag=0x31 len=19 CONSTRUCTED
+                @0x13a7 cls=0 tag=0x30 len=17 CONSTRUCTED
+                  @0x13a9 OID 2.5.4.8  []
+                  @0x13ae PrintableString 'Washington'
+              @0x13ba cls=0 tag=0x31 len=16 CONSTRUCTED
+                @0x13bc cls=0 tag=0x30 len=14 CONSTRUCTED
+                  @0x13be OID 2.5.4.7  []
+                  @0x13c3 PrintableString 'Redmond'
+              @0x13cc cls=0 tag=0x31 len=30 CONSTRUCTED
+                @0x13ce cls=0 tag=0x30 len=28 CONSTRUCTED
+                  @0x13d0 OID 2.5.4.10  []
+                  @0x13d5 PrintableString 'Microsoft Corporation'
+              @0x13ec cls=0 tag=0x31 len=38 CONSTRUCTED
+                @0x13ee cls=0 tag=0x30 len=36 CONSTRUCTED
+                  @0x13f0 OID 2.5.4.3  []
+                  @0x13f5 PrintableString 'Microsoft Time-Stamp PCA 2010'
+            @0x1414 INTEGER len=19 33000002195eb2d85475f4b18d000100000219
+          @0x1429 cls=0 tag=0x30 len=13 CONSTRUCTED
+            @0x142b OID 2.16.840.1.101.3.4.2.1  [sha256]
+            @0x1436 cls=0 tag=0x05 len=0 
+          @0x1438 cls=2 tag=0xa0 len=330 CONSTRUCTED
+            @0x143c cls=0 tag=0x30 len=26 CONSTRUCTED
+              @0x143e OID 1.2.840.113549.1.9.3  [contentType]
+              @0x1449 cls=0 tag=0x31 len=13 CONSTRUCTED
+                @0x144b OID 1.2.840.113549.1.9.16.1.4  []
+            @0x1458 cls=0 tag=0x30 len=47 CONSTRUCTED
+              @0x145a OID 1.2.840.113549.1.9.4  [messageDigest]
+              @0x1465 cls=0 tag=0x31 len=34 CONSTRUCTED
+                @0x1467 OCTETSTRING len=32 0116ce333a956a18cb545abf0c8a03eaa8f062571e0872372b2c3b9ec83a05a1
+            @0x1489 cls=0 tag=0x30 len=250 CONSTRUCTED
+              @0x148c OID 1.2.840.113549.1.9.16.2.47  []
+              @0x1499 cls=0 tag=0x31 len=234 CONSTRUCTED
+                @0x149c cls=0 tag=0x30 len=231 CONSTRUCTED
+                  @0x149f cls=0 tag=0x30 len=228 CONSTRUCTED
+                    @0x14a2 cls=0 tag=0x30 len=189 CONSTRUCTED
+                      @0x14a5 OCTETSTRING len=32 dc917eb7dc4d72d44177d95d7ccd072bb208f323dfb72deee696f93639e6ed86
+                      @0x14c7 cls=0 tag=0x30 len=152 CONSTRUCTED
+                        @0x14ca cls=0 tag=0x30 len=128 CONSTRUCTED
+                          @0x14cd cls=2 tag=0xa4 len=126 CONSTRUCTED
+                            @0x14cf cls=0 tag=0x30 len=124 CONSTRUCTED
+                              @0x14d1 cls=0 tag=0x31 len=11 CONSTRUCTED
+                                @0x14d3 cls=0 tag=0x30 len=9 CONSTRUCTED
+                                  @0x14d5 OID 2.5.4.6  []
+                                  @0x14da PrintableString 'US'
+                              @0x14de cls=0 tag=0x31 len=19 CONSTRUCTED
+                                @0x14e0 cls=0 tag=0x30 len=17 CONSTRUCTED
+                                  @0x14e2 OID 2.5.4.8  []
+                                  @0x14e7 PrintableString 'Washington'
+                              @0x14f3 cls=0 tag=0x31 len=16 CONSTRUCTED
+                                @0x14f5 cls=0 tag=0x30 len=14 CONSTRUCTED
+                                  @0x14f7 OID 2.5.4.7  []
+                                  @0x14fc PrintableString 'Redmond'
+                              @0x1505 cls=0 tag=0x31 len=30 CONSTRUCTED
+                                @0x1507 cls=0 tag=0x30 len=28 CONSTRUCTED
+                                  @0x1509 OID 2.5.4.10  []
+                                  @0x150e PrintableString 'Microsoft Corporation'
+                              @0x1525 cls=0 tag=0x31 len=38 CONSTRUCTED
+                                @0x1527 cls=0 tag=0x30 len=36 CONSTRUCTED
+                                  @0x1529 OID 2.5.4.3  []
+                                  @0x152e PrintableString 'Microsoft Time-Stamp PCA 2010'
+                        @0x154d INTEGER len=19 33000002195eb2d85475f4b18d000100000219
+                    @0x1562 cls=0 tag=0x30 len=34 CONSTRUCTED
+                      @0x1564 OCTETSTRING len=32 f1c382aa34d7c18e2c88dad6924c0e3e1d443fe3aec136327c974fd6c3ef68e0
+          @0x1586 cls=0 tag=0x30 len=13 CONSTRUCTED
+            @0x1588 OID 1.2.840.113549.1.1.11  [sha256WithRSAEncryption]
+            @0x1593 cls=0 tag=0x05 len=0 
+          @0x1595 OCTETSTRING len=512 512d03c2858803403e6aef6ccce37366854c4728aba62272d885c93e3f8a4693...

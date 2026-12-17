@@ -1,0 +1,95 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+140094b00:     	mov	rax, rsp
+140094b03:     	mov	qword ptr [rax + 0x8], rbx
+140094b07:     	mov	qword ptr [rax + 0x10], rbp
+140094b0b:     	mov	qword ptr [rax + 0x18], rsi
+140094b0f:     	mov	qword ptr [rax + 0x20], rdi
+140094b13:     	push	r14
+140094b15:     	sub	rsp, 0x20
+140094b19:     	mov	rdi, rdx
+140094b1c:     	mov	rsi, r9
+140094b1f:     	movzx	edx, byte ptr [r8 + 0x110]
+140094b27:     	mov	rbx, r8
+140094b2a:     	mov	al, dl
+140094b2c:     	mov	rbp, rcx
+140094b2f:     	and	al, 0x3
+140094b31:     	cmp	al, 0x1
+140094b33:     	jne	0x140094c40 <.text+0x93c40>
+140094b39:     	and	dword ptr [r8 + 0x10c], 0x0
+140094b41:     	lea	rcx, [r8 + 0x8]
+140094b45:     	and	qword ptr [r8 + 0x130], 0x0
+140094b4d:     	mov	rdx, rdi
+140094b50:     	and	qword ptr [r8 + 0x138], 0x0
+140094b58:     	and	qword ptr [r8 + 0x128], 0x0
+140094b60:     	mov	qword ptr [r8], rdi
+140094b63:     	mov	qword ptr [r8 + 0x170], r9
+140094b6a:     	mov	r8d, 0xf8
+140094b70:     	call	0x14008a13c <.text+0x8913c>
+140094b75:     	mov	r8d, dword ptr [rdi + 0x30]
+140094b79:     	lea	r14, [rbx + 0x100]
+140094b80:     	mov	edx, dword ptr [rbx + 0x108]
+140094b86:     	cmp	r8d, edx
+140094b89:     	jbe	0x140094bc1 <.text+0x93bc1>
+140094b8b:     	mov	rcx, qword ptr [r14]
+140094b8e:     	call	0x140089b80 <.text+0x88b80>
+140094b93:     	lea	rcx, [rip + 0x3b706]    # 0x1400d02a0 <.text+0xcf2a0>
+140094b9a:     	call	0x1400894cc <.text+0x884cc>
+140094b9f:     	mov	r9d, dword ptr [rdi + 0x30]
+140094ba3:     	mov	edx, eax
+140094ba5:     	mov	r8, r14
+140094ba8:     	mov	rcx, rbp
+140094bab:     	call	0x1400897b8 <.text+0x887b8>
+140094bb0:     	test	eax, eax
+140094bb2:     	jne	0x140094c1d <.text+0x93c1d>
+140094bb4:     	mov	eax, dword ptr [rdi + 0x30]
+140094bb7:     	mov	dword ptr [rbx + 0x108], eax
+140094bbd:     	mov	r8d, dword ptr [rdi + 0x30]
+140094bc1:     	mov	rdx, qword ptr [rdi + 0x28]
+140094bc5:     	mov	rcx, qword ptr [r14]
+140094bc8:     	call	0x14008a13c <.text+0x8913c>
+140094bcd:     	lea	rcx, [rbx + 0x178]
+140094bd4:     	mov	r9, rdi
+140094bd7:     	mov	r8, rsi
+140094bda:     	mov	rdx, rbp
+140094bdd:     	call	0x140095c14 <.text+0x94c14>
+140094be2:     	mov	edi, eax
+140094be4:     	test	eax, eax
+140094be6:     	jne	0x140094bfd <.text+0x93bfd>
+140094be8:     	call	0x140089d10 <.text+0x88d10>
+140094bed:     	or	byte ptr [rbx + 0x110], 0x2
+140094bf4:     	mov	qword ptr [rbx + 0x128], rax
+140094bfb:     	jmp	0x140094c19 <.text+0x93c19>
+140094bfd:     	test	byte ptr [rip + 0x6744c], 0x8 # 0x1400fc050
+140094c04:     	je	0x140094c19 <.text+0x93c19>
+140094c06:     	lea	rdx, [rip + 0x13e43]    # 0x1400a8a50 <.text+0xa7a50>
+140094c0d:     	lea	rcx, [rip + 0x3b6dc]    # 0x1400d02f0 <.text+0xcf2f0>
+140094c14:     	call	0x1400a7a71 <.text+0xa6a71>
+140094c19:     	mov	eax, edi
+140094c1b:     	jmp	0x140094c64 <.text+0x93c64>
+140094c1d:     	test	byte ptr [rip + 0x6742c], 0x8 # 0x1400fc050
+140094c24:     	je	0x140094c39 <.text+0x93c39>
+140094c26:     	lea	rdx, [rip + 0x13e23]    # 0x1400a8a50 <.text+0xa7a50>
+140094c2d:     	lea	rcx, [rip + 0x3b67c]    # 0x1400d02b0 <.text+0xcf2b0>
+140094c34:     	call	0x1400a7a71 <.text+0xa6a71>
+140094c39:     	mov	eax, 0xc000009a
+140094c3e:     	jmp	0x140094c64 <.text+0x93c64>
+140094c40:     	test	byte ptr [rip + 0x67409], 0x8 # 0x1400fc050
+140094c47:     	je	0x140094c5f <.text+0x93c5f>
+140094c49:     	mov	r8d, edx
+140094c4c:     	lea	rcx, [rip + 0x3b60d]    # 0x1400d0260 <.text+0xcf260>
+140094c53:     	lea	rdx, [rip + 0x13df6]    # 0x1400a8a50 <.text+0xa7a50>
+140094c5a:     	call	0x1400a7a71 <.text+0xa6a71>
+140094c5f:     	mov	eax, 0xc0000184
+140094c64:     	mov	rbx, qword ptr [rsp + 0x30]
+140094c69:     	mov	rbp, qword ptr [rsp + 0x38]
+140094c6e:     	mov	rsi, qword ptr [rsp + 0x40]
+140094c73:     	mov	rdi, qword ptr [rsp + 0x48]
+140094c78:     	add	rsp, 0x20
+140094c7c:     	pop	r14
+140094c7e:     	ret
+140094c7f:     	int3

@@ -1,0 +1,12 @@
+cabs/cab1/usbwifi_ndis650.sys magic 0x20b cert_off 0x106000 cert_len 17896 file_len 1091048
+    sha256 0d4fd355670f7be87a8227b5162bca012b43e8078acb1322043f7b3ef23ebf8c
+    sha1 cbd1bc3b4f9feb927a7186dde5502d7f623e51c3
+cabs/cab2/usbwifi_ndis650.sys magic 0x10b cert_off 0xf2a00 cert_len 17416 file_len 1011208
+    sha256 b2c7ec385db6be6096a6d76fc47bf35b4f0d036565c3694742d5d11a30c940f4
+    sha1 3f1bbfc0c33d368dc61abed0ca90285833b5f262
+cabs/cab3/usbwifi_ndis620.sys magic 0x20b cert_off 0xdd000 cert_len 14368 file_len 919584
+    sha256 c1a9064b39587cf8d4e24f97c2da153308d0697a79f818833da80fdbf1c068a2
+    sha1 743db2b460bc6268e37754f26de15c659a3dfc5c
+cabs/cab4/usbwifi_ndis620.sys magic 0x10b cert_off 0xd2400 cert_len 14368 file_len 875552
+    sha256 ffceb45a35fcda40d17eb8c62300bae66157050ba862ba518d72b82084ff338c
+    sha1 17619c73bd63f47f1e8bcc1707936770b774cc02

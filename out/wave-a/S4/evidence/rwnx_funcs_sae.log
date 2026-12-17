@@ -1,0 +1,144 @@
+=== func 0x90E80..0x9128E (1038 bytes) 
+  0x90E9A lea str 0xCEA10 'WDI_OID_SET_SAE_AUTH_PARAMS'
+  0x90EA8 lea str 0xA8A50 'ZTOP'
+  0x90EC3 lea str 0xC67F0 '[%s]==========> %s'
+  0x90ECD call -> 0xA7A71  
+  0x90EF7 call -> 0x89B80  
+  0x90F40 lea str 0xCD3B0 '[WARNING]'
+  0x90F4A lea str 0xC6710 '[%s]%s%s(): '
+  0x90F51 call -> 0xA7A71  
+  0x90F5A lea str 0xCEB30 '[%s][SAE] Invalid SAERequestType: %d'
+  0x90F64 call -> 0xA7A71  
+  0x90FB8 lea str 0xCEA10 'WDI_OID_SET_SAE_AUTH_PARAMS'
+  0x90FC2 lea str 0xC48E0 '[%s]<========== %s'
+  0x90FC9 call -> 0xA7A71  
+  0x91010 lea str 0xC6710 '[%s]%s%s(): '
+  0x91017 call -> 0xA7A71  
+  0x91023 lea str 0xCEB00 '[%s][SAE] SAERequestType: %d, SAEStatus: %d'
+  0x91031 call -> 0xA7A71  
+  0x9105A lea str 0xC6710 '[%s]%s%s(): '
+  0x91061 call -> 0xA7A71  
+  0x9106D lea str 0xCEAC0 '[%s][SAE] Invalid SAERequestType: %d, SAEStatus: %d'
+  0x9107B call -> 0xA7A71  
+  0x910A9 lea str 0xC6710 '[%s]%s%s(): '
+  0x910B0 call -> 0xA7A71  
+  0x910B8 lea str 0xCEA90 '[%s]====> WDI_SAE_REQUEST_TYPE_CONFIRM_REQUEST'
+  0x910BF call -> 0xA7A71  
+  0x910C7 lea str 0xCEA10 'WDI_OID_SET_SAE_AUTH_PARAMS'
+  0x910D7 call -> 0x894CC  
+  0x910E7 call -> 0x897B8  
+  0x91131 lea str 0xC6710 '[%s]%s%s(): '
+  0x91138 call -> 0xA7A71  
+  0x91140 lea str 0xCEA30 '[%s]====> WDI_SAE_REQUEST_TYPE_COMMIT_REQUEST'
+  0x91147 call -> 0xA7A71  
+  0x911B2 lea str 0xCEA10 'WDI_OID_SET_SAE_AUTH_PARAMS'
+  0x911BC lea str 0xCD3B0 '[WARNING]'
+  0x911C3 lea str 0xC6710 '[%s]%s%s(): '
+  0x911CA call -> 0xA7A71  
+  0x911D4 lea str 0xCEA60 '[%s][SAE] Unsupported GroupID: %d'
+  0x91212 lea str 0xCEA10 'WDI_OID_SET_SAE_AUTH_PARAMS'
+  0x91219 call -> 0x894CC  
+  0x91229 call -> 0x897B8  
+  0x9125A call -> 0xA81C0  
+  0x9126F call -> 0xA81C0  
+  0x91284 call -> 0xA81C0  
+RVA 0x894CC: NOT in pdata
+=== func 0x897B8..0x89809 (81 bytes) 
+  0x897DA call -> 0x9B3F9  
+=== func 0x58BA4..0x58E82 (734 bytes) 
+  0x58C89 lea str 0xC11F0 '[INFO]%s: %pM unexpected authentication state: alg %d (expected %d) transact %d (expected %d)'
+  0x58C90 call -> 0xA7A71  
+  0x58C9C call -> 0xA7AA0  
+  0x58CDB call -> 0x7F85C  
+  0x58D16 lea str 0xC1250 '[INFO]%s: %pM denied authentication (status %d)'
+  0x58D1D call -> 0xA7A71  
+  0x58D27 call -> 0x54B24  
+  0x58DA0 lea str 0xC09C0 'D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\mlme.c'
+  0x58DA7 lea str 0xBD6C0 '%s(%d): WARN'
+  0x58DAE call -> 0xA7A71  
+  0x58DBA lea str 0xC1290 'invalid auth alg %d'
+  0x58DC5 call -> 0xA7A71  
+  0x58DDF call -> 0x54184  
+  0x58E3A lea str 0xC12B0 '[INFO]%s: SAE peer confirmed'
+  0x58E41 call -> 0xA7A71  
+  0x58E5E call -> 0x56050  
+  0x58E78 call -> 0x7F85C  
+=== func 0x8520C..0x8552E (802 bytes) 
+  0x8523F lea str 0xBD720 '!(!wiphy)'
+  0x8524A lea str 0xBFC60 'D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\cfg80211\\core.h'
+  0x85251 lea str 0xA8AA0 '%s(%d): Soft assertion failed'
+  0x85258 call -> 0xA7A71  
+  0x8530D call -> 0x71C7C  
+  0x85337 call -> 0x71C8C  
+  0x85350 call -> 0x71C8C  
+  0x85379 call -> 0x71C8C  
+  0x85388 call -> 0x71C8C  
+  0x853B5 call -> 0x71C7C  
+  0x853CD lea str 0xC91B0 'cfg80211_sme_rx_auth'
+  0x853D4 lea str 0xA8A50 'ZTOP'
+  0x853DB lea str 0xC91D0 '[%s][ERR]%s, reauth timeout'
+  0x853E2 call -> 0xA7A71  
+  0x853F2 call -> 0xA80C0  
+  0x8541D call -> 0xA80C0  
+  0x85450 call -> 0x83698  
+  0x854D9 lea str 0xC91F0 'SAE: Unexpected auth transaction number: %u'
+  0x854E0 call -> 0xA7A71  
+  0x85508 call -> 0x75098  
+=== func 0x75968..0x75E75 (1293 bytes) 
+  0x759BA lea str 0xBD720 '!(!wiphy)'
+  0x759C5 lea str 0xBFC60 'D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\cfg80211\\core.h'
+  0x759CC lea str 0xA8AA0 '%s(%d): Soft assertion failed'
+  0x759D3 call -> 0xA7A71  
+  0x759F5 lea str 0xC5C40 'IHV_Infra_Set_Connect'
+  0x75A0D lea str 0xA8A50 'ZTOP'
+  0x75A14 lea str 0xAAD10 '[%s][DBG]>>>[%s] entry'
+  0x75A1B call -> 0xA7A71  
+  0x75A2D call -> 0xA80C0  
+  0x75A6F lea str 0xC5C60 '[%s][INFO]%s bssid %02x:%02x:%02x:%02x:%02x:%02x'
+  0x75A7A lea str 0xA8A50 'ZTOP'
+  0x75A8E call -> 0xA7A71  
+  0x75AA1 lea str 0xA8A50 'ZTOP'
+  0x75AAC lea str 0xC5CA0 '[%s][INFO]%s ssid %s [%d]'
+  0x75AB8 call -> 0xA7A71  
+  0x75AF1 call -> 0x77B4C  
+  0x75AFE call -> 0x7708C  
+  0x75B33 call -> 0x756EC  [@USVWATAVAWH]
+  0x75B3B lea str 0xC5C40 'IHV_Infra_Set_Connect'
+  0x75B4A lea str 0xA8A50 'ZTOP'
+  0x75B53 lea str 0xC5CC0 '[%s][INFO]%s privacy %d'
+  0x75B67 call -> 0xA7A71  
+  0x75BA6 lea str 0xC5D20 '===> WLAN_CIPHER_SUITE_CCMP'
+  0x75BAD call -> 0xA7A71  
+  0x75BD7 lea str 0xC5D40 '===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)'
+  0x75BDE call -> 0xA7A71  
+  0x75C83 lea str 0xC5D80 '===> WLAN_CIPHER_SUITE_TKIP'
+  0x75C8A call -> 0xA7A71  
+  0x75CDB lea str 0xC5DA0 '===> Unknown UnicastAlgorithm = %d'
+  0x75CE2 call -> 0xA7A71  
+  0x75CFE lea str 0xC5CE0 '===> WLAN_CIPHER_SUITE_WEP40 or WLAN_CIPHER_SUITE_WEP104'
+  0x75D05 call -> 0xA7A71  
+  0x75D2B call -> 0x8B2E8  
+  0x75DDE call -> 0x843E8  
+  0x75DF1 call -> 0x8B2C8  
+  0x75DF9 lea str 0xC5C40 'IHV_Infra_Set_Connect'
+  0x75E00 lea str 0xA8A50 'ZTOP'
+  0x75E07 lea str 0xC5DD0 '[%s][ERR]%s cfg80211_connect fail. ret %d'
+  0x75E0E call -> 0xA7A71  
+  0x75E2F lea str 0xC5C40 'IHV_Infra_Set_Connect'
+  0x75E36 lea str 0xA8A50 'ZTOP'
+  0x75E3D lea str 0xAAD40 '[%s][DBG]<<<[%s] exit'
+  0x75E44 call -> 0xA7A71  
+  0x75E55 call -> 0xA7AA0  
+=== func 0x7543C..0x754BE (130 bytes) 
+  0x75494 lea str 0xA8A50 'ZTOP'
+  0x7549B lea str 0xC5E20 '[%s]SAESemaphore released'
+  0x754A2 call -> 0xA7A71  
+=== func 0x9ABEC..0x9AD39 (333 bytes) 
+  0x9AC41 call -> 0xA80C0  
+  0x9AC9F call -> 0xA328C  
+  0x9ACAA lea str 0xD2030 'GenerateWdiIndicationSaeAuthParamsNeeded failed with status 0x%08X'
+  0x9ACB1 call -> 0xA7A71  
+  0x9ACDB lea str 0xD2010 'Invalid trans value: %d'
+  0x9AD08 call -> 0x94224  
+  0x9AD11 call -> 0xA77F0  
+  0x9AD1D call -> 0xA7AA0  

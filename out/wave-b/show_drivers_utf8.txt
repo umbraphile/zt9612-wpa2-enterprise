@@ -1,0 +1,79 @@
+
+Interface name: Беспроводная сеть
+
+    Driver                    : Intel(R) Wi-Fi 6 AX201 160MHz
+    Vendor                    : Intel Corporation
+    Provider                  : Intel
+    Date                      : 14.08.2022
+    Version                   : 22.160.0.4
+    INF file                  : oem11.inf
+    Type                      : Native Wi-Fi Driver
+    Radio types supported     : 802.11b 802.11g 802.11n 802.11a 802.11ac 802.11ax
+    FIPS 140 mode supported   : Yes
+    802.11w Management Frame Protection supported : Yes
+    Hosted network supported  : No
+    Authentication and cipher supported in infrastructure mode:
+                                Open             None
+                                Open             WEP-40bit
+                                Open             WEP-104bit
+                                Open             WEP
+                                WPA-Enterprise   TKIP
+                                WPA-Enterprise   CCMP
+                                WPA-Personal     TKIP
+                                WPA-Personal     CCMP
+                                WPA2-Enterprise  TKIP
+                                WPA2-Enterprise  CCMP
+                                WPA2-Personal    TKIP
+                                WPA2-Personal    CCMP
+                                Open             Vendor defined
+                                WPA3-Personal    CCMP
+                                Vendor defined   Vendor defined
+                                WPA3-Enterprise 192 Bits GCMP-256
+                                OWE              CCMP
+    Number of supported bands : 2
+                                2.4 GHz [ 0 MHz - 0 MHz]
+                                5 GHz [ 0 MHz - 0 MHz]
+    IHV service present       : Yes
+    IHV adapter OUI           : [00 00 00], type: [00]
+    IHV extensibility DLL path: C:\WINDOWS\system32\IntelIHVRouter10.dll
+    IHV UI extensibility ClSID: {00000000-0000-0000-0000-000000000000}
+    IHV diagnostics CLSID     : {00000000-0000-0000-0000-000000000000}
+
+Interface name: Беспроводная сеть 2
+
+    Driver                    : USB 802.11AX Wireless Adapter
+    Vendor                    : ZTOP Microelectronics Corporation
+    Provider                  : ZTOP Microelectronics Corporation
+    Date                      : 11.06.2026
+    Version                   : 22.52.6.815
+    INF file                  : oem150.inf
+    Type                      : Native Wi-Fi Driver
+    Radio types supported     : 802.11n 802.11g 802.11b 802.11ac 802.11ax 802.11n 802.11a
+    FIPS 140 mode supported   : Yes
+    802.11w Management Frame Protection supported : Yes
+    Hosted network supported  : No
+    Authentication and cipher supported in infrastructure mode:
+                                Open             None
+                                WPA2-Personal    CCMP
+                                Open             WEP-40bit
+                                Open             WEP-104bit
+                                Open             WEP
+                                WPA-Enterprise   TKIP
+                                WPA-Personal     TKIP
+                                WPA2-Enterprise  TKIP
+                                WPA2-Personal    TKIP
+                                WPA-Enterprise   CCMP
+                                WPA-Personal     CCMP
+                                WPA2-Enterprise  CCMP
+                                Vendor defined   WEP-40bit
+                                Vendor defined   WEP-104bit
+                                Vendor defined   TKIP
+                                Vendor defined   CCMP
+                                Vendor defined   Vendor defined
+                                Vendor defined   Vendor defined
+                                WPA3-Personal    CCMP
+    Number of supported bands : 2
+                                2.4 GHz [ 0 MHz - 0 MHz]
+                                5 GHz [ 0 MHz - 0 MHz]
+    Wireless Display Supported: Yes (Graphics Driver: Yes, Wi-Fi Driver: Yes)
+

@@ -1,0 +1,13 @@
+--- /dev/fd/63	2026-12-17 18:23:37.000000000 +0200
++++ /dev/fd/62	2026-12-17 18:23:37.000000000 +0200
+@@ -9,8 +9,8 @@
+ ClassGuid	= {4d36e972-e325-11ce-bfc1-08002be10318}
+ Provider    = %ZTOP%
+ PnpLockdown = 1
+-CatalogFile	= usbwifi_ndis650.cat
+-DriverVer = 06/11/2026,22.52.6.815
++CatalogFile	= usbwifi_ndis650_patched.cat
++DriverVer = 12/17/2026,22.52.6.816
+ 
+ [DestinationDirs]
+ ZTOP.CopyFiles          = 12

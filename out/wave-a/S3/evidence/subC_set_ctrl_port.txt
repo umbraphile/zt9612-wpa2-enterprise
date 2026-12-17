@@ -1,0 +1,48 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+1400775ac:     	mov	rax, rsp
+1400775af:     	mov	qword ptr [rax + 0x8], rbx
+1400775b3:     	mov	qword ptr [rax + 0x10], rbp
+1400775b7:     	mov	qword ptr [rax + 0x18], rsi
+1400775bb:     	mov	qword ptr [rax + 0x20], rdi
+1400775bf:     	push	r14
+1400775c1:     	sub	rsp, 0xd0
+1400775c8:     	mov	rbx, qword ptr [rcx + 0x48948]
+1400775cf:     	mov	rsi, rdx
+1400775d2:     	mov	rdi, qword ptr [rcx + 0x48958]
+1400775d9:     	mov	rbp, rcx
+1400775dc:     	movzx	r14d, r8b
+1400775e0:     	lea	rcx, [rsp + 0x30]
+1400775e5:     	xor	edx, edx
+1400775e7:     	mov	r8d, 0xa0
+1400775ed:     	call	0x1400a80c0 <.text+0xa70c0>
+1400775f2:     	mov	eax, dword ptr [rsp + 0x44]
+1400775f6:     	lea	r9, [rsp + 0x30]
+1400775fb:     	mov	ecx, 0x2
+140077600:     	test	r14b, r14b
+140077603:     	mov	dword ptr [rsp + 0x40], ecx
+140077607:     	mov	r8, rsi
+14007760a:     	cmovne	eax, ecx
+14007760d:     	mov	rcx, qword ptr [rbp + 0x48940]
+140077614:     	mov	dword ptr [rsp + 0x44], eax
+140077618:     	mov	rax, qword ptr [rbx + 0x88]
+14007761f:     	mov	rdx, qword ptr [rdi + 0x3b0]
+140077626:     	call	qword ptr [rip + 0x5bd0c] # 0x1400d3338
+14007762c:     	test	eax, eax
+14007762e:     	je	0x140077646 <.text+0x76646>
+140077630:     	mov	r8d, r14d
+140077633:     	lea	rdx, [rip + 0x31416]    # 0x1400a8a50 <.text+0xa7a50>
+14007763a:     	lea	rcx, [rip + 0x4ef0f]    # 0x1400c6550 <.text+0xc5550>
+140077641:     	call	0x1400a7a71 <.text+0xa6a71>
+140077646:     	lea	r11, [rsp + 0xd0]
+14007764e:     	mov	rbx, qword ptr [r11 + 0x10]
+140077652:     	mov	rbp, qword ptr [r11 + 0x18]
+140077656:     	mov	rsi, qword ptr [r11 + 0x20]
+14007765a:     	mov	rdi, qword ptr [r11 + 0x28]
+14007765e:     	mov	rsp, r11
+140077661:     	pop	r14
+140077663:     	ret

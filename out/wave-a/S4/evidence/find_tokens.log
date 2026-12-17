@@ -1,0 +1,42 @@
+b'C:\\Windows\\Temp\\service_log.txt'                   first=0x1d42c    count=1
+b'[usbsrvc] '                                           first=0x1d46f    count=1
+b'[eject] '                                             first=NOT_FOUND  count=0
+b'usbwifi_ndis'                                         first=0x1d5b8    count=1
+b'usbwifi_ndis650'                                      first=NOT_FOUND  count=0
+b'usbwifi_ndis620'                                      first=NOT_FOUND  count=0
+b'zt9101d_drv'                                          first=0x1d5c8    count=1
+b'ZTfilter'                                             first=NOT_FOUND  count=0
+b'\\inf\\oem%d.inf'                                     first=0x1d5d4    count=2
+b'VID_%04X&PID_%04X'                                    first=0x1d5f4    count=1
+b'\\\\.\\?:'                                            first=0x1d608    count=1
+b'?:\\'                                                 first=0x1d610    count=1
+b'starting'                                             first=0x1d614    count=1
+b'Ztopusbswsrvc'                                        first=0x1c2a6    count=3
+b'Ztopbtswsrvc'                                         first=NOT_FOUND  count=0
+b'ZTopBT'                                               first=NOT_FOUND  count=0
+b'Global\\ZTopProcMsg'                                  first=0x1d638    count=1
+b'receive msg from install exe'                         first=0x1d64c    count=1
+b'map view file failed'                                 first=0x1d66c    count=1
+b'open file mapping failed'                             first=0x1d68c    count=1
+b'wait finish'                                          first=0x1d6b0    count=1
+b'SetServiceStatus failed'                              first=0x1d6bc    count=1
+b'stopped'                                              first=0x1d6d8    count=1
+b'\\service_log.txt'                                    first=0x1d43b    count=1
+b'PnPInstanceId'                                        first=NOT_FOUND  count=0
+b'</name>'                                              first=NOT_FOUND  count=0
+b'<name>'                                               first=NOT_FOUND  count=0
+b'MI_'                                                  first=NOT_FOUND  count=0
+b'SYSTEM\\CurrentControlSet\\Control\\Network'          first=NOT_FOUND  count=0
+b'DeviceIoControl'                                      first=NOT_FOUND  count=0
+b'OpenSCManager'                                        first=NOT_FOUND  count=0
+b'CreateService'                                        first=NOT_FOUND  count=0
+b'WlanSetProfile'                                       first=NOT_FOUND  count=0
+b'WlanSetInterface'                                     first=NOT_FOUND  count=0
+b'OID_WDI'                                              first=NOT_FOUND  count=0
+b'WPA3'                                                 first=NOT_FOUND  count=0
+b'SAE'                                                  first=NOT_FOUND  count=0
+b'802.1X'                                               first=NOT_FOUND  count=0
+b'Enterprise'                                           first=NOT_FOUND  count=0
+b'Bluetooth'                                            first=NOT_FOUND  count=0
+data VID/PID table @0x1d424: 0b 35 12 96 0b 35 26 61 43 3a 5c 57 69 6e 64 6f
+file size 138704

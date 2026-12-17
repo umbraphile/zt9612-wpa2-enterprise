@@ -1,0 +1,744 @@
+send wrappers (func_rva -> name): 45
+  func 0x4D40 rwnx_send_add_chanctx
+  func 0x4EE0 rwnx_send_add_if
+  func 0x4FF0 rwnx_send_ba_add
+  func 0x50F0 rwnx_send_ba_del
+  func 0x5200 rwnx_send_cancel_roc
+  func 0x52C0 rwnx_send_cfg_rssi_req
+  func 0x537C rwnx_send_dbg_set_mod_filter_req
+  func 0x5450 rwnx_send_dbg_set_sev_filter_req
+  func 0x5530 rwnx_send_del_chanctx
+  func 0x5600 rwnx_send_dtim_req
+  func 0x56A0 rwnx_send_key_add
+  func 0x5860 rwnx_send_key_del
+  func 0x5900 rwnx_send_link_chanctx
+  func 0x59F4 rwnx_send_msg
+  func 0x5B30 rwnx_send_remove_if
+  func 0x5BD0 rwnx_send_reset
+  func 0x5C60 rwnx_send_roc
+  func 0x5D80 rwnx_send_scan_cancel_req
+  func 0x5E60 rwnx_send_scan_req
+  func 0x60D0 rwnx_send_scan_state_req
+  func 0x6150 rwnx_send_sched_chanctx
+  func 0x6250 rwnx_send_set_beacon_int
+  func 0x6300 rwnx_send_set_br
+  func 0x63C0 rwnx_send_set_bss_color
+  func 0x64A0 rwnx_send_set_bssid
+  func 0x6710 rwnx_send_set_edca
+  func 0x67E0 rwnx_send_set_filter
+  func 0x6930 rwnx_send_set_idle
+  func 0x69D0 rwnx_send_set_mode
+  func 0x6AA0 rwnx_send_set_mu_edca
+  func 0x6B40 rwnx_send_set_power
+  func 0x6C00 rwnx_send_set_ps_mode
+  func 0x6CA0 rwnx_send_set_ps_options
+  func 0x6D70 rwnx_send_set_slottime
+  func 0x6E10 rwnx_send_set_vif_state
+  func 0x6EE0 rwnx_send_sta_add
+  func 0x6F70 rwnx_send_sta_del
+  func 0x7010 rwnx_send_sta_rc_update
+  func 0x7100 rwnx_send_start
+  func 0x7200 rwnx_send_sw_scan_end_req
+  func 0x7260 rwnx_send_sw_scan_start_req
+  func 0x72C0 rwnx_send_tim_update
+  func 0x7390 rwnx_send_unlink_chanctx
+  func 0x7460 rwnx_send_update_chanctx
+  func 0x7600 rwnx_send_version_req
+
+SAE/auth/key strings: 229
+
+ascii rva=0xA8870 off=0xA7C70 len=16 'rwnx_ops_set_key'
+   insn 0x21F6 func 0x21c0
+
+ascii rva=0xA8890 off=0xA7C90 len=7 'key_add'
+   insn 0x24B0 func 0x21c0
+
+ascii rva=0xA94C0 off=0xA88C0 len=17 'rwnx_send_key_add'
+   insn 0x56D5 func 0x56a0
+   insn 0x57DC func 0x56a0
+   calls rwnx_send_*: {'0x56a0': ['rwnx_send_msg']}
+
+ascii rva=0xA94E0 off=0xA88E0 len=79 '[%s][DBG]%s: sta_idx:%d key_idx:%d inst_nbr:%d cipher:%d pairwise:%d key_len:%d'
+   insn 0x5806 func 0x56a0
+   insn 0x1F7A3 func 0x1f6d4
+   calls rwnx_send_*: {'0x56a0': ['rwnx_send_msg']}
+
+ascii rva=0xA9540 off=0xA8940 len=17 'rwnx_send_key_del'
+   insn 0x587F func 0x5860
+   calls rwnx_send_*: {'0x5860': ['rwnx_send_msg']}
+
+ascii rva=0xA9590 off=0xA8990 len=19 'rwnx_send_set_power'
+   insn 0x6B70 func 0x6b40
+   calls rwnx_send_*: {'0x6b40': ['rwnx_send_msg']}
+
+ascii rva=0xA9D50 off=0xA9150 len=24 'ztop_send_power_down_msg'
+   insn 0x7D59 func 0x7d40
+   calls rwnx_send_*: {'0x7d40': ['rwnx_send_msg']}
+
+ascii rva=0xAA520 off=0xA9920 len=86 '[%s][INFO][%s][SN:%04d]tx vip frame_type:%d to %pM([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)'
+   insn 0xA297 func 0xa20c
+
+ascii rva=0xAA580 off=0xA9980 len=49 '[%s][INFO][%s]tx key frame_type: %s(sn:%u) to %pM'
+   insn 0xA42B func 0xa20c
+
+ascii rva=0xAA5C0 off=0xA99C0 len=49 '[%s][WARN][%s]tx key frame_type: %s(sn:%u) to %pM'
+   insn 0xA38A func 0xa20c
+
+ascii rva=0xAAF30 off=0xAA330 len=26 '[%s][ERR]key_sram_index=%x'
+   insn 0xB317 func 0xb288
+
+ascii rva=0xAAF50 off=0xAA350 len=22 '[%s][ERR]key_sram_v=%x'
+   insn 0xB32B func 0xb288
+
+ascii rva=0xB0140 off=0xAF540 len=68 '[%s][ERR]rrm edca can not parse valid vif from input params:%s power'
+   insn 0x13C7F func 0x13a50
+
+ascii rva=0xB0190 off=0xAF590 len=109 '[%s][DBG]rrm sr:: idx:%d sta:%d auser:%d pkt:%d fixed:%d sr_mode:%d enable:%d present:%d disallow:%d power:%d'
+   insn 0x13D59 func 0x13a50
+
+ascii rva=0xB11D0 off=0xB05D0 len=96 '[%s][INFO][%s][SN:%04d]rx vip frame_type:%d to %pM from %pM ([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)'
+   insn 0x18272 func 0x181f4
+
+ascii rva=0xB1240 off=0xB0640 len=58 '[%s][WARN][%s]rx key frame_type: %s(sn:%u) to %pM from %pM'
+   insn 0x18115 func 0x18000
+
+ascii rva=0xB3960 off=0xB2D60 len=4 'auth'
+   insn 0x1C8B2 func None
+
+ascii rva=0xB3990 off=0xB2D90 len=6 'deauth'
+   insn 0x1C8DF func None
+
+ascii rva=0xB4D90 off=0xB4190 len=33 '[%s][ERR]alloc set power msg fail'
+   insn 0x1FF8D func 0x1ff4c
+
+ascii rva=0xB4DC0 off=0xB41C0 len=27 '[%s][ERR]set power msg fail'
+   insn 0x1FFD7 func 0x1ff4c
+
+ascii rva=0xB4F20 off=0xB4320 len=31 '[%s][ERR]alloc add key msg fail'
+   insn 0x1F713 func 0x1f6d4
+
+ascii rva=0xB4F50 off=0xB4350 len=16 'ztop_msg_key_add'
+   insn 0x1F7BA func 0x1f6d4
+
+ascii rva=0xB4F70 off=0xB4370 len=21 '[%s][ERR]add key fail'
+   insn 0x1F7F8 func 0x1f6d4
+
+ascii rva=0xB4F90 off=0xB4390 len=31 '[%s][ERR]alloc del key msg fail'
+   insn 0x1F865 func 0x1f838
+
+ascii rva=0xB4FC0 off=0xB43C0 len=21 '[%s][ERR]del key fail'
+   insn 0x1F8A4 func 0x1f838
+
+ascii rva=0xB7B90 off=0xB6F90 len=34 '[%s][ERR]efuse get power_cal error'
+   insn 0x24F63 func 0x24f20
+
+ascii rva=0xB7BC0 off=0xB6FC0 len=10 'power_cal:'
+   insn 0x24F77 func 0x24f20
+
+ascii rva=0xB7BE0 off=0xB6FE0 len=32 '[%s][INFO]efuse get power_cal OK'
+   insn 0x24FCE func 0x24f20
+
+ascii rva=0xB7C50 off=0xB7050 len=40 '[%s][ERR]efuse set power_cal parse error'
+   insn 0x25087 func 0x25000
+
+ascii rva=0xB7C80 off=0xB7080 len=34 '[%s][ERR]efuse set power_cal error'
+   insn 0x250D4 func 0x25000
+
+ascii rva=0xB7CB0 off=0xB70B0 len=32 '[%s][INFO]efuse set power_cal OK'
+   insn 0x250DD func 0x25000
+
+ascii rva=0xB8580 off=0xB7980 len=52 '[%s][ERR]dump mem byte_num is lower or equal than 0.'
+   insn 0x26D53 func 0x26c78
+   insn 0x27034 func 0x26f54
+   insn 0x272ED func 0x2723c
+
+ascii rva=0xB86B0 off=0xB7AB0 len=59 '[%s][ERR]dump mem max byte_num [%d] should be lower than %d'
+   insn 0x27320 func 0x2723c
+
+ascii rva=0xB8ED0 off=0xB82D0 len=5 'lower'
+
+ascii rva=0xB9E70 off=0xB9270 len=5 'power'
+   insn 0x28294 func 0x28170
+
+ascii rva=0xBB3C0 off=0xBA7C0 len=8 'power_on'
+   insn 0x2BBCC func 0x2bba4
+
+ascii rva=0xBB400 off=0xBA800 len=13 'soft power_on'
+   insn 0x2BC22 func 0x2bba4
+
+ascii rva=0xBB410 off=0xBA810 len=13 'hard power_on'
+   insn 0x2BC29 func 0x2bba4
+
+ascii rva=0xBB420 off=0xBA820 len=27 '[%s][INFO]power_on mode: %s'
+   insn 0x2BC37 func 0x2bba4
+
+ascii rva=0xBB4F0 off=0xBA8F0 len=35 '[%s][INFO]suspend state to power on'
+   insn 0x2BD29 func 0x2bba4
+
+ascii rva=0xBB520 off=0xBA920 len=40 '[%s][INFO]dev:%s first state to power on'
+   insn 0x2BD6B func 0x2bba4
+
+ascii rva=0xBB550 off=0xBA950 len=42 '[%s][INFO]dev:%s wait for auto power on...'
+   insn 0x2BD81 func 0x2bba4
+
+ascii rva=0xBB580 off=0xBA980 len=77 '[%s][WARN]dev:%s check bit9 power_on_ready == 1 done. addr = 0x%x, val = 0x%x'
+   insn 0x2BDCA func 0x2bba4
+
+ascii rva=0xBB600 off=0xBAA00 len=29 '[%s][ERR]dev:%s power on fail'
+   insn 0x2BE1B func 0x2bba4
+
+ascii rva=0xBB620 off=0xBAA20 len=33 '[%s][INFO]dev:%s power on success'
+   insn 0x2BE29 func 0x2bba4
+
+ascii rva=0xBB880 off=0xBAC80 len=30 '[%s][WARN]power on fail cnt:%u'
+   insn 0x2C261 func 0x2c1c8
+
+ascii rva=0xBBC30 off=0xBB030 len=44 '[%s][ERR]dev_id[%d] send power_down msg fail'
+   insn 0x2C566 func 0x2c50c
+   calls rwnx_send_*: {'0x2c50c': ['rwnx_send_reset']}
+
+ascii rva=0xBD7C0 off=0xBCBC0 len=48 'key->conf.flags & IEEE80211_KEY_FLAG_GENERATE_IV'
+   insn 0x32967 func 0x32840
+
+ascii rva=0xBDAC0 off=0xBCEC0 len=197 'sdata->vif.type == NL80211_IFTYPE_P2P_DEVICE || sdata->vif.type == NL80211_IFTYPE_NAN || (sdata->vif.type == NL80211_IFTYPE_MONITOR && !sdata->vif.mu_mimo_owner && !(changed & BSS_CHANGED_TXPOWER))'
+   insn 0x378CB func 0x377e4
+
+ascii rva=0xC0400 off=0xBF800 len=27 'key_idx < -1 || key_idx > 3'
+   insn 0x519A6 func 0x51904
+
+ascii rva=0xC0450 off=0xBF850 len=92 'D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\key.c'
+   insn 0x51A34 func 0x51a10
+   insn 0x51C08 func 0x51b0c
+   insn 0x521F8 func 0x51eb8
+   insn 0x52527 func 0x52388
+   insn 0x5255D func 0x52388
+   insn 0x5270F func 0x526ec
+   insn 0x529C4 func 0x5297c
+   insn 0x52A41 func 0x5297c
+
+ascii rva=0xC04B0 off=0xBF8B0 len=105 '(key->conf.flags & IEEE80211_KEY_FLAG_PUT_IV_SPACE) && (key->conf.flags & IEEE80211_KEY_FLAG_GENERATE_IV)'
+   insn 0x5251A func 0x52388
+
+ascii rva=0xC0520 off=0xBF920 len=108 '(key->conf.flags & IEEE80211_KEY_FLAG_PUT_MIC_SPACE) && (key->conf.flags & IEEE80211_KEY_FLAG_GENERATE_MMIC)'
+   insn 0x52552 func 0x52388
+
+ascii rva=0xC0590 off=0xBF990 len=53 '[ERR]%s: failed to set key (%d, %pM) to hardware (%d)'
+   insn 0x525AE func 0x52388
+
+ascii rva=0xC05D0 off=0xBF9D0 len=58 '[ERR]%s: failed to remove key (%d, %pM) from hardware (%d)'
+   insn 0x52364 func 0x5222c
+
+ascii rva=0xC0610 off=0xBFA10 len=63 "[WARN]Rekeying PTK for STA %pM but driver can't safely do that."
+   insn 0x52DD1 func 0x52ce8
+
+ascii rva=0xC0660 off=0xBFA60 len=50 'new && old && new->conf.keyidx != old->conf.keyidx'
+   insn 0x52A34 func 0x5297c
+
+ascii rva=0xC06A0 off=0xBFAA0 len=84 'idx < 0 || idx >= NUM_DEFAULT_KEYS + NUM_DEFAULT_MGMT_KEYS + NUM_DEFAULT_BEACON_KEYS'
+   insn 0x521EB func 0x51eb8
+
+ascii rva=0xC0700 off=0xBFB00 len=24 'key->sdata || key->local'
+   insn 0x52702 func 0x526ec
+
+ascii rva=0xC0EF0 off=0xC02F0 len=67 '[DBG]%s: Limiting TX power to %d (%d - %d) dBm as advertised by %pM'
+   insn 0x55F7B func 0x55e44
+
+ascii rva=0xC0F40 off=0xC0340 len=57 '[DBG]%s: Limiting TX power to %d dBm as advertised by %pM'
+   insn 0x55F4E func 0x55e44
+
+ascii rva=0xC1180 off=0xC0580 len=23 '[INFO]%s: authenticated'
+   insn 0x56072 func 0x56050
+
+ascii rva=0xC11C0 off=0xC05C0 len=35 '[INFO]%s: failed moving %pM to auth'
+   insn 0x5614D func 0x56050
+
+ascii rva=0xC11F0 off=0xC05F0 len=93 '[INFO]%s: %pM unexpected authentication state: alg %d (expected %d) transact %d (expected %d)'
+   insn 0x58C89 func 0x58ba4
+
+ascii rva=0xC1250 off=0xC0650 len=47 '[INFO]%s: %pM denied authentication (status %d)'
+   insn 0x58D16 func 0x58ba4
+
+ascii rva=0xC1290 off=0xC0690 len=19 'invalid auth alg %d'
+   insn 0x58DBA func 0x58ba4
+
+ascii rva=0xC12B0 off=0xC06B0 len=28 '[INFO]%s: SAE peer confirmed'
+   insn 0x58E3A func 0x58ba4
+
+ascii rva=0xC12D0 off=0xC06D0 len=19 'PREV_AUTH_NOT_VALID'
+   insn 0x55947 func None
+
+ascii rva=0xC12F0 off=0xC06F0 len=14 'DEAUTH_LEAVING'
+   insn 0x5593F func None
+
+ascii rva=0xC1340 off=0xC0740 len=29 'CLASS2_FRAME_FROM_NONAUTH_STA'
+   insn 0x55927 func None
+
+ascii rva=0xC13A0 off=0xC07A0 len=26 'STA_REQ_ASSOC_WITHOUT_AUTH'
+   insn 0x559B6 func None
+
+ascii rva=0xC13C0 off=0xC07C0 len=18 'DISASSOC_BAD_POWER'
+   insn 0x559AE func None
+
+ascii rva=0xC1440 off=0xC0840 len=27 'GROUP_KEY_HANDSHAKE_TIMEOUT'
+   insn 0x55986 func None
+
+ascii rva=0xC1500 off=0xC0900 len=16 'IEEE8021X_FAILED'
+   insn 0x559FC func None
+
+ascii rva=0xC17D0 off=0xC0BD0 len=50 '[INFO]%s: deauthenticated from %pM (Reason: %u=%s)'
+   insn 0x59651 func 0x595a4
+
+ascii rva=0xC1810 off=0xC0C10 len=68 '[INFO]%s: deauthenticated from %pM while associating (Reason: %u=%s)'
+   insn 0x596CE func 0x595a4
+
+ascii rva=0xC1D80 off=0xC1180 len=10 '!auth_data'
+   insn 0x53F03 func 0x53ebc
+
+ascii rva=0xC1D90 off=0xC1190 len=69 '[INFO]%s: authentication with %02x:%02x:%02x:%02x:%02x:%02x timed out'
+   insn 0x53F43 func 0x53ebc
+
+ascii rva=0xC1DE0 off=0xC11E0 len=64 '[INFO]%s: send auth to %02x:%02x:%02x:%02x:%02x:%02x (try %d/%d)'
+   insn 0x54054 func 0x53ebc
+
+ascii rva=0xC20A0 off=0xC14A0 len=39 '!ifmgd->auth_data && !ifmgd->assoc_data'
+   insn 0x57E8F func 0x57e34
+
+ascii rva=0xC2200 off=0xC1600 len=52 '[INFO]%s: disconnect from AP %pM for new auth to %pM'
+   insn 0x56D10 func 0x56b38
+
+ascii rva=0xC2240 off=0xC1640 len=57 '[INFO]%s: authenticate with %02x:%02x:%02x:%02x:%02x:%02x'
+   insn 0x56D88 func 0x56b38
+
+ascii rva=0xC24E0 off=0xC18E0 len=100 '[INFO]%s: aborting authentication with %02x:%02x:%02x:%02x:%02x:%02x by local choice (Reason: %u=%s)'
+   insn 0x56F65 func 0x56eb8
+
+ascii rva=0xC25A0 off=0xC19A0 len=67 '[INFO]%s: deauthenticating from %pM by local choice (Reason: %u=%s)'
+   insn 0x570F3 func 0x56eb8
+
+ascii rva=0xC5BD0 off=0xC4FD0 len=43 '[%s][INFO]auth=%d, uni=%d, multi=%d, mfp=%d'
+   insn 0x75740 func 0x756ec
+
+ascii rva=0xC5C00 off=0xC5000 len=48 '[%s][INFO]the auth algo no need fill ie, auth=%d'
+   insn 0x757A7 func 0x756ec
+
+ascii rva=0xC5D40 off=0xC5140 len=52 '===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)'
+   insn 0x75BD7 func 0x75968
+
+ascii rva=0xC5E00 off=0xC5200 len=22 '[%s]ops->deauth faile!'
+   insn 0x7559E func 0x754c0
+   insn 0x756B6 func 0x755d0
+
+ascii rva=0xC5E20 off=0xC5220 len=25 '[%s]SAESemaphore released'
+   insn 0x7549B func 0x7543c
+
+ascii rva=0xC6520 off=0xC5920 len=14 '[%s]key_idx=%d'
+   insn 0x77FA1 func 0x77f58
+
+ascii rva=0xC6530 off=0xC5930 len=21 '===> Sec_Set_Key_Ccmp'
+   insn 0x77E62 func 0x77e40
+
+ascii rva=0xC6550 off=0xC5950 len=46 '[%s][ERR]set control port failed authorized %d'
+   insn 0x7763A func 0x775ac
+
+ascii rva=0xC6A70 off=0xC5E70 len=80 '[%s][ERR]%s: The total MSDU size (%d) is greater than max allowed (%d), NBCnt=%d'
+   insn 0x78956 func 0x787c4
+
+ascii rva=0xC70E0 off=0xC64E0 len=30 '[%s][DBG]Failed to send deauth'
+   insn 0x7CA66 func 0x7c96c
+
+ascii rva=0xC7130 off=0xC6530 len=127 '[%s][INFO]authentication reply: STA=%02x:%02x:%02x:%02x:%02x:%02x auth_alg=%d auth_transaction=%d resp=%d (IE len=%lu) (dbg=%s)'
+   insn 0x7C864 func 0x7c744
+
+ascii rva=0xC71C0 off=0xC65C0 len=37 '[%s][DBG]send_auth_reply: send failed'
+   insn 0x7C92E func 0x7c744
+
+ascii rva=0xC71F0 off=0xC65F0 len=50 '[%s][DBG]handle_auth - too short payload (len=%lu)'
+   insn 0x7B6D9 func 0x7b680
+
+ascii rva=0xC7250 off=0xC6650 len=130 '[%s][DBG]authentication: STA=%02x:%02x:%02x:%02x:%02x:%02x auth_alg=%d auth_transaction=%d status_code=%d wep=%d%s seq_ctrl=0x%x%s'
+   insn 0x7B7D6 func 0x7b680
+
+ascii rva=0xC72E0 off=0xC66E0 len=50 '[%s][DBG]Unsupported authentication algorithm (%d)'
+   insn 0x7B835 func 0x7b680
+
+ascii rva=0xC7320 off=0xC6720 len=74 '[%s][DBG]Station %02x:%02x:%02x:%02x:%02x:%02x not allowed to authenticate'
+   insn 0x7B89E func 0x7b680
+
+ascii rva=0xC7370 off=0xC6770 len=57 '[%s][DBG]Drop repeated authentication frame seq_ctrl=0x%x'
+   insn 0x7B922 func 0x7b680
+
+ascii rva=0xC73D0 off=0xC67D0 len=40 '[%s][DBG]authentication OK (open system)'
+   insn 0x7B98B func 0x7b680
+
+ascii rva=0xC7400 off=0xC6800 len=32 '[%s][ERR]unsupported auth alg %d'
+   insn 0x7B9AD func 0x7b680
+
+ascii rva=0xC7430 off=0xC6830 len=11 'handle-auth'
+   insn 0x7B9E8 func 0x7b680
+
+ascii rva=0xC7740 off=0xC6B40 len=108 '[%s][INFO]Add associated STA %02x:%02x:%02x:%02x:%02x:%02x (added_unassoc=%d auth_alg=%u reassoc=%d flags=%x'
+   insn 0x79DAE func 0x79b20
+
+ascii rva=0xC7B40 off=0xC6F40 len=77 '[%s][DBG]Station tried to associate before authentication (aid=%d flags=0x%x)'
+   insn 0x7B649 func 0x7b0c8
+
+ascii rva=0xC7D20 off=0xC7120 len=52 '[%s][DBG]handle_deauth - too short payload (len=%lu)'
+   insn 0x7BAB4 func 0x7ba74
+
+ascii rva=0xC7D60 off=0xC7160 len=76 '[%s][INFO]deauthentication: STA=%02x:%02x:%02x:%02x:%02x:%02x reason_code=%d'
+   insn 0x7BAF1 func 0x7ba74
+
+ascii rva=0xC7DB0 off=0xC71B0 len=100 '[%s][DBG]Station %02x:%02x:%02x:%02x:%02x:%02x trying to deauthenticate, but it is not authenticated'
+   insn 0x7BB5B func 0x7ba74
+
+ascii rva=0xC7E20 off=0xC7220 len=60 '[%s][DBG]STA = %02x:%02x:%02x:%02x:%02x:%02x deauthenticated'
+   insn 0x7BBD8 func 0x7ba74
+
+ascii rva=0xC8010 off=0xC7410 len=19 '[%s][DBG]mgmt::auth'
+   insn 0x7A350 func 0x7a0bc
+
+ascii rva=0xC8090 off=0xC7490 len=21 '[%s][DBG]mgmt::deauth'
+   insn 0x7A320 func 0x7a0bc
+
+ascii rva=0xC8290 off=0xC7690 len=67 '[%s][DBG]%s, %d, STA %02x:%02x:%02x:%02x:%02x:%02x time out, deauth'
+   insn 0x7CE3F func 0x7ccd0
+
+ascii rva=0xC8470 off=0xC7870 len=56 'ops->add_key && (!ops->del_key || !ops->set_default_key)'
+   insn 0x7DCE0 func 0x7dc98
+
+ascii rva=0xC84B0 off=0xC78B0 len=60 'ops->auth && (!ops->assoc || !ops->deauth || !ops->disassoc)'
+   insn 0x7DD1C func 0x7dc98
+
+ascii rva=0xC9110 off=0xC8510 len=16 '!rdev->ops->auth'
+   insn 0x83FD3 func 0x83d18
+
+ascii rva=0xC91B0 off=0xC85B0 len=20 'cfg80211_sme_rx_auth'
+   insn 0x853CD func 0x8520c
+
+ascii rva=0xC91D0 off=0xC85D0 len=27 '[%s][ERR]%s, reauth timeout'
+   insn 0x853DB func 0x8520c
+
+ascii rva=0xC91F0 off=0xC85F0 len=43 'SAE: Unexpected auth transaction number: %u'
+   insn 0x854D9 func 0x8520c
+
+ascii rva=0xC9400 off=0xC8800 len=8 'connkeys'
+   insn 0x84541 func 0x843e8
+
+ascii rva=0xC9B10 off=0xC8F10 len=39 '[%s]N6WriteRegRfPowerState(): Status=%x'
+   insn 0x88403 func 0x883b4
+
+ascii rva=0xCCFA0 off=0xCC3A0 len=94 '[%s]AllowedScanType %u ActiveChannelDwellTime %u PassiveChannelDwellTime %u MaximumScanTime %u'
+   insn 0x9265A func 0x921f0
+
+ascii rva=0xCD0E0 off=0xCC4E0 len=35 '[%s]Low Power Saving Status, return'
+   insn 0x9158D func 0x914a0
+
+ascii rva=0xCD7B0 off=0xCCBB0 len=27 'WDI_OID_SET_ADD_CIPHER_KEYS'
+   insn 0x8EBC2 func 0x8eb30
+   insn 0x8F71B func 0x8eb30
+
+ascii rva=0xCD7D0 off=0xCCBD0 len=31 'WDI_OID_SET_ADD_CIPHER_KEYS(): '
+   insn 0x8ECD8 func 0x8eb30
+
+ascii rva=0xCD810 off=0xCCC10 len=30 '[%s]WDI_TLV_CIPHER_KEY_ID 0x%x'
+   insn 0x8ED6C func 0x8eb30
+
+ascii rva=0xCD830 off=0xCCC30 len=96 '[%s]WDI_TLV_CIPHER_KEY_TYPE_INFO cipherAlgo 0x%x direction 0x%x static_key 0x%x cipherType 0x%x '
+   insn 0x8EDAC func 0x8eb30
+
+ascii rva=0xCD8A0 off=0xCCCA0 len=30 'WDI_OID_SET_ADD_CIPHER_KEYS():'
+   insn 0x8EE70 func 0x8eb30
+   insn 0x8EFAC func 0x8eb30
+   insn 0x8F0D2 func 0x8eb30
+   insn 0x8F23A func 0x8eb30
+   insn 0x8F36A func 0x8eb30
+   insn 0x8F518 func 0x8eb30
+   insn 0x8F776 func 0x8eb30
+
+ascii rva=0xCD8C0 off=0xCCCC0 len=27 'WDI_TLV_CIPHER_KEY_CCMP_KEY'
+   insn 0x8EE82 func 0x8eb30
+
+ascii rva=0xCD8E0 off=0xCCCE0 len=8 'TKIPKey '
+   insn 0x8EFBE func 0x8eb30
+
+ascii rva=0xCD900 off=0xCCD00 len=22 '===> pTkipKeyMaterial '
+   insn 0x8F24A func 0x8eb30
+
+ascii rva=0xCD920 off=0xCCD20 len=32 'WDI_TLV_CIPHER_KEY_TKIP_KEY_INFO'
+   insn 0x8F37A func 0x8eb30
+
+ascii rva=0xCD950 off=0xCCD50 len=21 '[%s]BIP key length %d'
+   insn 0x8F747 func 0x8eb30
+
+ascii rva=0xCD970 off=0xCCD70 len=26 'WDI_TLV_CIPHER_KEY_BIP_KEY'
+   insn 0x8F788 func 0x8eb30
+
+ascii rva=0xCD990 off=0xCCD90 len=59 '[%s]IHV_Common_Set_Add_Cipher_Keys(): WDI_CIPHER_ALGO_WEP40'
+   insn 0x8F4AB func 0x8eb30
+
+ascii rva=0xCD9D0 off=0xCCDD0 len=60 '[%s]IHV_Common_Set_Add_Cipher_Keys(): WDI_CIPHER_ALGO_WEP104'
+   insn 0x8F4DA func 0x8eb30
+
+ascii rva=0xCDA10 off=0xCCE10 len=26 'WDI_TLV_CIPHER_KEY_WEP_KEY'
+   insn 0x8F52A func 0x8eb30
+
+ascii rva=0xCDA30 off=0xCCE30 len=32 'WDI_CIPHER_KEY_TYPE_PAIRWISE_KEY'
+   insn 0x8F663 func 0x8eb30
+
+ascii rva=0xCDA60 off=0xCCE60 len=29 'WDI_CIPHER_KEY_TYPE_GROUP_KEY'
+   insn 0x8F647 func 0x8eb30
+
+ascii rva=0xCDA80 off=0xCCE80 len=24 'WDI_CIPHER_KEY_TYPE_IGTK'
+   insn 0x8F64E func 0x8eb30
+
+ascii rva=0xCDAC0 off=0xCCEC0 len=32 '[%s]ParseWdiAddCipherkey FAIL!! '
+   insn 0x8F8A2 func 0x8eb30
+
+ascii rva=0xCDAF0 off=0xCCEF0 len=30 'WDI_OID_SET_DELETE_CIPHER_KEYS'
+   insn 0x901E6 func 0x901d0
+   insn 0x90212 func 0x901d0
+
+ascii rva=0xCDB10 off=0xCCF10 len=26 'WDI_OID_SET_DEFAULT_KEY_ID'
+   insn 0x90176 func 0x90160
+   insn 0x901A2 func 0x90160
+
+ascii rva=0xCDC30 off=0xCD030 len=27 'WDI_OID_GET_AUTO_POWER_SAVE'
+   insn 0x8E2D6 func 0x8e2c0
+   insn 0x8E302 func 0x8e2c0
+
+ascii rva=0xCE230 off=0xCD630 len=23 'WDI_OID_SET_POWER_STATE'
+   insn 0x904B2 func 0x90490
+   insn 0x9052B func 0x90490
+
+ascii rva=0xCE250 off=0xCD650 len=37 '[%s]PowerState = %d, adapter num = %d'
+   insn 0x904F4 func 0x90490
+
+ascii rva=0xCEA10 off=0xCDE10 len=27 'WDI_OID_SET_SAE_AUTH_PARAMS'
+   insn 0x90E9A func 0x90e80
+   insn 0x90FB8 func 0x90e80
+   insn 0x910C7 func 0x90e80
+   insn 0x911B2 func 0x90e80
+   insn 0x91212 func 0x90e80
+
+ascii rva=0xCEA30 off=0xCDE30 len=45 '[%s]====> WDI_SAE_REQUEST_TYPE_COMMIT_REQUEST'
+   insn 0x91140 func 0x90e80
+
+ascii rva=0xCEA60 off=0xCDE60 len=33 '[%s][SAE] Unsupported GroupID: %d'
+   insn 0x911D4 func 0x90e80
+
+ascii rva=0xCEA90 off=0xCDE90 len=46 '[%s]====> WDI_SAE_REQUEST_TYPE_CONFIRM_REQUEST'
+   insn 0x910B8 func 0x90e80
+
+ascii rva=0xCEAC0 off=0xCDEC0 len=51 '[%s][SAE] Invalid SAERequestType: %d, SAEStatus: %d'
+   insn 0x9106D func 0x90e80
+
+ascii rva=0xCEB00 off=0xCDF00 len=43 '[%s][SAE] SAERequestType: %d, SAEStatus: %d'
+   insn 0x91023 func 0x90e80
+
+ascii rva=0xCEB30 off=0xCDF30 len=36 '[%s][SAE] Invalid SAERequestType: %d'
+   insn 0x90F5A func 0x90e80
+
+ascii rva=0xCEC70 off=0xCE070 len=41 '[%s]invalid deauth/disassociation len: %u'
+   insn 0x9A9A4 func 0x9a920
+
+ascii rva=0xD0640 off=0xCFA40 len=59 '[%s]NdisDevicePnPEventPowerProfileChanged- PowerProfile(%d)'
+   insn 0x9613F func 0x96090
+
+ascii rva=0xD2030 off=0xD1430 len=66 'GenerateWdiIndicationSaeAuthParamsNeeded failed with status 0x%08X'
+   insn 0x9ACAA func 0x9abec
+
+ascii rva=0xD4450 off=0xD2A50 len=17 'MM_POWER_DOWN_REQ'
+
+ascii rva=0xD4468 off=0xD2A68 len=17 'MM_POWER_DOWN_CFM'
+
+ascii rva=0xD5580 off=0xD3B80 len=14 'MM_KEY_ADD_REQ'
+
+ascii rva=0xD5590 off=0xD3B90 len=14 'MM_KEY_ADD_CFM'
+
+ascii rva=0xD55A0 off=0xD3BA0 len=14 'MM_KEY_DEL_REQ'
+
+ascii rva=0xD55B0 off=0xD3BB0 len=14 'MM_KEY_DEL_CFM'
+
+ascii rva=0xD5630 off=0xD3C30 len=16 'MM_SET_POWER_REQ'
+
+ascii rva=0xD5648 off=0xD3C48 len=16 'MM_SET_POWER_CFM'
+
+ascii rva=0xD5948 off=0xD3F48 len=9 'eapol_1_4'
+
+ascii rva=0xD5958 off=0xD3F58 len=9 'eapol_2_4'
+
+ascii rva=0xD5968 off=0xD3F68 len=9 'eapol_3_4'
+
+ascii rva=0xD5978 off=0xD3F78 len=9 'eapol_4_4'
+
+ascii rva=0xD5988 off=0xD3F88 len=15 'eapol_group_1_2'
+
+ascii rva=0xD5998 off=0xD3F98 len=15 'eapol_group_2_2'
+
+ascii rva=0xD59B4 off=0xD3FB4 len=6 'deauth'
+
+ascii rva=0xD6600 off=0xD4C00 len=9 'power_cal'
+
+ascii rva=0xDC6E0 off=0xDACE0 len=22 'WDI_TLV_AUTH_ALGO_LIST'
+   insn 0xA583B func None
+
+ascii rva=0xDC7F8 off=0xDADF8 len=19 'WDI_TLV_POWER_STATE'
+   insn 0xA58F0 func None
+
+ascii rva=0xDC830 off=0xDAE30 len=27 'WDI_TLV_SET_POWER_DX_REASON'
+   insn 0xA6336 func None
+
+ascii rva=0xDC8D0 off=0xDAED0 len=27 'WDI_TLV_SET_CIPHER_KEY_INFO'
+   insn 0xA595B func None
+
+ascii rva=0xDC8F0 off=0xDAEF0 len=30 'WDI_TLV_DELETE_CIPHER_KEY_INFO'
+   insn 0xA5952 func None
+
+ascii rva=0xDC910 off=0xDAF10 len=36 'WDI_TLV_DEFAULT_TX_KEY_ID_PARAMETERS'
+   insn 0xA5949 func None
+
+ascii rva=0xDCBA8 off=0xDB1A8 len=36 'WDI_TLV_OS_POWER_MANAGEMENT_FEATURES'
+   insn 0xA63AD func None
+
+ascii rva=0xDCC48 off=0xDB248 len=31 'WDI_TLV_DISCONNECT_DEAUTH_FRAME'
+   insn 0xA57DD func None
+
+ascii rva=0xDCEE0 off=0xDB4E0 len=27 'WDI_TLV_GET_AUTO_POWER_SAVE'
+   insn 0xA5F16 func None
+
+ascii rva=0xDCFA0 off=0xDB5A0 len=44 'WDI_TLV_WAKE_PACKET_EAPOL_REQUEST_ID_MESSAGE'
+   insn 0xA59FC func None
+
+ascii rva=0xDD060 off=0xDB660 len=42 'WDI_TLV_PM_PROTOCOL_OFFLOAD_80211RSN_REKEY'
+   insn 0xA5ABD func None
+
+ascii rva=0xDD5E0 off=0xDBBE0 len=23 'WDI_TLV_FT_AUTH_REQUEST'
+   insn 0xA63F5 func None
+
+ascii rva=0xDD5F8 off=0xDBBF8 len=24 'WDI_TLV_FT_AUTH_RESPONSE'
+   insn 0xA63FE func None
+
+ascii rva=0xDD660 off=0xDBC60 len=27 'WDI_TLV_SAE_INDICATION_TYPE'
+   insn 0xA6407 func None
+
+ascii rva=0xDD680 off=0xDBC80 len=27 'WDI_TLV_SAE_COMMIT_RESPONSE'
+   insn 0xA6410 func None
+
+ascii rva=0xDD6A0 off=0xDBCA0 len=28 'WDI_TLV_SAE_CONFIRM_RESPONSE'
+   insn 0xA6419 func None
+
+ascii rva=0xDD6C0 off=0xDBCC0 len=18 'WDI_TLV_SAE_STATUS'
+   insn 0xA6422 func None
+
+ascii rva=0xDD6D8 off=0xDBCD8 len=24 'WDI_TLV_SAE_REQUEST_TYPE'
+   insn 0xA642B func None
+
+ascii rva=0xDD6F8 off=0xDBCF8 len=26 'WDI_TLV_SAE_COMMIT_REQUEST'
+   insn 0xA6434 func None
+
+ascii rva=0xDD718 off=0xDBD18 len=27 'WDI_TLV_SAE_CONFIRM_REQUEST'
+   insn 0xA643D func None
+
+ascii rva=0xDD7F8 off=0xDBDF8 len=36 'WDI_TLV_PM_PROTOCOL_RSN_OFFLOAD_KEYS'
+   insn 0xA6473 func None
+
+ascii rva=0xDE488 off=0xDCA88 len=31 'WDI_TLV_PHY_TX_POWER_LEVEL_LIST'
+   insn 0xA5673 func None
+
+ascii rva=0xDE570 off=0xDCB70 len=20 'WDI_TLV_FT_PMKR0NAME'
+   insn 0xA6312 func None
+
+ascii rva=0xDE588 off=0xDCB88 len=31 'WDI_TLV_SAE_FINITE_CYCLIC_GROUP'
+   insn 0xA6503 func None
+
+ascii rva=0xDE5A8 off=0xDCBA8 len=18 'WDI_TLV_SAE_SCALAR'
+   insn 0xA650C func None
+
+ascii rva=0xDE5C0 off=0xDCBC0 len=19 'WDI_TLV_SAE_ELEMENT'
+   insn 0xA6515 func None
+
+ascii rva=0xDE5D8 off=0xDCBD8 len=31 'WDI_TLV_SAE_ANTI_CLOGGING_TOKEN'
+   insn 0xA651E func None
+
+ascii rva=0xDE5F8 off=0xDCBF8 len=24 'WDI_TLV_SAE_SEND_CONFIRM'
+   insn 0xA6527 func None
+
+ascii rva=0xDE618 off=0xDCC18 len=19 'WDI_TLV_SAE_CONFIRM'
+   insn 0xA6530 func None
+
+ascii rva=0xDE6E8 off=0xDCCE8 len=30 'WDI_TLV_DISALLOWED_BSSIDS_LIST'
+   insn 0xA5F89 func None
+
+ascii rva=0xDE708 off=0xDCD08 len=27 'WDI_TLV_ALLOWED_BSSIDS_LIST'
+   insn 0xA5F92 func None
+
+ascii rva=0xDE728 off=0xDCD28 len=17 'WDI_TLV_OWE_DH_IE'
+   insn 0xA6539 func None
+
+ascii rva=0xDE740 off=0xDCD40 len=13 'WDI_TLV_PMKID'
+   insn 0xA5DB3 func None
+
+ascii rva=0xDE7E8 off=0xDCDE8 len=37 'WDI_TLV_AUTHENTICATION_RESPONSE_FRAME'
+   insn 0xA654B func None
+
+ascii rva=0xDE850 off=0xDCE50 len=27 'WDI_TLV_CIPHER_KEY_TKIP_KEY'
+   insn 0xA58D5 func None
+
+ascii rva=0xDE870 off=0xDCE70 len=27 'WDI_TLV_CIPHER_KEY_TKIP_MIC'
+   insn 0xA58CC func None
+
+ascii rva=0xDE890 off=0xDCE90 len=23 'WDI_TLV_CIPHER_KEY_TYPE'
+   insn 0xA6554 func None
+
+ascii rva=0xDE8C8 off=0xDCEC8 len=41 'WDI_TLV_CIPHER_KEY_RECEIVE_SEQUENCE_COUNT'
+   insn 0xA5976 func None
+
+ascii rva=0xDE8F8 off=0xDCEF8 len=27 'WDI_TLV_CIPHER_KEY_CCMP_KEY'
+   insn 0xA596D func None
+
+ascii rva=0xDE918 off=0xDCF18 len=27 'WDI_TLV_CIPHER_KEY_GCMP_KEY'
+   insn 0xA6566 func None
+
+ascii rva=0xDE938 off=0xDCF38 len=28 'WDI_TLV_CIPHER_KEY_TKIP_INFO'
+   insn 0xA58C3 func None
+
+ascii rva=0xDE958 off=0xDCF58 len=26 'WDI_TLV_CIPHER_KEY_BIP_KEY'
+   insn 0xA5964 func None
+
+ascii rva=0xDE978 off=0xDCF78 len=26 'WDI_TLV_CIPHER_KEY_WEP_KEY'
+   insn 0xA5A32 func None
+
+ascii rva=0xDE998 off=0xDCF98 len=26 'WDI_TLV_CIPHER_KEY_IHV_KEY'
+   insn 0xA656F func None
+
+ascii rva=0xDE9B8 off=0xDCFB8 len=31 'WDI_TLV_CIPHER_KEY_GCMP_256_KEY'
+   insn 0xA6578 func None
+
+ascii rva=0xDE9D8 off=0xDCFD8 len=35 'WDI_TLV_CIPHER_KEY_BIP_GMAC_256_KEY'
+   insn 0xA6581 func None
+
+ascii rva=0xDEA68 off=0xDD068 len=20 'WDI_TLV_RSN_KEY_INFO'
+   insn 0xA65AE func None
+
+ascii rva=0xDEA80 off=0xDD080 len=29 'WDI_TLV_CONFIGURED_CIPHER_KEY'
+   insn 0xA65B7 func None
+
+ascii rva=0xDEAC0 off=0xDD0C0 len=21 'WDI_TLV_CIPHER_KEY_ID'
+   insn 0xA58B1 func None
+
+ascii rva=0xDEAD8 off=0xDD0D8 len=28 'WDI_TLV_CIPHER_KEY_TYPE_INFO'
+   insn 0xA5902 func None
+
+ascii rva=0xFCF38 off=0xFB538 len=27 'OID_WDI_SET_ADD_CIPHER_KEYS'
+
+ascii rva=0xFCFB8 off=0xFB5B8 len=30 'OID_WDI_SET_DELETE_CIPHER_KEYS'
+
+ascii rva=0xFD038 off=0xFB638 len=26 'OID_WDI_SET_DEFAULT_KEY_ID'
+
+ascii rva=0xFD138 off=0xFB738 len=27 'OID_WDI_GET_AUTO_POWER_SAVE'
+
+ascii rva=0xFD4B8 off=0xFBAB8 len=23 'OID_WDI_SET_POWER_STATE'
+
+ascii rva=0xFDBB8 off=0xFC1B8 len=27 'OID_WDI_SET_SAE_AUTH_PARAMS'
+
+ascii rva=0x216C18 off=0x104C18 len=11 'KeLowerIrql'

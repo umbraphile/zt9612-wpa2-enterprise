@@ -1,0 +1,463 @@
+==================== WPA3
+ [cab1] uniq_strings=1
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+ [cab2] uniq_strings=1
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+ [cab3] uniq_strings=1
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+ [cab4] uniq_strings=1
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+==================== PMKID
+ [cab1] uniq_strings=1
+     WDI_TLV_PMKID
+ [cab2] uniq_strings=0
+ [cab3] uniq_strings=1
+     OID_DOT11_PMKID_LIST
+ [cab4] uniq_strings=1
+     OID_DOT11_PMKID_LIST
+==================== SAE
+ [cab1] uniq_strings=25
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+     OID_WDI_SET_SAE_AUTH_PARAMS
+     SAE: Unexpected auth transaction number: %u
+     WDI_OID_SET_SAE_AUTH_PARAMS
+     WDI_TLV_SAE_ANTI_CLOGGING_TOKEN
+     WDI_TLV_SAE_COMMIT_REQUEST
+     WDI_TLV_SAE_COMMIT_RESPONSE
+     WDI_TLV_SAE_CONFIRM
+     WDI_TLV_SAE_CONFIRM_REQUEST
+     WDI_TLV_SAE_CONFIRM_RESPONSE
+     WDI_TLV_SAE_ELEMENT
+     WDI_TLV_SAE_FINITE_CYCLIC_GROUP
+     WDI_TLV_SAE_INDICATION_TYPE
+     WDI_TLV_SAE_REQUEST_TYPE
+ [cab2] uniq_strings=12
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+     OID_WDI_SET_SAE_AUTH_PARAMS
+     SAE: Unexpected auth transaction number: %u
+     WDI_OID_SET_SAE_AUTH_PARAMS
+     [%s]====> WDI_SAE_REQUEST_TYPE_COMMIT_REQUEST
+     [%s]====> WDI_SAE_REQUEST_TYPE_CONFIRM_REQUEST
+     [%s]SAESemaphore released
+     [%s][SAE] Invalid SAERequestType: %d
+     [%s][SAE] Invalid SAERequestType: %d, SAEStatus: %d
+     [%s][SAE] SAERequestType: %d, SAEStatus: %d
+     [%s][SAE] Unsupported GroupID: %d
+     [INFO]%s: SAE peer confirmed
+ [cab3] uniq_strings=4
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+     SAE: Unexpected auth transaction number: %u
+     [%s]SAESemaphore released
+     [INFO]%s: SAE peer confirmed
+ [cab4] uniq_strings=4
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+     SAE: Unexpected auth transaction number: %u
+     [%s]SAESemaphore released
+     [INFO]%s: SAE peer confirmed
+==================== EAPOL
+ [cab1] uniq_strings=3
+     WDI_TLV_WAKE_PACKET_EAPOL_REQUEST_ID_MESSAGE
+     [%s][INFO][%s][SN:%04d]rx vip frame_type:%d to %pM from %pM ([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)
+     [%s][INFO][%s][SN:%04d]tx vip frame_type:%d to %pM([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)
+ [cab2] uniq_strings=2
+     [%s][INFO][%s][SN:%04d]rx vip frame_type:%d to %pM from %pM ([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)
+     [%s][INFO][%s][SN:%04d]tx vip frame_type:%d to %pM([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)
+ [cab3] uniq_strings=2
+     [%s][INFO][%s][SN:%04d]rx vip frame_type:%d to %pM from %pM ([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)
+     [%s][INFO][%s][SN:%04d]tx vip frame_type:%d to %pM([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)
+ [cab4] uniq_strings=2
+     [%s][INFO][%s][SN:%04d]rx vip frame_type:%d to %pM from %pM ([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)
+     [%s][INFO][%s][SN:%04d]tx vip frame_type:%d to %pM([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)
+==================== GCMP
+ [cab1] uniq_strings=3
+     WDI_TLV_CIPHER_KEY_GCMP_256_KEY
+     WDI_TLV_CIPHER_KEY_GCMP_KEY
+     skb_tailroom(skb) < tail || skb_headroom(skb) < IEEE80211_GCMP_HDR_LEN
+ [cab2] uniq_strings=1
+     skb_tailroom(skb) < tail || skb_headroom(skb) < IEEE80211_GCMP_HDR_LEN
+ [cab3] uniq_strings=1
+     skb_tailroom(skb) < tail || skb_headroom(skb) < IEEE80211_GCMP_HDR_LEN
+ [cab4] uniq_strings=1
+     skb_tailroom(skb) < tail || skb_headroom(skb) < IEEE80211_GCMP_HDR_LEN
+==================== CCMP
+ [cab1] uniq_strings=4
+     ===> WLAN_CIPHER_SUITE_CCMP
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+     WDI_TLV_CIPHER_KEY_CCMP_KEY
+     skb_tailroom(skb) < tail || skb_headroom(skb) < IEEE80211_CCMP_HDR_LEN
+ [cab2] uniq_strings=4
+     ===> WLAN_CIPHER_SUITE_CCMP
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+     WDI_TLV_CIPHER_KEY_CCMP_KEY
+     skb_tailroom(skb) < tail || skb_headroom(skb) < IEEE80211_CCMP_HDR_LEN
+ [cab3] uniq_strings=3
+     ===> WLAN_CIPHER_SUITE_CCMP
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+     skb_tailroom(skb) < tail || skb_headroom(skb) < IEEE80211_CCMP_HDR_LEN
+ [cab4] uniq_strings=3
+     ===> WLAN_CIPHER_SUITE_CCMP
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+     skb_tailroom(skb) < tail || skb_headroom(skb) < IEEE80211_CCMP_HDR_LEN
+==================== 802.1
+ [cab1] uniq_strings=0
+ [cab2] uniq_strings=0
+ [cab3] uniq_strings=0
+ [cab4] uniq_strings=0
+==================== 8021
+ [cab1] uniq_strings=139
+     !(hdr->seq_ctrl & cpu_to_le16(IEEE80211_SCTL_FRAG))
+     !cfg80211_chandef_compatible(&ctx->conf.def, chandef)
+     !cfg80211_chandef_valid(&chandef)
+     !cfg80211_chandef_valid(c)
+     !cfg80211_chandef_valid(chandef)
+     !chan || chan->band != NL80211_BAND_S1GHZ
+     !have_he && band == NL80211_BAND_6GHZ
+     !ieee80211_cs_list_valid(local->hw.cipher_schemes, local->hw.n_cipher_schemes)
+     !ieee80211_have_rx_timestamp(status)
+     !ieee80211_hw_check(&local->hw, REPORTS_TX_ACK_STATUS)
+     !ieee80211_prep_hw_scan(sdata)
+     (band != NL80211_BAND_60GHZ && band != NL80211_BAND_S1GHZ) && !sband->n_bitrates
+     (ifmgd->flags & IEEE80211_STA_DISABLE_HT) && !(ifmgd->flags & IEEE80211_STA_DISABLE_VHT)
+     (info->control.rates[0].count > 1) && (info->flags & IEEE80211_TX_CTL_NO_ACK)
+ [cab2] uniq_strings=138
+     !(hdr->seq_ctrl & cpu_to_le16(IEEE80211_SCTL_FRAG))
+     !cfg80211_chandef_compatible(&ctx->conf.def, chandef)
+     !cfg80211_chandef_valid(&chandef)
+     !cfg80211_chandef_valid(c)
+     !cfg80211_chandef_valid(chandef)
+     !chan || chan->band != NL80211_BAND_S1GHZ
+     !have_he && band == NL80211_BAND_6GHZ
+     !ieee80211_cs_list_valid(local->hw.cipher_schemes, local->hw.n_cipher_schemes)
+     !ieee80211_have_rx_timestamp(status)
+     !ieee80211_hw_check(&local->hw, REPORTS_TX_ACK_STATUS)
+     !ieee80211_prep_hw_scan(sdata)
+     (band != NL80211_BAND_60GHZ && band != NL80211_BAND_S1GHZ) && !sband->n_bitrates
+     (ifmgd->flags & IEEE80211_STA_DISABLE_HT) && !(ifmgd->flags & IEEE80211_STA_DISABLE_VHT)
+     (info->control.rates[0].count > 1) && (info->flags & IEEE80211_TX_CTL_NO_ACK)
+ [cab3] uniq_strings=157
+     !(hdr->seq_ctrl & cpu_to_le16(IEEE80211_SCTL_FRAG))
+     !cfg80211_chandef_compatible(&ctx->conf.def, chandef)
+     !cfg80211_chandef_valid(&chandef)
+     !cfg80211_chandef_valid(c)
+     !cfg80211_chandef_valid(chandef)
+     !chan || chan->band != NL80211_BAND_S1GHZ
+     !have_he && band == NL80211_BAND_6GHZ
+     !ieee80211_cs_list_valid(local->hw.cipher_schemes, local->hw.n_cipher_schemes)
+     !ieee80211_have_rx_timestamp(status)
+     !ieee80211_hw_check(&local->hw, REPORTS_TX_ACK_STATUS)
+     !ieee80211_prep_hw_scan(sdata)
+     (band != NL80211_BAND_60GHZ && band != NL80211_BAND_S1GHZ) && !sband->n_bitrates
+     (ifmgd->flags & IEEE80211_STA_DISABLE_HT) && !(ifmgd->flags & IEEE80211_STA_DISABLE_VHT)
+     (info->control.rates[0].count > 1) && (info->flags & IEEE80211_TX_CTL_NO_ACK)
+ [cab4] uniq_strings=157
+     !(hdr->seq_ctrl & cpu_to_le16(IEEE80211_SCTL_FRAG))
+     !cfg80211_chandef_compatible(&ctx->conf.def, chandef)
+     !cfg80211_chandef_valid(&chandef)
+     !cfg80211_chandef_valid(c)
+     !cfg80211_chandef_valid(chandef)
+     !chan || chan->band != NL80211_BAND_S1GHZ
+     !have_he && band == NL80211_BAND_6GHZ
+     !ieee80211_cs_list_valid(local->hw.cipher_schemes, local->hw.n_cipher_schemes)
+     !ieee80211_have_rx_timestamp(status)
+     !ieee80211_hw_check(&local->hw, REPORTS_TX_ACK_STATUS)
+     !ieee80211_prep_hw_scan(sdata)
+     (band != NL80211_BAND_60GHZ && band != NL80211_BAND_S1GHZ) && !sband->n_bitrates
+     (ifmgd->flags & IEEE80211_STA_DISABLE_HT) && !(ifmgd->flags & IEEE80211_STA_DISABLE_VHT)
+     (info->control.rates[0].count > 1) && (info->flags & IEEE80211_TX_CTL_NO_ACK)
+==================== OWE
+ [cab1] uniq_strings=18
+     DISASSOC_BAD_POWER
+     MM_POWER_DOWN_CFM
+     MM_POWER_DOWN_REQ
+     MM_SET_POWER_CFM
+     MM_SET_POWER_REQ
+     OID_WDI_GET_AUTO_POWER_SAVE
+     OID_WDI_SET_POWER_STATE
+     WDI_OID_GET_AUTO_POWER_SAVE
+     WDI_OID_SET_POWER_STATE
+     WDI_TLV_ALLOWED_BSSIDS_LIST
+     WDI_TLV_DISALLOWED_BSSIDS_LIST
+     WDI_TLV_GET_AUTO_POWER_SAVE
+     WDI_TLV_OS_POWER_MANAGEMENT_FEATURES
+     WDI_TLV_OWE_DH_IE
+ [cab2] uniq_strings=10
+     DISASSOC_BAD_POWER
+     MM_POWER_DOWN_CFM
+     MM_POWER_DOWN_REQ
+     MM_SET_POWER_CFM
+     MM_SET_POWER_REQ
+     OID_WDI_GET_AUTO_POWER_SAVE
+     OID_WDI_SET_POWER_STATE
+     WDI_OID_GET_AUTO_POWER_SAVE
+     WDI_OID_SET_POWER_STATE
+     sdata->vif.type == NL80211_IFTYPE_P2P_DEVICE || sdata->vif.type == NL80211_IFTYPE_NAN || (sdata->vif.type == NL80211_IFTYPE_MONITOR && !sdata->vif.mu_mimo_owner
+ [cab3] uniq_strings=11
+     DISASSOC_BAD_POWER
+     MM_POWER_DOWN_CFM
+     MM_POWER_DOWN_REQ
+     MM_SET_POWER_CFM
+     MM_SET_POWER_REQ
+     NATIVE_OID_QUERY_NIC_POWER_STATE
+     OID_DOT11_NIC_POWER_STATE
+     OID_DOT11_POWER_MGMT_REQUEST
+     OID_PNP_SET_POWER
+     [%s][INFO]Set power saving state:NO_POWER_SAVING
+     sdata->vif.type == NL80211_IFTYPE_P2P_DEVICE || sdata->vif.type == NL80211_IFTYPE_NAN || (sdata->vif.type == NL80211_IFTYPE_MONITOR && !sdata->vif.mu_mimo_owner
+ [cab4] uniq_strings=11
+     DISASSOC_BAD_POWER
+     MM_POWER_DOWN_CFM
+     MM_POWER_DOWN_REQ
+     MM_SET_POWER_CFM
+     MM_SET_POWER_REQ
+     NATIVE_OID_QUERY_NIC_POWER_STATE
+     OID_DOT11_NIC_POWER_STATE
+     OID_DOT11_POWER_MGMT_REQUEST
+     OID_PNP_SET_POWER
+     [%s][INFO]Set power saving state:NO_POWER_SAVING
+     sdata->vif.type == NL80211_IFTYPE_P2P_DEVICE || sdata->vif.type == NL80211_IFTYPE_NAN || (sdata->vif.type == NL80211_IFTYPE_MONITOR && !sdata->vif.mu_mimo_owner
+==================== AES
+ [cab1] uniq_strings=3
+     [%s]SAESemaphore released
+     [%s][SAE] Invalid SAERequestType: %d, SAEStatus: %d
+     [%s][SAE] SAERequestType: %d, SAEStatus: %d
+ [cab2] uniq_strings=3
+     [%s]SAESemaphore released
+     [%s][SAE] Invalid SAERequestType: %d, SAEStatus: %d
+     [%s][SAE] SAERequestType: %d, SAEStatus: %d
+ [cab3] uniq_strings=1
+     [%s]SAESemaphore released
+ [cab4] uniq_strings=1
+     [%s]SAESemaphore released
+==================== WPA
+ [cab1] uniq_strings=1
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+ [cab2] uniq_strings=1
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+ [cab3] uniq_strings=1
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+ [cab4] uniq_strings=1
+     ===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)
+==================== IHV_
+ [cab1] uniq_strings=39
+     IHV_Ap_Start_Ap
+     IHV_Ap_Stop_Ap
+     IHV_Common_Set_Connect(): AssociationRequestVendorIE
+     IHV_Deinit
+     IHV_Indicate_Bss_List
+     IHV_Indicate_Disassociation_Result
+     IHV_Infra_Set_Connect
+     IHV_Infra_Set_Trigger_scan
+     IHV_Init
+     IHV_Set_Resume
+     IHV_TX_Copy_NBL2BUFFER
+     IHV_TX_DataSend
+     IHV_connect_pick_bssid(): 
+     OID_WDI_IHV_REQUEST
+ [cab2] uniq_strings=34
+     IHV_Ap_Start_Ap
+     IHV_Ap_Stop_Ap
+     IHV_Common_Set_Connect(): AssociationRequestVendorIE
+     IHV_Deinit
+     IHV_Indicate_Bss_List
+     IHV_Indicate_Disassociation_Result
+     IHV_Infra_Set_Connect
+     IHV_Infra_Set_Trigger_scan
+     IHV_Init
+     IHV_Set_Resume
+     IHV_TX_Copy_NBL2BUFFER
+     IHV_TX_DataSend
+     IHV_connect_pick_bssid(): 
+     OID_WDI_IHV_REQUEST
+ [cab3] uniq_strings=22
+     IHV_Deinit
+     IHV_Indicate_Association_Result
+     IHV_Indicate_LinkStateChanged
+     IHV_Indicate_Sae_Auth_Params_Needed
+     IHV_Infra_Set_Connect
+     IHV_Infra_Set_Trigger_scan
+     IHV_Init
+     IHV_Set_Resume
+     IHV_TX_Copy_NBL2BUFFER
+     IHV_TX_DataSend
+     [%s]IHV_CreatePort fail. ret %d
+     [%s]IHV_CreatePort mac addr %02x:%02x:%02x:%02x:%02x:%02x
+     [%s]IHV_Deinit
+     [%s]IHV_Init Done.
+ [cab4] uniq_strings=22
+     IHV_Deinit
+     IHV_Indicate_Association_Result
+     IHV_Indicate_LinkStateChanged
+     IHV_Indicate_Sae_Auth_Params_Needed
+     IHV_Infra_Set_Connect
+     IHV_Infra_Set_Trigger_scan
+     IHV_Init
+     IHV_Set_Resume
+     IHV_TX_Copy_NBL2BUFFER
+     IHV_TX_DataSend
+     [%s]IHV_CreatePort fail. ret %d
+     [%s]IHV_CreatePort mac addr %02x:%02x:%02x:%02x:%02x:%02x
+     [%s]IHV_Deinit
+     [%s]IHV_Init Done.
+==================== rwnx
+ [cab1] uniq_strings=105
+     !rwnx_vif->chanctx
+     (ZTOP_MAC_CB->ba_add(rwnx_hw, BA_AGMT_RX, rwnx_sta->sta_idx, tid, buf_size, *ssn, &ba_add_cfm))
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_main.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_msg_tx.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_txq.c
+     [%s][DBG]>>> rwnx_recv_ack id[%u]
+     [%s][DBG]>>> rwnx_recv_cfm id[%u]
+     [%s][DBG]>>> rwnx_recv_ind id[%u]
+     [%s][ERR]%s rwnx_hw is NULL
+     [%s][ERR][cmd_mgr_run_callback] rwnx_hw is null
+     [%s][ERR]dev:%s rwnx_send_reset fail
+     [%s][ERR]dev_id[%d] rwnx_send_reset fail
+     [%s][ERR]rwnx_hw is NULL
+     rwnx_configfile_init
+ [cab2] uniq_strings=105
+     !rwnx_vif->chanctx
+     (ZTOP_MAC_CB->ba_add(rwnx_hw, BA_AGMT_RX, rwnx_sta->sta_idx, tid, buf_size, *ssn, &ba_add_cfm))
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_main.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_msg_tx.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_txq.c
+     [%s][DBG]>>> rwnx_recv_ack id[%u]
+     [%s][DBG]>>> rwnx_recv_cfm id[%u]
+     [%s][DBG]>>> rwnx_recv_ind id[%u]
+     [%s][ERR]%s rwnx_hw is NULL
+     [%s][ERR][cmd_mgr_run_callback] rwnx_hw is null
+     [%s][ERR]dev:%s rwnx_send_reset fail
+     [%s][ERR]dev_id[%d] rwnx_send_reset fail
+     [%s][ERR]rwnx_hw is NULL
+     rwnx_configfile_init
+ [cab3] uniq_strings=105
+     !rwnx_vif->chanctx
+     (ZTOP_MAC_CB->ba_add(rwnx_hw, BA_AGMT_RX, rwnx_sta->sta_idx, tid, buf_size, *ssn, &ba_add_cfm))
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_main.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_msg_tx.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_txq.c
+     [%s][DBG]>>> rwnx_recv_ack id[%u]
+     [%s][DBG]>>> rwnx_recv_cfm id[%u]
+     [%s][DBG]>>> rwnx_recv_ind id[%u]
+     [%s][ERR]%s rwnx_hw is NULL
+     [%s][ERR][cmd_mgr_run_callback] rwnx_hw is null
+     [%s][ERR]dev:%s rwnx_send_reset fail
+     [%s][ERR]dev_id[%d] rwnx_send_reset fail
+     [%s][ERR]rwnx_hw is NULL
+     rwnx_configfile_init
+ [cab4] uniq_strings=105
+     !rwnx_vif->chanctx
+     (ZTOP_MAC_CB->ba_add(rwnx_hw, BA_AGMT_RX, rwnx_sta->sta_idx, tid, buf_size, *ssn, &ba_add_cfm))
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_main.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_msg_tx.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\core\rwnx_txq.c
+     [%s][DBG]>>> rwnx_recv_ack id[%u]
+     [%s][DBG]>>> rwnx_recv_cfm id[%u]
+     [%s][DBG]>>> rwnx_recv_ind id[%u]
+     [%s][ERR]%s rwnx_hw is NULL
+     [%s][ERR][cmd_mgr_run_callback] rwnx_hw is null
+     [%s][ERR]dev:%s rwnx_send_reset fail
+     [%s][ERR]dev_id[%d] rwnx_send_reset fail
+     [%s][ERR]rwnx_hw is NULL
+     rwnx_configfile_init
+==================== RWNX
+ [cab1] uniq_strings=2
+     [%s][CRIT]%s: bypassing (RWNX_DEV_RESTARTING set)
+     test_bit(RWNX_DEV_STARTED, &rwnx_hw->drv_flags)
+ [cab2] uniq_strings=2
+     [%s][CRIT]%s: bypassing (RWNX_DEV_RESTARTING set)
+     test_bit(RWNX_DEV_STARTED, &rwnx_hw->drv_flags)
+ [cab3] uniq_strings=2
+     [%s][CRIT]%s: bypassing (RWNX_DEV_RESTARTING set)
+     test_bit(RWNX_DEV_STARTED, &rwnx_hw->drv_flags)
+ [cab4] uniq_strings=2
+     [%s][CRIT]%s: bypassing (RWNX_DEV_RESTARTING set)
+     test_bit(RWNX_DEV_STARTED, &rwnx_hw->drv_flags)
+==================== wpa.c
+ [cab1] uniq_strings=1
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\wpa.c
+ [cab2] uniq_strings=1
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\wpa.c
+ [cab3] uniq_strings=1
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\wpa.c
+ [cab4] uniq_strings=1
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\wpa.c
+==================== mac80211
+ [cab1] uniq_strings=35
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\agg-tx.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\cfg.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\cfg80211.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\chan.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\driver-ops.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\driver-ops.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\fq_impl.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ht.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ieee80211_i.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\iface.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\key.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\main.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\mlme.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ocb.c
+ [cab2] uniq_strings=35
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\agg-tx.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\cfg.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\cfg80211.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\chan.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\driver-ops.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\driver-ops.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\fq_impl.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ht.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ieee80211_i.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\iface.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\key.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\main.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\mlme.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ocb.c
+ [cab3] uniq_strings=35
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\agg-tx.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\cfg.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\cfg80211.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\chan.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\driver-ops.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\driver-ops.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\fq_impl.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ht.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ieee80211_i.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\iface.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\key.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\main.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\mlme.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ocb.c
+ [cab4] uniq_strings=35
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\agg-tx.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\cfg.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\cfg80211.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\chan.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\driver-ops.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\driver-ops.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\fq_impl.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ht.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ieee80211_i.h
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\iface.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\key.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\main.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\mlme.c
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\mac80211\mac80211_windows\ocb.c
+==================== NDIS version indicators
+ [cab1] 4
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\ndis650\usbwifi_ndis650\x64\Release\usbwifi_ndis650.pdb
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\ndis650\wdi\WDI_Extension.c
+     NdisGetVersion
+     [%s]ndis6TimerCallback(): TimerName: %s: This timer has been released! 
+ [cab2] 4
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\ndis650\usbwifi_ndis650\Release\usbwifi_ndis650.pdb
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\ndis650\wdi\WDI_Extension.c
+     NdisGetVersion
+     [%s]ndis6TimerCallback(): TimerName: %s: This timer has been released! 
+ [cab3] 3
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\ndis620\usbwifi_ndis620\x64\Release\usbwifi_ndis620.pdb
+     NdisGetVersion
+     [%s]ndis6TimerCallback(): TimerName: %s: This timer has been released! 
+ [cab4] 3
+     D:\jenkins\workspace\aceV100_win_daily_build\wifi_driver\src\os\windows\ndis\ndis620\usbwifi_ndis620\Release\usbwifi_ndis620.pdb
+     NdisGetVersion
+     [%s]ndis6TimerCallback(): TimerName: %s: This timer has been released! 

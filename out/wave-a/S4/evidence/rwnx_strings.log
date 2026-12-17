@@ -1,0 +1,7 @@
+total strings scanned (ascii+utf16): 14170
+matched: 666  main: 410  noisy: 256
+by keyword: {'ztop': 185, 'rwnx': 107, 'ace': 175, 'ver': 221, 'lmac': 7, 'fw_': 28, 'me_': 45, 'mm_set': 36, 'mm_get': 6, 'zt9612': 9}
+by section/enc: {('.text', 'ascii'): 537, ('.text', 'utf16le'): 1, ('.rdata', 'ascii'): 109, ('.rdata', 'utf16le'): 5, ('.data', 'ascii'): 2, ('PAGE', 'ascii'): 4, ('INIT', 'ascii'): 8}
+MAIN by section: {'.text': 328, '.rdata': 76, '.data': 1, 'PAGE': 4, 'INIT': 1}
+MAIN by prefix:
+{'ztop': 185, 'rwnx': 107, 'lmac': 7, 'fw_': 28, 'me_': 45, 'mm_set': 36, 'mm_get': 6, 'zt9612': 9}

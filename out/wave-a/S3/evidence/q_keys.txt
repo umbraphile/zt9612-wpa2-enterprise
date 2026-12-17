@@ -1,0 +1,85 @@
+== '[INFO]%s: SAE peer confirmed' rva=c12b0 sec=.text xrefs=1
+    func 58ba4-58e82
+      58e3a lea rcx, [rip + 0x6846f]
+== '[%s][INFO]auth=%d, uni=%d, multi=%d, mfp=%d' rva=c5bd0 sec=.text xrefs=1
+    func 756ec-758d5
+      75740 lea rcx, [rip + 0x50489]
+== '[%s][INFO]the auth algo no need fill ie, auth=%d' rva=c5c00 sec=.text xrefs=1
+    func 756ec-758d5
+      757a7 lea rcx, [rip + 0x50452]
+== '===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)' rva=c5d40 sec=.text xrefs=1
+    func 75968-75e75
+      75bd7 lea rcx, [rip + 0x50162]
+== '[%s]SAESemaphore released' rva=c5e20 sec=.text xrefs=1
+    func 7543c-754be
+      7549b lea rcx, [rip + 0x5097e]
+== '[%s][ERR]set control port failed authorized %d' rva=c6550 sec=.text xrefs=1
+    func 775ac-77664
+      7763a lea rcx, [rip + 0x4ef0f]
+== 'SAE: Unexpected auth transaction number: %u' rva=c91f0 sec=.text xrefs=1
+    func 8520c-8552e
+      854d9 lea rcx, [rip + 0x43d10]
+== '[%s]IHV_Common_Set_Add_Cipher_Keys(): WDI_CIPHER_ALGO_WEP40' rva=cd990 sec=.text xrefs=1
+    func 8eb30-8f8da
+      8f4ab lea rcx, [rip + 0x3e4de]
+== '[%s]IHV_Common_Set_Add_Cipher_Keys(): WDI_CIPHER_ALGO_WEP104' rva=cd9d0 sec=.text xrefs=1
+    func 8eb30-8f8da
+      8f4da lea rcx, [rip + 0x3e4ef]
+== 'WDI_OID_SET_SAE_AUTH_PARAMS' rva=cea10 sec=.text xrefs=5
+    func 90e80-9128e
+      90e9a lea rbx, [rip + 0x3db6f]
+      90fb8 lea r8, [rip + 0x3da51]
+      910c7 lea rcx, [rip + 0x3d942]
+      911b2 lea r9, [rip + 0x3d857]
+      91212 lea rcx, [rip + 0x3d7f7]
+== '[%s]====> WDI_SAE_REQUEST_TYPE_COMMIT_REQUEST' rva=cea30 sec=.text xrefs=1
+    func 90e80-9128e
+      91140 lea rcx, [rip + 0x3d8e9]
+== '[%s][SAE] Unsupported GroupID: %d' rva=cea60 sec=.text xrefs=1
+    func 90e80-9128e
+      911d4 lea rcx, [rip + 0x3d885]
+== '[%s]====> WDI_SAE_REQUEST_TYPE_CONFIRM_REQUEST' rva=cea90 sec=.text xrefs=1
+    func 90e80-9128e
+      910b8 lea rcx, [rip + 0x3d9d1]
+== '[%s][SAE] Invalid SAERequestType: %d, SAEStatus: %d' rva=ceac0 sec=.text xrefs=1
+    func 90e80-9128e
+      9106d lea rcx, [rip + 0x3da4c]
+== '[%s][SAE] SAERequestType: %d, SAEStatus: %d' rva=ceb00 sec=.text xrefs=1
+    func 90e80-9128e
+      91023 lea rcx, [rip + 0x3dad6]
+== '[%s][SAE] Invalid SAERequestType: %d' rva=ceb30 sec=.text xrefs=1
+    func 90e80-9128e
+      90f5a lea rcx, [rip + 0x3dbcf]
+== 'eapol_1_4' rva=d5948 sec=.rdata xrefs=0
+== 'eapol_2_4' rva=d5958 sec=.rdata xrefs=0
+== 'eapol_3_4' rva=d5968 sec=.rdata xrefs=0
+== 'eapol_4_4' rva=d5978 sec=.rdata xrefs=0
+== 'eapol_group_1_2' rva=d5988 sec=.rdata xrefs=0
+== 'eapol_group_2_2' rva=d5998 sec=.rdata xrefs=0
+== 'WDI_TLV_SAE_INDICATION_TYPE' rva=dd660 sec=.rdata xrefs=1
+      a6407 lea rax, [rip + 0x37252]
+== 'WDI_TLV_SAE_COMMIT_RESPONSE' rva=dd680 sec=.rdata xrefs=1
+      a6410 lea rax, [rip + 0x37269]
+== 'WDI_TLV_SAE_CONFIRM_RESPONSE' rva=dd6a0 sec=.rdata xrefs=1
+      a6419 lea rax, [rip + 0x37280]
+== 'WDI_TLV_SAE_STATUS' rva=dd6c0 sec=.rdata xrefs=1
+      a6422 lea rax, [rip + 0x37297]
+== 'WDI_TLV_SAE_REQUEST_TYPE' rva=dd6d8 sec=.rdata xrefs=1
+      a642b lea rax, [rip + 0x372a6]
+== 'WDI_TLV_SAE_COMMIT_REQUEST' rva=dd6f8 sec=.rdata xrefs=1
+      a6434 lea rax, [rip + 0x372bd]
+== 'WDI_TLV_SAE_CONFIRM_REQUEST' rva=dd718 sec=.rdata xrefs=1
+      a643d lea rax, [rip + 0x372d4]
+== 'WDI_TLV_SAE_FINITE_CYCLIC_GROUP' rva=de588 sec=.rdata xrefs=1
+      a6503 lea rax, [rip + 0x3807e]
+== 'WDI_TLV_SAE_SCALAR' rva=de5a8 sec=.rdata xrefs=1
+      a650c lea rax, [rip + 0x38095]
+== 'WDI_TLV_SAE_ELEMENT' rva=de5c0 sec=.rdata xrefs=1
+      a6515 lea rax, [rip + 0x380a4]
+== 'WDI_TLV_SAE_ANTI_CLOGGING_TOKEN' rva=de5d8 sec=.rdata xrefs=1
+      a651e lea rax, [rip + 0x380b3]
+== 'WDI_TLV_SAE_SEND_CONFIRM' rva=de5f8 sec=.rdata xrefs=1
+      a6527 lea rax, [rip + 0x380ca]
+== 'WDI_TLV_SAE_CONFIRM' rva=de618 sec=.rdata xrefs=1
+      a6530 lea rax, [rip + 0x380e1]
+== 'OID_WDI_SET_SAE_AUTH_PARAMS' rva=fdbb8 sec=.data xrefs=0

@@ -1,0 +1,19 @@
+### Новый сертификат + экспорт .cer/.pfx (точные параметры sign_install.ps1; только CurrentUser\My; сертификат удалён после проверки)
+--- PowerShell 7 ---
+PS 7.5.0 probe start
+created: BBAD5F9B75E9A1A063B09D54868345E4B65BDC4C notAfter=12/17/2028 18:44:51
+Export-PfxCertificate ok, size=2670
+.NET Export(Pfx, pwd) ok, size=2622
+.NET Export(Cert) ok, size=780
+cert removed: True
+finally ran (exit inside try)
+exit=3
+--- Windows PowerShell 5.1 ---
+PS 5.1.26100.2161 probe start
+created: 3D997BF70AC961C467E39B52B65E0A8EC77BE2A8 notAfter=12/17/2028 18:44:52
+Export-PfxCertificate ok, size=2670
+.NET Export(Pfx, pwd) ok, size=2622
+.NET Export(Cert) ok, size=780
+cert removed: True
+finally ran (exit inside try)
+exit=3

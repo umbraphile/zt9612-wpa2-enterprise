@@ -1,0 +1,36 @@
+== build_dist.py ==
+root: C:\Users\osakadrift\wifi6-re
+
+[1/4] usbwifi_ndis650.sys
+dist sys already patched: e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+dist sys sha256: e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d (OK)
+
+[2/4] usbwifi_ndis650.inf
+edited: CatalogFile	= usbwifi_ndis650.cat -> CatalogFile	= usbwifi_ndis650_patched.cat
+edited: DriverVer = 06/11/2026,22.52.6.815 -> DriverVer = 12/17/2026,22.52.6.816
+dist inf written: 6717 bytes, sha256 eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9
+
+[3/4] cdf
+cdf written: C:\Users\osakadrift\wifi6-re\tools\usbwifi_ndis650_patched.cdf
+
+[4/4] makecat
+makecat: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makecat.exe
+opened:    tools\usbwifi_ndis650_patched.cdf
+    attribute: OSAttr
+processing: <HASH>usbwifi_ndis650.inf
+    attribute: File
+processing: <HASH>usbwifi_ndis650.sys
+    attribute: File
+Succeeded
+cat written: C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650_patched.cat (716 bytes), sha256 fe90ff4971e225c24c289f721ae0353c01aa2ebc744d79e10eb965ee3548af0f
+
+[verify] catalog membership
+  member name usbwifi_ndis650.inf    in cat: YES
+  member name usbwifi_ndis650.sys    in cat: YES
+  sha256(inf) eca79bc7405c0ac0... in cat: YES
+  Authenticode PE sha256(sys) 9db92f7bbd9d79d6... in cat: YES
+  pe_authenticode_sha256(vendor cab1 sys) = 0d4fd355670f7be87a8227b5162bca012b43e8078acb1322043f7b3ef23ebf8c
+  vendor PE hash == member hash in vendor cab1 catalog (0d4fd355670f7be8...): YES
+  pe_authenticode_sha256(dist sys) = 9db92f7bbd9d79d6dd4e3066731a3ae06bcede4468619e7ee24b1fdcca15c2dc (expected 9db92f7bbd9d79d6dd4e3066731a3ae06bcede4468619e7ee24b1fdcca15c2dc)
+
+BUILD OK

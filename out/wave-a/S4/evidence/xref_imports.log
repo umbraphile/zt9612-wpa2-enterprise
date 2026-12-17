@@ -1,0 +1,86 @@
+# disassembled 3897 instructions, .text va=0x401000 raw=0x400
+
+### WlanOpenHandle  IAT=0x00418190  call sites=1
+  call at file_off=0x00001b52 va=0x00402752  nearby strings: -
+
+### WlanCloseHandle  IAT=0x0041818c  call sites=1
+  call at file_off=0x00001b58 va=0x00402758  nearby strings: -
+
+### WlanEnumInterfaces  IAT=0x00418188  call sites=1
+  call at file_off=0x00001b5e va=0x0040275e  nearby strings: -
+
+### WlanQueryInterface  IAT=0x00418184  call sites=1
+  call at file_off=0x00001b64 va=0x00402764  nearby strings: -
+
+### WlanScan  IAT=0x00418180  call sites=1
+  call at file_off=0x00001b6a va=0x0040276a  nearby strings: -
+
+### WlanGetAvailableNetworkList  IAT=0x0041817c  call sites=1
+  call at file_off=0x00001b70 va=0x00402770  nearby strings: -
+
+### WlanConnect  IAT=0x00418178  call sites=1
+  call at file_off=0x00001b76 va=0x00402776  nearby strings: -
+
+### WlanGetProfile  IAT=0x00418174  call sites=1
+  call at file_off=0x00001b7c va=0x0040277c  nearby strings: -
+
+### WlanGetProfileList  IAT=0x00418170  call sites=1
+  call at file_off=0x00001b82 va=0x00402782  nearby strings: -
+
+### WlanFreeMemory  IAT=0x00418194  call sites=1
+  call at file_off=0x00001b88 va=0x00402788  nearby strings: -
+
+### SetupOpenInfFileA  IAT=0x00418168  call sites=1
+  call at file_off=0x00001760 va=0x00402360  nearby strings: -
+
+### SetupCloseInfFile  IAT=0x00418164  call sites=1
+  call at file_off=0x00001822 va=0x00402422  nearby strings: -
+
+### SetupFindFirstLineA  IAT=0x00418160  call sites=1
+  call at file_off=0x00001793 va=0x00402393  nearby strings: -
+
+### SetupFindNextLine  IAT=0x0041815c  call sites=1
+  call at file_off=0x00001808 va=0x00402408  nearby strings: -
+
+### SetupGetStringFieldA  IAT=0x00418158  call sites=1
+  call at file_off=0x000017be va=0x004023be  nearby strings: -
+
+### RegOpenKeyExW  IAT=0x0041800c  call sites=1
+  call at file_off=0x00000687 va=0x00401287  nearby strings: SYSTEM\CurrentControlSet\Control\Network\{4D36E972-E325-11CE-BFC1-0800 @0x401254
+
+### RegQueryValueExW  IAT=0x00418008  call sites=1
+  call at file_off=0x000006e4 va=0x004012e4  nearby strings: PnPInstanceId @0x4012d8
+
+### RegCloseKey  IAT=0x00418010  call sites=1
+  call at file_off=0x000006f7 va=0x004012f7  nearby strings: PnPInstanceId @0x4012d8
+
+### StartServiceCtrlDispatcherA  IAT=0x00418014  call sites=1
+  call at file_off=0x000018d7 va=0x004024d7  nearby strings: Ztopusbswsrvc @0x40249b
+
+### RegisterServiceCtrlHandlerA  IAT=0x00418004  call sites=1
+  call at file_off=0x00000fbe va=0x00401bbe  nearby strings: Ztopusbswsrvc @0x401bb9
+
+### SetServiceStatus  IAT=0x00418000  call sites=3
+  call at file_off=0x00001001 va=0x00401c01  nearby strings: -
+  call at file_off=0x0000112a va=0x00401d2a  nearby strings: -
+  call at file_off=0x00001956 va=0x00402556  nearby strings: -
+
+### OpenFileMappingA  IAT=0x00418028  call sites=1
+  call at file_off=0x00001029 va=0x00401c29  nearby strings: start @0x401c10 | Global\ZTopProcMsg @0x401c1d
+
+### MapViewOfFile  IAT=0x0041802c  call sites=1
+  call at file_off=0x0000104b va=0x00401c4b  nearby strings: Global\ZTopProcMsg @0x401c1d
+
+### UnmapViewOfFile  IAT=0x0041801c  call sites=1
+  call at file_off=0x000010a4 va=0x00401ca4  nearby strings: receive msg from install exe @0x401c87
+
+### CreateFileW  IAT=0x00418078  call sites=0
+
+### StringFromGUID2  IAT=0x0041819c  call sites=1
+  call at file_off=0x000005a8 va=0x004011a8  nearby strings: -
+
+### GetWindowsDirectoryA  IAT=0x00418030  call sites=1
+  call at file_off=0x00001524 va=0x00402124  nearby strings: -
+
+### GetFullPathNameA  IAT=0x00418034  call sites=1
+  call at file_off=0x0000173f va=0x0040233f  nearby strings: -

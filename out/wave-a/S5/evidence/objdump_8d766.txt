@@ -1,0 +1,10 @@
+
+cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+14008d766: 48 8d 0d 23 e9 06 00        	lea	rcx, [rip + 0x6e923]    # 0x1400fc090
+14008d76d: 66 44 89 63 44              	mov	word ptr [rbx + 0x44], r12w
+14008d772: 48 8d 15 c7 e9 06 00        	lea	rdx, [rip + 0x6e9c7]    # 0x1400fc140
+14008d779: 44 88 63 4a                 	mov	byte ptr [rbx + 0x4a], r12b

@@ -1,0 +1,64 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+140076910:     	mov	qword ptr [rsp + 0x8], rbx
+140076915:     	mov	qword ptr [rsp + 0x10], rsi
+14007691a:     	push	rdi
+14007691b:     	sub	rsp, 0x20
+14007691f:     	and	dword ptr [r9], 0x0
+140076923:     	mov	r10d, 0xc
+140076929:     	mov	rbx, r9
+14007692c:     	mov	rdi, r8
+14007692f:     	cmp	edx, r10d
+140076932:     	jb	0x1400769b8 <.text+0x759b8>
+140076938:     	cmp	edx, 0xe
+14007693b:     	jb	0x1400769b8 <.text+0x759b8>
+14007693d:     	lea	eax, [r10 + 0x1]
+140076941:     	mov	r9d, r10d
+140076944:     	movzx	r8d, byte ptr [rax + rcx]
+140076949:     	lea	esi, [r10 + 0x2]
+14007694d:     	add	esi, r8d
+140076950:     	add	r9, rcx
+140076953:     	cmp	esi, edx
+140076955:     	ja	0x1400769b8 <.text+0x759b8>
+140076957:     	mov	al, byte ptr [r9]
+14007695a:     	cmp	al, 0x30
+14007695c:     	je	0x1400769a4 <.text+0x759a4>
+14007695e:     	cmp	al, -0x23
+140076960:     	jne	0x140076990 <.text+0x75990>
+140076962:     	cmp	r8b, 0x4
+140076966:     	jb	0x140076990 <.text+0x75990>
+140076968:     	lea	eax, [r10 + 0x2]
+14007696c:     	cmp	byte ptr [rax + rcx], 0x0
+140076970:     	jne	0x140076990 <.text+0x75990>
+140076972:     	lea	eax, [r10 + 0x3]
+140076976:     	cmp	byte ptr [rax + rcx], 0x50
+14007697a:     	jne	0x140076990 <.text+0x75990>
+14007697c:     	lea	eax, [r10 + 0x4]
+140076980:     	cmp	byte ptr [rax + rcx], -0xe
+140076984:     	jne	0x140076990 <.text+0x75990>
+140076986:     	lea	eax, [r10 + 0x5]
+14007698a:     	cmp	byte ptr [rax + rcx], 0x1
+14007698e:     	je	0x14007699c <.text+0x7599c>
+140076990:     	lea	eax, [rsi + 0x2]
+140076993:     	mov	r10d, esi
+140076996:     	cmp	eax, edx
+140076998:     	ja	0x1400769b8 <.text+0x759b8>
+14007699a:     	jmp	0x14007693d <.text+0x7593d>
+14007699c:     	mov	edx, r10d
+14007699f:     	add	rdx, rcx
+1400769a2:     	jmp	0x1400769a7 <.text+0x759a7>
+1400769a4:     	mov	rdx, r9
+1400769a7:     	lea	eax, [r8 + 0x2]
+1400769ab:     	mov	rcx, rdi
+1400769ae:     	mov	r8d, eax
+1400769b1:     	mov	dword ptr [rbx], eax
+1400769b3:     	call	0x1400a81c0 <.text+0xa71c0>
+1400769b8:     	mov	rbx, qword ptr [rsp + 0x30]
+1400769bd:     	mov	rsi, qword ptr [rsp + 0x38]
+1400769c2:     	add	rsp, 0x20
+1400769c6:     	pop	rdi
+1400769c7:     	ret

@@ -1,0 +1,110 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+14007d128:     	mov	qword ptr [rsp + 0x18], rbx
+14007d12d:     	push	rbp
+14007d12e:     	push	rsi
+14007d12f:     	push	rdi
+14007d130:     	push	r12
+14007d132:     	push	r13
+14007d134:     	push	r14
+14007d136:     	push	r15
+14007d138:     	mov	rbp, rsp
+14007d13b:     	sub	rsp, 0x60
+14007d13f:     	mov	rax, qword ptr [rip + 0x80d8a] # 0x1400fded0
+14007d146:     	xor	rax, rsp
+14007d149:     	mov	qword ptr [rbp - 0x8], rax
+14007d14d:     	mov	r13, qword ptr [rcx + 0x4a498]
+14007d154:     	xor	r12d, r12d
+14007d157:     	test	dx, dx
+14007d15a:     	mov	esi, 0x3
+14007d15f:     	mov	rdi, rcx
+14007d162:     	cmovne	si, dx
+14007d166:     	lea	r14, [r13 + 0xcf8]
+14007d16d:     	mov	rbx, qword ptr [r14]
+14007d170:     	jmp	0x14007d28a <.text+0x7c28a>
+14007d175:     	test	rbx, rbx
+14007d178:     	je	0x14007d287 <.text+0x7c287>
+14007d17e:     	mov	eax, dword ptr [rbx + 0x10]
+14007d181:     	lea	rdx, [rbp - 0x10]
+14007d185:     	mov	r15d, dword ptr [rbx + 0x1c]
+14007d189:     	xor	r8d, r8d
+14007d18c:     	mov	dword ptr [rbp - 0x10], eax
+14007d18f:     	mov	rcx, rdi
+14007d192:     	movzx	eax, word ptr [rbx + 0x14]
+14007d196:     	mov	word ptr [rbp - 0xc], ax
+14007d19a:     	call	0x1400775ac <.text+0x765ac>
+14007d19f:     	and	dword ptr [rbx + 0x1c], 0xffff7ffc
+14007d1a6:     	mov	eax, 0xffff
+14007d1ab:     	mov	rdx, rbx
+14007d1ae:     	mov	word ptr [rbx + 0x88], ax
+14007d1b5:     	mov	rcx, rdi
+14007d1b8:     	call	0x14007cbac <.text+0x7bbac>
+14007d1bd:     	mov	rdx, rbx
+14007d1c0:     	mov	rcx, rdi
+14007d1c3:     	call	0x14007c3c0 <.text+0x7b3c0>
+14007d1c8:     	movzx	r9d, si
+14007d1cc:     	xor	r8d, r8d
+14007d1cf:     	mov	rdx, rbx
+14007d1d2:     	mov	rcx, rdi
+14007d1d5:     	call	0x14007c30c <.text+0x7b30c>
+14007d1da:     	lea	rcx, [r13 + 0x6b8]
+14007d1e1:     	mov	rdx, rbx
+14007d1e4:     	call	0x1400798b4 <.text+0x788b4>
+14007d1e9:     	test	r15b, 0x2
+14007d1ed:     	je	0x14007d201 <.text+0x7c201>
+14007d1ef:     	movzx	r8d, si
+14007d1f3:     	lea	rdx, [rbp - 0x10]
+14007d1f7:     	mov	rcx, rdi
+14007d1fa:     	call	0x14007ca8c <.text+0x7ba8c>
+14007d1ff:     	jmp	0x14007d266 <.text+0x7c266>
+14007d201:     	test	r15b, 0x1
+14007d205:     	je	0x14007d219 <.text+0x7c219>
+14007d207:     	movzx	r8d, si
+14007d20b:     	lea	rdx, [rbp - 0x10]
+14007d20f:     	mov	rcx, rdi
+14007d212:     	call	0x14007c96c <.text+0x7b96c>
+14007d217:     	jmp	0x14007d266 <.text+0x7c266>
+14007d219:     	cmp	byte ptr [rip + 0x6721d], r12b # 0x1400e443d
+14007d220:     	je	0x14007d266 <.text+0x7c266>
+14007d222:     	movzx	ecx, byte ptr [rbp - 0xc]
+14007d226:     	movzx	edx, byte ptr [rbp - 0xd]
+14007d22a:     	movzx	eax, byte ptr [rbp - 0xb]
+14007d22e:     	movzx	r10d, byte ptr [rbp - 0xe]
+14007d233:     	movzx	r9d, byte ptr [rbp - 0xf]
+14007d238:     	movzx	r8d, byte ptr [rbp - 0x10]
+14007d23d:     	mov	dword ptr [rsp + 0x40], r15d
+14007d242:     	mov	dword ptr [rsp + 0x38], eax
+14007d246:     	mov	dword ptr [rsp + 0x30], ecx
+14007d24a:     	lea	rcx, [rip + 0x4af1f]    # 0x1400c8170 <.text+0xc7170>
+14007d251:     	mov	dword ptr [rsp + 0x28], edx
+14007d255:     	lea	rdx, [rip + 0x2b7f4]    # 0x1400a8a50 <.text+0xa7a50>
+14007d25c:     	mov	dword ptr [rsp + 0x20], r10d
+14007d261:     	call	0x1400a7a71 <.text+0xa6a71>
+14007d266:     	mov	eax, 0x1
+14007d26b:     	lea	rdx, [rbp - 0x10]
+14007d26f:     	mov	word ptr [rsp + 0x28], ax
+14007d274:     	xor	r9d, r9d
+14007d277:     	xor	r8d, r8d
+14007d27a:     	mov	byte ptr [rsp + 0x20], r12b
+14007d27f:     	mov	rcx, rdi
+14007d282:     	call	0x14009a920 <.text+0x99920>
+14007d287:     	mov	rbx, qword ptr [rbx]
+14007d28a:     	cmp	rbx, r14
+14007d28d:     	jne	0x14007d175 <.text+0x7c175>
+14007d293:     	mov	rcx, qword ptr [rbp - 0x8]
+14007d297:     	xor	rcx, rsp
+14007d29a:     	call	0x1400a7aa0 <.text+0xa6aa0>
+14007d29f:     	mov	rbx, qword ptr [rsp + 0xb0]
+14007d2a7:     	add	rsp, 0x60
+14007d2ab:     	pop	r15
+14007d2ad:     	pop	r14
+14007d2af:     	pop	r13
+14007d2b1:     	pop	r12
+14007d2b3:     	pop	rdi
+14007d2b4:     	pop	rsi
+14007d2b5:     	pop	rbp
+14007d2b6:     	ret

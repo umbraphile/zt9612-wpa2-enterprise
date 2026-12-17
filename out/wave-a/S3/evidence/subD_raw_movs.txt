@@ -1,0 +1,45 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+14008d766: 48 8d 0d 23 e9 06 00        	lea	rcx, [rip + 0x6e923]    # 0x1400fc090
+14008d76d: 66 44 89 63 44              	mov	word ptr [rbx + 0x44], r12w
+14008d772: 48 8d 15 c7 e9 06 00        	lea	rdx, [rip + 0x6e9c7]    # 0x1400fc140
+14008d779: 44 88 63 4a                 	mov	byte ptr [rbx + 0x4a], r12b
+14008d77d: 45 8d 4c 24 0c              	lea	r9d, [r12 + 0xc]
+14008d782: c7 43 50 06 00 00 00        	mov	dword ptr [rbx + 0x50], 0x6
+14008d789: 45 8d 5c 24 02              	lea	r11d, [r12 + 0x2]
+14008d78e: 45 33 f6                    	xor	r14d, r14d
+14008d791: b8 f0 d2 00 00              	mov	eax, 0xd2f0
+14008d796: 89 43 24                    	mov	dword ptr [rbx + 0x24], eax
+14008d799: 41 ba ff 00 00 00           	mov	r10d, 0xff
+14008d79f: 89 43 28                    	mov	dword ptr [rbx + 0x28], eax
+14008d7a2: 48 8d 05 fb ea 06 00        	lea	rax, [rip + 0x6eafb]    # 0x1400fc2a4
+14008d7a9: 48 89 43 58                 	mov	qword ptr [rbx + 0x58], rax
+14008d7ad: 48 8d 05 3c ea 06 00        	lea	rax, [rip + 0x6ea3c]    # 0x1400fc1f0
+14008d7b4: 66 44 89 73 34              	mov	word ptr [rbx + 0x34], r14w
+14008d7b9: 44 89 73 40                 	mov	dword ptr [rbx + 0x40], r14d
+14008d7bd: 44 88 73 47                 	mov	byte ptr [rbx + 0x47], r14b
+14008d7c1: 83 8b 80 00 00 00 07        	or	dword ptr [rbx + 0x80], 0x7
+14008d7c8: 48 89 93 e0 00 00 00        	mov	qword ptr [rbx + 0xe0], rdx
+14008d7cf: 48 89 83 f8 00 00 00        	mov	qword ptr [rbx + 0xf8], rax
+14008d7d6: 44 89 93 84 00 00 00        	mov	dword ptr [rbx + 0x84], r10d
+14008d7dd: c7 83 88 00 00 00 08 00 00 00       	mov	dword ptr [rbx + 0x88], 0x8
+14008d7e7: 44 89 a3 8c 00 00 00        	mov	dword ptr [rbx + 0x8c], r12d
+14008d7ee: 89 ab 90 00 00 00           	mov	dword ptr [rbx + 0x90], ebp
+14008d7f4: 89 ab 94 00 00 00           	mov	dword ptr [rbx + 0x94], ebp
+14008d7fa: 44 89 bb 98 00 00 00        	mov	dword ptr [rbx + 0x98], r15d
+14008d801: 44 89 8b 9c 00 00 00        	mov	dword ptr [rbx + 0x9c], r9d
+14008d808: 89 ab a0 00 00 00           	mov	dword ptr [rbx + 0xa0], ebp
+14008d80e: c7 83 a4 00 00 00 00 01 01 00       	mov	dword ptr [rbx + 0xa4], 0x10100
+14008d818: 66 44 89 b3 a8 00 00 00     	mov	word ptr [rbx + 0xa8], r14w
+14008d820: c7 83 ac 00 00 00 0a 00 00 00       	mov	dword ptr [rbx + 0xac], 0xa
+14008d82a: 66 44 89 b3 b0 00 00 00     	mov	word ptr [rbx + 0xb0], r14w
+14008d832: 44 89 83 c0 00 00 00        	mov	dword ptr [rbx + 0xc0], r8d
+14008d839: 48 89 8b c8 00 00 00        	mov	qword ptr [rbx + 0xc8], rcx
+14008d840: 44 89 83 d8 00 00 00        	mov	dword ptr [rbx + 0xd8], r8d
+14008d847: 44 89 9b f0 00 00 00        	mov	dword ptr [rbx + 0xf0], r11d
+14008d84e: 83 0b 02                    	or	dword ptr [rbx], 0x2
+14008d851: 48 89 93 48 01 00 00        	mov	qword ptr [rbx + 0x148], rdx

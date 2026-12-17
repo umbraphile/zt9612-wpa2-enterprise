@@ -1,0 +1,267 @@
+{
+ "findings": [
+  {
+   "claim": "OID_WDI_SET_ADD_CIPHER_KEYS (id 0x1d) handler = 0x8eb30-0x8f8da. Запись WDI-таблицы: RVA 0xfcf30, +4 = 0xe4400000|0x1d, +0x78 = 0x14008eb30. Хендлер читает распарсенный TLV-контекст из [rdx+0x190] (count/массив 0x80-байтных записей), а при [rdx+0x190]==0 логирует 'ParseWdiAddCipherkey FAIL!!' (0xcdac0) и всё равно возвращает 0. Ненулевой статус только один: 0xc0010015 при наличии BIP-key TLV (бит 0x40 маски) с длиной != 0x10.",
+   "evidence": "subC_add_cipher_keys.txt: 0x8eb60 mov r15,[rdx+0x190]; 0x8ebe9-0x8ebec test r15/r15 je 0x8f885 -> лог 0xcdac0 -> 0x8f8ae xor eax,eax (ret 0); 0x8f6fb cmp dword [rbp+8],0x10 jne 0x8f87c mov ebx,0xc0010015; records at 0xfcf30 (file off 0xfb530): id 0xe4400002|0x1d at rec+0, handler 0x14008eb30 at rec+0x78 (subC scan, выведено в subC_tlvname_dead.txt/см. также records_dump.txt).",
+   "confidence": "high"
+  },
+  {
+   "claim": "Значения cipher algo в этом драйвере = WDI_CIPHER_ALGORITHM / RSN cipher-suite selector: 0=NONE, 1=WEP40, 2=TKIP, 4=CCMP, 5=WEP104, 6=BIP, 8=GCMP, 9=GCMP_256, 0xA=CCMP_256, 0xB=BIP_GMAC_128, 0xC=BIP_GMAC_256, 0xD=BIP_CMAC_256, 0x100=WPA/RSN_USE_GROUP, 0x101=WEP(any). Таблица из задания (WEP104=2,TKIP=3...) неверна: код оперирует RSN-селекторами, а сам маппинг suite->algo (0x77ad0) тождественный для 1,2,4,5,6,8..13 и 0 для прочих.",
+   "evidence": "0x77ad0-0x77b4b: switch cl: 1->1,2->2,4->4,5->5,6->6,8->8,9..13->9..0xd, иначе 0 (subC_key_set_handlers.txt 0x77ad0..0x77b4a). 0x77d34 ставит [rbx+0x1c]=0xfac02 (TKIP suite) для algo 2; 0x77e40 ставит 0xfac04 (CCMP) для algo 4; 0x77f58 ставит 0xfac01 (len 5, WEP40) / 0xfac05 (len 0xd, WEP104). Плюс документация Microsoft: dot11wificxtypes.h WDI_CIPHER_ALGORITHM (WEP40=0x01,TKIP=0x02,CCMP=0x04,WEP104=0x05,BIP=0x06,GCMP=0x08,GCMP_256=0x09,CCMP_256=0x0a,BIP_GMAC_128=0x0b,BIP_GMAC_256=0x0c,BIP_CMAC_256=0x0d,WEP=0x101) — learn.microsoft.com/en-us/windows-hardware/drivers/ddi/dot11wificxtypes/ne-dot11wificxtypes-wdi_cipher_algorithm.",
+   "confidence": "high"
+  },
+  {
+   "claim": "В ADD_CIPHER_KEYS есть только ветки для 1(WEP40), 2(TKIP), 4(CCMP), 5(WEP104), 0x101(WEP): switch по [rbp-0x70] (cipherAlgo) в 0x8edd2 даёт {1:0x18, 2:0x10, 4:4, 5:0x10, 0x101:0x18} в [rsp+0x40]; это значение используется только для проверки WEP: если 0x18 и длина WEP-ключа [rbp+0x20]==5 -> лог 'WDI_CIPHER_ALGO_WEP40' (0xcd990) и [rsp+0x40]=8; если ==0xd -> лог 'WDI_CIPHER_ALGO_WEP104' (0xcd9d0) и =0x10.",
+   "evidence": "subC_add_cipher_keys.txt 0x8edd2-0x8ee1f (sub eax,1/1/2/1 + cmp eax,0xfc), 0x8f484-0x8f4e8 (cmp [rsp+0x40],0x18; cmp [rbp+0x20],5/0xd; логи 0xcd990/0xcd9d0).",
+   "confidence": "high"
+  },
+  {
+   "claim": "Хендлер передаёт всю установку ключа в диспетчер 0x77168 (вызов 0x8f6d2): (rcx=adapter, dl=cipherType==2, r8b=keyId, r9=&блок {peer mac[6] @+0, ключ @+8..+0x28}, stack: cipherAlgo, keyLen, keyPtr). Диспетчер 0x77168 свитчует по cipherAlgo: 1/5/0x101 -> 0x77f58 (WEP), 2 -> 0x77d34 (TKIP), 4 -> 0x77e40 (CCMP, лог '===> Sec_Set_Key_Ccmp' 0xc6530). Каждый из них формирует 0x28-байтную структуру и вызывает callback ops-таблицы 0xd6b20[+0x30]=0x324b0 через thunk 0xa8060 (jmp rax, адрес лежит в 0xd3338).",
+   "evidence": "subC_add_cipher_keys.txt 0x8f6ad-0x8f6d2; subC_key_install_77168.txt 0x7717a-0x771dc (switch 1/2/4/5/0x101 -> 0x771c1/0x77268/0x77243/0x771c1), 0x77d34/0x77e40/0x77f58 в subC_key_set_handlers.txt (mov dword [rbx+0x1c],0xfac02/0xfac04); ops table dump: 0xd6b20+0x30 = 0x1400324b0 (subC_ops_table.txt).",
+   "confidence": "high"
+  },
+  {
+   "claim": "Веток для GCMP(8)/GCMP_256(9)/CCMP_256(0xA)/BIP_GMAC*/BIP_CMAC_256 в пути установки ключа НЕТ: в 0x77168 после вычитаний (r10d = algo-5; cmp 0xfc) все значения кроме 1,2,4,5,0x101 уходят на 0x771e1 без вызова какого-либо установщика и без лога; функция возвращает eax=0. Хендлер 0x8eb30 также не проверяет GCMP-key TLV (маска [rbp-0x80] тестируется только по битам 0,1,2,3,5,6,7). Итог: WPA3-шифры (GCMP/GCMP-256/CCMP-256) не поддерживаются — ключ молча не устанавливается, статус SUCCESS.",
+   "evidence": "subC_key_install_77168.txt 0x77198-0x771e1: sub r10d,1 je 0x771c1; sub 1 je 0x77268; sub 2 je 0x77243; sub 1 je 0x771c1; cmp r10d,0xfc jne 0x771e1 (нет метки для 8/9/0xa). subC_add_cipher_keys.txt: test cl,1/2/4/8/0x20/0x40/знаковый бит — бита под GCMP key нет (0x8ec71, 0x8ed3e, 0x8ee1f, 0x8ee3c, 0x8ef81, 0x8f473).",
+   "confidence": "high"
+  },
+  {
+   "claim": "OID_WDI_SET_DELETE_CIPHER_KEYS (id 0x1e) handler 0x901d0-0x90233 — заглушка только с логированием: два условных лога ('WDI_OID_SET_DELETE_CIPHER_KEYS' 0xcdaf0 и '[%s]<========== %s' 0xc48e0), ни одного обращения к [rdx+0x190]/TLV, вызовов нет, возврат xor eax,eax (STATUS_SUCCESS). Удаление ключей не реализовано.",
+   "evidence": "subC_delete_cipher_keys.txt (весь листинг 26 строк: 0x901d0 sub rsp,0x28; два блока test byte [0x1400fc050],8 + cmp [0x1400fc048],4 -> lea/log; 0x9022c xor eax,eax; ret).",
+   "confidence": "high"
+  },
+  {
+   "claim": "0x775ac-0x77664 ('set control port') — это установка флага authorized (802.1X port authorization) для станции: строит 0xa0-байтный запрос (после memset нули; dword @+0x10 = 2 = бит NL80211_STA_FLAG_AUTHORIZED, dword @+0x14 = 2 если authorized!=0 иначе 0), затем вызывает ops-таблицу 0xd6b20[+0x88] = 0x33a30 (порт mac80211/cfg.c) через thunk 0xa8060; при ошибке логирует 'set control port failed authorized %d' (0xc6550). Это НЕ NDIS OID и не NdisRequest.",
+   "evidence": "subC_set_ctrl_port.txt: 0x775c8 mov rbx,[rcx+0x48948]; 0x775e7 mov r8d,0xa0; call 0xa80c0 (memset); 0x775fb mov ecx,2 -> [rsp+0x40]; 0x7760a cmovne eax,ecx -> [rsp+0x44]; 0x77618 mov rax,[rbx+0x88]; 0x77626 call qword [0x1400d3338]; 0x7763a lea rcx, 0xc6550. Таблица 0xd6b20+0x88=0x140033a30 (subC_ops_table.txt). 0x33a30 -> 0x36cdc: 0x36d5e r14d=[r8+0x10]; 0x36d62 esi=[r8+0x14]; 0x36d80 test r14b,8 ... 0x36da6 mov eax,esi; and eax,r14d (бит 1 маски = flag 2 = AUTHORIZED).",
+   "confidence": "high"
+  },
+  {
+   "claim": "Callers 0x775ac (5 шт.): 0x8f6a8 в ADD_CIPHER_KEYS (если cipherType != 2 (не GROUP) и cmm([adapter+0x4a498])+0x690 == 3 (AP-режим) -> authorized=1, rdx=&{peer mac}); 0x7a5ed (обработка mgmt-кадра со станцией), 0x7bb89 (handle_deauth, лог 0xc7d60), 0x7bd58 (handle_disassoc, лог 0xc7c60), 0x7d19a (обход/очистка списка станций) — все с authorized=0. То есть port authorized ставится в 1 только после установки парного ключа в AP-режиме и сбрасывается при deauth/disassoc/удалении станции.",
+   "evidence": "subC_scan callers 775ac -> 7a5ed, 7bb89, 7bd58, 7d19a, 8f6a8 (subC_callers.txt). subC_add_cipher_keys.txt 0x8f680-0x8f6a8 (cmp edi,2 je skip; [rax+0x690]==3; mov r8b,1; lea rdx,[rbp+0x80]; call 775ac). subC_c1_7a528.txt 0x7a5e3-0x7a5ed (xor r8d,r8d), subC_c2_7ba74.txt 0x7bb80-0x7bb89 и 0x7bd4e-0x7bd58 (xor r8d,r8d), subC_c3_7d128.txt 0x7d189-0x7d19a (xor r8d,r8d).",
+   "confidence": "high"
+  },
+  {
+   "claim": "802.1X/EAPOL-логики в драйвере нет: импорты NDIS.SYS — только WDI-miniport API (NdisMRegisterWdiMiniportDriver, NdisMIndicateStatusEx, NdisMOidRequestComplete, ...), NdisRequest отсутствует; строк 'OID_802_11_*' и 'WDI_INDICATION_*' нет; в WDI-таблице 43 OID, среди них нет PMKID-cache OID. Управление ключами идёт только через OID_WDI_SET_ADD_CIPHER_KEYS / DELETE / SAE_AUTH_PARAMS. 4-way handshake/EAPOL выполняет ОС (суппликант), драйвер получает уже готовый key material.",
+   "evidence": "pefile imports: NDIS.SYS 32 функции (список в отчёте), ntoskrnl 58, NETIO 2, HAL 1, WDFLDR 4; strings_all.json: нет совпадений ^OID_802*, WDI_IND*, NdisRequest; wdi_table.json: 43 записи (TASK_*, SET_ADD_CIPHER_KEYS 0x1d, DELETE 0x1e, DEFAULT_KEY_ID 0x1f, SAE_AUTH_PARAMS 0x87, FAST_BSS_TRANSITION 0x7f, PM_PROTOCOL_OFFLOAD ...), записей PMKID нет.",
+   "confidence": "high"
+  },
+  {
+   "claim": "Строки eapol_1_4, eapol_2_4, eapol_3_4, eapol_4_4, eapol_group_1_2, eapol_group_2_2 (RVA 0xd5948..0xd5998) — не 802.1X-логика, а имена в таблице типов кадров статистики (value->name): таблица с RVA 0xe4bc0 (пары {u64 value; char* name}: 0x11->eapol_1_4 ... 0x16->eapol_group_2_2, рядом dhcp_discover/offer/request/ack, disassoc, deauth, chip_absent, pattern_err, ...). Хиты: только абсолютные qword-указатели в .data (file off 0xe32a8..0xe32f8; дубль таблицы — file off 0xf9f08..0xf9f58, RVA 0xfb8e8.., ссылок из кода на него не найдено); rip-relative lea на 0xd59xx — 0. Читается циклом 0xc3d4-0xc4a0 (rbx=0xe4bc8, [rbx-8]=value, [rbx]=name, 0x27 итераций) и форматируется '%-25s: %u' (0xab280) в 'dev:[%u] rx_status query:' (0xab260).",
+   "evidence": "subC_eapol_refs.txt (PTR64 d5948..d5998 at file 0xe32a8/f9f08 etc; rip-relative lea hits 0); subC_scan ripref mode; raw table dump at RVA 0xe4bc0 (0xe4c88=0x1400d5938 dhcp_ack, 0xe4ca8=0x1400d5948 eapol_1_4, ... 0xe4cf8=0x1400d5998); 0xc414 lea rbx,[0xe4bc8] (objdump), 0xc41b movsxd rcx,[rbx-8], 0xc426 mov r9,[rbx], 0xc45a cmp ebp,0x27; strings 0xab260/0xab280/0xab290.",
+   "confidence": "high"
+  },
+  {
+   "claim": "WDI_TLV_PMKID, WDI_TLV_OWE_DH_IE, WDI_TLV_CIPHER_KEY_GCMP_KEY, WDI_TLV_CIPHER_KEY_GCMP_256_KEY реально НЕ парсятся: их строки адресуются только из неиспользуемого (мёртвого) кода lookup-имени TLV. WDI_TLV_PMKID (0xde740) — единственная lea в 0xa5db3 (case-блок внутри switch-функции 0xa54a0; id=0x9f=159). OWE_DH_IE (0xde728, 0xa6539), GCMP_KEY (0xde918, 0xa6566), GCMP_256_KEY (0xde9b8, 0xa6578), BIP_GMAC_256_KEY (0xde9d8, 0xa6581) — только в leaf-геттерах 'lea rax,[str]; ret' (0xa6300..0xa6600). Ни функция 0xa54a0, ни эти геттеры нигде не вызываются/не адресуются (нет call/lea/imm на них, нет qword-указателей в данных, нет таблиц переходов); qword-указателей на сами строки 0xde728/0xde740/0xde9b8 в бинаре нет.",
+   "evidence": "subC_tlvname_dead.txt: полный перечень проверок; disasm 0xa5d36-0xa5dc0 (sub ecx,0x9d: 0x9f->0xa5db3) и 0xa6539/0xa6578 (lea rax,[...]; ret); grep text_disasm: '0x1400de740' только строка 177224 (0xa5db3), '0x1400de728' — 177851, '0x1400de9b8' — 177872, '0x1400de918' — 177866; scan code imm/rip 0xa6300..0xa67b0 -> 0 hits; qword-указатели 0x1400a54a0/0x1400a6539/0x1400a6578 -> none.",
+   "confidence": "high"
+  },
+  {
+   "claim": "WPA3-Personal (SAE) частично поддержан на уровне WDI-протокола: есть хендлер OID_WDI_SET_SAE_AUTH_PARAMS (id 0x87) 0x90e80-0x9128e: свитч по SAERequestType (commit/confirm), логи '====> WDI_SAE_REQUEST_TYPE_COMMIT_REQUEST' (0xcea30), '...CONFIRM_REQUEST' (0xcea90), 'SAE: Unexpected auth transaction number' (0xc91f0), 'SAE peer confirmed' (0xc12b0), проверка GroupID ('Unsupported GroupID' 0xcea60) и длин (0xc0/0x180, 0x80/0x100, 0x42/0x85) -> дальше вызов в прошивку. В TASK_CONNECT (0x914a0) вызов 0x75968: при unicast == 0xfac04 (CCMP) и AKM==4 (SAE) печатает '===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)' (0xc5d40) и подставляет suite-селектор 0xfac08 (GCMP). RSN IE с полями mfp строится 0x756ec/0x75968 (лог '[%s][INFO]auth=%d, uni=%d, multi=%d, mfp=%d' 0xc5bd0).",
+   "evidence": "subC_75968_sae.txt 0x75b6c-0x75c20 (0xfac04 -> AKM eax, test eax,0xfffffff3 / cmp 4 -> лог 0xc5d40 -> [rbp-0x1c]=0xfac08); subC_756ec_auth_ie.txt 0x75740 (лог 0xc5bd0), 0x757d3-0x758c0 (построение RSN/WPA IE, mfp bits 0xc0/0x80); q_keys.txt/xrefs: 0x90e80-0x9128e (строки 0xcea10..0xceb30, 0xceac0, 0xcea60); xrefs 0xc12b0 (0x58e3a), 0xc91f0 (0x854d9).",
+   "confidence": "medium"
+  },
+  {
+   "claim": "Хвост диспетчера 0x77168 (0x771e1-0x7722e) при group-ключе (cipherType==2) и [hw+0x148c]==0 и cipherAlgo НЕ из {1,5,0x101} (т.е. CCMP/GCMP/.../0x105) вызывает пару коллбеков объекта [adapter+0x48950] (vtbl +0x170=0x2dd60, +0x178=0x2dce0, строки 'use usb fixed_speed/auto_speed', 'send usb re_enum to fw fail' — ztop_usb.c) — это подстройка USB speed/band, а не 802.1X. Та же пара вызывается после успешного TASK_CONNECT (0x91a65/0x91a75) и при chip init (0x2c398).",
+   "evidence": "subC_key_install_77168.txt 0x771f3-0x77229; 0x2fcb0/0x2fd1c subC_2fcb0_2fd1c.txt ([rcx+0x170]/[rcx+0x178], jmp rax via 0xd3338); vtable инициализация 0x2d5c0-0x2d63e (0x2d60d mov [rbx+0x170],0x2dd60; 0x2d61b mov [rbx+0x178],0x2dce0) + строки 0x2dd60.. (то, что выводилось для cb_170/cb_178); 0x91a43-0x91a75 (TASK_CONNECT) и 0x2c398 (chip init).",
+   "confidence": "medium"
+  },
+  {
+   "claim": "0x77664-0x77708 (вызывается из OID_WDI_TASK_DISCONNECT handler 0x91eb0 по адресу 0x91f46) — диспетчер отключения: [adapter+0x4a498]+0x690 == 1 -> лог 'IHV_Set_Disconnect pmib_info->mode_type == NL80211_IFTYPE_ADHOC' (0xc6290); == 3 (AP) и [hw+0x148c]==0 -> 0x79a88 'Disassoc Peer' (строка 0x79abf '[%s][DBG]Disassoc Peer %02x:...'), иначе лог 'NL80211_IFTYPE_STATION' (0xc62e0) -> 0x755d0 'ops->deauth' (строка 0x756b6 '[%s]ops->deauth faile!'). Отдельного 802.1X там нет.",
+   "evidence": "subC_key_install_77168.txt 0x77664-0x77708; subC_scan callers 77664 -> 91f46 (subC_callers.txt); strings 0xc6290/0xc62e0/0xc7e20/0x79abf, 0x756b6 ('ops->deauth faile!'); xref list для 0x755d0 и 0x79a88.",
+   "confidence": "high"
+  }
+ ],
+ "comparisons": [
+  {
+   "what": "Значения cipher algo: задание vs бинарь vs WDI docs",
+   "task_brief": "WEP40=1,WEP104=2,TKIP=3,CCMP=4,GCMP=8,GCMP_256=9,CCMP_256=10,BIP=6,BIP_GMAC_128=11,BIP_GMAC_256=12,BIP_CMAC_256=13",
+   "binary": "1=WEP40, 2=TKIP, 4=CCMP, 5=WEP104, 6=BIP, 8=GCMP, 9=GCMP_256, 0xA=CCMP_256, 0xB..0xD=BIP_GMAC/CMAC, 0x101=WEP (0x100=USE_GROUP)",
+   "verdict": "brief errs (WEP104/TKIP swapped, CCMP-256 wrongly 10 and gaps): binary = Microsoft WDI_CIPHER_ALGORITHM enum / RSN suite selector (0x77ad0 identity map; 0x77d34 sets 0xfac02 TKIP; 0x77e40 sets 0xfac04 CCMP; 0x77f58 sets 0xfac01/0xfac05 for len 5/13)."
+  },
+  {
+   "what": "ADD_CIPHER_KEYS accepted algos vs RSN mapping",
+   "binary": "switch len: 1,2,4,5,0x101; key-install 0x77168: 1,5,0x101 -> WEP (0x77f58), 2 -> TKIP (0x77d34), 4 -> CCMP (0x77e40); 6 (BIP) has only a per-TLV len check at 0x8f6fb; 8/9/0xa/0xb/0xc/0xd -> no branch, no call, ret 0."
+  },
+  {
+   "what": "eapol_* strings vs 802.1X logic",
+   "binary": "Names of packet-type counters: table RVA 0xe4bc0 (values 0x11..0x16), dump loop 0xc3d4-0xc4a0; duplicate table RVA 0xfb8e8 unreferenced; no rip-relative lea; no EAPOL frame parsing/generation anywhere.",
+   "verdict": "eapol_* strings are just statistics labels, not 802.1X protocol code."
+  },
+  {
+   "what": "WDI TLV name strings vs real TLV parsing",
+   "binary": "WDI_TLV_PMKID/OWE_DH_IE/GCMP_KEY/GCMP_256_KEY/BIP_GMAC_256_KEY appear only in unreferenced TLV-name lookup code (0xa5db3 case in 0xa54a0; 0xa6539/0xa6566/0xa6578/0xa6581 leaf getters). No qword pointer tables to those strings; no code compares to their TLV ids.",
+   "verdict": "names only; no parser exists in the driver for these TLVs (dead debug/name table)."
+  },
+  {
+   "what": "Port authorization mechanism",
+   "binary": "Internal ops table 0xd6b20 (installed at 0x372f1: lea rcx,0xd6b20 -> 0x7dc98; stored [adapter+0x48948]) has +0x28=0x31f20 (change mode), +0x30=0x324b0 (set key), +0x88=0x33a30 (change_station; flag 2 = AUTHORIZED via 0x36cdc). No NDIS OID / no NdisRequest involved.",
+   "verdict": "802.1X port authorized is emulated by a cfg80211/mac80211 (rwnx) internal change_station(flag=AUTHORIZED) call, not by NDIS 802.11 OIDs."
+  },
+  {
+   "what": "Source origin",
+   "binary": "Strings: 'D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\cfg.c', '...sta_info.h', '...ieee80211_i.h', 'rwnx_mac80211_init', 'ieee80211_alloc_hw' -> port of Linux mac80211/rwnx (RivieraWaves); SAE/GCMP concepts come from that code but GCMP key plumbing is absent.",
+   "verdict": "driver = Windows port of a Linux mac80211/rwnx Wi-Fi driver."
+  }
+ ],
+ "functions": [
+  {
+   "begin": "0x8eb30",
+   "end": "0x8f8da",
+   "role": "OID_WDI_SET_ADD_CIPHER_KEYS handler (id 0x1d); TLV dump (debug-gated by [0x1400fc050] bits 0x800/0x200/0x2000000), cipherAlgo switch, key blob assembly, calls 0x77168 and 0x775ac(authorized=1)"
+  },
+  {
+   "begin": "0x901d0",
+   "end": "0x90233",
+   "role": "OID_WDI_SET_DELETE_CIPHER_KEYS handler (id 0x1e): log-only stub, no TLV access, ret 0"
+  },
+  {
+   "begin": "0x77168",
+   "end": "0x7728d",
+   "role": "key-install dispatcher by cipherAlgo (1/5/0x101->WEP 0x77f58, 2->TKIP 0x77d34, 4->CCMP 0x77e40, прочие -> no-op) + USB speed callbacks for group keys"
+  },
+  {
+   "begin": "0x77d34",
+   "end": "0x77e3e",
+   "role": "TKIP key path: alloc 0x28, copy key, set suite 0xfac02, invoke ops[0x30]=0x324b0 via 0xd3338 stub"
+  },
+  {
+   "begin": "0x77e40",
+   "end": "0x77f56",
+   "role": "CCMP key path: log '===> Sec_Set_Key_Ccmp', set suite 0xfac04, invoke ops[0x30]"
+  },
+  {
+   "begin": "0x77f58",
+   "end": "0x78025",
+   "role": "WEP40/WEP104/WEP key path: key_idx 0..3/4..7, logs 'key_idx=%d', suite 0xfac01(len5)/0xfac05(len13), stores key into cmm[+0xd38]"
+  },
+  {
+   "begin": "0x77b4c",
+   "end": "0x77d32",
+   "role": "RSN / WPA (0x30 / 0xdd) IE cipher-suite parser: group+pairwise suite -> internal algo via 0x77ad0; mfp bits (RSN caps bit 6/7)"
+  },
+  {
+   "begin": "0x77ad0",
+   "end": "0x77b4b",
+   "role": "RSN suite selector -> internal cipher algo (identity for 1,2,4,5,6,8..13, else 0)"
+  },
+  {
+   "begin": "0x775ac",
+   "end": "0x77664",
+   "role": "'set control port': builds 0xa0 request {u32 @0x10=2 (AUTHORIZED), u32 @0x14=2|0}, calls ops 0xd6b20[0x88]=0x33a30; error log 0xc6550"
+  },
+  {
+   "begin": "0x77664",
+   "end": "0x77708",
+   "role": "disconnect dispatcher: mode 1 (IBSS) log; AP -> 0x79a88 Disassoc Peer; STA -> 0x755d0 ops->deauth"
+  },
+  {
+   "begin": "0x755d0",
+   "end": "0x756ea",
+   "role": "ops->deauth wrapper (log 'ops->deauth faile!')"
+  },
+  {
+   "begin": "0x79a88",
+   "end": "0x79b1e",
+   "role": "AP peer disassoc helper (log 'Disassoc Peer %pM')"
+  },
+  {
+   "begin": "0x756ec",
+   "end": "0x758d5",
+   "role": "RSN/WPA IE builder by auth/uni/multi/mfp (logs 0xc5bd0, 0xc5c00)"
+  },
+  {
+   "begin": "0x75968",
+   "end": "0x75e75",
+   "role": "connect request builder: parses RSN IE (0x77b4c), WPA3-Personal CCMP+SAE branch (log 0xc5d40 -> suite 0xfac08), sends via 0x843e8, releases SAE semaphore"
+  },
+  {
+   "begin": "0x90e80",
+   "end": "0x9128e",
+   "role": "OID_WDI_SET_SAE_AUTH_PARAMS handler (id 0x87): SAE commit/confirm request relay to firmware, GroupID/length checks"
+  },
+  {
+   "begin": "0x914a0",
+   "end": "0x91ae1",
+   "role": "OID_WDI_TASK_CONNECT handler: builds connect param via 0x75968, USB speed callbacks 0x2fd1c/0x2fcb0, waits for fw"
+  },
+  {
+   "begin": "0x91290",
+   "end": "0x91464",
+   "role": "OID_WDI_TASK_CHANGE_OPERATION_MODE handler -> 0x77290 (ops[0x28]=0x31f20)"
+  },
+  {
+   "begin": "0x7a528",
+   "end": "0x7a6f0",
+   "role": "mgmt rx path: sta lookup (0x79960), set_control_port(auth=0) 0x7a5ed"
+  },
+  {
+   "begin": "0x7ba74",
+   "end": "0x7bc57",
+   "role": "handle_deauth (STA=.. deauthentication log 0xc7d60) -> 0x775ac(auth=0)"
+  },
+  {
+   "begin": "0x7bc58",
+   "end": "0x7bdde",
+   "role": "handle_disassoc (log 0xc7c60) -> 0x775ac(auth=0)"
+  },
+  {
+   "begin": "0x7d128",
+   "end": "0x7d2b7",
+   "role": "sta list cleanup/timeout -> 0x775ac(auth=0)"
+  },
+  {
+   "begin": "0x7dc98",
+   "end": "0x7e10b",
+   "role": "adapter os-iface init (called from 0x372fe after lea rcx,[0xd6b20]): stores ops table 0xd6b20 into [adapter+0x48948], [adapter+0x48940]=obj+0x260"
+  },
+  {
+   "begin": "0x33a30",
+   "end": "0x33cb8",
+   "role": "mac80211/cfg.c layer change_station: lock, sta lookup 0x639d4, calls 0x36cdc(wdev,sta,req)"
+  },
+  {
+   "begin": "0x36cdc",
+   "end": "0x3706a",
+   "role": "apply station flags: flags=[req+0x10], authorized=[req+0x14]; flag bit1 (2) = AUTHORIZED -> 0x36bc0"
+  },
+  {
+   "begin": "0x2fd1c",
+   "end": "0x2fd45",
+   "role": "USB speed callback wrapper obj[+0x170]=0x2dd60"
+  },
+  {
+   "begin": "0x2fcb0",
+   "end": "0x2fd1a",
+   "role": "USB re-enum callback wrapper obj[+0x178]=0x2dce0"
+  },
+  {
+   "begin": "0xa54a0",
+   "end": "0xa67b0",
+   "role": "DEAD (unreferenced) WDI TLV type-id -> name lookup; PMKID id 0x9f at 0xa5db3; leaf getters OWE_DH_IE/GCMP_KEY/GCMP_256_KEY at 0xa6539/0xa6566/0xa6578"
+  },
+  {
+   "begin": "0xc3d4",
+   "end": "0xc4a0",
+   "role": "frame-type stats dump loop over table RVA 0xe4bc0 (eapol_* names) -> '%-25s: %u'"
+  }
+ ],
+ "files": [
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_keys_8021x.json",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_add_cipher_keys.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_delete_cipher_keys.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_set_ctrl_port.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_key_install_77168.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_key_set_handlers.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_756ec_auth_ie.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_75968_sae.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_2fcb0_2fd1c.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_c1_7a528.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_c2_7ba74.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_c3_7d128.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_callers.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_eapol_refs.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_tlvname_dead.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_ops_table.txt",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S3/evidence/subC_scan.py"
+ ]
+}

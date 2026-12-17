@@ -1,0 +1,26 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+1400901d0:     	sub	rsp, 0x28
+1400901d4:     	test	byte ptr [rip + 0x6be75], 0x8 # 0x1400fc050
+1400901db:     	je	0x14009022c <.text+0x8f22c>
+1400901dd:     	cmp	dword ptr [rip + 0x6be64], 0x4 # 0x1400fc048
+1400901e4:     	jb	0x140090200 <.text+0x8f200>
+1400901e6:     	lea	r8, [rip + 0x3d903]     # 0x1400cdaf0 <.text+0xccaf0>
+1400901ed:     	lea	rdx, [rip + 0x1885c]    # 0x1400a8a50 <.text+0xa7a50>
+1400901f4:     	lea	rcx, [rip + 0x365f5]    # 0x1400c67f0 <.text+0xc57f0>
+1400901fb:     	call	0x1400a7a71 <.text+0xa6a71>
+140090200:     	test	byte ptr [rip + 0x6be49], 0x8 # 0x1400fc050
+140090207:     	je	0x14009022c <.text+0x8f22c>
+140090209:     	cmp	dword ptr [rip + 0x6be38], 0x4 # 0x1400fc048
+140090210:     	jb	0x14009022c <.text+0x8f22c>
+140090212:     	lea	r8, [rip + 0x3d8d7]     # 0x1400cdaf0 <.text+0xccaf0>
+140090219:     	lea	rdx, [rip + 0x18830]    # 0x1400a8a50 <.text+0xa7a50>
+140090220:     	lea	rcx, [rip + 0x346b9]    # 0x1400c48e0 <.text+0xc38e0>
+140090227:     	call	0x1400a7a71 <.text+0xa6a71>
+14009022c:     	xor	eax, eax
+14009022e:     	add	rsp, 0x28
+140090232:     	ret

@@ -1,0 +1,27 @@
+[
+[
+472080,
+"mov",
+"dword ptr [rbp + 0x3b], 0xd550f53"
+],
+[
+472143,
+"mov",
+"dword ptr [rbp + 0xf], 0xdac8927"
+],
+[
+570574,
+"cmp",
+"ebx, 0xd010311"
+],
+[
+626785,
+"mov",
+"dword ptr [rsi + 0x20], 0xd010308"
+],
+[
+627881,
+"mov",
+"dword ptr [r8 + 0x20], 0xd010310"
+]
+]

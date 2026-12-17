@@ -1,0 +1,2 @@
+sign_test.cat: CheckSignature(verifySignatureOnly=true) -> OK (signature valid, chain not checked); signer=CN=ZT9612 Test Patch; thumbprint=562163A74891BBAEC5E8DF60DE7CAC452433AFEE
+sys_pkcs7.der: CheckSignature(verifySignatureOnly=true) -> OK (signature valid, chain not checked); signer=CN=ZT9612 Test Patch; thumbprint=562163A74891BBAEC5E8DF60DE7CAC452433AFEE

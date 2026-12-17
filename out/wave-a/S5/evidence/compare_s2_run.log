@@ -1,0 +1,40 @@
+matches:
+   0xfc090 (WDI_TLV_UNICAST_ALGORITHM_LIST): offset/count/element_size/raw_hex/pairs all identical
+   0xfc140 (WDI_TLV_MULTICAST_DATA_ALGORITHM_LIST): offset/count/element_size/raw_hex/pairs all identical
+   0xfc1f0 (WDI_TLV_MULTICAST_MGMT_ALGORITHM_LIST): offset/count/element_size/raw_hex/pairs all identical
+discrepancies: []
+answers: {
+ "wpa2_enterprise (auth=6, cipher=4 or 2)": {
+  "s2": true,
+  "mine": true
+ },
+ "wpa3_enterprise (auth=11)": {
+  "s2": false,
+  "mine": false
+ },
+ "sae (auth=9)": {
+  "s2": true,
+  "mine": true
+ },
+ "owe (auth=10)": {
+  "s2": false,
+  "mine": false
+ },
+ "gcmp_256 (cipher=9)": {
+  "s2": false,
+  "mine": false
+ },
+ "ccmp_256 (cipher=0xa)": {
+  "s2": false,
+  "mine": false
+ },
+ "bip_gmac_256 (cipher=0xc)": {
+  "s2": false,
+  "mine": false
+ },
+ "wpa3_192bit": {
+  "s2": false,
+  "mine": false
+ }
+}
+handler same: True

@@ -1,0 +1,27 @@
+OK  REPORT.md 35495
+OK  cap_table.json 44139
+OK  oid_map.json 230556
+OK  patch_plan.md 12005
+OK  evidence 4096
+cap entries 7
+   WDI_TLV_UNICAST_ALGORITHM_LIST 0x13 off 0xfa690 rva 0xfc090 count 22 raw_hex_len 176 vals 44 code_rva 0x8d766 file True
+   WDI_TLV_MULTICAST_DATA_ALGORITHM_LIST 0x14 off 0xfa740 rva 0xfc140 count 22 raw_hex_len 176 vals 44 code_rva 0x8d772 file True
+   WDI_TLV_MULTICAST_MGMT_ALGORITHM_LIST 0x15 off 0xfa7f0 rva 0xfc1f0 count 3 raw_hex_len 24 vals 6 code_rva 0x8d7ad file True
+   WDI_TLV_STATION_CAPABILITIES 0x11 off None rva None count 0 raw_hex_len None vals 0 code_rva 0x8d6a8 file False
+   WDI_TLV_AUTH_ALGO_LIST 0x3c off None rva None count 0 raw_hex_len None vals 0 code_rva 0xa54a0 file False
+   WDI_TLV_MULTICAST_CIPHER_ALGO_LIST 0x3d off None rva None count 0 raw_hex_len None vals 0 code_rva 0xa54a0 file False
+   WDI_TLV_UNICAST_CIPHER_ALGO_LIST 0x3e off None rva None count 0 raw_hex_len None vals 0 code_rva 0xa54a0 file False
+answers: {"wpa2_enterprise": {"value": true, "entry": "WDI_TLV_UNICAST_ALGORITHM_LIST @RVA 0xfc090 (pair (6,4) at RVA 0xfc100 / file 0xfa700); same in multicast data @RVA 0xfc140 (file 0xfa740, pair #14 at fil
+oid strings 524 handlers 50
+kinds {'прочее': 89, 'WDI_OID_*': 49, 'WDI_TLV_*': 343, 'OID_WDI_*': 43}
+oid/task/indication strings: 92
+relevant: 19 with code_xrefs: 11 with table_slots: 8
+  handler OID_WDI_TASK_OPEN 0x92150 0x92180 0xe4400001
+  handler OID_WDI_TASK_CLOSE 0x91470 0x914a0 0xe4400002
+  handler OID_WDI_TASK_SCAN 0x921f0 0x927b5 0xe4400004
+cap_table.json 8a29e975171355951096cb35ec43ca84462e3f5f4afb2e395876c6869fcbfd89
+oid_map.json 388c2aeb7c31dc1cc1b383ed9773d61346d2d3ccfc6a5b66703fdc4ee605c718
+REPORT.md cadc00e7154001cc4b51fa1a084da6f15bf93bf27c315740da5e5e17b0e225bb
+patch_plan.md 8f8c46a2e5b62a8c68539e911d28fc6feb5bf9633ac03d4a449d78217030f34b
+input cabs/cab1/usbwifi_ndis650.sys unchanged: True
+input cabs/cab0/zt9612_fw.bin unchanged: True

@@ -1,0 +1,128 @@
+{
+ "files": [
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S2/evidence/worker1_tlv_builders.json",
+  "C:/Users/osakadrift/wifi6-re/out/wave-a/S2/evidence/worker1_tlv_builders.md"
+ ],
+ "builder_functions": [
+  {
+   "rva": "0x8e100",
+   "reason": "GenerateWdiGetAdapterCapabilities wrapper (function 0x8e100-0x8e2ba). References 'WDI_OID_GET_ADAPTER_CAPABILITIES' (RVA 0xce050) at 0x8e164/0x8e27c and warning strings at 0x8e1db (RVA 0xce080) and 0x8e246 (RVA 0xce0e0). Memsets a 0x348-byte struct at [rsp+0x40] (0x8e130-0x8e13b), fills it via call 0x8d6a8 at 0x8e186, then serializes it by call 0xa2fc8 at 0x8e1ac into the WDI response buffer ([adapter+0x28]+0x10 copied at 0x8e20d via 0x8a13c).",
+   "tlv_ids_emitted": [
+    "0x20",
+    "0x21",
+    "0x22",
+    "0x23",
+    "0x24",
+    "0x25",
+    "0xb8",
+    "0x27",
+    "0x26",
+    "0x42",
+    "0x12",
+    "0x9a",
+    "0xca",
+    "0x130",
+    "0x144"
+   ]
+  },
+  {
+   "rva": "0x8d6a8",
+   "reason": "Fills the 0x348-byte adapter-capabilities aggregate (function 0x8d6a8-0x8db96, called only from 0x8e186). Writes per-attribute sub-structures at offsets named by descriptor 0xdae18: +0x80 STATION_ATTRIBUTES (algo-pair lists at +0xc0/+0xc8, +0xd8/+0xe0, +0xf0/+0xf8 from static .data arrays 0x1400fc090/0x1400fc140/0x1400fc1f0), +0x108 AP_ATTRIBUTES, +0x158 VIRTUALIZATION_ATTRIBUTES, +0x160 P2P_ATTRIBUTES, +0x1b0 DATAPATH_ATTRIBUTES. Calls 0x8d460 at 0x8d9da to build BAND_INFO list; builds PHY_INFO list at adapter+0xb50 in loop 0x8d9e2-0x8db1c (count/ptr stored struct+0x1e0/+0x1e8 at 0x8db22/0x8db32).",
+   "tlv_ids_emitted": [
+    "0x22",
+    "0x11",
+    "0x13",
+    "0x14",
+    "0x15",
+    "0x23",
+    "0x24",
+    "0x25",
+    "0xb8",
+    "0x27",
+    "0x26"
+   ]
+  },
+  {
+   "rva": "0x8d460",
+   "reason": "Builds two-element BAND_INFO array (adapter+0xaa8, stride 0x50; count at adapter+0xb48 saved to struct+0x1c8 at 0x8d699, pointer struct+0x1d0 at 0x8d6a0). Entry 0 references count 0xe/ptr RVA 0xfc360 (file 0xfa960) at 0x8d519/0x8d525 and 0x8d533/0x8d53a; entry 1 references count 0x18/ptr RVA 0xfc3d0 (file 0xfa9d0) at 0x8d62b/0x8d645/0x8d64c; both use RVA 0xfc490 (file 0xfaa90) at 0x8d468/0x8d56a and 0x8d67c. Emitted as TLV 0x27 WDI_TLV_BAND_INFO (descriptor record 0xdad58: tid 0x27 off 0x1c8 flags 0xa2).",
+   "tlv_ids_emitted": [
+    "0x27"
+   ]
+  },
+  {
+   "rva": "0xa2fc8",
+   "reason": "Fixed-struct TLV serializer wrapper for the capabilities aggregate: mov ecx,0x348 (0xa2fe1), lea r9,[0x1400dae18] (0xa2feb), mov r8d,0x25 (0xa2ff6), call 0xa47a0 (0xa2fff). r8d=0x25 is only forwarded to trace logging inside 0xa47a0 (0xa4828/0xa492d/0xa49e5), not the wire TLV id; wire ids come from descriptor 0xdae18's 15 field records at 0xdacb0 (24-byte stride).",
+   "tlv_ids_emitted": [
+    "0x20",
+    "0x21",
+    "0x22",
+    "0x23",
+    "0x24",
+    "0x25",
+    "0xb8",
+    "0x27",
+    "0x26",
+    "0x42",
+    "0x12",
+    "0x9a",
+    "0xca",
+    "0x130",
+    "0x144"
+   ]
+  },
+  {
+   "rva": "0xa47a0",
+   "reason": "Allocator/wrapper: takes size (cx), source struct (rdx), log id (r8w), struct descriptor (r9); computes needed length, allocates (0x8d3c8) and calls recursive emitter 0xa44b0 twice (0xa48f6 size pass, 0xa49b6 write pass).",
+   "tlv_ids_emitted": []
+  },
+  {
+   "rva": "0xa44b0",
+   "reason": "Recursive TLV emitter engine (0xa44b0-0xa4a9d). Walks descriptor header {Q array; u16 count; u16 total_size; u32 flags} and 24-byte field records {Q subdesc; Q reserved; u16 tlv_id @+0x10; u16 offset @+0x12; u16 flags @+0x14; u16 @+0x16} (id read as word [rdi+0x10] at 0xa46f1/0xa4737 error paths). Emits nested TLVs and array TLVs (flags 0xa2/0xa6 etc.).",
+   "tlv_ids_emitted": []
+  },
+  {
+   "rva": "0xa54a0",
+   "reason": "Leaf TLV-id->name lookup (no pdata entry; starts 0xa54a0, ends ~0xa67ac). cmp/sub/je chain + lea per id: 0x55be->0xde360, 0x55e2->0xde2f8, 0x567c->0xde468, 0x5685->0xde410, 0x56a0->0xde3c8, 0x5829->0xdc720, 0x5832->0xdc6f8, 0x583b->0xdc6e0. Confirms 0x3c=WDI_TLV_AUTH_ALGO_LIST, 0x3d=WDI_TLV_MULTICAST_CIPHER_ALGO_LIST, 0x3e=WDI_TLV_UNICAST_CIPHER_ALGO_LIST, 0x11=STATION_CAPABILITIES, 0x13/0x14/0x15=algo lists.",
+   "tlv_ids_emitted": []
+  },
+  {
+   "rva": "0xa310c",
+   "reason": "Single-TLV builder wrapper for WDI_TLV_UNICAST_CIPHER_ALGO_LIST: mov ecx,0x20 (0xa3125), lea r9,[0x1400daf78] (0xa312f), lea r8d,[rcx+0x1e]=0x3e (0xa313d), call 0xa47a0 (0xa3141). Payload descriptor array at 0xdaf60, header at 0xdaf78 {Q 0xdaf60, count=1, size=0x20}.",
+   "tlv_ids_emitted": [
+    "0x3e"
+   ]
+  },
+  {
+   "rva": "0xa3b20",
+   "reason": "Task-structure wrapper: mov r8d,0xe (0xa3b2c), size 0x98 (0xa3b32), lea r9,[0x1400da6e0] (0xa3b3b), call 0xa7234 (0xa3b47). Descriptor 0xda6e0 has 8 field records at 0xda620; records 0xda668/0xda680/0xda698 emit TLV ids 0x3c/0x3d/0x3e at struct offsets 0x30/0x48/0x60, matching OID_WDI_TASK_START_AP TLVs (SSID 0x3b, START_AP_PARAMETERS 0xab, AUTH_ALGO_LIST, MCAST/UCAST_CIPHER_ALGO_LIST, P2P_CHANNEL_NUMBER 0x82). Role of r8d=0xe not verified.",
+   "tlv_ids_emitted": [
+    "0x3c",
+    "0x3d",
+    "0x3e",
+    "0x3b",
+    "0xab",
+    "0x82"
+   ]
+  }
+ ],
+ "auth_list_source": "No standalone WDI_TLV_AUTH_ALGO_LIST (id 0x3c) is emitted by the GET_ADAPTER_CAPABILITIES response: descriptor 0xdae18 (15 fields at 0xdacb0) emits only 0x20,0x21,0x22,0x23,0x24,0x25,0xb8,0x27,0x26,0x42,0x12,0x9a,0xca,0x130,0x144. Authentication info is carried inside WDI_TLV_STATION_ATTRIBUTES (0x22) via WDI_TLV_UNICAST_ALGORITHM_LIST (0x13; descriptor 0xd8fc0 record 0xd8f78, off 0x40), WDI_TLV_MULTICAST_DATA_ALGORITHM_LIST (0x14; rec 0xd8f90, off 0x58) and WDI_TLV_MULTICAST_MGMT_ALGORITHM_LIST (0x15; rec 0xd8fa8, off 0x70). Value array for 0x13 = static .data array RVA 0x1400fc090 / file 0xfa690; count 5 written at 0x8d832 (mov [rbx+0xc0],r8d), ptr at 0x8d839 (mov [rbx+0xc8],0x1400fc090); raw dwords 01 00 00 00 07 00 00 00 04 00 00 00 01 00 00 00 01 00 00 00. Each element is a WDI_ALGO_PAIRS-style auth+cipher pair (stored 4-byte strided by the driver: low byte auth, next byte cipher; e.g. 01 01 00 00 appears later in the same table). TLV 0x3c itself appears only in task descriptors 0xd9840 (rec 0xd9780, off 0x68) and 0xda6e0 (rec 0xda668, off 0x30), where the value comes from the caller-supplied task structure, not from .data.",
+ "cipher_list_sources": "WDI_TLV_MULTICAST_DATA_ALGORITHM_LIST (0x14) at struct+0xd8/+0xe0: count 5 at 0x8d840 (mov [rbx+0xd8],r8d), pointer loaded 0x8d772 lea rdx,[0x1400fc140], stored 0x8d7c8 mov [rbx+0xe0],rdx; array RVA 0x1400fc140 / file 0xfa740 raw 01 00 00 00 07 00 00 00 04 00 00 00 01 00 00 00 01 00 00 00. WDI_TLV_MULTICAST_MGMT_ALGORITHM_LIST (0x15) at struct+0xf0/+0xf8: count 2 at 0x8d847 (mov [rbx+0xf0],r11d), pointer loaded 0x8d7ad lea rax,[0x1400fc1f0], stored 0x8d7cf mov [rbx+0xf8],rax; array RVA 0x1400fc1f0 / file 0xfa7f0 raw 07 00 00 00 06 00 00 00 06 00 00 00 06 00 00 00. Per-PHY/band cipher lists in the PHY_INFO loop (0x8d9e2-0x8db1c) use {u16 6; u16 value} pair tables in .data selected by PHY type switch at 0x8da78: type 4->0x1400fc248 (file 0xfa848, len 8) at 0x8daf3/0x8dae7; type 5->0x1400fc208 (file 0xfa808, len 4) at 0x8dade/0x8dad6; type 6->0x1400fc218 (file 0xfa818, len 0xc) at 0x8dacd/0x8dac1; type 7->0x1400fc268 (file 0xfa868, len 0xf) at 0x8dab8/0x8daac; type 8->0x1400fc2b0 (file 0xfa8b0, len 0x1e) at 0x8daa3/0x8da97; type 10->0x1400fc328 (file 0xfa928, len 0xc) at 0x8da8e/0x8da82. BAND_INFO entries (0x8d460) also point to static lookup tables 0x1400fc360 (count 0xe, {u32 id,u32 offset} pairs, file 0xfa960), 0x1400fc3d0 (count 0x18, file 0xfa9d0) and 0x1400fc490 (file 0xfaa90).",
+ "key_findings": [
+  "Target sha256 b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4, ImageBase 0x140000000; file offset = RVA-0xc00 (.text) or RVA-0x1a00 (.rdata/.data).",
+  "Capabilities response chain: 0x8e100 (GenerateWdiGetAdapterCapabilities) -> 0x8d6a8 (fills 0x348-byte aggregate) -> 0xa2fc8 -> 0xa47a0 -> 0xa44b0 (recursive TLV emitter).",
+  "Descriptor 0x1400dae18: {Q 0x1400dacb0; u16 count=15; u16 size=0x348; u32 0}; 15 24-byte records at 0xdacb0..0xdae17 with (tid, offset): (0x20,0x4) (0x21,0x10) (0x22,0x80) (0x23,0x108) (0x24,0x158) (0x25,0x160) (0xb8,0x1b0) (0x27,0x1c8,flags 0xa2) (0x26,0x1e0,flags 0xa6) (0x42,0x1f8) (0x12,0x230) (0x9a,0x248) (0xca,0x290) (0x130,0x328) (0x144,0x340). Order matches Microsoft OID_WDI_GET_ADAPTER_CAPABILITIES result table (learn.microsoft.com/en-us/windows-hardware/drivers/network/oid-wdi-get-adapter-capabilities).",
+  "Sub-descriptor 0x1400d8fc0 (STATION_ATTRIBUTES, 6 records at 0xd8f30): 0x11 WDI_TLV_STATION_CAPABILITIES x3 (rec 0xd8f30 off 0x4, 0xd8f48 off 0x1, 0xd8f60 off 0x1; flags 1 / f16 0xfffe, version-variant entries), 0x13 UNICAST_ALGORITHM_LIST (rec 0xd8f78 off 0x40), 0x14 MULTICAST_DATA_ALGORITHM_LIST (rec 0xd8f90 off 0x58), 0x15 MULTICAST_MGMT_ALGORITHM_LIST (rec 0xd8fa8 off 0x70); all three share payload descriptor 0x1400d8778.",
+  "Code writes matching STATION_ATTRIBUTES fields in 0x8d6a8: [rbx+0x80]|=7 at 0x8d7c1; [rbx+0xc0]=5 at 0x8d832, [rbx+0xc8]=0x1400fc090 at 0x8d839; [rbx+0xd8]=5 at 0x8d840, [rbx+0xe0]=0x1400fc140 at 0x8d7c8; [rbx+0xf0]=2 at 0x8d847, [rbx+0xf8]=0x1400fc1f0 at 0x8d7cf.",
+  "AP_ATTRIBUTES sub-descriptor 0x1400d9018 (3 recs @0xd8fd0): 0x16 AP_CAPABILITIES, 0x13 @off 0x20, 0x14 @off 0x38. VIRT_ATTR desc 0x1400d9040: 0x10 VIRTUALIZATION_CAPABILITIES. P2P_ATTR desc 0x1400d9140: 0x17 P2P_CAPABILITIES x3 + 0x18 P2P_INTERFACE_ADDRESS_LIST.",
+  "TLV 0x3c/0x3d/0x3e (AUTH_ALGO_LIST, MULTICAST_CIPHER_ALGO_LIST, UNICAST_CIPHER_ALGO_LIST) are NOT part of the capabilities response; they appear as fields in task descriptors 0xd9840 (12 recs @0xd9720; recs 0xd9780/0xd9798/0xd97b0 at offsets 0x68/0x80/0x98) and 0xda6e0 (8 recs @0xda620; recs 0xda668/0xda680/0xda698 at 0x30/0x48/0x60, wrapper 0xa3b20), and as single-TLV builder 0xa310c (id 0x3e, desc 0xdaf78, size 0x20).",
+  "0xa2fc8's r8d=0x25 is only used for trace logging inside 0xa47a0 (0xa4828, 0xa492d, 0xa49e5) and must not be read as the wire TLV id (lookup maps 0x25 to WDI_TLV_P2P_ATTRIBUTES).",
+  "Static .data arrays for capability algo lists: 0x1400fc090 (RVA 0xfc090 / file 0xfa690), 0x1400fc140 (RVA 0xfc140 / file 0xfa740), 0x1400fc1f0 (RVA 0xfc1f0 / file 0xfa7f0), all in .data (writable, raw_off=RVA-0x1a00)."
+ ],
+ "problems": [
+  "Exact grammar of the TLV-generator descriptor records was only partially decoded: top-level/nested structure descriptors use 24-byte records {Q subdesc; Q; u16 tlv_id @+0x10; u16 offset @+0x12; u16 flags @+0x14; u16 @+0x16}, while leaf list descriptors (e.g. 0x1400d8778 referenced by 0x13/0x14/0x15) appear to use 8-byte records; element size/encoding of WDI_ALGO_PAIRS arrays (driver data 4-byte strided vs MS doc UINT8+UINT8) not proven by running the serializer.",
+  "0x8e100 has no direct call xref found (likely referenced via an OID dispatch/function-pointer table); entry-point link to OID_WDI_GET_ADAPTER_CAPABILITIES is based on its string references, not a call site.",
+  "0xa310c (id 0x3e builder) and 0xa3b20 (descriptor 0xda6e0) callers were not traced; semantic role of r8d=0x0e in 0xa3b20 is unverified.",
+  "TLV ids 0x130 and 0x144 in descriptor 0xdae18 return UNKNOWN_TLV in lookup 0xa54a0; mapping to WDI_TLV_SUPPORTED_GUIDS / WDI_TLV_OS_POWER_MANAGEMENT_FEATURES is inferred only from MS doc ordering.",
+  "Per-entry PHY type switch at 0x8da78 covers r9d=4..8,10 (gap at 9); default falls to 0x8db06 without setting a list pointer."
+ ]
+}

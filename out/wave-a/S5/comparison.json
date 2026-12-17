@@ -1,0 +1,106 @@
+{
+ "compared_files": {
+  "mine": "out/wave-a/S5/crosscheck.json",
+  "s2": "out/wave-a/S2/cap_table.json",
+  "s2_sha256": "809c65b00dabe0b64584dea178fcffb38503a021bb5c19407511c6f2fc06d29c",
+  "note": "crosscheck.json was written and frozen before cap_table.json was read (order enforced by the task)."
+ },
+ "matches": [
+  "0xfc090 (WDI_TLV_UNICAST_ALGORITHM_LIST): offset/count/element_size/raw_hex/pairs all identical",
+  "0xfc140 (WDI_TLV_MULTICAST_DATA_ALGORITHM_LIST): offset/count/element_size/raw_hex/pairs all identical",
+  "0xfc1f0 (WDI_TLV_MULTICAST_MGMT_ALGORITHM_LIST): offset/count/element_size/raw_hex/pairs all identical"
+ ],
+ "comparisons": [
+  {
+   "rva": "0xfc090",
+   "file_offset_mine": "0xfa690",
+   "file_offset_s2": "0xfa690",
+   "same_file_offset": true,
+   "count_mine": 22,
+   "count_s2": 22,
+   "same_count": true,
+   "same_element_size": true,
+   "same_raw_hex": true,
+   "same_pairs": true,
+   "s2_tlv_name": "WDI_TLV_UNICAST_ALGORITHM_LIST",
+   "s2_tlv_type_id": "0x13",
+   "s2_code_rva": "0x8d766"
+  },
+  {
+   "rva": "0xfc140",
+   "file_offset_mine": "0xfa740",
+   "file_offset_s2": "0xfa740",
+   "same_file_offset": true,
+   "count_mine": 22,
+   "count_s2": 22,
+   "same_count": true,
+   "same_element_size": true,
+   "same_raw_hex": true,
+   "same_pairs": true,
+   "s2_tlv_name": "WDI_TLV_MULTICAST_DATA_ALGORITHM_LIST",
+   "s2_tlv_type_id": "0x14",
+   "s2_code_rva": "0x8d772"
+  },
+  {
+   "rva": "0xfc1f0",
+   "file_offset_mine": "0xfa7f0",
+   "file_offset_s2": "0xfa7f0",
+   "same_file_offset": true,
+   "count_mine": 3,
+   "count_s2": 3,
+   "same_count": true,
+   "same_element_size": true,
+   "same_raw_hex": true,
+   "same_pairs": true,
+   "s2_tlv_name": "WDI_TLV_MULTICAST_MGMT_ALGORITHM_LIST",
+   "s2_tlv_type_id": "0x15",
+   "s2_code_rva": "0x8d7ad"
+  }
+ ],
+ "answer_level_checks": {
+  "wpa2_enterprise (auth=6, cipher=4 or 2)": {
+   "s2": true,
+   "mine": true
+  },
+  "wpa3_enterprise (auth=11)": {
+   "s2": false,
+   "mine": false
+  },
+  "sae (auth=9)": {
+   "s2": true,
+   "mine": true
+  },
+  "owe (auth=10)": {
+   "s2": false,
+   "mine": false
+  },
+  "gcmp_256 (cipher=9)": {
+   "s2": false,
+   "mine": false
+  },
+  "ccmp_256 (cipher=0xa)": {
+   "s2": false,
+   "mine": false
+  },
+  "bip_gmac_256 (cipher=0xc)": {
+   "s2": false,
+   "mine": false
+  },
+  "wpa3_192bit": {
+   "s2": false,
+   "mine": false
+  }
+ },
+ "discrepancies": [],
+ "handler_agreement": {
+  "mine": "0x8e100 is OID_WDI_GET_ADAPTER_CAPABILITIES handler: OID table name at file 0xfb8b8, fn ptr at name+0x70 = 0x14008e100, msgId 0x29; handler calls fill 0x8d6a8 and TLV thunk 0xa2fc8 -> 0xa47a0 desc 0xdae18",
+  "s2": "0x8e100",
+  "same": true
+ },
+ "notes": [
+  "S2 additionally lists WDI_TLV_STATION_CAPABILITIES with no data (rva None, count 0) - not a pair list, not compared.",
+  "S2 states the count fields are 22 at 0x8d832/0x8d840/0x8d899/0x8d8ae and 3 at 0x8d847; independent disassembly agrees (r8d=0x16 from 0x8d75a lea r8d,[r12+0x15]; the earlier lea r8d,[r12+5]=6 at 0x8d745 is only the memcpy size arg of call 0x8a13c and is overwritten).",
+  "Enum values used for decoding are taken from Microsoft Learn (WDI_AUTH_ALGORITHM / WDI_CIPHER_ALGORITHM) and agree with S2; note Learn lists 0x0b=BIP_GMAC_128, 0x0c=BIP_GMAC_256, 0x0d=BIP_CMAC_256 (the prompt's list was shifted by one) - irrelevant for these arrays, none of 0xb/0xc/0xd occur.",
+  "Differential: mine also found the third (mgmt) array by data scan (0xfc1f0/0xfa7f0, 3 pairs (7,6),(6,6),(9,6)); S2's three named entries match it exactly."
+ ]
+}

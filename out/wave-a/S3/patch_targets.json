@@ -1,0 +1,47 @@
+{
+ "source_file": "cabs/cab1/usbwifi_ndis650.sys",
+ "source_sha256": "b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4",
+ "method": "file offsets = RVA-0xc00 (.text); apply patch bytes to original; deterministic",
+ "cave": "0xa8086..0xa80c0 (58 bytes int3 padding, 42 used)",
+ "targets": [
+  {
+   "id": "T1",
+   "name": "connect_ccmp_auth_filter_jump",
+   "rva": "0x75b97",
+   "file_offset": "0x74f97",
+   "orig_hex": "0f853e010000",
+   "new_hex": "0f85e9240300",
+   "len": 6,
+   "what": "jne 0x75cdb -> jne 0xa8086 (cave). При internal auth=3 (NETWORK_EAP) переход в cave; все прочие недопустимые auth (1,2,5,6,7,9,10,11,...) по-прежнему уходят в 0x75cdb reject; auth 0/4/8 идут исходным путём.",
+   "risk": "Изменение потока управления в product-функции; покрыто только CCMP-веткой; при auth=3 вызывается cave; нужен регресс WPA2-PSK/WPA3.",
+   "depends_on": [
+    "T2"
+   ]
+  },
+  {
+   "id": "T2",
+   "name": "cave_enterprise_akm_8021x",
+   "rva": "0xa8086",
+   "file_offset": "0xa7486",
+   "orig_hex": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+   "new_hex": "83f8030f854cdcfcff8a442451f6d819c983e102894dbcc745e401ac0f00c745e001000000e902dbfcff",
+   "len": 42,
+   "what": "Code cave в int3-паддинге 0xa8086..0xa80c0 (58 байт CC; функция-джмп 0xa8080..0xa8086, след. функция 0xa80c0). Код: cmp eax,3; jne 0x75cdb; mov al,[rsp+0x51]; neg al; sbb ecx,ecx; and ecx,2; mov [rbp-0x44],ecx (MFP-поле S+0x4c как в PSK-ветке); mov [rbp-0x1c],0xfac01 (AKM 00-0f-ac-01 802.1X); mov [rbp-0x20],1 (n_akm=1); jmp 0x75bb2 (продолжение CCMP-ветки). S+0x30 auth_type=3 уже установлен в 0x75b38..0x75b44; IE: при [rbx+0x154]!=0 берётся [rbx+0x54]/len в 0x75c20..0x75c32; RSN IE с AKM1 для raw auth 6 строит 0x756ec.",
+   "risk": "Требует, чтобы в OID пришёл RSN/WPA IE ([rbx+0x154]!=0). При отсутствии IE 0x75c37..0x75c44 для auth=3 IE не назначит (ветка только для 0/4/8) — но такой OID и так получает r12=0xc0000001 в 0x9199f/0x919b7. Не покрыт TKIP-Enterprise (0x75c7a). Проверить смещение [rbp-0x44] (S+0x4c, MFP: 0/2) на реальном connect. Подпись драйвера станет недействительной (нужен тестовый режим/подпись).",
+   "depends_on": [
+    "T1"
+   ]
+  },
+  {
+   "id": "T3_optional",
+   "name": "tkip_enterprise_akm_8021x_not_applied",
+   "rva": "0x75c7a",
+   "file_offset": "0x7507a",
+   "orig_hex": "(ветка 0x75c7a..0x75cd4)",
+   "new_hex": "(не патчится в T1/T2)",
+   "len": 0,
+   "what": "Опционально: для WPA2-Enterprise с TKIP добавить ветку auth==3 -> AKM 0xfac01, auth_type=3, IE AKM1. В текущем патче отсутствует; типовой случай (CCMP) покрыт.",
+   "risk": "Требует отдельного cave/патча; без него Enterprise-TKIP продолжит деградировать в PSK."
+  }
+ ]
+}

@@ -1,0 +1,10811 @@
+[
+ {
+  "offset": 567039,
+  "offset_hex": "0x8A6FF",
+  "len": 4,
+  "buflen": 4,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 566015,
+  "rva": 570111,
+  "rva_hex": "0x8B2FF",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop"
+ },
+ {
+  "offset": 686192,
+  "offset_hex": "0xA7870",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685168,
+  "rva": 689264,
+  "rva_hex": "0xA8470",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_start"
+ },
+ {
+  "offset": 686240,
+  "offset_hex": "0xA78A0",
+  "len": 47,
+  "buflen": 47,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685216,
+  "rva": 689312,
+  "rva_hex": "0xA84A0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "test_bit(RWNX_DEV_STARTED, &rwnx_hw->drv_flags)"
+ },
+ {
+  "offset": 686288,
+  "offset_hex": "0xA78D0",
+  "len": 77,
+  "buflen": 77,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685264,
+  "rva": 689360,
+  "rva_hex": "0xA84D0",
+  "main": true,
+  "kw": [
+   "rwnx",
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\rwnx_main.c"
+ },
+ {
+  "offset": 686368,
+  "offset_hex": "0xA7920",
+  "len": 13,
+  "buflen": 13,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685344,
+  "rva": 689440,
+  "rva_hex": "0xA8520",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_stop"
+ },
+ {
+  "offset": 686384,
+  "offset_hex": "0xA7930",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685360,
+  "rva": 689456,
+  "rva_hex": "0xA8530",
+  "main": true,
+  "kw": [
+   "rwnx",
+   "ace"
+  ],
+  "str": "rwnx_ops_add_interface"
+ },
+ {
+  "offset": 686560,
+  "offset_hex": "0xA79E0",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685536,
+  "rva": 689632,
+  "rva_hex": "0xA85E0",
+  "main": true,
+  "kw": [
+   "rwnx",
+   "ace"
+  ],
+  "str": "rwnx_ops_remove_interface"
+ },
+ {
+  "offset": 686672,
+  "offset_hex": "0xA7A50",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685648,
+  "rva": 689744,
+  "rva_hex": "0xA8650",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_ops_sta_rc_update"
+ },
+ {
+  "offset": 686704,
+  "offset_hex": "0xA7A70",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685680,
+  "rva": 689776,
+  "rva_hex": "0xA8670",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_conf_tx"
+ },
+ {
+  "offset": 686736,
+  "offset_hex": "0xA7A90",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685712,
+  "rva": 689808,
+  "rva_hex": "0xA8690",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_sta_add"
+ },
+ {
+  "offset": 686848,
+  "offset_hex": "0xA7B00",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685824,
+  "rva": 689920,
+  "rva_hex": "0xA8700",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_sta_remove"
+ },
+ {
+  "offset": 686880,
+  "offset_hex": "0xA7B20",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685856,
+  "rva": 689952,
+  "rva_hex": "0xA8720",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_flush"
+ },
+ {
+  "offset": 686896,
+  "offset_hex": "0xA7B30",
+  "len": 49,
+  "buflen": 49,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685872,
+  "rva": 689968,
+  "rva_hex": "0xA8730",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "[%s][CRIT]%s: bypassing (RWNX_DEV_RESTARTING set)"
+ },
+ {
+  "offset": 686960,
+  "offset_hex": "0xA7B70",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 685936,
+  "rva": 690032,
+  "rva_hex": "0xA8770",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_config"
+ },
+ {
+  "offset": 687040,
+  "offset_hex": "0xA7BC0",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686016,
+  "rva": 690112,
+  "rva_hex": "0xA87C0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_bss_info_changed"
+ },
+ {
+  "offset": 687136,
+  "offset_hex": "0xA7C20",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686112,
+  "rva": 690208,
+  "rva_hex": "0xA8820",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_configure_filter"
+ },
+ {
+  "offset": 687216,
+  "offset_hex": "0xA7C70",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686192,
+  "rva": 690288,
+  "rva_hex": "0xA8870",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_set_key"
+ },
+ {
+  "offset": 687264,
+  "offset_hex": "0xA7CA0",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686240,
+  "rva": 690336,
+  "rva_hex": "0xA88A0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_ampdu_action"
+ },
+ {
+  "offset": 687296,
+  "offset_hex": "0xA7CC0",
+  "len": 95,
+  "buflen": 95,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686272,
+  "rva": 690368,
+  "rva_hex": "0xA88C0",
+  "main": true,
+  "kw": [
+   "rwnx",
+   "ztop"
+  ],
+  "str": "(ZTOP_MAC_CB->ba_add(rwnx_hw, BA_AGMT_RX, rwnx_sta->sta_idx, tid, buf_size, *ssn, &ba_add_cfm))"
+ },
+ {
+  "offset": 687504,
+  "offset_hex": "0xA7D90",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686480,
+  "rva": 690576,
+  "rva_hex": "0xA8990",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_sw_scan_complete"
+ },
+ {
+  "offset": 687584,
+  "offset_hex": "0xA7DE0",
+  "len": 35,
+  "buflen": 35,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686560,
+  "rva": 690656,
+  "rva_hex": "0xA89E0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]pkt trace: skb addr %p %s "
+ },
+ {
+  "offset": 687696,
+  "offset_hex": "0xA7E50",
+  "len": 4,
+  "buflen": 4,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686672,
+  "rva": 690768,
+  "rva_hex": "0xA8A50",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ZTOP"
+ },
+ {
+  "offset": 687840,
+  "offset_hex": "0xA7EE0",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686816,
+  "rva": 690912,
+  "rva_hex": "0xA8AE0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_sw_scan_start"
+ },
+ {
+  "offset": 687872,
+  "offset_hex": "0xA7F00",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686848,
+  "rva": 690944,
+  "rva_hex": "0xA8B00",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_hw_scan"
+ },
+ {
+  "offset": 687920,
+  "offset_hex": "0xA7F30",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686896,
+  "rva": 690992,
+  "rva_hex": "0xA8B30",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_cancel_hw_scan"
+ },
+ {
+  "offset": 687952,
+  "offset_hex": "0xA7F50",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686928,
+  "rva": 691024,
+  "rva_hex": "0xA8B50",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_add_chanctx"
+ },
+ {
+  "offset": 688000,
+  "offset_hex": "0xA7F80",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 686976,
+  "rva": 691072,
+  "rva_hex": "0xA8B80",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_remove_chanctx"
+ },
+ {
+  "offset": 688032,
+  "offset_hex": "0xA7FA0",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687008,
+  "rva": 691104,
+  "rva_hex": "0xA8BA0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_change_chanctx"
+ },
+ {
+  "offset": 688064,
+  "offset_hex": "0xA7FC0",
+  "len": 26,
+  "buflen": 26,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687040,
+  "rva": 691136,
+  "rva_hex": "0xA8BC0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_remain_on_channel"
+ },
+ {
+  "offset": 688096,
+  "offset_hex": "0xA7FE0",
+  "len": 33,
+  "buflen": 33,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687072,
+  "rva": 691168,
+  "rva_hex": "0xA8BE0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_cancel_remain_on_channel"
+ },
+ {
+  "offset": 688144,
+  "offset_hex": "0xA8010",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687120,
+  "rva": 691216,
+  "rva_hex": "0xA8C10",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_assign_vif_chanctx"
+ },
+ {
+  "offset": 688176,
+  "offset_hex": "0xA8030",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687152,
+  "rva": 691248,
+  "rva_hex": "0xA8C30",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_vif->chanctx"
+ },
+ {
+  "offset": 688208,
+  "offset_hex": "0xA8050",
+  "len": 29,
+  "buflen": 29,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687184,
+  "rva": 691280,
+  "rva_hex": "0xA8C50",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_unassign_vif_chanctx"
+ },
+ {
+  "offset": 688240,
+  "offset_hex": "0xA8070",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687216,
+  "rva": 691312,
+  "rva_hex": "0xA8C70",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "!rwnx_vif->chanctx"
+ },
+ {
+  "offset": 688272,
+  "offset_hex": "0xA8090",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687248,
+  "rva": 691344,
+  "rva_hex": "0xA8C90",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_switch_vif_chanctx"
+ },
+ {
+  "offset": 688304,
+  "offset_hex": "0xA80B0",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687280,
+  "rva": 691376,
+  "rva_hex": "0xA8CB0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_mgd_prepare_tx"
+ },
+ {
+  "offset": 688336,
+  "offset_hex": "0xA80D0",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687312,
+  "rva": 691408,
+  "rva_hex": "0xA8CD0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ops_set_tim"
+ },
+ {
+  "offset": 688368,
+  "offset_hex": "0xA80F0",
+  "len": 13,
+  "buflen": 13,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687344,
+  "rva": 691440,
+  "rva_hex": "0xA8CF0",
+  "main": true,
+  "kw": [
+   "rwnx",
+   "ver"
+  ],
+  "str": "rwnx_set_vers"
+ },
+ {
+  "offset": 688400,
+  "offset_hex": "0xA8110",
+  "len": 12,
+  "buflen": 12,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687376,
+  "rva": 691472,
+  "rva_hex": "0xA8D10",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_none_rc"
+ },
+ {
+  "offset": 688736,
+  "offset_hex": "0xA8260",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687712,
+  "rva": 691808,
+  "rva_hex": "0xA8E60",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_mac80211_init"
+ },
+ {
+  "offset": 688944,
+  "offset_hex": "0xA8330",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 687920,
+  "rva": 692016,
+  "rva_hex": "0xA8F30",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_register_hw"
+ },
+ {
+  "offset": 689072,
+  "offset_hex": "0xA83B0",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688048,
+  "rva": 692144,
+  "rva_hex": "0xA8FB0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_mac80211_deinit"
+ },
+ {
+  "offset": 689168,
+  "offset_hex": "0xA8410",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688144,
+  "rva": 692240,
+  "rva_hex": "0xA9010",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_unregister_hw"
+ },
+ {
+  "offset": 689200,
+  "offset_hex": "0xA8430",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688176,
+  "rva": 692272,
+  "rva_hex": "0xA9030",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_restart_hw"
+ },
+ {
+  "offset": 689264,
+  "offset_hex": "0xA8470",
+  "len": 49,
+  "buflen": 49,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688240,
+  "rva": 692336,
+  "rva_hex": "0xA9070",
+  "main": true,
+  "kw": [
+   "lmac"
+  ],
+  "str": "[%s][CRIT]%s: Couldn't reset the LMAC .. aborting"
+ },
+ {
+  "offset": 689328,
+  "offset_hex": "0xA84B0",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688304,
+  "rva": 692400,
+  "rva_hex": "0xA90B0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_handle_dynparams"
+ },
+ {
+  "offset": 689360,
+  "offset_hex": "0xA84D0",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688336,
+  "rva": 692432,
+  "rva_hex": "0xA90D0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_rx_chan_pre_switch_ind"
+ },
+ {
+  "offset": 689392,
+  "offset_hex": "0xA84F0",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688368,
+  "rva": 692464,
+  "rva_hex": "0xA90F0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_rx_chan_switch_ind"
+ },
+ {
+  "offset": 689424,
+  "offset_hex": "0xA8510",
+  "len": 33,
+  "buflen": 33,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688400,
+  "rva": 692496,
+  "rva_hex": "0xA9110",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_rx_remain_on_channel_exp_ind"
+ },
+ {
+  "offset": 689520,
+  "offset_hex": "0xA8570",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688496,
+  "rva": 692592,
+  "rva_hex": "0xA9170",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_rx_prm_tbtt_ind"
+ },
+ {
+  "offset": 689552,
+  "offset_hex": "0xA8590",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688528,
+  "rva": 692624,
+  "rva_hex": "0xA9190",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_rx_scan_done_ind"
+ },
+ {
+  "offset": 689584,
+  "offset_hex": "0xA85B0",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688560,
+  "rva": 692656,
+  "rva_hex": "0xA91B0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_rx_dbg_error_ind"
+ },
+ {
+  "offset": 689616,
+  "offset_hex": "0xA85D0",
+  "len": 68,
+  "buflen": 68,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688592,
+  "rva": 692688,
+  "rva_hex": "0xA91D0",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "[%s][ERR]fw is assert !!, wl ram will dump to /tmp/wf_fw_ram.bin_xxx"
+ },
+ {
+  "offset": 689696,
+  "offset_hex": "0xA8620",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688672,
+  "rva": 692768,
+  "rva_hex": "0xA9220",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_rx_dbg_sample_data_dump"
+ },
+ {
+  "offset": 689728,
+  "offset_hex": "0xA8640",
+  "len": 47,
+  "buflen": 47,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688704,
+  "rva": 692800,
+  "rva_hex": "0xA9240",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "[%s][ERR][cmd_mgr_run_callback] rwnx_hw is null"
+ },
+ {
+  "offset": 689792,
+  "offset_hex": "0xA8680",
+  "len": 13,
+  "buflen": 13,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688768,
+  "rva": 692864,
+  "rva_hex": "0xA9280",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_msg"
+ },
+ {
+  "offset": 689856,
+  "offset_hex": "0xA86C0",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688832,
+  "rva": 692928,
+  "rva_hex": "0xA92C0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_reset"
+ },
+ {
+  "offset": 689872,
+  "offset_hex": "0xA86D0",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688848,
+  "rva": 692944,
+  "rva_hex": "0xA92D0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_start"
+ },
+ {
+  "offset": 689888,
+  "offset_hex": "0xA86E0",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688864,
+  "rva": 692960,
+  "rva_hex": "0xA92E0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_send_dbg_data_dump_cfm"
+ },
+ {
+  "offset": 689920,
+  "offset_hex": "0xA8700",
+  "len": 79,
+  "buflen": 79,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 688896,
+  "rva": 692992,
+  "rva_hex": "0xA9300",
+  "main": true,
+  "kw": [
+   "rwnx",
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\rwnx_msg_tx.c"
+ },
+ {
+  "offset": 690048,
+  "offset_hex": "0xA8780",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689024,
+  "rva": 693120,
+  "rva_hex": "0xA9380",
+  "main": true,
+  "kw": [
+   "rwnx",
+   "ver"
+  ],
+  "str": "rwnx_send_version_req"
+ },
+ {
+  "offset": 690080,
+  "offset_hex": "0xA87A0",
+  "len": 91,
+  "buflen": 91,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689056,
+  "rva": 693152,
+  "rva_hex": "0xA93A0",
+  "main": true,
+  "kw": [
+   "lmac"
+  ],
+  "str": "[%s][INFO]lmac:%u, mac1:%u, mac2:%u, phy1:%u, phy2:%u, max_sta:%u, max_vif:%u, features:%#x"
+ },
+ {
+  "offset": 690176,
+  "offset_hex": "0xA8800",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689152,
+  "rva": 693248,
+  "rva_hex": "0xA9400",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_add_if"
+ },
+ {
+  "offset": 690208,
+  "offset_hex": "0xA8820",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689184,
+  "rva": 693280,
+  "rva_hex": "0xA9420",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_remove_if"
+ },
+ {
+  "offset": 690304,
+  "offset_hex": "0xA8880",
+  "len": 59,
+  "buflen": 59,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689280,
+  "rva": 693376,
+  "rva_hex": "0xA9480",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]phy idx[%d] is invalid, Number of phy interface %d"
+ },
+ {
+  "offset": 690368,
+  "offset_hex": "0xA88C0",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689344,
+  "rva": 693440,
+  "rva_hex": "0xA94C0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_key_add"
+ },
+ {
+  "offset": 690496,
+  "offset_hex": "0xA8940",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689472,
+  "rva": 693568,
+  "rva_hex": "0xA9540",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_key_del"
+ },
+ {
+  "offset": 690528,
+  "offset_hex": "0xA8960",
+  "len": 13,
+  "buflen": 13,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689504,
+  "rva": 693600,
+  "rva_hex": "0xA9560",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_roc"
+ },
+ {
+  "offset": 690544,
+  "offset_hex": "0xA8970",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689520,
+  "rva": 693616,
+  "rva_hex": "0xA9570",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_cancel_roc"
+ },
+ {
+  "offset": 690576,
+  "offset_hex": "0xA8990",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689552,
+  "rva": 693648,
+  "rva_hex": "0xA9590",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_power"
+ },
+ {
+  "offset": 690608,
+  "offset_hex": "0xA89B0",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689584,
+  "rva": 693680,
+  "rva_hex": "0xA95B0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_mu_edca"
+ },
+ {
+  "offset": 690640,
+  "offset_hex": "0xA89D0",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689616,
+  "rva": 693712,
+  "rva_hex": "0xA95D0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_edca"
+ },
+ {
+  "offset": 690672,
+  "offset_hex": "0xA89F0",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689648,
+  "rva": 693744,
+  "rva_hex": "0xA95F0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_send_usb_re_enum"
+ },
+ {
+  "offset": 690752,
+  "offset_hex": "0xA8A40",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689728,
+  "rva": 693824,
+  "rva_hex": "0xA9640",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][INFO]send trace_switch[%u] to FW"
+ },
+ {
+  "offset": 690800,
+  "offset_hex": "0xA8A70",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689776,
+  "rva": 693872,
+  "rva_hex": "0xA9670",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop"
+  ],
+  "str": "ztop_send_get_tracelog_level"
+ },
+ {
+  "offset": 690832,
+  "offset_hex": "0xA8A90",
+  "len": 48,
+  "buflen": 48,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689808,
+  "rva": 693904,
+  "rva_hex": "0xA9690",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]get tracelog level fail, fw return [%d]"
+ },
+ {
+  "offset": 690896,
+  "offset_hex": "0xA8AD0",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689872,
+  "rva": 693968,
+  "rva_hex": "0xA96D0",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop"
+  ],
+  "str": "ztop_send_set_tracelog_level"
+ },
+ {
+  "offset": 690928,
+  "offset_hex": "0xA8AF0",
+  "len": 29,
+  "buflen": 29,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689904,
+  "rva": 694000,
+  "rva_hex": "0xA96F0",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop"
+  ],
+  "str": "ztop_send_get_tracelog_statis"
+ },
+ {
+  "offset": 690960,
+  "offset_hex": "0xA8B10",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689936,
+  "rva": 694032,
+  "rva_hex": "0xA9710",
+  "main": true,
+  "kw": [
+   "fw_",
+   "ztop"
+  ],
+  "str": "ztop_send_get_fw_stat"
+ },
+ {
+  "offset": 690992,
+  "offset_hex": "0xA8B30",
+  "len": 26,
+  "buflen": 26,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 689968,
+  "rva": 694064,
+  "rva_hex": "0xA9730",
+  "main": true,
+  "kw": [
+   "fw_",
+   "ztop",
+   "ver"
+  ],
+  "str": "ztop_send_get_fw_build_ver"
+ },
+ {
+  "offset": 691072,
+  "offset_hex": "0xA8B80",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690048,
+  "rva": 694144,
+  "rva_hex": "0xA9780",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_send_set_trx_mode"
+ },
+ {
+  "offset": 691104,
+  "offset_hex": "0xA8BA0",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690080,
+  "rva": 694176,
+  "rva_hex": "0xA97A0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_msg_sta_add"
+ },
+ {
+  "offset": 691216,
+  "offset_hex": "0xA8C10",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690192,
+  "rva": 694288,
+  "rva_hex": "0xA9810",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_sta_add"
+ },
+ {
+  "offset": 691248,
+  "offset_hex": "0xA8C30",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690224,
+  "rva": 694320,
+  "rva_hex": "0xA9830",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_sta_del"
+ },
+ {
+  "offset": 691280,
+  "offset_hex": "0xA8C50",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690256,
+  "rva": 694352,
+  "rva_hex": "0xA9850",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_filter"
+ },
+ {
+  "offset": 691376,
+  "offset_hex": "0xA8CB0",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690352,
+  "rva": 694448,
+  "rva_hex": "0xA98B0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_add_chanctx"
+ },
+ {
+  "offset": 691536,
+  "offset_hex": "0xA8D50",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690512,
+  "rva": 694608,
+  "rva_hex": "0xA9950",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_del_chanctx"
+ },
+ {
+  "offset": 691568,
+  "offset_hex": "0xA8D70",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690544,
+  "rva": 694640,
+  "rva_hex": "0xA9970",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_link_chanctx"
+ },
+ {
+  "offset": 691600,
+  "offset_hex": "0xA8D90",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690576,
+  "rva": 694672,
+  "rva_hex": "0xA9990",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_unlink_chanctx"
+ },
+ {
+  "offset": 691632,
+  "offset_hex": "0xA8DB0",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690608,
+  "rva": 694704,
+  "rva_hex": "0xA99B0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_update_chanctx"
+ },
+ {
+  "offset": 691664,
+  "offset_hex": "0xA8DD0",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690640,
+  "rva": 694736,
+  "rva_hex": "0xA99D0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_sched_chanctx"
+ },
+ {
+  "offset": 691696,
+  "offset_hex": "0xA8DF0",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690672,
+  "rva": 694768,
+  "rva_hex": "0xA99F0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_dtim_req"
+ },
+ {
+  "offset": 691728,
+  "offset_hex": "0xA8E10",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690704,
+  "rva": 694800,
+  "rva_hex": "0xA9A10",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_br"
+ },
+ {
+  "offset": 691760,
+  "offset_hex": "0xA8E30",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690736,
+  "rva": 694832,
+  "rva_hex": "0xA9A30",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_beacon_int"
+ },
+ {
+  "offset": 691792,
+  "offset_hex": "0xA8E50",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690768,
+  "rva": 694864,
+  "rva_hex": "0xA9A50",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_bssid"
+ },
+ {
+  "offset": 691824,
+  "offset_hex": "0xA8E70",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690800,
+  "rva": 694896,
+  "rva_hex": "0xA9A70",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_vif_state"
+ },
+ {
+  "offset": 691856,
+  "offset_hex": "0xA8E90",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690832,
+  "rva": 694928,
+  "rva_hex": "0xA9A90",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_mode"
+ },
+ {
+  "offset": 691888,
+  "offset_hex": "0xA8EB0",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690864,
+  "rva": 694960,
+  "rva_hex": "0xA9AB0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_idle"
+ },
+ {
+  "offset": 691920,
+  "offset_hex": "0xA8ED0",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690896,
+  "rva": 694992,
+  "rva_hex": "0xA9AD0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_ps_mode"
+ },
+ {
+  "offset": 691952,
+  "offset_hex": "0xA8EF0",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690928,
+  "rva": 695024,
+  "rva_hex": "0xA9AF0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_ps_options"
+ },
+ {
+  "offset": 691984,
+  "offset_hex": "0xA8F10",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690960,
+  "rva": 695056,
+  "rva_hex": "0xA9B10",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_slottime"
+ },
+ {
+  "offset": 692016,
+  "offset_hex": "0xA8F30",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 690992,
+  "rva": 695088,
+  "rva_hex": "0xA9B30",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_ba_add"
+ },
+ {
+  "offset": 692048,
+  "offset_hex": "0xA8F50",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691024,
+  "rva": 695120,
+  "rva_hex": "0xA9B50",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_ba_del"
+ },
+ {
+  "offset": 692080,
+  "offset_hex": "0xA8F70",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691056,
+  "rva": 695152,
+  "rva_hex": "0xA9B70",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_scan_req"
+ },
+ {
+  "offset": 692112,
+  "offset_hex": "0xA8F90",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691088,
+  "rva": 695184,
+  "rva_hex": "0xA9B90",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_scan_cancel_req"
+ },
+ {
+  "offset": 692144,
+  "offset_hex": "0xA8FB0",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691120,
+  "rva": 695216,
+  "rva_hex": "0xA9BB0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_scan_state_req"
+ },
+ {
+  "offset": 692176,
+  "offset_hex": "0xA8FD0",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691152,
+  "rva": 695248,
+  "rva_hex": "0xA9BD0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_sw_scan_start_req"
+ },
+ {
+  "offset": 692208,
+  "offset_hex": "0xA8FF0",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691184,
+  "rva": 695280,
+  "rva_hex": "0xA9BF0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_sw_scan_end_req"
+ },
+ {
+  "offset": 692240,
+  "offset_hex": "0xA9010",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691216,
+  "rva": 695312,
+  "rva_hex": "0xA9C10",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_tim_update"
+ },
+ {
+  "offset": 692272,
+  "offset_hex": "0xA9030",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691248,
+  "rva": 695344,
+  "rva_hex": "0xA9C30",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_set_bss_color"
+ },
+ {
+  "offset": 692304,
+  "offset_hex": "0xA9050",
+  "len": 29,
+  "buflen": 29,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691280,
+  "rva": 695376,
+  "rva_hex": "0xA9C50",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop"
+  ],
+  "str": "ztop_send_rx_pkt_trace_change"
+ },
+ {
+  "offset": 692336,
+  "offset_hex": "0xA9070",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691312,
+  "rva": 695408,
+  "rva_hex": "0xA9C70",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_send_rx_nss_change"
+ },
+ {
+  "offset": 692368,
+  "offset_hex": "0xA9090",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691344,
+  "rva": 695440,
+  "rva_hex": "0xA9C90",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_sta_rc_update"
+ },
+ {
+  "offset": 692400,
+  "offset_hex": "0xA90B0",
+  "len": 32,
+  "buflen": 32,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691376,
+  "rva": 695472,
+  "rva_hex": "0xA9CB0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_dbg_set_mod_filter_req"
+ },
+ {
+  "offset": 692448,
+  "offset_hex": "0xA90E0",
+  "len": 32,
+  "buflen": 32,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691424,
+  "rva": 695520,
+  "rva_hex": "0xA9CE0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_dbg_set_sev_filter_req"
+ },
+ {
+  "offset": 692496,
+  "offset_hex": "0xA9110",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691472,
+  "rva": 695568,
+  "rva_hex": "0xA9D10",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_send_cfg_rssi_req"
+ },
+ {
+  "offset": 692528,
+  "offset_hex": "0xA9130",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691504,
+  "rva": 695600,
+  "rva_hex": "0xA9D30",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_twt_send_msg"
+ },
+ {
+  "offset": 692560,
+  "offset_hex": "0xA9150",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691536,
+  "rva": 695632,
+  "rva_hex": "0xA9D50",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_send_power_down_msg"
+ },
+ {
+  "offset": 692592,
+  "offset_hex": "0xA9170",
+  "len": 29,
+  "buflen": 29,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691568,
+  "rva": 695664,
+  "rva_hex": "0xA9D70",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_send_set_rx_soft_agg_req"
+ },
+ {
+  "offset": 692864,
+  "offset_hex": "0xA9280",
+  "len": 76,
+  "buflen": 76,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691840,
+  "rva": 695936,
+  "rva_hex": "0xA9E80",
+  "main": true,
+  "kw": [
+   "rwnx",
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\rwnx_txq.c"
+ },
+ {
+  "offset": 692944,
+  "offset_hex": "0xA92D0",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 691920,
+  "rva": 696016,
+  "rva_hex": "0xA9ED0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_ipc_tx_drain"
+ },
+ {
+  "offset": 693152,
+  "offset_hex": "0xA93A0",
+  "len": 93,
+  "buflen": 93,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 692128,
+  "rva": 696224,
+  "rva_hex": "0xA9FA0",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\adapter\\ztop_skbuff.h"
+ },
+ {
+  "offset": 693264,
+  "offset_hex": "0xA9410",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 692240,
+  "rva": 696336,
+  "rva_hex": "0xAA010",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_inc_tx_stat"
+ },
+ {
+  "offset": 693296,
+  "offset_hex": "0xA9430",
+  "len": 87,
+  "buflen": 87,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 692272,
+  "rva": 696368,
+  "rva_hex": "0xAA030",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\tx\\ztop_tx_user_cmd.h"
+ },
+ {
+  "offset": 693392,
+  "offset_hex": "0xA9490",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 692368,
+  "rva": 696464,
+  "rva_hex": "0xAA090",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_get_tx_stat"
+ },
+ {
+  "offset": 693568,
+  "offset_hex": "0xA9540",
+  "len": 75,
+  "buflen": 75,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 692544,
+  "rva": 696640,
+  "rva_hex": "0xAA140",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\ztop_tx.c"
+ },
+ {
+  "offset": 694336,
+  "offset_hex": "0xA9840",
+  "len": 55,
+  "buflen": 55,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 693312,
+  "rva": 697408,
+  "rva_hex": "0xAA440",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]dev[%s]: try to send oversize[%u] skb, drop it"
+ },
+ {
+  "offset": 694400,
+  "offset_hex": "0xA9880",
+  "len": 11,
+  "buflen": 11,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 693376,
+  "rva": 697472,
+  "rva_hex": "0xAA480",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_ops_tx"
+ },
+ {
+  "offset": 694464,
+  "offset_hex": "0xA98C0",
+  "len": 46,
+  "buflen": 46,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 693440,
+  "rva": 697536,
+  "rva_hex": "0xAA4C0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]pkt trace current skb addr %p, seq %u"
+ },
+ {
+  "offset": 694560,
+  "offset_hex": "0xA9920",
+  "len": 86,
+  "buflen": 86,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 693536,
+  "rva": 697632,
+  "rva_hex": "0xAA520",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s][INFO][%s][SN:%04d]tx vip frame_type:%d to %pM([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)"
+ },
+ {
+  "offset": 694656,
+  "offset_hex": "0xA9980",
+  "len": 49,
+  "buflen": 49,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 693632,
+  "rva": 697728,
+  "rva_hex": "0xAA580",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s][INFO][%s]tx key frame_type: %s(sn:%u) to %pM"
+ },
+ {
+  "offset": 694720,
+  "offset_hex": "0xA99C0",
+  "len": 49,
+  "buflen": 49,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 693696,
+  "rva": 697792,
+  "rva_hex": "0xAA5C0",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s][WARN][%s]tx key frame_type: %s(sn:%u) to %pM"
+ },
+ {
+  "offset": 694784,
+  "offset_hex": "0xA9A00",
+  "len": 45,
+  "buflen": 45,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 693760,
+  "rva": 697856,
+  "rva_hex": "0xAA600",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s][WARN][%s]tx frame_type: %s(sn:%u) to %pM"
+ },
+ {
+  "offset": 694928,
+  "offset_hex": "0xA9A90",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 693904,
+  "rva": 698000,
+  "rva_hex": "0xAA690",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dev_tx_init"
+ },
+ {
+  "offset": 694960,
+  "offset_hex": "0xA9AB0",
+  "len": 41,
+  "buflen": 41,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 693936,
+  "rva": 698032,
+  "rva_hex": "0xAA6B0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][INFO]dev:[%s id:%u], ztop tx init ok"
+ },
+ {
+  "offset": 695008,
+  "offset_hex": "0xA9AE0",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 693984,
+  "rva": 698080,
+  "rva_hex": "0xAA6E0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dev_tx_deinit"
+ },
+ {
+  "offset": 695040,
+  "offset_hex": "0xA9B00",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 694016,
+  "rva": 698112,
+  "rva_hex": "0xAA700",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_configfile_init"
+ },
+ {
+  "offset": 695136,
+  "offset_hex": "0xA9B60",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 694112,
+  "rva": 698208,
+  "rva_hex": "0xAA760",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][DBG]trace_switch is %u"
+ },
+ {
+  "offset": 695360,
+  "offset_hex": "0xA9C40",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 694336,
+  "rva": 698432,
+  "rva_hex": "0xAA840",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][DBG]trace_ip_addr is %s"
+ },
+ {
+  "offset": 695744,
+  "offset_hex": "0xA9DC0",
+  "len": 74,
+  "buflen": 74,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 694720,
+  "rva": 698816,
+  "rva_hex": "0xAA9C0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]dev:%s rx hif len[%u] add its headsize[%u] is over the rx_len[%u]"
+ },
+ {
+  "offset": 696080,
+  "offset_hex": "0xA9F10",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 695056,
+  "rva": 699152,
+  "rva_hex": "0xAAB10",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dev_rx_buf_alloc"
+ },
+ {
+  "offset": 696112,
+  "offset_hex": "0xA9F30",
+  "len": 78,
+  "buflen": 78,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 695088,
+  "rva": 699184,
+  "rva_hex": "0xAAB30",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\rx\\ztop_rx.c"
+ },
+ {
+  "offset": 696448,
+  "offset_hex": "0xAA080",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 695424,
+  "rva": 699520,
+  "rva_hex": "0xAAC80",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dev_rx_init"
+ },
+ {
+  "offset": 696528,
+  "offset_hex": "0xAA0D0",
+  "len": 41,
+  "buflen": 41,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 695504,
+  "rva": 699600,
+  "rva_hex": "0xAACD0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][INFO]dev:[%s id:%u], ztop rx init ok"
+ },
+ {
+  "offset": 696576,
+  "offset_hex": "0xAA100",
+  "len": 12,
+  "buflen": 12,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 695552,
+  "rva": 699648,
+  "rva_hex": "0xAAD00",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rx_init"
+ },
+ {
+  "offset": 696624,
+  "offset_hex": "0xAA130",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 695600,
+  "rva": 699696,
+  "rva_hex": "0xAAD30",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rx_deinit"
+ },
+ {
+  "offset": 696704,
+  "offset_hex": "0xAA180",
+  "len": 50,
+  "buflen": 50,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 695680,
+  "rva": 699776,
+  "rva_hex": "0xAAD80",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][WARN]mpdu cnt in a rx buf is over the max[%u]"
+ },
+ {
+  "offset": 696864,
+  "offset_hex": "0xAA220",
+  "len": 83,
+  "buflen": 83,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 695840,
+  "rva": 699936,
+  "rva_hex": "0xAAE20",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\rx\\ztop_rx_data.c"
+ },
+ {
+  "offset": 697552,
+  "offset_hex": "0xAA4D0",
+  "len": 57,
+  "buflen": 57,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 696528,
+  "rva": 700624,
+  "rva_hex": "0xAB0D0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]mpdu_cnt[%u] is over the max rx soft agg cnt[%u]"
+ },
+ {
+  "offset": 697616,
+  "offset_hex": "0xAA510",
+  "len": 12,
+  "buflen": 12,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 696592,
+  "rva": 700688,
+  "rva_hex": "0xAB110",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rx_work"
+ },
+ {
+  "offset": 697824,
+  "offset_hex": "0xAA5E0",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 696800,
+  "rva": 700896,
+  "rva_hex": "0xAB1E0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_reset_dev_rx_stat"
+ },
+ {
+  "offset": 697856,
+  "offset_hex": "0xAA600",
+  "len": 87,
+  "buflen": 87,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 696832,
+  "rva": 700928,
+  "rva_hex": "0xAB200",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\rx\\ztop_rx_user_cmd.c"
+ },
+ {
+  "offset": 698576,
+  "offset_hex": "0xAA8D0",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 697552,
+  "rva": 701648,
+  "rva_hex": "0xAB4D0",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "fw_rx_free_size:     %d"
+ },
+ {
+  "offset": 698601,
+  "offset_hex": "0xAA8E9",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 697577,
+  "rva": 701673,
+  "rva_hex": "0xAB4E9",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "fw_rx_free_size_min: %d"
+ },
+ {
+  "offset": 698640,
+  "offset_hex": "0xAA910",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 697616,
+  "rva": 701712,
+  "rva_hex": "0xAB510",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rx_data_stat"
+ },
+ {
+  "offset": 698672,
+  "offset_hex": "0xAA930",
+  "len": 94,
+  "buflen": 94,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 697648,
+  "rva": 701744,
+  "rva_hex": "0xAB530",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\rx\\ztop_rx_data_statistics.c"
+ },
+ {
+  "offset": 698800,
+  "offset_hex": "0xAA9B0",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 697776,
+  "rva": 701872,
+  "rva_hex": "0xAB5B0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]bad rf version:%#x"
+ },
+ {
+  "offset": 698832,
+  "offset_hex": "0xAA9D0",
+  "len": 49,
+  "buflen": 49,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 697808,
+  "rva": 701904,
+  "rva_hex": "0xAB5D0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]read reg[%#x] fail, when get agc version"
+ },
+ {
+  "offset": 699616,
+  "offset_hex": "0xAACE0",
+  "len": 78,
+  "buflen": 78,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 698592,
+  "rva": 702688,
+  "rva_hex": "0xAB8E0",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\fw\\ztop_fw.c"
+ },
+ {
+  "offset": 699792,
+  "offset_hex": "0xAAD90",
+  "len": 38,
+  "buflen": 38,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 698768,
+  "rva": 702864,
+  "rva_hex": "0xAB990",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "[%s][DBG]my checksum is %#x, fw_len=%u"
+ },
+ {
+  "offset": 700144,
+  "offset_hex": "0xAAEF0",
+  "len": 12,
+  "buflen": 12,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 699120,
+  "rva": 703216,
+  "rva_hex": "0xABAF0",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "fw_files_pre"
+ },
+ {
+  "offset": 700272,
+  "offset_hex": "0xAAF70",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 699248,
+  "rva": 703344,
+  "rva_hex": "0xABB70",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "fw_files_buf_release"
+ },
+ {
+  "offset": 700720,
+  "offset_hex": "0xAB130",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 699696,
+  "rva": 703792,
+  "rva_hex": "0xABD30",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][INFO]rf version: %u"
+ },
+ {
+  "offset": 700784,
+  "offset_hex": "0xAB170",
+  "len": 34,
+  "buflen": 34,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 699760,
+  "rva": 703856,
+  "rva_hex": "0xABD70",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]get agc load version fail"
+ },
+ {
+  "offset": 700832,
+  "offset_hex": "0xAB1A0",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 699808,
+  "rva": 703904,
+  "rva_hex": "0xABDA0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][INFO]agc_version:%#x"
+ },
+ {
+  "offset": 701888,
+  "offset_hex": "0xAB5C0",
+  "len": 35,
+  "buflen": 35,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 700864,
+  "rva": 704960,
+  "rva_hex": "0xAC1C0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][INFO]rom version: V%d.%d.%d.%d"
+ },
+ {
+  "offset": 702160,
+  "offset_hex": "0xAB6D0",
+  "len": 55,
+  "buflen": 55,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 701136,
+  "rva": 705232,
+  "rva_hex": "0xAC2D0",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "[%s][ERR]left size[%u] is small than [%u]fw_header size"
+ },
+ {
+  "offset": 702272,
+  "offset_hex": "0xAB740",
+  "len": 35,
+  "buflen": 35,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 701248,
+  "rva": 705344,
+  "rva_hex": "0xAC340",
+  "main": true,
+  "kw": [
+   "lmac"
+  ],
+  "str": "[%s][ERR]set lmac fw text addr fail"
+ },
+ {
+  "offset": 702320,
+  "offset_hex": "0xAB770",
+  "len": 32,
+  "buflen": 32,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 701296,
+  "rva": 705392,
+  "rva_hex": "0xAC370",
+  "main": true,
+  "kw": [
+   "lmac"
+  ],
+  "str": "[%s][ERR]write lmac fw text fail"
+ },
+ {
+  "offset": 702752,
+  "offset_hex": "0xAB920",
+  "len": 51,
+  "buflen": 51,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 701728,
+  "rva": 705824,
+  "rva_hex": "0xAC520",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][INFO]fw[%u] pack version:%x, offset:%u, len:%u"
+ },
+ {
+  "offset": 702816,
+  "offset_hex": "0xAB960",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 701792,
+  "rva": 705888,
+  "rva_hex": "0xAC560",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "combined_fw_download_and_run"
+ },
+ {
+  "offset": 702848,
+  "offset_hex": "0xAB980",
+  "len": 70,
+  "buflen": 70,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 701824,
+  "rva": 705920,
+  "rva_hex": "0xAC580",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]fw[%u] offset[%u] add len[%u] is over the total file size[%u]"
+ },
+ {
+  "offset": 702928,
+  "offset_hex": "0xAB9D0",
+  "len": 43,
+  "buflen": 43,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 701904,
+  "rva": 706000,
+  "rva_hex": "0xAC5D0",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "[%s][INFO]fw_file_header.firmware_type 0x%x"
+ },
+ {
+  "offset": 703088,
+  "offset_hex": "0xABA70",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 702064,
+  "rva": 706160,
+  "rva_hex": "0xAC670",
+  "main": true,
+  "kw": [
+   "fw_",
+   "ztop"
+  ],
+  "str": "ztop_fw_download"
+ },
+ {
+  "offset": 703488,
+  "offset_hex": "0xABC00",
+  "len": 12,
+  "buflen": 12,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 702464,
+  "rva": 706560,
+  "rva_hex": "0xAC800",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "trace_switch"
+ },
+ {
+  "offset": 703568,
+  "offset_hex": "0xABC50",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 702544,
+  "rva": 706640,
+  "rva_hex": "0xAC850",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "trace_server_ip"
+ },
+ {
+  "offset": 705312,
+  "offset_hex": "0xAC320",
+  "len": 49,
+  "buflen": 49,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 704288,
+  "rva": 708384,
+  "rva_hex": "0xACF20",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]user cmd:%s is over the max param cnt:%u"
+ },
+ {
+  "offset": 706112,
+  "offset_hex": "0xAC640",
+  "len": 31,
+  "buflen": 31,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 705088,
+  "rva": 709184,
+  "rva_hex": "0xAD240",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dump_device_pc_cmd_handler"
+ },
+ {
+  "offset": 706272,
+  "offset_hex": "0xAC6E0",
+  "len": 32,
+  "buflen": 32,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 705248,
+  "rva": 709344,
+  "rva_hex": "0xAD2E0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dump_device_ram_cmd_handler"
+ },
+ {
+  "offset": 706688,
+  "offset_hex": "0xAC880",
+  "len": 95,
+  "buflen": 95,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 705664,
+  "rva": 709760,
+  "rva_hex": "0xAD480",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "[%s][INFO]support cmd: msg / sideroad / hcidma {dev_id} / fw_stat {dev_id} / hci_reset {dev_id}"
+ },
+ {
+  "offset": 706800,
+  "offset_hex": "0xAC8F0",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 705776,
+  "rva": 709872,
+  "rva_hex": "0xAD4F0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_hcidma_stat_handle"
+ },
+ {
+  "offset": 706928,
+  "offset_hex": "0xAC970",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 705904,
+  "rva": 710000,
+  "rva_hex": "0xAD570",
+  "main": true,
+  "kw": [
+   "fw_",
+   "ztop"
+  ],
+  "str": "ztop_fw_core_stat_handle"
+ },
+ {
+  "offset": 706960,
+  "offset_hex": "0xAC990",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 705936,
+  "rva": 710032,
+  "rva_hex": "0xAD590",
+  "main": true,
+  "kw": [
+   "fw_",
+   "ztop",
+   "ver"
+  ],
+  "str": "ztop_fw_build_ver_handle"
+ },
+ {
+  "offset": 706992,
+  "offset_hex": "0xAC9B0",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 705968,
+  "rva": 710064,
+  "rva_hex": "0xAD5B0",
+  "main": true,
+  "kw": [
+   "fw_",
+   "ver"
+  ],
+  "str": "[%s][ERR]fw_build_ver alloc mem fail "
+ },
+ {
+  "offset": 707040,
+  "offset_hex": "0xAC9E0",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 706016,
+  "rva": 710112,
+  "rva_hex": "0xAD5E0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_hci_reset_handle"
+ },
+ {
+  "offset": 709184,
+  "offset_hex": "0xAD240",
+  "len": 43,
+  "buflen": 43,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 708160,
+  "rva": 712256,
+  "rva_hex": "0xADE40",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][ERR]ztop_ipc_cmd_handler error cmd:%d."
+ },
+ {
+  "offset": 709232,
+  "offset_hex": "0xAD270",
+  "len": 72,
+  "buflen": 72,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 708208,
+  "rva": 712304,
+  "rva_hex": "0xADE70",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]pkt trace: set tx trace bit %d current bit %d is add %d dir %d "
+ },
+ {
+  "offset": 709312,
+  "offset_hex": "0xAD2C0",
+  "len": 129,
+  "buflen": 129,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 708288,
+  "rva": 712384,
+  "rva_hex": "0xADEC0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]pkt trace:icmp info pkt addr: %p, dev name %s, ip_addr %u.%u.%u.%u, icmp_type %d, seq_num %u, check_sum %u, imcp_code %d"
+ },
+ {
+  "offset": 709456,
+  "offset_hex": "0xAD350",
+  "len": 187,
+  "buflen": 187,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 708432,
+  "rva": 712528,
+  "rva_hex": "0xADF50",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]pkt trace: tcp info pkt addr: %p, dev name %s, src addr %u.%u.%u.%u, des addr %u.%u.%u.%u, src port %u, des port %u, tcp flag %u, seq_num %u, check_sum %u, ack_num %u, window %u "
+ },
+ {
+  "offset": 709648,
+  "offset_hex": "0xAD410",
+  "len": 142,
+  "buflen": 142,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 708624,
+  "rva": 712720,
+  "rva_hex": "0xAE010",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]pkt trace: udp info pkt addr: %p, dev name %s, src addr %u.%u.%u.%u, des addr %u.%u.%u.%u, source %u, dest %u, check_sum %u, len %u, "
+ },
+ {
+  "offset": 710112,
+  "offset_hex": "0xAD5E0",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 709088,
+  "rva": 713184,
+  "rva_hex": "0xAE1E0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_rate_cfg_handle"
+ },
+ {
+  "offset": 710144,
+  "offset_hex": "0xAD600",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 709120,
+  "rva": 713216,
+  "rva_hex": "0xAE200",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "[%s][ERR]%s rwnx_hw is NULL"
+ },
+ {
+  "offset": 710448,
+  "offset_hex": "0xAD730",
+  "len": 84,
+  "buflen": 84,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 709424,
+  "rva": 713520,
+  "rva_hex": "0xAE330",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\rrm\\ztop_rrm_cmd.c"
+ },
+ {
+  "offset": 710672,
+  "offset_hex": "0xAD810",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 709648,
+  "rva": 713744,
+  "rva_hex": "0xAE410",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_scen_upload_handle"
+ },
+ {
+  "offset": 710896,
+  "offset_hex": "0xAD8F0",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 709872,
+  "rva": 713968,
+  "rva_hex": "0xAE4F0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_debug_level_handle"
+ },
+ {
+  "offset": 711168,
+  "offset_hex": "0xADA00",
+  "len": 26,
+  "buflen": 26,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 710144,
+  "rva": 714240,
+  "rva_hex": "0xAE600",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_legacy_rate_parse"
+ },
+ {
+  "offset": 713024,
+  "offset_hex": "0xAE140",
+  "len": 26,
+  "buflen": 26,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 712000,
+  "rva": 716096,
+  "rva_hex": "0xAED40",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_fec_coding_handle"
+ },
+ {
+  "offset": 713232,
+  "offset_hex": "0xAE210",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 712208,
+  "rva": 716304,
+  "rva_hex": "0xAEE10",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_stbc_handle"
+ },
+ {
+  "offset": 713360,
+  "offset_hex": "0xAE290",
+  "len": 26,
+  "buflen": 26,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 712336,
+  "rva": 716432,
+  "rva_hex": "0xAEE90",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_back_press_handle"
+ },
+ {
+  "offset": 713664,
+  "offset_hex": "0xAE3C0",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 712640,
+  "rva": 716736,
+  "rva_hex": "0xAEFC0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_ntx_antanset_handle"
+ },
+ {
+  "offset": 714048,
+  "offset_hex": "0xAE540",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 713024,
+  "rva": 717120,
+  "rva_hex": "0xAF140",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_gi_ltf_handle"
+ },
+ {
+  "offset": 714432,
+  "offset_hex": "0xAE6C0",
+  "len": 30,
+  "buflen": 30,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 713408,
+  "rva": 717504,
+  "rva_hex": "0xAF2C0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_prot_ctrl_mode_handle"
+ },
+ {
+  "offset": 714736,
+  "offset_hex": "0xAE7F0",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 713712,
+  "rva": 717808,
+  "rva_hex": "0xAF3F0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_tpc_code_handle"
+ },
+ {
+  "offset": 714960,
+  "offset_hex": "0xAE8D0",
+  "len": 26,
+  "buflen": 26,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 713936,
+  "rva": 718032,
+  "rva_hex": "0xAF4D0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_edca_scene_handle"
+ },
+ {
+  "offset": 715184,
+  "offset_hex": "0xAE9B0",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 714160,
+  "rva": 718256,
+  "rva_hex": "0xAF5B0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_edca_cfg_handle"
+ },
+ {
+  "offset": 715552,
+  "offset_hex": "0xAEB20",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 714528,
+  "rva": 718624,
+  "rva_hex": "0xAF720",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_sr_scene_handle"
+ },
+ {
+  "offset": 716576,
+  "offset_hex": "0xAEF20",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 715552,
+  "rva": 719648,
+  "rva_hex": "0xAFB20",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_dump_sta_rate_info"
+ },
+ {
+  "offset": 717200,
+  "offset_hex": "0xAF190",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 716176,
+  "rva": 720272,
+  "rva_hex": "0xAFD90",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_dump_info_handle"
+ },
+ {
+  "offset": 717584,
+  "offset_hex": "0xAF310",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 716560,
+  "rva": 720656,
+  "rva_hex": "0xAFF10",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_sr_cfg_handle"
+ },
+ {
+  "offset": 718336,
+  "offset_hex": "0xAF600",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 717312,
+  "rva": 721408,
+  "rva_hex": "0xB0200",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_ampdu_dur_handle"
+ },
+ {
+  "offset": 719200,
+  "offset_hex": "0xAF960",
+  "len": 54,
+  "buflen": 54,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 718176,
+  "rva": 722272,
+  "rva_hex": "0xB0560",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][DBG]rrm ztop_rrm_cmd_common_cfg_handler params:%s"
+ },
+ {
+  "offset": 719264,
+  "offset_hex": "0xAF9A0",
+  "len": 29,
+  "buflen": 29,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 718240,
+  "rva": 722336,
+  "rva_hex": "0xB05A0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_cfg_macbyp_tx_handle"
+ },
+ {
+  "offset": 719360,
+  "offset_hex": "0xAFA00",
+  "len": 45,
+  "buflen": 45,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 718336,
+  "rva": 722432,
+  "rva_hex": "0xB0600",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][ERR]rrm ztop_rrm_cfg_cmd_handler err cmd"
+ },
+ {
+  "offset": 719808,
+  "offset_hex": "0xAFBC0",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 718784,
+  "rva": 722880,
+  "rva_hex": "0xB07C0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_none_rc_register"
+ },
+ {
+  "offset": 719872,
+  "offset_hex": "0xAFC00",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 718848,
+  "rva": 722944,
+  "rva_hex": "0xB0800",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_none_rc_unregister"
+ },
+ {
+  "offset": 720000,
+  "offset_hex": "0xAFC80",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 718976,
+  "rva": 723072,
+  "rva_hex": "0xB0880",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_rx_info_get"
+ },
+ {
+  "offset": 720096,
+  "offset_hex": "0xAFCE0",
+  "len": 30,
+  "buflen": 30,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 719072,
+  "rva": 723168,
+  "rva_hex": "0xB08E0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_trx_throughput_update"
+ },
+ {
+  "offset": 720128,
+  "offset_hex": "0xAFD00",
+  "len": 80,
+  "buflen": 80,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 719104,
+  "rva": 723200,
+  "rva_hex": "0xB0900",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\rrm\\ztop_rrm.c"
+ },
+ {
+  "offset": 720336,
+  "offset_hex": "0xAFDD0",
+  "len": 29,
+  "buflen": 29,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 719312,
+  "rva": 723408,
+  "rva_hex": "0xB09D0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_edca_scene_data_send"
+ },
+ {
+  "offset": 721488,
+  "offset_hex": "0xB0250",
+  "len": 31,
+  "buflen": 31,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 720464,
+  "rva": 724560,
+  "rva_hex": "0xB0E50",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_edca_scene_recognition"
+ },
+ {
+  "offset": 721520,
+  "offset_hex": "0xB0270",
+  "len": 85,
+  "buflen": 85,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 720496,
+  "rva": 724592,
+  "rva_hex": "0xB0E70",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\rrm\\ztop_rrm_edca.c"
+ },
+ {
+  "offset": 721680,
+  "offset_hex": "0xB0310",
+  "len": 61,
+  "buflen": 61,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 720656,
+  "rva": 724752,
+  "rva_hex": "0xB0F10",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][DBG][DBG]~~~~~idle scene,recover default edca value~~~~~"
+ },
+ {
+  "offset": 722016,
+  "offset_hex": "0xB0460",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 720992,
+  "rva": 725088,
+  "rva_hex": "0xB1060",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rrm_sr_scene_handler"
+ },
+ {
+  "offset": 722048,
+  "offset_hex": "0xB0480",
+  "len": 83,
+  "buflen": 83,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 721024,
+  "rva": 725120,
+  "rva_hex": "0xB1080",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\rrm\\ztop_rrm_sr.c"
+ },
+ {
+  "offset": 722384,
+  "offset_hex": "0xB05D0",
+  "len": 96,
+  "buflen": 96,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 721360,
+  "rva": 725456,
+  "rva_hex": "0xB11D0",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s][INFO][%s][SN:%04d]rx vip frame_type:%d to %pM from %pM ([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)"
+ },
+ {
+  "offset": 722496,
+  "offset_hex": "0xB0640",
+  "len": 58,
+  "buflen": 58,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 721472,
+  "rva": 725568,
+  "rva_hex": "0xB1240",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s][WARN][%s]rx key frame_type: %s(sn:%u) to %pM from %pM"
+ },
+ {
+  "offset": 722560,
+  "offset_hex": "0xB0680",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 721536,
+  "rva": 725632,
+  "rva_hex": "0xB1280",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_twt_setup_params_parse"
+ },
+ {
+  "offset": 722832,
+  "offset_hex": "0xB0790",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 721808,
+  "rva": 725904,
+  "rva_hex": "0xB1390",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_twt_setup_handle"
+ },
+ {
+  "offset": 723056,
+  "offset_hex": "0xB0870",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 722032,
+  "rva": 726128,
+  "rva_hex": "0xB1470",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_twt_teardown_handle"
+ },
+ {
+  "offset": 723216,
+  "offset_hex": "0xB0910",
+  "len": 63,
+  "buflen": 63,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 722192,
+  "rva": 726288,
+  "rva_hex": "0xB1510",
+  "main": true,
+  "kw": [
+   "lmac"
+  ],
+  "str": "[%s][ERR]send twt teardown request to lmac:error[%d]status[%d]."
+ },
+ {
+  "offset": 723296,
+  "offset_hex": "0xB0960",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 722272,
+  "rva": 726368,
+  "rva_hex": "0xB1560",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_twt_read_tsf_handle"
+ },
+ {
+  "offset": 723552,
+  "offset_hex": "0xB0A60",
+  "len": 33,
+  "buflen": 33,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 722528,
+  "rva": 726624,
+  "rva_hex": "0xB1660",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_twt_setup_rx_simulate_handle"
+ },
+ {
+  "offset": 724256,
+  "offset_hex": "0xB0D20",
+  "len": 45,
+  "buflen": 45,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 723232,
+  "rva": 727328,
+  "rva_hex": "0xB1920",
+  "main": true,
+  "kw": [
+   "lmac"
+  ],
+  "str": "[%s][ERR]send twt setup message to lmac fail."
+ },
+ {
+  "offset": 724960,
+  "offset_hex": "0xB0FE0",
+  "len": 43,
+  "buflen": 43,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 723936,
+  "rva": 728032,
+  "rva_hex": "0xB1BE0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][ERR]ztop_twt_cmd_handler error cmd:%d."
+ },
+ {
+  "offset": 725008,
+  "offset_hex": "0xB1010",
+  "len": 33,
+  "buflen": 33,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 723984,
+  "rva": 728080,
+  "rva_hex": "0xB1C10",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_rx_twt_change_txq_status_ind"
+ },
+ {
+  "offset": 725216,
+  "offset_hex": "0xB10E0",
+  "len": 59,
+  "buflen": 59,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 724192,
+  "rva": 728288,
+  "rva_hex": "0xB1CE0",
+  "main": true,
+  "kw": [
+   "lmac"
+  ],
+  "str": "[%s][ERR]send twt setup request to lmac:ret[%d] status[%d]."
+ },
+ {
+  "offset": 725584,
+  "offset_hex": "0xB1250",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 724560,
+  "rva": 728656,
+  "rva_hex": "0xB1E50",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_rx_twt_s1g_setup"
+ },
+ {
+  "offset": 725616,
+  "offset_hex": "0xB1270",
+  "len": 84,
+  "buflen": 84,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 724592,
+  "rva": 728688,
+  "rva_hex": "0xB1E70",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\feature\\ztop_twt.c"
+ },
+ {
+  "offset": 725840,
+  "offset_hex": "0xB1350",
+  "len": 39,
+  "buflen": 39,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 724816,
+  "rva": 728912,
+  "rva_hex": "0xB1F50",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][ERR]ztop_btcoex_sw_en_handler fail"
+ },
+ {
+  "offset": 725888,
+  "offset_hex": "0xB1380",
+  "len": 42,
+  "buflen": 42,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 724864,
+  "rva": 728960,
+  "rva_hex": "0xB1F80",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][ERR]ztop_btcoex_dump_handler req null"
+ },
+ {
+  "offset": 725936,
+  "offset_hex": "0xB13B0",
+  "len": 38,
+  "buflen": 38,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 724912,
+  "rva": 729008,
+  "rva_hex": "0xB1FB0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][ERR]ztop_btcoex_dump_handler fail"
+ },
+ {
+  "offset": 726080,
+  "offset_hex": "0xB1440",
+  "len": 66,
+  "buflen": 66,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 725056,
+  "rva": 729152,
+  "rva_hex": "0xB2040",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][ERR]btcoex ztop_btcoex_cfg_cmd_handler cant found chip, id %d"
+ },
+ {
+  "offset": 726208,
+  "offset_hex": "0xB14C0",
+  "len": 51,
+  "buflen": 51,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 725184,
+  "rva": 729280,
+  "rva_hex": "0xB20C0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][ERR]btcoex ztop_btcoex_cfg_cmd_handler err cmd"
+ },
+ {
+  "offset": 726272,
+  "offset_hex": "0xB1500",
+  "len": 55,
+  "buflen": 55,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 725248,
+  "rva": 729344,
+  "rva_hex": "0xB2100",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][ERR]btcoex ztop_btcoex_cfg_cmd_handler handler err"
+ },
+ {
+  "offset": 726704,
+  "offset_hex": "0xB16B0",
+  "len": 103,
+  "buflen": 103,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 725680,
+  "rva": 729776,
+  "rva_hex": "0xB22B0",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s][DBG]always set ok. frame_cnt:%u, frame_len:%u, on:%u, agg:%u, mpdu_cnt%u, txdelay:%u, data_type:%d"
+ },
+ {
+  "offset": 728176,
+  "offset_hex": "0xB1C70",
+  "len": 9,
+  "buflen": 9,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 727152,
+  "rva": 731248,
+  "rva_hex": "0xB2870",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "frame_len"
+ },
+ {
+  "offset": 728192,
+  "offset_hex": "0xB1C80",
+  "len": 51,
+  "buflen": 51,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 727168,
+  "rva": 731264,
+  "rva_hex": "0xB2880",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s][ERR]trx macbyp_tx param frame_len value error."
+ },
+ {
+  "offset": 728256,
+  "offset_hex": "0xB1CC0",
+  "len": 9,
+  "buflen": 9,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 727232,
+  "rva": 731328,
+  "rva_hex": "0xB28C0",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "frame_gap"
+ },
+ {
+  "offset": 728272,
+  "offset_hex": "0xB1CD0",
+  "len": 51,
+  "buflen": 51,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 727248,
+  "rva": 731344,
+  "rva_hex": "0xB28D0",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s][ERR]trx macbyp_tx param frame_gap value error."
+ },
+ {
+  "offset": 728832,
+  "offset_hex": "0xB1F00",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 727808,
+  "rva": 731904,
+  "rva_hex": "0xB2B00",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]ace not cfg."
+ },
+ {
+  "offset": 728960,
+  "offset_hex": "0xB1F80",
+  "len": 13,
+  "buflen": 13,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 727936,
+  "rva": 732032,
+  "rva_hex": "0xB2B80",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "frame_ok: %u."
+ },
+ {
+  "offset": 728976,
+  "offset_hex": "0xB1F90",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 727952,
+  "rva": 732048,
+  "rva_hex": "0xB2B90",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "frame_bad: %u."
+ },
+ {
+  "offset": 729136,
+  "offset_hex": "0xB2030",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 728112,
+  "rva": 732208,
+  "rva_hex": "0xB2C30",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_trx_test_cfg_handle"
+ },
+ {
+  "offset": 729328,
+  "offset_hex": "0xB20F0",
+  "len": 92,
+  "buflen": 92,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 728304,
+  "rva": 732400,
+  "rva_hex": "0xB2CF0",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\feature\\ztop_feature_cmd.c"
+ },
+ {
+  "offset": 729680,
+  "offset_hex": "0xB2250",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 728656,
+  "rva": 732752,
+  "rva_hex": "0xB2E50",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_feature_vif_info_handle"
+ },
+ {
+  "offset": 730112,
+  "offset_hex": "0xB2400",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 729088,
+  "rva": 733184,
+  "rva_hex": "0xB3000",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_feature_m2s_cmd_handle"
+ },
+ {
+  "offset": 730240,
+  "offset_hex": "0xB2480",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 729216,
+  "rva": 733312,
+  "rva_hex": "0xB3080",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_feature_sta_info_handle"
+ },
+ {
+  "offset": 730320,
+  "offset_hex": "0xB24D0",
+  "len": 30,
+  "buflen": 30,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 729296,
+  "rva": 733392,
+  "rva_hex": "0xB30D0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_feature_ad9361_cmd_handle"
+ },
+ {
+  "offset": 730608,
+  "offset_hex": "0xB25F0",
+  "len": 40,
+  "buflen": 40,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 729584,
+  "rva": 733680,
+  "rva_hex": "0xB31F0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]pkt trace can not get spec dev "
+ },
+ {
+  "offset": 730656,
+  "offset_hex": "0xB2620",
+  "len": 29,
+  "buflen": 29,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 729632,
+  "rva": 733728,
+  "rva_hex": "0xB3220",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop"
+  ],
+  "str": "ztop_feature_pkt_trace_handle"
+ },
+ {
+  "offset": 730688,
+  "offset_hex": "0xB2640",
+  "len": 29,
+  "buflen": 29,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 729664,
+  "rva": 733760,
+  "rva_hex": "0xB3240",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_feature_p2p_noa_cmd_send"
+ },
+ {
+  "offset": 730768,
+  "offset_hex": "0xB2690",
+  "len": 31,
+  "buflen": 31,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 729744,
+  "rva": 733840,
+  "rva_hex": "0xB3290",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_feature_p2p_noa_cmd_handle"
+ },
+ {
+  "offset": 730880,
+  "offset_hex": "0xB2700",
+  "len": 32,
+  "buflen": 32,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 729856,
+  "rva": 733952,
+  "rva_hex": "0xB3300",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_feature_p2p_margin_cmd_send"
+ },
+ {
+  "offset": 730976,
+  "offset_hex": "0xB2760",
+  "len": 34,
+  "buflen": 34,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 729952,
+  "rva": 734048,
+  "rva_hex": "0xB3360",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_feature_p2p_margin_cmd_handle"
+ },
+ {
+  "offset": 731040,
+  "offset_hex": "0xB27A0",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 730016,
+  "rva": 734112,
+  "rva_hex": "0xB33A0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_feature_p2p_cmd_handle"
+ },
+ {
+  "offset": 731360,
+  "offset_hex": "0xB28E0",
+  "len": 33,
+  "buflen": 33,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 730336,
+  "rva": 734432,
+  "rva_hex": "0xB34E0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_feature_sta_param_set_handle"
+ },
+ {
+  "offset": 731536,
+  "offset_hex": "0xB2990",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 730512,
+  "rva": 734608,
+  "rva_hex": "0xB3590",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_msg_ad9361_read"
+ },
+ {
+  "offset": 731744,
+  "offset_hex": "0xB2A60",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 730720,
+  "rva": 734816,
+  "rva_hex": "0xB3660",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_msg_ad9361_write"
+ },
+ {
+  "offset": 732192,
+  "offset_hex": "0xB2C20",
+  "len": 47,
+  "buflen": 47,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 731168,
+  "rva": 735264,
+  "rva_hex": "0xB3820",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][ERR]ztop_feature_cmd_handler error cmd:%d."
+ },
+ {
+  "offset": 732608,
+  "offset_hex": "0xB2DC0",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 731584,
+  "rva": 735680,
+  "rva_hex": "0xB39C0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dbg_sta_add_remove"
+ },
+ {
+  "offset": 732768,
+  "offset_hex": "0xB2E60",
+  "len": 80,
+  "buflen": 80,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 731744,
+  "rva": 735840,
+  "rva_hex": "0xB3A60",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\msg\\ztop_msg.c"
+ },
+ {
+  "offset": 733712,
+  "offset_hex": "0xB3210",
+  "len": 57,
+  "buflen": 57,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 732688,
+  "rva": 736784,
+  "rva_hex": "0xB3E10",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][WARN]%s msg payload len[%u] is over cfm buf size[%u]"
+ },
+ {
+  "offset": 734272,
+  "offset_hex": "0xB3440",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 733248,
+  "rva": 737344,
+  "rva_hex": "0xB4040",
+  "main": true,
+  "kw": [
+   "fw_",
+   "ztop"
+  ],
+  "str": "ztop_send_fw_msg"
+ },
+ {
+  "offset": 734352,
+  "offset_hex": "0xB3490",
+  "len": 56,
+  "buflen": 56,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 733328,
+  "rva": 737424,
+  "rva_hex": "0xB4090",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]msg payload len[%u] is over the left rx len[%u]"
+ },
+ {
+  "offset": 734544,
+  "offset_hex": "0xB3550",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 733520,
+  "rva": 737616,
+  "rva_hex": "0xB4150",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "rwnx_rx_cmd_msg"
+ },
+ {
+  "offset": 734560,
+  "offset_hex": "0xB3560",
+  "len": 33,
+  "buflen": 33,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 733536,
+  "rva": 737632,
+  "rva_hex": "0xB4160",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "[%s][DBG]>>> rwnx_recv_ack id[%u]"
+ },
+ {
+  "offset": 734656,
+  "offset_hex": "0xB35C0",
+  "len": 33,
+  "buflen": 33,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 733632,
+  "rva": 737728,
+  "rva_hex": "0xB41C0",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "[%s][DBG]>>> rwnx_recv_cfm id[%u]"
+ },
+ {
+  "offset": 734752,
+  "offset_hex": "0xB3620",
+  "len": 33,
+  "buflen": 33,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 733728,
+  "rva": 737824,
+  "rva_hex": "0xB4220",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "[%s][DBG]>>> rwnx_recv_ind id[%u]"
+ },
+ {
+  "offset": 734896,
+  "offset_hex": "0xB36B0",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 733872,
+  "rva": 737968,
+  "rva_hex": "0xB42B0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dev_msg_init"
+ },
+ {
+  "offset": 734928,
+  "offset_hex": "0xB36D0",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 733904,
+  "rva": 738000,
+  "rva_hex": "0xB42D0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dev_msg_deinit"
+ },
+ {
+  "offset": 734960,
+  "offset_hex": "0xB36F0",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 733936,
+  "rva": 738032,
+  "rva_hex": "0xB42F0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dev_pending_msg_wake"
+ },
+ {
+  "offset": 735328,
+  "offset_hex": "0xB3860",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 734304,
+  "rva": 738400,
+  "rva_hex": "0xB4460",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]alloc btrom version msg fail"
+ },
+ {
+  "offset": 735376,
+  "offset_hex": "0xB3890",
+  "len": 35,
+  "buflen": 35,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 734352,
+  "rva": 738448,
+  "rva_hex": "0xB4490",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]btrom version req msg fail"
+ },
+ {
+  "offset": 736256,
+  "offset_hex": "0xB3C00",
+  "len": 31,
+  "buflen": 31,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 735232,
+  "rva": 739328,
+  "rva_hex": "0xB4800",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]alloc get ver msg fail"
+ },
+ {
+  "offset": 736304,
+  "offset_hex": "0xB3C30",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 735280,
+  "rva": 739376,
+  "rva_hex": "0xB4830",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]get ver msg fail"
+ },
+ {
+  "offset": 736336,
+  "offset_hex": "0xB3C50",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 735312,
+  "rva": 739408,
+  "rva_hex": "0xB4850",
+  "main": true,
+  "kw": [
+   "ztop",
+   "ver"
+  ],
+  "str": "ztop_msg_get_ver"
+ },
+ {
+  "offset": 736368,
+  "offset_hex": "0xB3C70",
+  "len": 85,
+  "buflen": 85,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 735344,
+  "rva": 739440,
+  "rva_hex": "0xB4870",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\msg\\ztop_msg_func.c"
+ },
+ {
+  "offset": 738128,
+  "offset_hex": "0xB4350",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 737104,
+  "rva": 741200,
+  "rva_hex": "0xB4F50",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_msg_key_add"
+ },
+ {
+  "offset": 738272,
+  "offset_hex": "0xB43E0",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 737248,
+  "rva": 741344,
+  "rva_hex": "0xB4FE0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_msg_sta_add_new"
+ },
+ {
+  "offset": 738784,
+  "offset_hex": "0xB45E0",
+  "len": 33,
+  "buflen": 33,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 737760,
+  "rva": 741856,
+  "rva_hex": "0xB51E0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][DBG]ztop_msg_ba_reset finish"
+ },
+ {
+  "offset": 738832,
+  "offset_hex": "0xB4610",
+  "len": 36,
+  "buflen": 36,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 737808,
+  "rva": 741904,
+  "rva_hex": "0xB5210",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]alloc trace_switch msg fail"
+ },
+ {
+  "offset": 738880,
+  "offset_hex": "0xB4640",
+  "len": 34,
+  "buflen": 34,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 737856,
+  "rva": 741952,
+  "rva_hex": "0xB5240",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]trace_switch req msg fail"
+ },
+ {
+  "offset": 739312,
+  "offset_hex": "0xB47F0",
+  "len": 46,
+  "buflen": 46,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 738288,
+  "rva": 742384,
+  "rva_hex": "0xB53F0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]reg read size[%u] is over the max[%u]"
+ },
+ {
+  "offset": 739568,
+  "offset_hex": "0xB48F0",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 738544,
+  "rva": 742640,
+  "rva_hex": "0xB54F0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_msg_reg_read"
+ },
+ {
+  "offset": 739680,
+  "offset_hex": "0xB4960",
+  "len": 84,
+  "buflen": 84,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 738656,
+  "rva": 742752,
+  "rva_hex": "0xB5560",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\msg\\ztop_msg_dbg.c"
+ },
+ {
+  "offset": 739776,
+  "offset_hex": "0xB49C0",
+  "len": 47,
+  "buflen": 47,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 738752,
+  "rva": 742848,
+  "rva_hex": "0xB55C0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]reg write size[%u] is over the max[%u]"
+ },
+ {
+  "offset": 739888,
+  "offset_hex": "0xB4A30",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 738864,
+  "rva": 742960,
+  "rva_hex": "0xB5630",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_msg_reg_write"
+ },
+ {
+  "offset": 740144,
+  "offset_hex": "0xB4B30",
+  "len": 46,
+  "buflen": 46,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 739120,
+  "rva": 743216,
+  "rva_hex": "0xB5730",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]mem read size[%u] is over the max[%u]"
+ },
+ {
+  "offset": 740384,
+  "offset_hex": "0xB4C20",
+  "len": 48,
+  "buflen": 48,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 739360,
+  "rva": 743456,
+  "rva_hex": "0xB5820",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]efuse read size[%u] is over the max[%u]"
+ },
+ {
+  "offset": 740640,
+  "offset_hex": "0xB4D20",
+  "len": 49,
+  "buflen": 49,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 739616,
+  "rva": 743712,
+  "rva_hex": "0xB5920",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]efuse write size[%u] is over the max[%u]"
+ },
+ {
+  "offset": 740896,
+  "offset_hex": "0xB4E20",
+  "len": 43,
+  "buflen": 43,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 739872,
+  "rva": 743968,
+  "rva_hex": "0xB5A20",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]alloc efuse_free_physpace msg fail"
+ },
+ {
+  "offset": 740944,
+  "offset_hex": "0xB4E50",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 739920,
+  "rva": 744016,
+  "rva_hex": "0xB5A50",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]efuse_free_physpace msg fail"
+ },
+ {
+  "offset": 740992,
+  "offset_hex": "0xB4E80",
+  "len": 47,
+  "buflen": 47,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 739968,
+  "rva": 744064,
+  "rva_hex": "0xB5A80",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]efuse_free_physpace msg status[%u] err"
+ },
+ {
+  "offset": 741056,
+  "offset_hex": "0xB4EC0",
+  "len": 47,
+  "buflen": 47,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 740032,
+  "rva": 744128,
+  "rva_hex": "0xB5AC0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]efuse get size[%u] is over the max[%u]"
+ },
+ {
+  "offset": 741200,
+  "offset_hex": "0xB4F50",
+  "len": 48,
+  "buflen": 48,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 740176,
+  "rva": 744272,
+  "rva_hex": "0xB5B50",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]efuse get len[%u] is over read size[%u]"
+ },
+ {
+  "offset": 741264,
+  "offset_hex": "0xB4F90",
+  "len": 47,
+  "buflen": 47,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 740240,
+  "rva": 744336,
+  "rva_hex": "0xB5B90",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]efuse set size[%u] is over the max[%u]"
+ },
+ {
+  "offset": 742320,
+  "offset_hex": "0xB53B0",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 741296,
+  "rva": 745392,
+  "rva_hex": "0xB5FB0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_msg_sample_cfg_set"
+ },
+ {
+  "offset": 744336,
+  "offset_hex": "0xB5B90",
+  "len": 42,
+  "buflen": 42,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 743312,
+  "rva": 747408,
+  "rva_hex": "0xB6790",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]alloc get tracelog level msg fail"
+ },
+ {
+  "offset": 744384,
+  "offset_hex": "0xB5BC0",
+  "len": 36,
+  "buflen": 36,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 743360,
+  "rva": 747456,
+  "rva_hex": "0xB67C0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]get tracelog level msg fail"
+ },
+ {
+  "offset": 744432,
+  "offset_hex": "0xB5BF0",
+  "len": 42,
+  "buflen": 42,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 743408,
+  "rva": 747504,
+  "rva_hex": "0xB67F0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]get tracelog level status[%u] err"
+ },
+ {
+  "offset": 744480,
+  "offset_hex": "0xB5C20",
+  "len": 42,
+  "buflen": 42,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 743456,
+  "rva": 747552,
+  "rva_hex": "0xB6820",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]alloc set tracelog level msg fail"
+ },
+ {
+  "offset": 744528,
+  "offset_hex": "0xB5C50",
+  "len": 36,
+  "buflen": 36,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 743504,
+  "rva": 747600,
+  "rva_hex": "0xB6850",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]set tracelog level msg fail"
+ },
+ {
+  "offset": 744576,
+  "offset_hex": "0xB5C80",
+  "len": 42,
+  "buflen": 42,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 743552,
+  "rva": 747648,
+  "rva_hex": "0xB6880",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]set tracelog level status[%u] err"
+ },
+ {
+  "offset": 744624,
+  "offset_hex": "0xB5CB0",
+  "len": 43,
+  "buflen": 43,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 743600,
+  "rva": 747696,
+  "rva_hex": "0xB68B0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]alloc get tracelog statis msg fail"
+ },
+ {
+  "offset": 744672,
+  "offset_hex": "0xB5CE0",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 743648,
+  "rva": 747744,
+  "rva_hex": "0xB68E0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]get tracelog statis msg fail"
+ },
+ {
+  "offset": 744720,
+  "offset_hex": "0xB5D10",
+  "len": 43,
+  "buflen": 43,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 743696,
+  "rva": 747792,
+  "rva_hex": "0xB6910",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]get tracelog statis status[%u] err"
+ },
+ {
+  "offset": 744896,
+  "offset_hex": "0xB5DC0",
+  "len": 40,
+  "buflen": 40,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 743872,
+  "rva": 747968,
+  "rva_hex": "0xB69C0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]alloc get fw build ver msg fail"
+ },
+ {
+  "offset": 744944,
+  "offset_hex": "0xB5DF0",
+  "len": 34,
+  "buflen": 34,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 743920,
+  "rva": 748016,
+  "rva_hex": "0xB69F0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]get fw build ver msg fail"
+ },
+ {
+  "offset": 744992,
+  "offset_hex": "0xB5E20",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 743968,
+  "rva": 748064,
+  "rva_hex": "0xB6A20",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "wf fw build version: "
+ },
+ {
+  "offset": 745024,
+  "offset_hex": "0xB5E40",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 744000,
+  "rva": 748096,
+  "rva_hex": "0xB6A40",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "bt fw build version: "
+ },
+ {
+  "offset": 745616,
+  "offset_hex": "0xB6090",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 744592,
+  "rva": 748688,
+  "rva_hex": "0xB6C90",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_inner_msg_init"
+ },
+ {
+  "offset": 745648,
+  "offset_hex": "0xB60B0",
+  "len": 13,
+  "buflen": 13,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 744624,
+  "rva": 748720,
+  "rva_hex": "0xB6CB0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_imsg_thd"
+ },
+ {
+  "offset": 745664,
+  "offset_hex": "0xB60C0",
+  "len": 86,
+  "buflen": 86,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 744640,
+  "rva": 748736,
+  "rva_hex": "0xB6CC0",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\msg\\ztop_inner_msg.c"
+ },
+ {
+  "offset": 745760,
+  "offset_hex": "0xB6120",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 744736,
+  "rva": 748832,
+  "rva_hex": "0xB6D20",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_inner_msg_deinit"
+ },
+ {
+  "offset": 746096,
+  "offset_hex": "0xB6270",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 745072,
+  "rva": 749168,
+  "rva_hex": "0xB6E70",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_fill_sta_req_info"
+ },
+ {
+  "offset": 746384,
+  "offset_hex": "0xB6390",
+  "len": 47,
+  "buflen": 47,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 745360,
+  "rva": 749456,
+  "rva_hex": "0xB6F90",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]efuse read num[%u] is over the max[%u]"
+ },
+ {
+  "offset": 746928,
+  "offset_hex": "0xB65B0",
+  "len": 39,
+  "buflen": 39,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 745904,
+  "rva": 750000,
+  "rva_hex": "0xB71B0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]efuse get free physpace failed"
+ },
+ {
+  "offset": 746976,
+  "offset_hex": "0xB65E0",
+  "len": 53,
+  "buflen": 53,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 745952,
+  "rva": 750048,
+  "rva_hex": "0xB71E0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]alloc mem[size:%u] fail, when efuse physpace"
+ },
+ {
+  "offset": 747040,
+  "offset_hex": "0xB6620",
+  "len": 29,
+  "buflen": 29,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 746016,
+  "rva": 750112,
+  "rva_hex": "0xB7220",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "efuse free physpace: %d Bytes"
+ },
+ {
+  "offset": 747072,
+  "offset_hex": "0xB6640",
+  "len": 32,
+  "buflen": 32,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 746048,
+  "rva": 750144,
+  "rva_hex": "0xB7240",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][INFO]efuse physpace read ok"
+ },
+ {
+  "offset": 750192,
+  "offset_hex": "0xB7270",
+  "len": 91,
+  "buflen": 91,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 749168,
+  "rva": 753264,
+  "rva_hex": "0xB7E70",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\dev_mgnt\\ztop_efuse_cmd.c"
+ },
+ {
+  "offset": 750480,
+  "offset_hex": "0xB7390",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 749456,
+  "rva": 753552,
+  "rva_hex": "0xB7F90",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_efuse_cmd_handler"
+ },
+ {
+  "offset": 755824,
+  "offset_hex": "0xB8870",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 754800,
+  "rva": 758896,
+  "rva_hex": "0xB9470",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "/tmp/wl_fw_ram.bin"
+ },
+ {
+  "offset": 756336,
+  "offset_hex": "0xB8A70",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 755312,
+  "rva": 759408,
+  "rva_hex": "0xB9670",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "/tmp/bt_fw_ram.bin"
+ },
+ {
+  "offset": 756800,
+  "offset_hex": "0xB8C40",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 755776,
+  "rva": 759872,
+  "rva_hex": "0xB9840",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_reg_wr_cmd_handler"
+ },
+ {
+  "offset": 760256,
+  "offset_hex": "0xB99C0",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 759232,
+  "rva": 763328,
+  "rva_hex": "0xBA5C0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_cal_cmd_handler"
+ },
+ {
+  "offset": 760400,
+  "offset_hex": "0xB9A50",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 759376,
+  "rva": 763472,
+  "rva_hex": "0xBA650",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_reset_dev_tx_stat"
+ },
+ {
+  "offset": 760432,
+  "offset_hex": "0xB9A70",
+  "len": 87,
+  "buflen": 87,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 759408,
+  "rva": 763504,
+  "rva_hex": "0xBA670",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\tx\\ztop_tx_user_cmd.c"
+ },
+ {
+  "offset": 760736,
+  "offset_hex": "0xB9BA0",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 759712,
+  "rva": 763808,
+  "rva_hex": "0xBA7A0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_tx_data_stat"
+ },
+ {
+  "offset": 760768,
+  "offset_hex": "0xB9BC0",
+  "len": 94,
+  "buflen": 94,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 759744,
+  "rva": 763840,
+  "rva_hex": "0xBA7C0",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\tx\\ztop_tx_data_statistics.c"
+ },
+ {
+  "offset": 761360,
+  "offset_hex": "0xB9E10",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760336,
+  "rva": 764432,
+  "rva_hex": "0xBAA10",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop"
+  ],
+  "str": "ztop_trace_host_stat_get"
+ },
+ {
+  "offset": 761392,
+  "offset_hex": "0xB9E30",
+  "len": 33,
+  "buflen": 33,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760368,
+  "rva": 764464,
+  "rva_hex": "0xBAA30",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]dev[%u] trace log empty!"
+ },
+ {
+  "offset": 761440,
+  "offset_hex": "0xB9E60",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760416,
+  "rva": 764512,
+  "rva_hex": "0xBAA60",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop"
+  ],
+  "str": "ztop_trace_log_handle_thread"
+ },
+ {
+  "offset": 761472,
+  "offset_hex": "0xB9E80",
+  "len": 49,
+  "buflen": 49,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760448,
+  "rva": 764544,
+  "rva_hex": "0xBAA80",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][WARN]dev[%u] tracelog thread unexpected exit"
+ },
+ {
+  "offset": 761536,
+  "offset_hex": "0xB9EC0",
+  "len": 38,
+  "buflen": 38,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760512,
+  "rva": 764608,
+  "rva_hex": "0xBAAC0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][WARN]dev[%s] tracelog thread exit"
+ },
+ {
+  "offset": 761584,
+  "offset_hex": "0xB9EF0",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760560,
+  "rva": 764656,
+  "rva_hex": "0xBAAF0",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop"
+  ],
+  "str": "ztop_trace_log_send"
+ },
+ {
+  "offset": 761616,
+  "offset_hex": "0xB9F10",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760592,
+  "rva": 764688,
+  "rva_hex": "0xBAB10",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]unexpected trace log len[%u]"
+ },
+ {
+  "offset": 761664,
+  "offset_hex": "0xB9F40",
+  "len": 23,
+  "buflen": 23,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760640,
+  "rva": 764736,
+  "rva_hex": "0xBAB40",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop"
+  ],
+  "str": "ztop_trace_log_pre_init"
+ },
+ {
+  "offset": 761696,
+  "offset_hex": "0xB9F60",
+  "len": 57,
+  "buflen": 57,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760672,
+  "rva": 764768,
+  "rva_hex": "0xBAB60",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][INFO]trace log init: dev_id[%d] ip_addr[%s] port[%d]"
+ },
+ {
+  "offset": 761760,
+  "offset_hex": "0xB9FA0",
+  "len": 8,
+  "buflen": 8,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760736,
+  "rva": 764832,
+  "rva_hex": "0xBABA0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "tracelog"
+ },
+ {
+  "offset": 761776,
+  "offset_hex": "0xB9FB0",
+  "len": 56,
+  "buflen": 56,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760752,
+  "rva": 764848,
+  "rva_hex": "0xBABB0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][WARN]trace log online&offline all fail, close trace"
+ },
+ {
+  "offset": 761840,
+  "offset_hex": "0xB9FF0",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760816,
+  "rva": 764912,
+  "rva_hex": "0xBABF0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_log_thd/%d"
+ },
+ {
+  "offset": 761856,
+  "offset_hex": "0xBA000",
+  "len": 86,
+  "buflen": 86,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760832,
+  "rva": 764928,
+  "rva_hex": "0xBAC00",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\log\\ztop_trace_log.c"
+ },
+ {
+  "offset": 761952,
+  "offset_hex": "0xBA060",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760928,
+  "rva": 765024,
+  "rva_hex": "0xBAC60",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop"
+  ],
+  "str": "ztop_trace_log_post_init"
+ },
+ {
+  "offset": 761984,
+  "offset_hex": "0xBA080",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760960,
+  "rva": 765056,
+  "rva_hex": "0xBAC80",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop"
+  ],
+  "str": "ztop_trace_log_pre_deinit"
+ },
+ {
+  "offset": 762016,
+  "offset_hex": "0xBA0A0",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 760992,
+  "rva": 765088,
+  "rva_hex": "0xBACA0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_com_log_handle"
+ },
+ {
+  "offset": 762320,
+  "offset_hex": "0xBA1D0",
+  "len": 40,
+  "buflen": 40,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 761296,
+  "rva": 765392,
+  "rva_hex": "0xBADD0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "get cur_trace_sn[%u] trace_lost_nums[%u]"
+ },
+ {
+  "offset": 762480,
+  "offset_hex": "0xBA270",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 761456,
+  "rva": 765552,
+  "rva_hex": "0xBAE70",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop"
+  ],
+  "str": "ztop_trace_log_handle"
+ },
+ {
+  "offset": 762512,
+  "offset_hex": "0xBA290",
+  "len": 73,
+  "buflen": 73,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 761488,
+  "rva": 765584,
+  "rva_hex": "0xBAE90",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]can not parse valid trace log list command from input params:%s."
+ },
+ {
+  "offset": 762592,
+  "offset_hex": "0xBA2E0",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 761568,
+  "rva": 765664,
+  "rva_hex": "0xBAEE0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_debug_log_handle"
+ },
+ {
+  "offset": 762656,
+  "offset_hex": "0xBA320",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 761632,
+  "rva": 765728,
+  "rva_hex": "0xBAF20",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "[%s][ERR]rwnx_hw is NULL"
+ },
+ {
+  "offset": 762832,
+  "offset_hex": "0xBA3D0",
+  "len": 43,
+  "buflen": 43,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 761808,
+  "rva": 765904,
+  "rva_hex": "0xBAFD0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][ERR]ztop_log_cmd_handler error cmd:%d."
+ },
+ {
+  "offset": 762880,
+  "offset_hex": "0xBA400",
+  "len": 87,
+  "buflen": 87,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 761856,
+  "rva": 765952,
+  "rva_hex": "0xBB000",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\core\\wifi_mgr\\chan_utils.c"
+ },
+ {
+  "offset": 763488,
+  "offset_hex": "0xBA660",
+  "len": 92,
+  "buflen": 92,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 762464,
+  "rva": 766560,
+  "rva_hex": "0xBB260",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "[%s][WARN]chip status is fw_exception_try_reset, chip status is saved, here skip release dev"
+ },
+ {
+  "offset": 765248,
+  "offset_hex": "0xBAD40",
+  "len": 55,
+  "buflen": 55,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 764224,
+  "rva": 768320,
+  "rva_hex": "0xBB940",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]driver tx_buf[%u] is bigger than chip side[%u]"
+ },
+ {
+  "offset": 765312,
+  "offset_hex": "0xBAD80",
+  "len": 45,
+  "buflen": 45,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 764288,
+  "rva": 768384,
+  "rva_hex": "0xBB980",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][INFO]driver tx_buf[%u] and chip side[%u]"
+ },
+ {
+  "offset": 765360,
+  "offset_hex": "0xBADB0",
+  "len": 53,
+  "buflen": 53,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 764336,
+  "rva": 768432,
+  "rva_hex": "0xBB9B0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]driver rx_buf[%u] is less than chip side[%u]"
+ },
+ {
+  "offset": 765424,
+  "offset_hex": "0xBADF0",
+  "len": 45,
+  "buflen": 45,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 764400,
+  "rva": 768496,
+  "rva_hex": "0xBB9F0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][INFO]driver rx_buf[%u] and chip side[%u]"
+ },
+ {
+  "offset": 765472,
+  "offset_hex": "0xBAE20",
+  "len": 8,
+  "buflen": 8,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 764448,
+  "rva": 768544,
+  "rva_hex": "0xBBA20",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "fw_reset"
+ },
+ {
+  "offset": 765488,
+  "offset_hex": "0xBAE30",
+  "len": 36,
+  "buflen": 36,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 764464,
+  "rva": 768560,
+  "rva_hex": "0xBBA30",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "[%s][ERR]dev:%s rwnx_send_reset fail"
+ },
+ {
+  "offset": 765536,
+  "offset_hex": "0xBAE60",
+  "len": 30,
+  "buflen": 30,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 764512,
+  "rva": 768608,
+  "rva_hex": "0xBBA60",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]send version req fail"
+ },
+ {
+  "offset": 765648,
+  "offset_hex": "0xBAED0",
+  "len": 32,
+  "buflen": 32,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 764624,
+  "rva": 768720,
+  "rva_hex": "0xBBAD0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]trace log pre init fail"
+ },
+ {
+  "offset": 765920,
+  "offset_hex": "0xBAFE0",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 764896,
+  "rva": 768992,
+  "rva_hex": "0xBBBE0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]trace log init fail"
+ },
+ {
+  "offset": 766048,
+  "offset_hex": "0xBB060",
+  "len": 40,
+  "buflen": 40,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 765024,
+  "rva": 769120,
+  "rva_hex": "0xBBC60",
+  "main": true,
+  "kw": [
+   "rwnx"
+  ],
+  "str": "[%s][ERR]dev_id[%d] rwnx_send_reset fail"
+ },
+ {
+  "offset": 766752,
+  "offset_hex": "0xBB320",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 765728,
+  "rva": 769824,
+  "rva_hex": "0xBBF20",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dev_hb_timer_expired"
+ },
+ {
+  "offset": 766864,
+  "offset_hex": "0xBB390",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 765840,
+  "rva": 769936,
+  "rva_hex": "0xBBF90",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dev_hb_init"
+ },
+ {
+  "offset": 766944,
+  "offset_hex": "0xBB3E0",
+  "len": 78,
+  "buflen": 78,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 765920,
+  "rva": 770016,
+  "rva_hex": "0xBBFE0",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\hw\\ztop_chip_hb.c"
+ },
+ {
+  "offset": 767024,
+  "offset_hex": "0xBB430",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 766000,
+  "rva": 770096,
+  "rva_hex": "0xBC030",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dev_hb_deinit"
+ },
+ {
+  "offset": 767056,
+  "offset_hex": "0xBB450",
+  "len": 54,
+  "buflen": 54,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 766032,
+  "rva": 770128,
+  "rva_hex": "0xBC050",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]invalid out pipes number[%u], over the max:%u"
+ },
+ {
+  "offset": 767840,
+  "offset_hex": "0xBB760",
+  "len": 42,
+  "buflen": 42,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 766816,
+  "rva": 770912,
+  "rva_hex": "0xBC360",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][INFO]no chipcfg support usb interface"
+ },
+ {
+  "offset": 768016,
+  "offset_hex": "0xBB810",
+  "len": 78,
+  "buflen": 78,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 766992,
+  "rva": 771088,
+  "rva_hex": "0xBC410",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\hw\\usb\\ztop_usb.c"
+ },
+ {
+  "offset": 768416,
+  "offset_hex": "0xBB9A0",
+  "len": 41,
+  "buflen": 41,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 767392,
+  "rva": 771488,
+  "rva_hex": "0xBC5A0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]high_thd[%u] is over the max[%u]"
+ },
+ {
+  "offset": 768608,
+  "offset_hex": "0xBBA60",
+  "len": 73,
+  "buflen": 73,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 767584,
+  "rva": 771680,
+  "rva_hex": "0xBC660",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\hw\\hif\\hif.c"
+ },
+ {
+  "offset": 770720,
+  "offset_hex": "0xBC2A0",
+  "len": 74,
+  "buflen": 74,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 769696,
+  "rva": 773792,
+  "rva_hex": "0xBCEA0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]dev[%s] tx_buf_size[%u] is over the tx_agg_max_len[%u], check it!"
+ },
+ {
+  "offset": 771056,
+  "offset_hex": "0xBC3F0",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 770032,
+  "rva": 774128,
+  "rva_hex": "0xBCFF0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_tx_thd/%d"
+ },
+ {
+  "offset": 771120,
+  "offset_hex": "0xBC430",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 770096,
+  "rva": 774192,
+  "rva_hex": "0xBD030",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_hif_dev_init"
+ },
+ {
+  "offset": 771152,
+  "offset_hex": "0xBC450",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 770128,
+  "rva": 774224,
+  "rva_hex": "0xBD050",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_hif_dev_deinit"
+ },
+ {
+  "offset": 771248,
+  "offset_hex": "0xBC4B0",
+  "len": 44,
+  "buflen": 44,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 770224,
+  "rva": 774320,
+  "rva_hex": "0xBD0B0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]invalid q[%d], over the max idx[%d]"
+ },
+ {
+  "offset": 772032,
+  "offset_hex": "0xBC7C0",
+  "len": 13,
+  "buflen": 13,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 771008,
+  "rva": 775104,
+  "rva_hex": "0xBD3C0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_hif_stat"
+ },
+ {
+  "offset": 772048,
+  "offset_hex": "0xBC7D0",
+  "len": 84,
+  "buflen": 84,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 771024,
+  "rva": 775120,
+  "rva_hex": "0xBD3D0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\hw\\hif\\hif_statistics.c"
+ },
+ {
+  "offset": 772272,
+  "offset_hex": "0xBC8B0",
+  "len": 97,
+  "buflen": 97,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 771248,
+  "rva": 775344,
+  "rva_hex": "0xBD4B0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\cfg80211.h"
+ },
+ {
+  "offset": 772400,
+  "offset_hex": "0xBC930",
+  "len": 100,
+  "buflen": 100,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 771376,
+  "rva": 775472,
+  "rva_hex": "0xBD530",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\ieee80211_i.h"
+ },
+ {
+  "offset": 772592,
+  "offset_hex": "0xBC9F0",
+  "len": 97,
+  "buflen": 97,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 771568,
+  "rva": 775664,
+  "rva_hex": "0xBD5F0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\sta_info.h"
+ },
+ {
+  "offset": 772960,
+  "offset_hex": "0xBCB60",
+  "len": 92,
+  "buflen": 92,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 771936,
+  "rva": 776032,
+  "rva_hex": "0xBD760",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\cfg.c"
+ },
+ {
+  "offset": 773184,
+  "offset_hex": "0xBCC40",
+  "len": 56,
+  "buflen": 56,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 772160,
+  "rva": 776256,
+  "rva_hex": "0xBD840",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[ERR]%s: Failed check-sdata-in-driver check, flags: 0x%x"
+ },
+ {
+  "offset": 773712,
+  "offset_hex": "0xBCE50",
+  "len": 99,
+  "buflen": 99,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 772688,
+  "rva": 776784,
+  "rva_hex": "0xBDA50",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\driver-ops.h"
+ },
+ {
+  "offset": 774064,
+  "offset_hex": "0xBCFB0",
+  "len": 93,
+  "buflen": 93,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 773040,
+  "rva": 777136,
+  "rva_hex": "0xBDBB0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\main.c"
+ },
+ {
+  "offset": 774496,
+  "offset_hex": "0xBD160",
+  "len": 128,
+  "buflen": 128,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 773472,
+  "rva": 777568,
+  "rva_hex": "0xBDD60",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "!ops->tx || !ops->start || !ops->stop || !ops->config || !ops->add_interface || !ops->remove_interface || !ops->configure_filter"
+ },
+ {
+  "offset": 775168,
+  "offset_hex": "0xBD400",
+  "len": 111,
+  "buflen": 111,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 774144,
+  "rva": 778240,
+  "rva_hex": "0xBE000",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "local->hw.wiphy->interface_modes & BIT(NL80211_IFTYPE_NAN) && (!local->ops->start_nan || !local->ops->stop_nan)"
+ },
+ {
+  "offset": 775664,
+  "offset_hex": "0xBD5F0",
+  "len": 50,
+  "buflen": 50,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 774640,
+  "rva": 778736,
+  "rva_hex": "0xBE1F0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "dev %s Failed to add default virtual iface. ret %d"
+ },
+ {
+  "offset": 775760,
+  "offset_hex": "0xBD650",
+  "len": 92,
+  "buflen": 92,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 774736,
+  "rva": 778832,
+  "rva_hex": "0xBE250",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\ocb.c"
+ },
+ {
+  "offset": 775856,
+  "offset_hex": "0xBD6B0",
+  "len": 93,
+  "buflen": 93,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 774832,
+  "rva": 778928,
+  "rva_hex": "0xBE2B0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\rate.c"
+ },
+ {
+  "offset": 776032,
+  "offset_hex": "0xBD760",
+  "len": 100,
+  "buflen": 100,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 775008,
+  "rva": 779104,
+  "rva_hex": "0xBE360",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[DBG]%s: no overlap between basic rates (0x%x) and user mask (0x%x on band %d) - clearing the latter"
+ },
+ {
+  "offset": 776560,
+  "offset_hex": "0xBD970",
+  "len": 74,
+  "buflen": 74,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 775536,
+  "rva": 779632,
+  "rva_hex": "0xBE570",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "status->flag & RX_FLAG_MACTIME_START && status->flag & RX_FLAG_MACTIME_END"
+ },
+ {
+  "offset": 776672,
+  "offset_hex": "0xBD9E0",
+  "len": 93,
+  "buflen": 93,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 775648,
+  "rva": 779744,
+  "rva_hex": "0xBE5E0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\scan.c"
+ },
+ {
+  "offset": 776896,
+  "offset_hex": "0xBDAC0",
+  "len": 95,
+  "buflen": 95,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 775872,
+  "rva": 779968,
+  "rva_hex": "0xBE6C0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\status.c"
+ },
+ {
+  "offset": 777024,
+  "offset_hex": "0xBDB40",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 776000,
+  "rva": 780096,
+  "rva_hex": "0xBE740",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "!ctx->driver_present"
+ },
+ {
+  "offset": 777088,
+  "offset_hex": "0xBDB80",
+  "len": 93,
+  "buflen": 93,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 776064,
+  "rva": 780160,
+  "rva_hex": "0xBE780",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\util.c"
+ },
+ {
+  "offset": 777360,
+  "offset_hex": "0xBDC90",
+  "len": 29,
+  "buflen": 29,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 776336,
+  "rva": 780432,
+  "rva_hex": "0xBE890",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "not enough space for preq IEs"
+ },
+ {
+  "offset": 777440,
+  "offset_hex": "0xBDCE0",
+  "len": 36,
+  "buflen": 36,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 776416,
+  "rva": 780512,
+  "rva_hex": "0xBE8E0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "not enough space for preq custom IEs"
+ },
+ {
+  "offset": 777936,
+  "offset_hex": "0xBDED0",
+  "len": 60,
+  "buflen": 60,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 776912,
+  "rva": 781008,
+  "rva_hex": "0xBEAD0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[INFO]%s: HE is not advertised on (on %d MHz), expect issues"
+ },
+ {
+  "offset": 778320,
+  "offset_hex": "0xBE050",
+  "len": 56,
+  "buflen": 56,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 777296,
+  "rva": 781392,
+  "rva_hex": "0xBEC50",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "ctx->replace_state == IEEE80211_CHANCTX_WILL_BE_REPLACED"
+ },
+ {
+  "offset": 778384,
+  "offset_hex": "0xBE090",
+  "len": 90,
+  "buflen": 90,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 777360,
+  "rva": 781456,
+  "rva_hex": "0xBEC90",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "ctx->replace_state == IEEE80211_CHANCTX_REPLACES_OTHER && !list_empty(&ctx->assigned_vifs)"
+ },
+ {
+  "offset": 778688,
+  "offset_hex": "0xBE1C0",
+  "len": 95,
+  "buflen": 95,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 777664,
+  "rva": 781760,
+  "rva_hex": "0xBEDC0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\agg-tx.c"
+ },
+ {
+  "offset": 779216,
+  "offset_hex": "0xBE3D0",
+  "len": 93,
+  "buflen": 93,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 778192,
+  "rva": 782288,
+  "rva_hex": "0xBEFD0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\chan.c"
+ },
+ {
+  "offset": 779680,
+  "offset_hex": "0xBE5A0",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 778656,
+  "rva": 782752,
+  "rva_hex": "0xBF1A0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "!ctx->replace_ctx"
+ },
+ {
+  "offset": 779712,
+  "offset_hex": "0xBE5C0",
+  "len": 69,
+  "buflen": 69,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 778688,
+  "rva": 782784,
+  "rva_hex": "0xBF1C0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "ctx->replace_ctx->replace_state != IEEE80211_CHANCTX_WILL_BE_REPLACED"
+ },
+ {
+  "offset": 779792,
+  "offset_hex": "0xBE610",
+  "len": 36,
+  "buflen": 36,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 778768,
+  "rva": 782864,
+  "rva_hex": "0xBF210",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "ctx->replace_ctx->replace_ctx != ctx"
+ },
+ {
+  "offset": 779904,
+  "offset_hex": "0xBE680",
+  "len": 58,
+  "buflen": 58,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 778880,
+  "rva": 782976,
+  "rva_hex": "0xBF280",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "new_ctx->replace_state == IEEE80211_CHANCTX_REPLACES_OTHER"
+ },
+ {
+  "offset": 780048,
+  "offset_hex": "0xBE710",
+  "len": 46,
+  "buflen": 46,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 779024,
+  "rva": 783120,
+  "rva_hex": "0xBF310",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "ieee80211_add_chanctx(local, ctx->replace_ctx)"
+ },
+ {
+  "offset": 780096,
+  "offset_hex": "0xBE740",
+  "len": 95,
+  "buflen": 95,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 779072,
+  "rva": 783168,
+  "rva_hex": "0xBF340",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "dev %s channel context reservation cannot be finalized because some interfaces aren't switching"
+ },
+ {
+  "offset": 780368,
+  "offset_hex": "0xBE850",
+  "len": 46,
+  "buflen": 46,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 779344,
+  "rva": 783440,
+  "rva_hex": "0xBF450",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "ieee80211_vif_has_in_place_reservation( sdata)"
+ },
+ {
+  "offset": 780560,
+  "offset_hex": "0xBE910",
+  "len": 60,
+  "buflen": 60,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 779536,
+  "rva": 783632,
+  "rva_hex": "0xBF510",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "new_ctx->replace_state == IEEE80211_CHANCTX_WILL_BE_REPLACED"
+ },
+ {
+  "offset": 780656,
+  "offset_hex": "0xBE970",
+  "len": 53,
+  "buflen": 53,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 779632,
+  "rva": 783728,
+  "rva_hex": "0xBF570",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "dev %s depending in-place reservation failed (err=%d)"
+ },
+ {
+  "offset": 780896,
+  "offset_hex": "0xBEA60",
+  "len": 94,
+  "buflen": 94,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 779872,
+  "rva": 783968,
+  "rva_hex": "0xBF660",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\iface.c"
+ },
+ {
+  "offset": 781488,
+  "offset_hex": "0xBECB0",
+  "len": 58,
+  "buflen": 58,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 780464,
+  "rva": 784560,
+  "rva_hex": "0xBF8B0",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "hdr->frame_control & cpu_to_le16(IEEE80211_STYPE_NULLFUNC)"
+ },
+ {
+  "offset": 781616,
+  "offset_hex": "0xBED30",
+  "len": 35,
+  "buflen": 35,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 780592,
+  "rva": 784688,
+  "rva_hex": "0xBF930",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "frame for unexpected interface type"
+ },
+ {
+  "offset": 782016,
+  "offset_hex": "0xBEEC0",
+  "len": 99,
+  "buflen": 99,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 780992,
+  "rva": 785088,
+  "rva_hex": "0xBFAC0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\offchannel.c"
+ },
+ {
+  "offset": 782432,
+  "offset_hex": "0xBF060",
+  "len": 87,
+  "buflen": 87,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 781408,
+  "rva": 785504,
+  "rva_hex": "0xBFC60",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\cfg80211\\core.h"
+ },
+ {
+  "offset": 782624,
+  "offset_hex": "0xBF120",
+  "len": 92,
+  "buflen": 92,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 781600,
+  "rva": 785696,
+  "rva_hex": "0xBFD20",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\reg.c"
+ },
+ {
+  "offset": 782944,
+  "offset_hex": "0xBF260",
+  "len": 92,
+  "buflen": 92,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 781920,
+  "rva": 786016,
+  "rva_hex": "0xBFE60",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\vht.c"
+ },
+ {
+  "offset": 783120,
+  "offset_hex": "0xBF310",
+  "len": 92,
+  "buflen": 92,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 782096,
+  "rva": 786192,
+  "rva_hex": "0xBFF10",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\wpa.c"
+ },
+ {
+  "offset": 783568,
+  "offset_hex": "0xBF4D0",
+  "len": 99,
+  "buflen": 99,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 782544,
+  "rva": 786640,
+  "rva_hex": "0xC00D0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\driver-ops.c"
+ },
+ {
+  "offset": 784112,
+  "offset_hex": "0xBF6F0",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 783088,
+  "rva": 787184,
+  "rva_hex": "0xC02F0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "!old_ctx->driver_present"
+ },
+ {
+  "offset": 784144,
+  "offset_hex": "0xBF710",
+  "len": 134,
+  "buflen": 134,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 783120,
+  "rva": 787216,
+  "rva_hex": "0xC0310",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "(mode == CHANCTX_SWMODE_SWAP_CONTEXTS && new_ctx->driver_present) || (mode == CHANCTX_SWMODE_REASSIGN_VIF && !new_ctx->driver_present)"
+ },
+ {
+  "offset": 784288,
+  "offset_hex": "0xBF7A0",
+  "len": 91,
+  "buflen": 91,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 783264,
+  "rva": 787360,
+  "rva_hex": "0xC03A0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\ht.c"
+ },
+ {
+  "offset": 784464,
+  "offset_hex": "0xBF850",
+  "len": 92,
+  "buflen": 92,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 783440,
+  "rva": 787536,
+  "rva_hex": "0xC0450",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\key.c"
+ },
+ {
+  "offset": 784560,
+  "offset_hex": "0xBF8B0",
+  "len": 105,
+  "buflen": 105,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 783536,
+  "rva": 787632,
+  "rva_hex": "0xC04B0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "(key->conf.flags & IEEE80211_KEY_FLAG_PUT_IV_SPACE) && (key->conf.flags & IEEE80211_KEY_FLAG_GENERATE_IV)"
+ },
+ {
+  "offset": 784672,
+  "offset_hex": "0xBF920",
+  "len": 108,
+  "buflen": 108,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 783648,
+  "rva": 787744,
+  "rva_hex": "0xC0520",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "(key->conf.flags & IEEE80211_KEY_FLAG_PUT_MIC_SPACE) && (key->conf.flags & IEEE80211_KEY_FLAG_GENERATE_MMIC)"
+ },
+ {
+  "offset": 784912,
+  "offset_hex": "0xBFA10",
+  "len": 63,
+  "buflen": 63,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 783888,
+  "rva": 787984,
+  "rva_hex": "0xC0610",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[WARN]Rekeying PTK for STA %pM but driver can't safely do that."
+ },
+ {
+  "offset": 785856,
+  "offset_hex": "0xBFDC0",
+  "len": 93,
+  "buflen": 93,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 784832,
+  "rva": 788928,
+  "rva_hex": "0xC09C0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\mlme.c"
+ },
+ {
+  "offset": 786640,
+  "offset_hex": "0xC00D0",
+  "len": 58,
+  "buflen": 58,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 785616,
+  "rva": 789712,
+  "rva_hex": "0xC0CD0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[INFO]%s: driver post channel switch failed, disconnecting"
+ },
+ {
+  "offset": 786944,
+  "offset_hex": "0xC0200",
+  "len": 66,
+  "buflen": 66,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 785920,
+  "rva": 790016,
+  "rva_hex": "0xC0E00",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[INFO]%s: driver doesn't support chan-switch with channel contexts"
+ },
+ {
+  "offset": 787184,
+  "offset_hex": "0xC02F0",
+  "len": 67,
+  "buflen": 67,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 786160,
+  "rva": 790256,
+  "rva_hex": "0xC0EF0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[DBG]%s: Limiting TX power to %d (%d - %d) dBm as advertised by %pM"
+ },
+ {
+  "offset": 787264,
+  "offset_hex": "0xC0340",
+  "len": 57,
+  "buflen": 57,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 786240,
+  "rva": 790336,
+  "rva_hex": "0xC0F40",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[DBG]%s: Limiting TX power to %d dBm as advertised by %pM"
+ },
+ {
+  "offset": 787712,
+  "offset_hex": "0xC0500",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 786688,
+  "rva": 790784,
+  "rva_hex": "0xC1100",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "tx && !frame_buf"
+ },
+ {
+  "offset": 788288,
+  "offset_hex": "0xC0740",
+  "len": 29,
+  "buflen": 29,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 787264,
+  "rva": 791360,
+  "rva_hex": "0xC1340",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "CLASS2_FRAME_FROM_NONAUTH_STA"
+ },
+ {
+  "offset": 788320,
+  "offset_hex": "0xC0760",
+  "len": 30,
+  "buflen": 30,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 787296,
+  "rva": 791392,
+  "rva_hex": "0xC1360",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "CLASS3_FRAME_FROM_NONASSOC_STA"
+ },
+ {
+  "offset": 788672,
+  "offset_hex": "0xC08C0",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 787648,
+  "rva": 791744,
+  "rva_hex": "0xC14C0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "UNSUPP_RSN_VERSION"
+ },
+ {
+  "offset": 791552,
+  "offset_hex": "0xC1400",
+  "len": 59,
+  "buflen": 59,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 790528,
+  "rva": 794624,
+  "rva_hex": "0xC2000",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[INFO]%s: AP advertised VHT without HT, disabling HT/VHT/HE"
+ },
+ {
+  "offset": 792432,
+  "offset_hex": "0xC1770",
+  "len": 109,
+  "buflen": 109,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 791408,
+  "rva": 795504,
+  "rva_hex": "0xC2370",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "(sdata->vif.driver_flags & IEEE80211_VIF_SUPPORTS_UAPSD) && ieee80211_hw_check(&local->hw, PS_NULLFUNC_STACK)"
+ },
+ {
+  "offset": 793168,
+  "offset_hex": "0xC1A50",
+  "len": 91,
+  "buflen": 91,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 792144,
+  "rva": 796240,
+  "rva_hex": "0xC2650",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\pm.c"
+ },
+ {
+  "offset": 793376,
+  "offset_hex": "0xC1B20",
+  "len": 91,
+  "buflen": 91,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 792352,
+  "rva": 796448,
+  "rva_hex": "0xC2720",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\rx.c"
+ },
+ {
+  "offset": 794032,
+  "offset_hex": "0xC1DB0",
+  "len": 97,
+  "buflen": 97,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 793008,
+  "rva": 797104,
+  "rva_hex": "0xC29B0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\sta_info.c"
+ },
+ {
+  "offset": 794192,
+  "offset_hex": "0xC1E50",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 793168,
+  "rva": 797264,
+  "rva_hex": "0xC2A50",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "&sta->drv_deliver_wk"
+ },
+ {
+  "offset": 794896,
+  "offset_hex": "0xC2110",
+  "len": 96,
+  "buflen": 96,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 793872,
+  "rva": 797968,
+  "rva_hex": "0xC2D10",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\fq_impl.h"
+ },
+ {
+  "offset": 795104,
+  "offset_hex": "0xC21E0",
+  "len": 91,
+  "buflen": 91,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 794080,
+  "rva": 798176,
+  "rva_hex": "0xC2DE0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\tx.c"
+ },
+ {
+  "offset": 796624,
+  "offset_hex": "0xC27D0",
+  "len": 92,
+  "buflen": 92,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 795600,
+  "rva": 799696,
+  "rva_hex": "0xC33D0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\wep.c"
+ },
+ {
+  "offset": 796768,
+  "offset_hex": "0xC2860",
+  "len": 93,
+  "buflen": 93,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 795744,
+  "rva": 799840,
+  "rva_hex": "0xC3460",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\adapter\\usb_adapter.c"
+ },
+ {
+  "offset": 797502,
+  "offset_hex": "0xC2B3E",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 796478,
+  "rva": 800574,
+  "rva_hex": "0xC373E",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "rx_os_urb_overflow_err:  %u"
+ },
+ {
+  "offset": 801168,
+  "offset_hex": "0xC3990",
+  "len": 42,
+  "buflen": 42,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 800144,
+  "rva": 804240,
+  "rva_hex": "0xC4590",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERROR][USB] Unknown USB version: %04x"
+ },
+ {
+  "offset": 801216,
+  "offset_hex": "0xC39C0",
+  "len": 38,
+  "buflen": 38,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 800192,
+  "rva": 804288,
+  "rva_hex": "0xC45C0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][USB] usb version: %04x, speed: %u"
+ },
+ {
+  "offset": 803120,
+  "offset_hex": "0xC4130",
+  "len": 93,
+  "buflen": 93,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 802096,
+  "rva": 806192,
+  "rva_hex": "0xC4D30",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\adapter\\ztop_netdev.c"
+ },
+ {
+  "offset": 803424,
+  "offset_hex": "0xC4260",
+  "len": 93,
+  "buflen": 93,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 802400,
+  "rva": 806496,
+  "rva_hex": "0xC4E60",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\adapter\\ztop_skbuff.c"
+ },
+ {
+  "offset": 803536,
+  "offset_hex": "0xC42D0",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 802512,
+  "rva": 806608,
+  "rva_hex": "0xC4ED0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "skb_over_panic"
+ },
+ {
+  "offset": 803920,
+  "offset_hex": "0xC4450",
+  "len": 91,
+  "buflen": 91,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 802896,
+  "rva": 806992,
+  "rva_hex": "0xC5050",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\adapter\\ztop_file.c"
+ },
+ {
+  "offset": 804048,
+  "offset_hex": "0xC44D0",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 803024,
+  "rva": 807120,
+  "rva_hex": "0xC50D0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s][DBG]ztop_getfullpath filename %S"
+ },
+ {
+  "offset": 804128,
+  "offset_hex": "0xC4520",
+  "len": 37,
+  "buflen": 74,
+  "enc": "utf16le",
+  "section": ".text",
+  "sec_off": 803104,
+  "rva": 807200,
+  "rva_hex": "0xC5120",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "\\??\\C:\\Program Files (x86)\\ZTOPMICRO\\"
+ },
+ {
+  "offset": 804256,
+  "offset_hex": "0xC45A0",
+  "len": 38,
+  "buflen": 38,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 803232,
+  "rva": 807328,
+  "rva_hex": "0xC51A0",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s][INFO][log] get cur_time_str [%s] "
+ },
+ {
+  "offset": 805008,
+  "offset_hex": "0xC4890",
+  "len": 93,
+  "buflen": 93,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 803984,
+  "rva": 808080,
+  "rva_hex": "0xC5490",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\adapter\\ztop_socket.c"
+ },
+ {
+  "offset": 805264,
+  "offset_hex": "0xC4990",
+  "len": 34,
+  "buflen": 34,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 804240,
+  "rva": 808336,
+  "rva_hex": "0xC5590",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][ERR]trace socket data invalid"
+ },
+ {
+  "offset": 805664,
+  "offset_hex": "0xC4B20",
+  "len": 95,
+  "buflen": 95,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 804640,
+  "rva": 808736,
+  "rva_hex": "0xC5720",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\adapter\\ztop_wireless.c"
+ },
+ {
+  "offset": 807536,
+  "offset_hex": "0xC5270",
+  "len": 77,
+  "buflen": 77,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 806512,
+  "rva": 810608,
+  "rva_hex": "0xC5E70",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]Unable to Open Configuration. Will revert to defaults for all values"
+ },
+ {
+  "offset": 807648,
+  "offset_hex": "0xC52E0",
+  "len": 68,
+  "buflen": 68,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 806624,
+  "rva": 810720,
+  "rva_hex": "0xC5EE0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][DBG]Report failure of reading registry. Will revert to defaults"
+ },
+ {
+  "offset": 807728,
+  "offset_hex": "0xC5330",
+  "len": 73,
+  "buflen": 73,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 806704,
+  "rva": 810800,
+  "rva_hex": "0xC5F30",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]A bad value %d read from registry. Reverting to default value %d"
+ },
+ {
+  "offset": 807808,
+  "offset_hex": "0xC5380",
+  "len": 69,
+  "buflen": 69,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 806784,
+  "rva": 810880,
+  "rva_hex": "0xC5F80",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]Unable to read from registry. Reverting to default value: %d"
+ },
+ {
+  "offset": 808048,
+  "offset_hex": "0xC5470",
+  "len": 36,
+  "buflen": 36,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 807024,
+  "rva": 811120,
+  "rva_hex": "0xC6070",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][INFO]TraceSwitch:            %d"
+ },
+ {
+  "offset": 809344,
+  "offset_hex": "0xC5980",
+  "len": 13,
+  "buflen": 13,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 808320,
+  "rva": 812416,
+  "rva_hex": "0xC6580",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dev_stop"
+ },
+ {
+  "offset": 809392,
+  "offset_hex": "0xC59B0",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 808368,
+  "rva": 812464,
+  "rva_hex": "0xC65B0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_dev_start"
+ },
+ {
+  "offset": 810048,
+  "offset_hex": "0xC5C40",
+  "len": 30,
+  "buflen": 30,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 809024,
+  "rva": 813120,
+  "rva_hex": "0xC6840",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s]ztop_dev_init fail. ret %d"
+ },
+ {
+  "offset": 810080,
+  "offset_hex": "0xC5C60",
+  "len": 31,
+  "buflen": 31,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 809056,
+  "rva": 813152,
+  "rva_hex": "0xC6860",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s]ztop_dev_start fail. ret %d"
+ },
+ {
+  "offset": 811664,
+  "offset_hex": "0xC6290",
+  "len": 75,
+  "buflen": 75,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 810640,
+  "rva": 814736,
+  "rva_hex": "0xC6E90",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]Remove STA %02x:%02x:%02x:%02x:%02x:%02xfrom driver failed, ret %d"
+ },
+ {
+  "offset": 813293,
+  "offset_hex": "0xC68ED",
+  "len": 10,
+  "buflen": 10,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 812269,
+  "rva": 816365,
+  "rva_hex": "0xC74ED",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "version %d"
+ },
+ {
+  "offset": 813328,
+  "offset_hex": "0xC6910",
+  "len": 43,
+  "buflen": 43,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 812304,
+  "rva": 816400,
+  "rva_hex": "0xC7510",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][DBG]Unsupported WMM IE Subtype/Version"
+ },
+ {
+  "offset": 813840,
+  "offset_hex": "0xC6B10",
+  "len": 43,
+  "buflen": 43,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 812816,
+  "rva": 816912,
+  "rva_hex": "0xC7710",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERR]Could not add STA to kernel driver"
+ },
+ {
+  "offset": 815904,
+  "offset_hex": "0xC7320",
+  "len": 148,
+  "buflen": 148,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 814880,
+  "rva": 818976,
+  "rva_hex": "0xC7F20",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "[%s][DBG]MGMT: Ignore management frame while interface is not enabled (SA=%02x:%02x:%02x:%02x:%02x:%02x DA=%02x:%02x:%02x:%02x:%02x:%02x subtype=%u)"
+ },
+ {
+  "offset": 816992,
+  "offset_hex": "0xC7760",
+  "len": 10,
+  "buflen": 10,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 815968,
+  "rva": 820064,
+  "rva_hex": "0xC8360",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "ap_mlme_wk"
+ },
+ {
+  "offset": 817152,
+  "offset_hex": "0xC7800",
+  "len": 96,
+  "buflen": 96,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 816128,
+  "rva": 820224,
+  "rva_hex": "0xC8400",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\cfg80211\\cfg80211_core.c"
+ },
+ {
+  "offset": 818784,
+  "offset_hex": "0xC7E60",
+  "len": 96,
+  "buflen": 96,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 817760,
+  "rva": 821856,
+  "rva_hex": "0xC8A60",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\cfg80211\\cfg80211_mlme.c"
+ },
+ {
+  "offset": 818960,
+  "offset_hex": "0xC7F10",
+  "len": 54,
+  "buflen": 54,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 817936,
+  "rva": 822032,
+  "rva_hex": "0xC8B10",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][DBG]cfg80211: SA Query timed out or driver unload"
+ },
+ {
+  "offset": 819472,
+  "offset_hex": "0xC8110",
+  "len": 96,
+  "buflen": 96,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 818448,
+  "rva": 822544,
+  "rva_hex": "0xC8D10",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\cfg80211\\cfg80211_scan.c"
+ },
+ {
+  "offset": 820528,
+  "offset_hex": "0xC8530",
+  "len": 95,
+  "buflen": 95,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 819504,
+  "rva": 823600,
+  "rva_hex": "0xC9130",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\cfg80211\\cfg80211_sme.c"
+ },
+ {
+  "offset": 820656,
+  "offset_hex": "0xC85B0",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 819632,
+  "rva": 823728,
+  "rva_hex": "0xC91B0",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "cfg80211_sme_rx_auth"
+ },
+ {
+  "offset": 820768,
+  "offset_hex": "0xC8620",
+  "len": 26,
+  "buflen": 26,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 819744,
+  "rva": 823840,
+  "rva_hex": "0xC9220",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "cfg80211_sme_rx_assoc_resp"
+ },
+ {
+  "offset": 821504,
+  "offset_hex": "0xC8900",
+  "len": 55,
+  "buflen": 55,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 820480,
+  "rva": 824576,
+  "rva_hex": "0xC9500",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s]WirelessModeCapa 0x%x pNdisCommon->NdisVersion 0x%x"
+ },
+ {
+  "offset": 821936,
+  "offset_hex": "0xC8AB0",
+  "len": 100,
+  "buflen": 100,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 820912,
+  "rva": 825008,
+  "rva_hex": "0xC96B0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\common\\N6\\Ndis6Common.c"
+ },
+ {
+  "offset": 823504,
+  "offset_hex": "0xC90D0",
+  "len": 32,
+  "buflen": 32,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 822480,
+  "rva": 826576,
+  "rva_hex": "0xC9CD0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s]bServiceDiscoveryEnabled: %d"
+ },
+ {
+  "offset": 823552,
+  "offset_hex": "0xC9100",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 822528,
+  "rva": 826624,
+  "rva_hex": "0xC9D00",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s]bClientDiscoverabilityEnabled: %d"
+ },
+ {
+  "offset": 823776,
+  "offset_hex": "0xC91E0",
+  "len": 26,
+  "buflen": 26,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 822752,
+  "rva": 826848,
+  "rva_hex": "0xC9DE0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s]WPSVersionsEnabled: %d"
+ },
+ {
+  "offset": 825776,
+  "offset_hex": "0xC99B0",
+  "len": 97,
+  "buflen": 97,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 824752,
+  "rva": 828848,
+  "rva_hex": "0xCA5B0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\common\\N6\\NdisComm.c"
+ },
+ {
+  "offset": 825888,
+  "offset_hex": "0xC9A20",
+  "len": 51,
+  "buflen": 51,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 824864,
+  "rva": 828960,
+  "rva_hex": "0xCA620",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "RTIsListEmpty(&(GlobalRtDriverContext.AdapterList))"
+ },
+ {
+  "offset": 825952,
+  "offset_hex": "0xC9A60",
+  "len": 51,
+  "buflen": 51,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 824928,
+  "rva": 829024,
+  "rva_hex": "0xCA660",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s]GlobalRtDriverContext.AdapterList is not empty!"
+ },
+ {
+  "offset": 826016,
+  "offset_hex": "0xC9AA0",
+  "len": 64,
+  "buflen": 64,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 824992,
+  "rva": 829088,
+  "rva_hex": "0xCA6A0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "RTIsListEmpty(&(GlobalRtDriverContext.NdisContext.IoDeviceList))"
+ },
+ {
+  "offset": 826176,
+  "offset_hex": "0xC9B40",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 825152,
+  "rva": 829248,
+  "rva_hex": "0xCA740",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "NdisVersion 0x%x"
+ },
+ {
+  "offset": 826208,
+  "offset_hex": "0xC9B60",
+  "len": 103,
+  "buflen": 103,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 825184,
+  "rva": 829280,
+  "rva_hex": "0xCA760",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\common\\N6\\NdisMultiPorts.c"
+ },
+ {
+  "offset": 826864,
+  "offset_hex": "0xC9DF0",
+  "len": 104,
+  "buflen": 104,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 825840,
+  "rva": 829936,
+  "rva_hex": "0xCA9F0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\common\\N6\\NdisPlatformDef.c"
+ },
+ {
+  "offset": 828944,
+  "offset_hex": "0xCA610",
+  "len": 54,
+  "buflen": 54,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 827920,
+  "rva": 832016,
+  "rva_hex": "0xCB210",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s]driver is halted pRtThread(%s) cannot schedule !!!"
+ },
+ {
+  "offset": 829888,
+  "offset_hex": "0xCA9C0",
+  "len": 97,
+  "buflen": 97,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 828864,
+  "rva": 832960,
+  "rva_hex": "0xCB5C0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\common\\N6\\NdisPort.c"
+ },
+ {
+  "offset": 833520,
+  "offset_hex": "0xCB7F0",
+  "len": 57,
+  "buflen": 57,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 832496,
+  "rva": 836592,
+  "rva_hex": "0xCC3F0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s]==> NP_HelperHandleMiniportRestart(), DriverState(%d)"
+ },
+ {
+  "offset": 833584,
+  "offset_hex": "0xCB830",
+  "len": 57,
+  "buflen": 57,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 832560,
+  "rva": 836656,
+  "rva_hex": "0xCC430",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s]<== NP_HelperHandleMiniportRestart(), DriverState(%d)"
+ },
+ {
+  "offset": 833648,
+  "offset_hex": "0xCB870",
+  "len": 49,
+  "buflen": 49,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 832624,
+  "rva": 836720,
+  "rva_hex": "0xCC470",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s]==> NP_HandleMiniportPause(), DriverState(%d)"
+ },
+ {
+  "offset": 833712,
+  "offset_hex": "0xCB8B0",
+  "len": 49,
+  "buflen": 49,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 832688,
+  "rva": 836784,
+  "rva_hex": "0xCC4B0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s]<== NP_HandleMiniportPause(), DriverState(%d)"
+ },
+ {
+  "offset": 835808,
+  "offset_hex": "0xCC0E0",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 834784,
+  "rva": 838880,
+  "rva_hex": "0xCCCE0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "====> ztopdrvEvtDevicePrepareHardware"
+ },
+ {
+  "offset": 835968,
+  "offset_hex": "0xCC180",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 834944,
+  "rva": 839040,
+  "rva_hex": "0xCCD80",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "<==== ztopdrvEvtDevicePrepareHardware"
+ },
+ {
+  "offset": 841808,
+  "offset_hex": "0xCD850",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 840784,
+  "rva": 844880,
+  "rva_hex": "0xCE450",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_OID_SET_ADVERTISEMENT_INFORMATION"
+ },
+ {
+  "offset": 842240,
+  "offset_hex": "0xCDA00",
+  "len": 40,
+  "buflen": 40,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 841216,
+  "rva": 845312,
+  "rva_hex": "0xCE600",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_OID_SET_ADVERTISEMENT_INFORMATION():"
+ },
+ {
+  "offset": 842289,
+  "offset_hex": "0xCDA31",
+  "len": 60,
+  "buflen": 60,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 841265,
+  "rva": 845361,
+  "rva_hex": "0xCE631",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_OID_SET_ADVERTISEMENT_INFORMATION(): AdditionalBeaconIEs"
+ },
+ {
+  "offset": 842353,
+  "offset_hex": "0xCDA71",
+  "len": 67,
+  "buflen": 67,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 841329,
+  "rva": 845425,
+  "rva_hex": "0xCE671",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_OID_SET_ADVERTISEMENT_INFORMATION(): AdditionalProbeResponseIEs"
+ },
+ {
+  "offset": 842433,
+  "offset_hex": "0xCDAC1",
+  "len": 73,
+  "buflen": 73,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 841409,
+  "rva": 845505,
+  "rva_hex": "0xCE6C1",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_OID_SET_ADVERTISEMENT_INFORMATION(): AdditionalProbeRequestDefaultIEs"
+ },
+ {
+  "offset": 842544,
+  "offset_hex": "0xCDB30",
+  "len": 42,
+  "buflen": 42,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 841520,
+  "rva": 845616,
+  "rva_hex": "0xCE730",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_OID_GET_NEXT_ACTION_FRAME_DIALOG_TOKEN"
+ },
+ {
+  "offset": 842592,
+  "offset_hex": "0xCDB60",
+  "len": 62,
+  "buflen": 62,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 841568,
+  "rva": 845664,
+  "rva_hex": "0xCE760",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s]WDI_OID_GET_NEXT_ACTION_FRAME_DIALOG_TOKEN returns: 0x%08X"
+ },
+ {
+  "offset": 846016,
+  "offset_hex": "0xCE8C0",
+  "len": 104,
+  "buflen": 104,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 844992,
+  "rva": 849088,
+  "rva_hex": "0xCF4C0",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\wdi\\WDI_Extension.c"
+ },
+ {
+  "offset": 847232,
+  "offset_hex": "0xCED80",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 846208,
+  "rva": 850304,
+  "rva_hex": "0xCF980",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "OidHandle_VerifyTask"
+ },
+ {
+  "offset": 847264,
+  "offset_hex": "0xCEDA0",
+  "len": 55,
+  "buflen": 55,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 846240,
+  "rva": 850336,
+  "rva_hex": "0xCF9A0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s]%s(): No entry in completion list!!! Verify fail!!!"
+ },
+ {
+  "offset": 847920,
+  "offset_hex": "0xCF030",
+  "len": 65,
+  "buflen": 65,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 846896,
+  "rva": 850992,
+  "rva_hex": "0xCFC30",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][ERROR]OidHandle_Complete:OidHandle_VerifyTask() return FALSE"
+ },
+ {
+  "offset": 851040,
+  "offset_hex": "0xCFC60",
+  "len": 49,
+  "buflen": 49,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 850016,
+  "rva": 854112,
+  "rva_hex": "0xD0860",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][WDI], NDIS Version >= NDIS_VERSION_BASE_6_50"
+ },
+ {
+  "offset": 851104,
+  "offset_hex": "0xCFCA0",
+  "len": 48,
+  "buflen": 48,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 850080,
+  "rva": 854176,
+  "rva_hex": "0xD08A0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][WDI], NDIS Version < NDIS_VERSION_BASE_6_50"
+ },
+ {
+  "offset": 852880,
+  "offset_hex": "0xD0390",
+  "len": 41,
+  "buflen": 41,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 851856,
+  "rva": 855952,
+  "rva_hex": "0xD0F90",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][Rx Thread] Driver is going to unload"
+ },
+ {
+  "offset": 853216,
+  "offset_hex": "0xD04E0",
+  "len": 102,
+  "buflen": 102,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 852192,
+  "rva": 856288,
+  "rva_hex": "0xD10E0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][WARNING]Driver change Rx control state to Prepare Stop mode for port %d and will be stopped later"
+ },
+ {
+  "offset": 853328,
+  "offset_hex": "0xD0550",
+  "len": 68,
+  "buflen": 68,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 852304,
+  "rva": 856400,
+  "rva_hex": "0xD1150",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][WARNING]Driver change Rx control state to stop mode for port %d"
+ },
+ {
+  "offset": 853408,
+  "offset_hex": "0xD05A0",
+  "len": 104,
+  "buflen": 104,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 852384,
+  "rva": 856480,
+  "rva_hex": "0xD11A0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][WARNING]Driver change Rx control state to Prepare Stop mode for all ports and will be stopped later"
+ },
+ {
+  "offset": 853520,
+  "offset_hex": "0xD0610",
+  "len": 70,
+  "buflen": 70,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 852496,
+  "rva": 856592,
+  "rva_hex": "0xD1210",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][WARNING]Driver change Rx control state to stop mode for all ports"
+ },
+ {
+  "offset": 853968,
+  "offset_hex": "0xD07D0",
+  "len": 40,
+  "buflen": 40,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 852944,
+  "rva": 857040,
+  "rva_hex": "0xD13D0",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s]upload_frame_cnt=%d , first_nbl=0x%x"
+ },
+ {
+  "offset": 854256,
+  "offset_hex": "0xD08F0",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 853232,
+  "rva": 857328,
+  "rva_hex": "0xD14F0",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s]====> Wdi_Rx_Resume_Pause_Timer()"
+ },
+ {
+  "offset": 854304,
+  "offset_hex": "0xD0920",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 853280,
+  "rva": 857376,
+  "rva_hex": "0xD1520",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "[%s]<==== Wdi_Rx_Resume_Pause_Timer()"
+ },
+ {
+  "offset": 854448,
+  "offset_hex": "0xD09B0",
+  "len": 100,
+  "buflen": 100,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 853424,
+  "rva": 857520,
+  "rva_hex": "0xD15B0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][WARNING]Driver change Rx control state to stop mode and stop to notify Rx manager data in queue"
+ },
+ {
+  "offset": 854560,
+  "offset_hex": "0xD0A20",
+  "len": 53,
+  "buflen": 53,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 853536,
+  "rva": 857632,
+  "rva_hex": "0xD1620",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "[%s][WARNING]Driver call RxStopConfirm for Rx manager"
+ },
+ {
+  "offset": 856048,
+  "offset_hex": "0xD0FF0",
+  "len": 34,
+  "buflen": 34,
+  "enc": "ascii",
+  "section": ".text",
+  "sec_off": 855024,
+  "rva": 859120,
+  "rva_hex": "0xD1BF0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "[%s]ap ztop_dev_start fail. ret %d"
+ },
+ {
+  "offset": 862072,
+  "offset_hex": "0xD2778",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 4472,
+  "rva": 868728,
+  "rva_hex": "0xD4178",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_PS_OPTIONS_REQ"
+ },
+ {
+  "offset": 862096,
+  "offset_hex": "0xD2790",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 4496,
+  "rva": 868752,
+  "rva_hex": "0xD4190",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_PS_OPTIONS_CFM"
+ },
+ {
+  "offset": 862200,
+  "offset_hex": "0xD27F8",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 4600,
+  "rva": 868856,
+  "rva_hex": "0xD41F8",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_P2P_NOA_REQ"
+ },
+ {
+  "offset": 862224,
+  "offset_hex": "0xD2810",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 4624,
+  "rva": 868880,
+  "rva_hex": "0xD4210",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_P2P_OPPPS_REQ"
+ },
+ {
+  "offset": 862248,
+  "offset_hex": "0xD2828",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 4648,
+  "rva": 868904,
+  "rva_hex": "0xD4228",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_P2P_NOA_CFM"
+ },
+ {
+  "offset": 862272,
+  "offset_hex": "0xD2840",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 4672,
+  "rva": 868928,
+  "rva_hex": "0xD4240",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_P2P_OPPPS_CFM"
+ },
+ {
+  "offset": 862480,
+  "offset_hex": "0xD2910",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 4880,
+  "rva": 869136,
+  "rva_hex": "0xD4310",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "MM_TRACE_SWTICH_REQ"
+ },
+ {
+  "offset": 862504,
+  "offset_hex": "0xD2928",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 4904,
+  "rva": 869160,
+  "rva_hex": "0xD4328",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "MM_TRACE_SWTICH_CFM"
+ },
+ {
+  "offset": 862528,
+  "offset_hex": "0xD2940",
+  "len": 26,
+  "buflen": 26,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 4928,
+  "rva": 869184,
+  "rva_hex": "0xD4340",
+  "main": true,
+  "kw": [
+   "mm_get",
+   "ace"
+  ],
+  "str": "MM_GET_TRACE_LOG_LEVEL_REQ"
+ },
+ {
+  "offset": 862560,
+  "offset_hex": "0xD2960",
+  "len": 26,
+  "buflen": 26,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 4960,
+  "rva": 869216,
+  "rva_hex": "0xD4360",
+  "main": true,
+  "kw": [
+   "mm_get",
+   "ace"
+  ],
+  "str": "MM_GET_TRACE_LOG_LEVEL_CFM"
+ },
+ {
+  "offset": 862592,
+  "offset_hex": "0xD2980",
+  "len": 26,
+  "buflen": 26,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 4992,
+  "rva": 869248,
+  "rva_hex": "0xD4380",
+  "main": true,
+  "kw": [
+   "mm_set",
+   "ace"
+  ],
+  "str": "MM_SET_TRACE_LOG_LEVEL_REQ"
+ },
+ {
+  "offset": 862624,
+  "offset_hex": "0xD29A0",
+  "len": 26,
+  "buflen": 26,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 5024,
+  "rva": 869280,
+  "rva_hex": "0xD43A0",
+  "main": true,
+  "kw": [
+   "mm_set",
+   "ace"
+  ],
+  "str": "MM_SET_TRACE_LOG_LEVEL_CFM"
+ },
+ {
+  "offset": 862656,
+  "offset_hex": "0xD29C0",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 5056,
+  "rva": 869312,
+  "rva_hex": "0xD43C0",
+  "main": true,
+  "kw": [
+   "mm_get",
+   "ace"
+  ],
+  "str": "MM_GET_TRACE_LOG_STATIS_REQ"
+ },
+ {
+  "offset": 862688,
+  "offset_hex": "0xD29E0",
+  "len": 27,
+  "buflen": 27,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 5088,
+  "rva": 869344,
+  "rva_hex": "0xD43E0",
+  "main": true,
+  "kw": [
+   "mm_get",
+   "ace"
+  ],
+  "str": "MM_GET_TRACE_LOG_STATIS_CFM"
+ },
+ {
+  "offset": 862720,
+  "offset_hex": "0xD2A00",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 5120,
+  "rva": 869376,
+  "rva_hex": "0xD4400",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "MM_FW_INIT_REQ"
+ },
+ {
+  "offset": 862736,
+  "offset_hex": "0xD2A10",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 5136,
+  "rva": 869392,
+  "rva_hex": "0xD4410",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "MM_FW_INIT_CFM"
+ },
+ {
+  "offset": 862752,
+  "offset_hex": "0xD2A20",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 5152,
+  "rva": 869408,
+  "rva_hex": "0xD4420",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_SUSPEND_REQ"
+ },
+ {
+  "offset": 862776,
+  "offset_hex": "0xD2A38",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 5176,
+  "rva": 869432,
+  "rva_hex": "0xD4438",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_SUSPEND_CFM"
+ },
+ {
+  "offset": 862848,
+  "offset_hex": "0xD2A80",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 5248,
+  "rva": 869504,
+  "rva_hex": "0xD4480",
+  "main": true,
+  "kw": [
+   "fw_",
+   "mm_get"
+  ],
+  "str": "MM_GET_FW_STAT_REQ"
+ },
+ {
+  "offset": 862872,
+  "offset_hex": "0xD2A98",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 5272,
+  "rva": 869528,
+  "rva_hex": "0xD4498",
+  "main": true,
+  "kw": [
+   "fw_",
+   "mm_get"
+  ],
+  "str": "MM_GET_FW_STAT_CFM"
+ },
+ {
+  "offset": 866560,
+  "offset_hex": "0xD3900",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 8960,
+  "rva": 873216,
+  "rva_hex": "0xD5300",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "MM_VERSION_REQ"
+ },
+ {
+  "offset": 866576,
+  "offset_hex": "0xD3910",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 8976,
+  "rva": 873232,
+  "rva_hex": "0xD5310",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "MM_VERSION_CFM"
+ },
+ {
+  "offset": 866736,
+  "offset_hex": "0xD39B0",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9136,
+  "rva": 873392,
+  "rva_hex": "0xD53B0",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_FILTER_REQ"
+ },
+ {
+  "offset": 866760,
+  "offset_hex": "0xD39C8",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9160,
+  "rva": 873416,
+  "rva_hex": "0xD53C8",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_FILTER_CFM"
+ },
+ {
+  "offset": 866784,
+  "offset_hex": "0xD39E0",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9184,
+  "rva": 873440,
+  "rva_hex": "0xD53E0",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_CHANNEL_REQ"
+ },
+ {
+  "offset": 866808,
+  "offset_hex": "0xD39F8",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9208,
+  "rva": 873464,
+  "rva_hex": "0xD53F8",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_CHANNEL_CFM"
+ },
+ {
+  "offset": 866832,
+  "offset_hex": "0xD3A10",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9232,
+  "rva": 873488,
+  "rva_hex": "0xD5410",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_DTIM_REQ"
+ },
+ {
+  "offset": 866848,
+  "offset_hex": "0xD3A20",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9248,
+  "rva": 873504,
+  "rva_hex": "0xD5420",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_DTIM_CFM"
+ },
+ {
+  "offset": 866864,
+  "offset_hex": "0xD3A30",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9264,
+  "rva": 873520,
+  "rva_hex": "0xD5430",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_BEACON_INT_REQ"
+ },
+ {
+  "offset": 866888,
+  "offset_hex": "0xD3A48",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9288,
+  "rva": 873544,
+  "rva_hex": "0xD5448",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_BEACON_INT_CFM"
+ },
+ {
+  "offset": 866912,
+  "offset_hex": "0xD3A60",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9312,
+  "rva": 873568,
+  "rva_hex": "0xD5460",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_BASIC_RATES_REQ"
+ },
+ {
+  "offset": 866936,
+  "offset_hex": "0xD3A78",
+  "len": 22,
+  "buflen": 22,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9336,
+  "rva": 873592,
+  "rva_hex": "0xD5478",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_BASIC_RATES_CFM"
+ },
+ {
+  "offset": 866960,
+  "offset_hex": "0xD3A90",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9360,
+  "rva": 873616,
+  "rva_hex": "0xD5490",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_BSSID_REQ"
+ },
+ {
+  "offset": 866984,
+  "offset_hex": "0xD3AA8",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9384,
+  "rva": 873640,
+  "rva_hex": "0xD54A8",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_BSSID_CFM"
+ },
+ {
+  "offset": 867008,
+  "offset_hex": "0xD3AC0",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9408,
+  "rva": 873664,
+  "rva_hex": "0xD54C0",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_EDCA_REQ"
+ },
+ {
+  "offset": 867024,
+  "offset_hex": "0xD3AD0",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9424,
+  "rva": 873680,
+  "rva_hex": "0xD54D0",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_EDCA_CFM"
+ },
+ {
+  "offset": 867040,
+  "offset_hex": "0xD3AE0",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9440,
+  "rva": 873696,
+  "rva_hex": "0xD54E0",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_MODE_REQ"
+ },
+ {
+  "offset": 867056,
+  "offset_hex": "0xD3AF0",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9456,
+  "rva": 873712,
+  "rva_hex": "0xD54F0",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_MODE_CFM"
+ },
+ {
+  "offset": 867072,
+  "offset_hex": "0xD3B00",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9472,
+  "rva": 873728,
+  "rva_hex": "0xD5500",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_VIF_STATE_REQ"
+ },
+ {
+  "offset": 867096,
+  "offset_hex": "0xD3B18",
+  "len": 20,
+  "buflen": 20,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9496,
+  "rva": 873752,
+  "rva_hex": "0xD5518",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_VIF_STATE_CFM"
+ },
+ {
+  "offset": 867120,
+  "offset_hex": "0xD3B30",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9520,
+  "rva": 873776,
+  "rva_hex": "0xD5530",
+  "main": true,
+  "kw": [
+   "mm_set",
+   "me_"
+  ],
+  "str": "MM_SET_SLOTTIME_REQ"
+ },
+ {
+  "offset": 867144,
+  "offset_hex": "0xD3B48",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9544,
+  "rva": 873800,
+  "rva_hex": "0xD5548",
+  "main": true,
+  "kw": [
+   "mm_set",
+   "me_"
+  ],
+  "str": "MM_SET_SLOTTIME_CFM"
+ },
+ {
+  "offset": 867168,
+  "offset_hex": "0xD3B60",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9568,
+  "rva": 873824,
+  "rva_hex": "0xD5560",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_IDLE_REQ"
+ },
+ {
+  "offset": 867184,
+  "offset_hex": "0xD3B70",
+  "len": 15,
+  "buflen": 15,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9584,
+  "rva": 873840,
+  "rva_hex": "0xD5570",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_IDLE_CFM"
+ },
+ {
+  "offset": 867376,
+  "offset_hex": "0xD3C30",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9776,
+  "rva": 874032,
+  "rva_hex": "0xD5630",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_POWER_REQ"
+ },
+ {
+  "offset": 867400,
+  "offset_hex": "0xD3C48",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9800,
+  "rva": 874056,
+  "rva_hex": "0xD5648",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_POWER_CFM"
+ },
+ {
+  "offset": 867448,
+  "offset_hex": "0xD3C78",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9848,
+  "rva": 874104,
+  "rva_hex": "0xD5678",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_PS_MODE_REQ"
+ },
+ {
+  "offset": 867472,
+  "offset_hex": "0xD3C90",
+  "len": 18,
+  "buflen": 18,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 9872,
+  "rva": 874128,
+  "rva_hex": "0xD5690",
+  "main": true,
+  "kw": [
+   "mm_set"
+  ],
+  "str": "MM_SET_PS_MODE_CFM"
+ },
+ {
+  "offset": 867944,
+  "offset_hex": "0xD3E68",
+  "len": 13,
+  "buflen": 13,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 10344,
+  "rva": 874600,
+  "rva_hex": "0xD5868",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "rx_fw_pkt_cnt"
+ },
+ {
+  "offset": 868104,
+  "offset_hex": "0xD3F08",
+  "len": 13,
+  "buflen": 13,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 10504,
+  "rva": 874760,
+  "rva_hex": "0xD5908",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "dhcp_discover"
+ },
+ {
+  "offset": 868336,
+  "offset_hex": "0xD3FF0",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 10736,
+  "rva": 874992,
+  "rva_hex": "0xD59F0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "rx_len_over_bufsize"
+ },
+ {
+  "offset": 869712,
+  "offset_hex": "0xD4550",
+  "len": 7,
+  "buflen": 7,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 12112,
+  "rva": 876368,
+  "rva_hex": "0xD5F50",
+  "main": true,
+  "kw": [
+   "fw_"
+  ],
+  "str": "fw_stat"
+ },
+ {
+  "offset": 869720,
+  "offset_hex": "0xD4558",
+  "len": 12,
+  "buflen": 12,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 12120,
+  "rva": 876376,
+  "rva_hex": "0xD5F58",
+  "main": true,
+  "kw": [
+   "fw_",
+   "ver"
+  ],
+  "str": "fw_build_ver"
+ },
+ {
+  "offset": 869992,
+  "offset_hex": "0xD4668",
+  "len": 17,
+  "buflen": 17,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 12392,
+  "rva": 876648,
+  "rva_hex": "0xD6068",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop ops tx enter"
+ },
+ {
+  "offset": 870928,
+  "offset_hex": "0xD4A10",
+  "len": 12,
+  "buflen": 12,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 13328,
+  "rva": 877584,
+  "rva_hex": "0xD6410",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ztop_none_rc"
+ },
+ {
+  "offset": 871168,
+  "offset_hex": "0xD4B00",
+  "len": 9,
+  "buflen": 9,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 13568,
+  "rva": 877824,
+  "rva_hex": "0xD6500",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "pkt_trace"
+ },
+ {
+  "offset": 871184,
+  "offset_hex": "0xD4B10",
+  "len": 8,
+  "buflen": 8,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 13584,
+  "rva": 877840,
+  "rva_hex": "0xD6510",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "frame_tx"
+ },
+ {
+  "offset": 871312,
+  "offset_hex": "0xD4B90",
+  "len": 8,
+  "buflen": 8,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 13712,
+  "rva": 877968,
+  "rva_hex": "0xD6590",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "physpace"
+ },
+ {
+  "offset": 872056,
+  "offset_hex": "0xD4E78",
+  "len": 8,
+  "buflen": 8,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 14456,
+  "rva": 878712,
+  "rva_hex": "0xD6878",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "tracelog"
+ },
+ {
+  "offset": 872096,
+  "offset_hex": "0xD4EA0",
+  "len": 50,
+  "buflen": 100,
+  "enc": "utf16le",
+  "section": ".rdata",
+  "sec_off": 14496,
+  "rva": 878752,
+  "rva_hex": "0xD68A0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "\\??\\C:\\Program Files (x86)\\ZTOPMICRO\\zt9611_fw.bin"
+ },
+ {
+  "offset": 872208,
+  "offset_hex": "0xD4F10",
+  "len": 54,
+  "buflen": 108,
+  "enc": "utf16le",
+  "section": ".rdata",
+  "sec_off": 14608,
+  "rva": 878864,
+  "rva_hex": "0xD6910",
+  "main": true,
+  "kw": [
+   "rwnx",
+   "ztop"
+  ],
+  "str": "\\??\\C:\\Program Files (x86)\\ZTOPMICRO\\rwnx_settings.ini"
+ },
+ {
+  "offset": 872320,
+  "offset_hex": "0xD4F80",
+  "len": 50,
+  "buflen": 100,
+  "enc": "utf16le",
+  "section": ".rdata",
+  "sec_off": 14720,
+  "rva": 878976,
+  "rva_hex": "0xD6980",
+  "main": true,
+  "kw": [
+   "zt9612",
+   "ztop"
+  ],
+  "str": "\\??\\C:\\Program Files (x86)\\ZTOPMICRO\\zt9612_fw.bin"
+ },
+ {
+  "offset": 872432,
+  "offset_hex": "0xD4FF0",
+  "len": 52,
+  "buflen": 104,
+  "enc": "utf16le",
+  "section": ".rdata",
+  "sec_off": 14832,
+  "rva": 879088,
+  "rva_hex": "0xD69F0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "\\??\\C:\\Program Files (x86)\\ZTOPMICRO\\ztop_custom.ini"
+ },
+ {
+  "offset": 872548,
+  "offset_hex": "0xD5064",
+  "len": 6,
+  "buflen": 6,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 14948,
+  "rva": 879204,
+  "rva_hex": "0xD6A64",
+  "main": true,
+  "kw": [
+   "zt9612"
+  ],
+  "str": "zt9612"
+ },
+ {
+  "offset": 872560,
+  "offset_hex": "0xD5070",
+  "len": 7,
+  "buflen": 7,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 14960,
+  "rva": 879216,
+  "rva_hex": "0xD6A70",
+  "main": true,
+  "kw": [
+   "zt9612"
+  ],
+  "str": "zt9612U"
+ },
+ {
+  "offset": 872568,
+  "offset_hex": "0xD5078",
+  "len": 7,
+  "buflen": 7,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 14968,
+  "rva": 879224,
+  "rva_hex": "0xD6A78",
+  "main": true,
+  "kw": [
+   "zt9612"
+  ],
+  "str": "zt9612S"
+ },
+ {
+  "offset": 872576,
+  "offset_hex": "0xD5080",
+  "len": 7,
+  "buflen": 7,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 14976,
+  "rva": 879232,
+  "rva_hex": "0xD6A80",
+  "main": true,
+  "kw": [
+   "zt9612"
+  ],
+  "str": "zt9612E"
+ },
+ {
+  "offset": 872584,
+  "offset_hex": "0xD5088",
+  "len": 7,
+  "buflen": 7,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 14984,
+  "rva": 879240,
+  "rva_hex": "0xD6A88",
+  "main": true,
+  "kw": [
+   "zt9612"
+  ],
+  "str": "zt9612D"
+ },
+ {
+  "offset": 872592,
+  "offset_hex": "0xD5090",
+  "len": 7,
+  "buflen": 7,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 14992,
+  "rva": 879248,
+  "rva_hex": "0xD6A90",
+  "main": true,
+  "kw": [
+   "zt9612"
+  ],
+  "str": "zt9612T"
+ },
+ {
+  "offset": 872600,
+  "offset_hex": "0xD5098",
+  "len": 11,
+  "buflen": 11,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 15000,
+  "rva": 879256,
+  "rva_hex": "0xD6A98",
+  "main": true,
+  "kw": [
+   "zt9612"
+  ],
+  "str": "zt9612UV10C"
+ },
+ {
+  "offset": 872616,
+  "offset_hex": "0xD50A8",
+  "len": 7,
+  "buflen": 7,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 15016,
+  "rva": 879272,
+  "rva_hex": "0xD6AA8",
+  "main": true,
+  "kw": [
+   "zt9612"
+  ],
+  "str": "zt9612Y"
+ },
+ {
+  "offset": 875272,
+  "offset_hex": "0xD5B08",
+  "len": 11,
+  "buflen": 22,
+  "enc": "utf16le",
+  "section": ".rdata",
+  "sec_off": 17672,
+  "rva": 881928,
+  "rva_hex": "0xD7508",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "TraceSwitch"
+ },
+ {
+  "offset": 895104,
+  "offset_hex": "0xDA880",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 37504,
+  "rva": 901760,
+  "rva_hex": "0xDC280",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_DISCOVER_MODE"
+ },
+ {
+  "offset": 895136,
+  "offset_hex": "0xDA8A0",
+  "len": 38,
+  "buflen": 38,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 37536,
+  "rva": 901792,
+  "rva_hex": "0xDC2A0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_DISCOVERY_CHANNEL_SETTINGS"
+ },
+ {
+  "offset": 895176,
+  "offset_hex": "0xDA8C8",
+  "len": 29,
+  "buflen": 29,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 37576,
+  "rva": 901832,
+  "rva_hex": "0xDC2C8",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_P2P_SERVICE_NAME_HASH"
+ },
+ {
+  "offset": 895208,
+  "offset_hex": "0xDA8E8",
+  "len": 47,
+  "buflen": 47,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 37608,
+  "rva": 901864,
+  "rva_hex": "0xDC2E8",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_SERVICE_INFORMATION_DISCOVERY_ENTRY"
+ },
+ {
+  "offset": 895256,
+  "offset_hex": "0xDA918",
+  "len": 52,
+  "buflen": 52,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 37656,
+  "rva": 901912,
+  "rva_hex": "0xDC318",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_ASP2_SERVICE_INFORMATION_DISCOVERY_ENTRY"
+ },
+ {
+  "offset": 895352,
+  "offset_hex": "0xDA978",
+  "len": 36,
+  "buflen": 36,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 37752,
+  "rva": 902008,
+  "rva_hex": "0xDC378",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_BACKGROUND_DISCOVER_MODE"
+ },
+ {
+  "offset": 895584,
+  "offset_hex": "0xDAA60",
+  "len": 48,
+  "buflen": 48,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 37984,
+  "rva": 902240,
+  "rva_hex": "0xDC460",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_P2P_SEND_ACTION_REQUEST_FRAME_PARAMETERS"
+ },
+ {
+  "offset": 895720,
+  "offset_hex": "0xDAAE8",
+  "len": 44,
+  "buflen": 44,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 38120,
+  "rva": 902376,
+  "rva_hex": "0xDC4E8",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_PROVISION_DISCOVERY_REQUEST_INFO"
+ },
+ {
+  "offset": 895792,
+  "offset_hex": "0xDAB30",
+  "len": 44,
+  "buflen": 44,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 38192,
+  "rva": 902448,
+  "rva_hex": "0xDC530",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_P2P_ACTION_FRAME_RESPONSE_PARAMETERS"
+ },
+ {
+  "offset": 895976,
+  "offset_hex": "0xDABE8",
+  "len": 45,
+  "buflen": 45,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 38376,
+  "rva": 902632,
+  "rva_hex": "0xDC5E8",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_PROVISION_DISCOVERY_RESPONSE_INFO"
+ },
+ {
+  "offset": 896024,
+  "offset_hex": "0xDAC18",
+  "len": 38,
+  "buflen": 38,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 38424,
+  "rva": 902680,
+  "rva_hex": "0xDC618",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_P2P_INCOMING_FRAME_INFORMATION"
+ },
+ {
+  "offset": 896592,
+  "offset_hex": "0xDAE50",
+  "len": 31,
+  "buflen": 31,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 38992,
+  "rva": 903248,
+  "rva_hex": "0xDC850",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_ADAPTER_RESUME_REQUIRED"
+ },
+ {
+  "offset": 897056,
+  "offset_hex": "0xDB020",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 39456,
+  "rva": 903712,
+  "rva_hex": "0xDCA20",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "WDI_TLV_INTERFACE_ATTRIBUTES"
+ },
+ {
+  "offset": 897944,
+  "offset_hex": "0xDB398",
+  "len": 36,
+  "buflen": 36,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 40344,
+  "rva": 904600,
+  "rva_hex": "0xDCD98",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_P2P_SEND_ACTION_FRAME_RESULT"
+ },
+ {
+  "offset": 899352,
+  "offset_hex": "0xDB918",
+  "len": 31,
+  "buflen": 31,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 41752,
+  "rva": 906008,
+  "rva_hex": "0xDD318",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_ADVERTISED_SERVICES"
+ },
+ {
+  "offset": 899480,
+  "offset_hex": "0xDB998",
+  "len": 44,
+  "buflen": 44,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 41880,
+  "rva": 906136,
+  "rva_hex": "0xDD398",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_SEND_ACTION_FRAME_REQUEST_PARAMETERS"
+ },
+ {
+  "offset": 899528,
+  "offset_hex": "0xDB9C8",
+  "len": 25,
+  "buflen": 25,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 41928,
+  "rva": 906184,
+  "rva_hex": "0xDD3C8",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_ACTION_FRAME_BODY"
+ },
+ {
+  "offset": 899592,
+  "offset_hex": "0xDBA08",
+  "len": 45,
+  "buflen": 45,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 41992,
+  "rva": 906248,
+  "rva_hex": "0xDD408",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_SEND_ACTION_FRAME_RESPONSE_PARAMETERS"
+ },
+ {
+  "offset": 901512,
+  "offset_hex": "0xDC188",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 43912,
+  "rva": 908168,
+  "rva_hex": "0xDDB88",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_ADVERTISEMENT_ID"
+ },
+ {
+  "offset": 901640,
+  "offset_hex": "0xDC208",
+  "len": 30,
+  "buflen": 30,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 44040,
+  "rva": 908296,
+  "rva_hex": "0xDDC08",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_P2P_INSTANCE_NAME_HASH"
+ },
+ {
+  "offset": 901672,
+  "offset_hex": "0xDC228",
+  "len": 36,
+  "buflen": 36,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 44072,
+  "rva": 908328,
+  "rva_hex": "0xDDC28",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_ADVERTISED_SERVICE_ENTRY"
+ },
+ {
+  "offset": 901712,
+  "offset_hex": "0xDC250",
+  "len": 41,
+  "buflen": 41,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 44112,
+  "rva": 908368,
+  "rva_hex": "0xDDC50",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_ASP2_ADVERTISED_SERVICE_ENTRY"
+ },
+ {
+  "offset": 901760,
+  "offset_hex": "0xDC280",
+  "len": 35,
+  "buflen": 35,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 44160,
+  "rva": 908416,
+  "rva_hex": "0xDDC80",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_ADVERTISED_PREFIX_ENTRY"
+ },
+ {
+  "offset": 902040,
+  "offset_hex": "0xDC398",
+  "len": 36,
+  "buflen": 36,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 44440,
+  "rva": 908696,
+  "rva_hex": "0xDDD98",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_DISCOVERED_SERVICE_ENTRY"
+ },
+ {
+  "offset": 902256,
+  "offset_hex": "0xDC470",
+  "len": 50,
+  "buflen": 50,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 44656,
+  "rva": 908912,
+  "rva_hex": "0xDDE70",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_PROVISION_DISCOVERY_REQUEST_PARAMETERS"
+ },
+ {
+  "offset": 902432,
+  "offset_hex": "0xDC520",
+  "len": 51,
+  "buflen": 51,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 44832,
+  "rva": 909088,
+  "rva_hex": "0xDDF20",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_P2P_PROVISION_DISCOVERY_RESPONSE_PARAMETERS"
+ },
+ {
+  "offset": 902640,
+  "offset_hex": "0xDC5F0",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 45040,
+  "rva": 909296,
+  "rva_hex": "0xDDFF0",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_P2P_INCOMING_FRAME_PARAMETERS"
+ },
+ {
+  "offset": 902680,
+  "offset_hex": "0xDC618",
+  "len": 28,
+  "buflen": 28,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 45080,
+  "rva": 909336,
+  "rva_hex": "0xDE018",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_P2P_ACTION_FRAME_IES"
+ },
+ {
+  "offset": 902712,
+  "offset_hex": "0xDC638",
+  "len": 35,
+  "buflen": 35,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 45112,
+  "rva": 909368,
+  "rva_hex": "0xDE038",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_ACTION_FRAME_DEVICE_CONTEXT"
+ },
+ {
+  "offset": 902888,
+  "offset_hex": "0xDC6E8",
+  "len": 47,
+  "buflen": 47,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 45288,
+  "rva": 909544,
+  "rva_hex": "0xDE0E8",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "WDI_TLV_P2P_SEND_ACTION_FRAME_RESULT_PARAMETERS"
+ },
+ {
+  "offset": 903656,
+  "offset_hex": "0xDC9E8",
+  "len": 34,
+  "buflen": 34,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 46056,
+  "rva": 910312,
+  "rva_hex": "0xDE3E8",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "WDI_TLV_P2P_INTERFACE_ADDRESS_LIST"
+ },
+ {
+  "offset": 903920,
+  "offset_hex": "0xDCAF0",
+  "len": 30,
+  "buflen": 30,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 46320,
+  "rva": 910576,
+  "rva_hex": "0xDE4F0",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "WDI_TLV_INTERFACE_CAPABILITIES"
+ },
+ {
+  "offset": 903952,
+  "offset_hex": "0xDCB10",
+  "len": 24,
+  "buflen": 24,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 46352,
+  "rva": 910608,
+  "rva_hex": "0xDE510",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WDI_TLV_FIRMWARE_VERSION"
+ },
+ {
+  "offset": 906152,
+  "offset_hex": "0xDD3A8",
+  "len": 38,
+  "buflen": 38,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 48552,
+  "rva": 912808,
+  "rva_hex": "0xDEDA8",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "DriverEntry failed 0x%x for driver %wZ"
+ },
+ {
+  "offset": 906192,
+  "offset_hex": "0xDD3D0",
+  "len": 165,
+  "buflen": 165,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 48592,
+  "rva": 912848,
+  "rva_hex": "0xDEDD0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "FxStubInitTypes: invalid driver image, the address of symbol __KMDF_TYPE_INIT_START 0x%p is greater than the address of symbol __KMDF_TYPE_INIT_END 0x%p, status 0x%x"
+ },
+ {
+  "offset": 906480,
+  "offset_hex": "0xDD4F0",
+  "len": 169,
+  "buflen": 169,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 48880,
+  "rva": 913136,
+  "rva_hex": "0xDEEF0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "FxStubBindClasses: invalid driver image, the address of symbol __KMDF_CLASS_BIND_START 0x%p is greater than the address of symbol __KMDF_CLASS_BIND_END 0x%p, status 0x%x"
+ },
+ {
+  "offset": 906656,
+  "offset_hex": "0xDD5A0",
+  "len": 40,
+  "buflen": 40,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 49056,
+  "rva": 913312,
+  "rva_hex": "0xDEFA0",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "FxStubBindClasses: invalid driver image."
+ },
+ {
+  "offset": 906697,
+  "offset_hex": "0xDD5C9",
+  "len": 52,
+  "buflen": 52,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 49097,
+  "rva": 913353,
+  "rva_hex": "0xDEFC9",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "Not enough space for WDF_CLASS_BIND_INFO.Size field."
+ },
+ {
+  "offset": 906864,
+  "offset_hex": "0xDD670",
+  "len": 40,
+  "buflen": 40,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 49264,
+  "rva": 913520,
+  "rva_hex": "0xDF070",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "FxStubBindClasses: invalid driver image."
+ },
+ {
+  "offset": 906905,
+  "offset_hex": "0xDD699",
+  "len": 41,
+  "buflen": 41,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 49305,
+  "rva": 913561,
+  "rva_hex": "0xDF099",
+  "main": false,
+  "kw": [
+   "ace"
+  ],
+  "str": "Not enough space for WDF_CLASS_BIND_INFO."
+ },
+ {
+  "offset": 907072,
+  "offset_hex": "0xDD740",
+  "len": 92,
+  "buflen": 92,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 49472,
+  "rva": 913728,
+  "rva_hex": "0xDF140",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "FxStubBindClasses: VersionBindClass WDF_CLASS_BIND_INFO 0x%p, class %S, returned status 0x%x"
+ },
+ {
+  "offset": 907916,
+  "offset_hex": "0xDDA8C",
+  "len": 132,
+  "buflen": 132,
+  "enc": "ascii",
+  "section": ".rdata",
+  "sec_off": 50316,
+  "rva": 914572,
+  "rva_hex": "0xDF48C",
+  "main": false,
+  "kw": [
+   "ace",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\usbwifi_ndis650\\x64\\Release\\usbwifi_ndis650.pdb"
+ },
+ {
+  "offset": 1031992,
+  "offset_hex": "0xFBF38",
+  "len": 37,
+  "buflen": 37,
+  "enc": "ascii",
+  "section": ".data",
+  "sec_off": 104760,
+  "rva": 1038648,
+  "rva_hex": "0xFD938",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "OID_WDI_SET_ADVERTISEMENT_INFORMATION"
+ },
+ {
+  "offset": 1032248,
+  "offset_hex": "0xFC038",
+  "len": 42,
+  "buflen": 42,
+  "enc": "ascii",
+  "section": ".data",
+  "sec_off": 105016,
+  "rva": 1038904,
+  "rva_hex": "0xFDA38",
+  "main": true,
+  "kw": [
+   "me_"
+  ],
+  "str": "OID_WDI_GET_NEXT_ACTION_FRAME_DIALOG_TOKEN"
+ },
+ {
+  "offset": 1063520,
+  "offset_hex": "0x103A60",
+  "len": 93,
+  "buflen": 93,
+  "enc": "ascii",
+  "section": "PAGE",
+  "sec_off": 2656,
+  "rva": 2185824,
+  "rva_hex": "0x215A60",
+  "main": true,
+  "kw": [
+   "ace",
+   "ztop",
+   "ver"
+  ],
+  "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\adapter\\ztop_socket.c"
+ },
+ {
+  "offset": 1063616,
+  "offset_hex": "0x103AC0",
+  "len": 4,
+  "buflen": 4,
+  "enc": "ascii",
+  "section": "PAGE",
+  "sec_off": 2752,
+  "rva": 2185920,
+  "rva_hex": "0x215AC0",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "ZTOP"
+ },
+ {
+  "offset": 1064544,
+  "offset_hex": "0x103E60",
+  "len": 45,
+  "buflen": 45,
+  "enc": "ascii",
+  "section": "PAGE",
+  "sec_off": 3680,
+  "rva": 2186848,
+  "rva_hex": "0x215E60",
+  "main": true,
+  "kw": [
+   "ztop"
+  ],
+  "str": "==============ztop Device Create============="
+ },
+ {
+  "offset": 1064592,
+  "offset_hex": "0x103E90",
+  "len": 46,
+  "buflen": 46,
+  "enc": "ascii",
+  "section": "PAGE",
+  "sec_off": 3728,
+  "rva": 2186896,
+  "rva_hex": "0x215E90",
+  "main": true,
+  "kw": [
+   "ztop",
+   "ver"
+  ],
+  "str": "==============ztop Driver Cleanup============="
+ },
+ {
+  "offset": 1065216,
+  "offset_hex": "0x104100",
+  "len": 44,
+  "buflen": 44,
+  "enc": "ascii",
+  "section": "INIT",
+  "sec_off": 256,
+  "rva": 2187520,
+  "rva_hex": "0x216100",
+  "main": true,
+  "kw": [
+   "ztop",
+   "ver"
+  ],
+  "str": "==============ztop Driver Entry============="
+ },
+ {
+  "offset": 1066522,
+  "offset_hex": "0x10461A",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": "INIT",
+  "sec_off": 1562,
+  "rva": 2188826,
+  "rva_hex": "0x21661A",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "NdisGetVersion"
+ },
+ {
+  "offset": 1066540,
+  "offset_hex": "0x10462C",
+  "len": 32,
+  "buflen": 32,
+  "enc": "ascii",
+  "section": "INIT",
+  "sec_off": 1580,
+  "rva": 2188844,
+  "rva_hex": "0x21662C",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "NdisMDeregisterWdiMiniportDriver"
+ },
+ {
+  "offset": 1066834,
+  "offset_hex": "0x104752",
+  "len": 30,
+  "buflen": 30,
+  "enc": "ascii",
+  "section": "INIT",
+  "sec_off": 1874,
+  "rva": 2189138,
+  "rva_hex": "0x216752",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "NdisMRegisterWdiMiniportDriver"
+ },
+ {
+  "offset": 1068284,
+  "offset_hex": "0x104CFC",
+  "len": 14,
+  "buflen": 14,
+  "enc": "ascii",
+  "section": "INIT",
+  "sec_off": 3324,
+  "rva": 2190588,
+  "rva_hex": "0x216CFC",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WdfVersionBind"
+ },
+ {
+  "offset": 1068302,
+  "offset_hex": "0x104D0E",
+  "len": 16,
+  "buflen": 16,
+  "enc": "ascii",
+  "section": "INIT",
+  "sec_off": 3342,
+  "rva": 2190606,
+  "rva_hex": "0x216D0E",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WdfVersionUnbind"
+ },
+ {
+  "offset": 1068322,
+  "offset_hex": "0x104D22",
+  "len": 19,
+  "buflen": 19,
+  "enc": "ascii",
+  "section": "INIT",
+  "sec_off": 3362,
+  "rva": 2190626,
+  "rva_hex": "0x216D22",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WdfVersionBindClass"
+ },
+ {
+  "offset": 1068344,
+  "offset_hex": "0x104D38",
+  "len": 21,
+  "buflen": 21,
+  "enc": "ascii",
+  "section": "INIT",
+  "sec_off": 3384,
+  "rva": 2190648,
+  "rva_hex": "0x216D38",
+  "main": false,
+  "kw": [
+   "ver"
+  ],
+  "str": "WdfVersionUnbindClass"
+ }
+]

@@ -1,0 +1,58 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+140076fa4:     	mov	eax, 0xfac08
+140076fa9:     	cmp	edx, eax
+140076fab:     	ja	0x140077001 <.text+0x76001>
+140076fad:     	je	0x140076ffa <.text+0x75ffa>
+140076faf:     	sub	edx, 0xfac00
+140076fb5:     	je	0x140076ff3 <.text+0x75ff3>
+140076fb7:     	sub	edx, 0x1
+140076fba:     	je	0x140076fec <.text+0x75fec>
+140076fbc:     	sub	edx, 0x1
+140076fbf:     	je	0x140076fe5 <.text+0x75fe5>
+140076fc1:     	sub	edx, 0x2
+140076fc4:     	je	0x140076fde <.text+0x75fde>
+140076fc6:     	sub	edx, 0x1
+140076fc9:     	je	0x140076fd7 <.text+0x75fd7>
+140076fcb:     	cmp	edx, 0x1
+140076fce:     	jne	0x14007701d <.text+0x7601d>
+140076fd0:     	mov	dword ptr [rcx], 0x6
+140076fd6:     	ret
+140076fd7:     	mov	dword ptr [rcx], 0x5
+140076fdd:     	ret
+140076fde:     	mov	dword ptr [rcx], 0x4
+140076fe4:     	ret
+140076fe5:     	mov	dword ptr [rcx], 0x2
+140076feb:     	ret
+140076fec:     	mov	dword ptr [rcx], 0x1
+140076ff2:     	ret
+140076ff3:     	mov	dword ptr [rcx], 0x100
+140076ff9:     	ret
+140076ffa:     	mov	dword ptr [rcx], 0x8
+140077000:     	ret
+140077001:     	sub	edx, 0xfac09
+140077007:     	je	0x14007703d <.text+0x7603d>
+140077009:     	sub	edx, 0x1
+14007700c:     	je	0x140077036 <.text+0x76036>
+14007700e:     	sub	edx, 0x1
+140077011:     	je	0x14007702f <.text+0x7602f>
+140077013:     	sub	edx, 0x1
+140077016:     	je	0x140077028 <.text+0x76028>
+140077018:     	cmp	edx, 0x1
+14007701b:     	je	0x140077021 <.text+0x76021>
+14007701d:     	and	dword ptr [rcx], 0x0
+140077020:     	ret
+140077021:     	mov	dword ptr [rcx], 0xd
+140077027:     	ret
+140077028:     	mov	dword ptr [rcx], 0xc
+14007702e:     	ret
+14007702f:     	mov	dword ptr [rcx], 0xb
+140077035:     	ret
+140077036:     	mov	dword ptr [rcx], 0xa
+14007703c:     	ret
+14007703d:     	mov	dword ptr [rcx], 0x9
+140077043:     	ret

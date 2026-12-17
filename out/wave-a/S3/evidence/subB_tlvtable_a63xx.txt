@@ -1,0 +1,277 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+1400a6250:     	sub	ecx, 0x1
+1400a6253:     	je	0x1400a62ad <.text+0xa52ad>
+1400a6255:     	sub	ecx, 0x1
+1400a6258:     	je	0x1400a62a4 <.text+0xa52a4>
+1400a625a:     	sub	ecx, 0x1
+1400a625d:     	je	0x1400a629b <.text+0xa529b>
+1400a625f:     	sub	ecx, 0x1
+1400a6262:     	je	0x1400a6292 <.text+0xa5292>
+1400a6264:     	sub	ecx, 0x1
+1400a6267:     	je	0x1400a6289 <.text+0xa5289>
+1400a6269:     	sub	ecx, 0x1
+1400a626c:     	je	0x1400a6280 <.text+0xa5280>
+1400a626e:     	cmp	ecx, 0x1
+1400a6271:     	jne	0x1400a6781 <.text+0xa5781>
+1400a6277:     	lea	rax, [rip + 0x383b2]    # 0x1400de630
+1400a627e:     	ret
+1400a627f:     	int3
+1400a6280:     	lea	rax, [rip + 0x38421]    # 0x1400de6a8
+1400a6287:     	ret
+1400a6288:     	int3
+1400a6289:     	lea	rax, [rip + 0x37320]    # 0x1400dd5b0
+1400a6290:     	ret
+1400a6291:     	int3
+1400a6292:     	lea	rax, [rip + 0x372e7]    # 0x1400dd580
+1400a6299:     	ret
+1400a629a:     	int3
+1400a629b:     	lea	rax, [rip + 0x37986]    # 0x1400ddc28
+1400a62a2:     	ret
+1400a62a3:     	int3
+1400a62a4:     	lea	rax, [rip + 0x378bd]    # 0x1400ddb68
+1400a62ab:     	ret
+1400a62ac:     	int3
+1400a62ad:     	lea	rax, [rip + 0x377bc]    # 0x1400dda70
+1400a62b4:     	ret
+1400a62b5:     	int3
+1400a62b6:     	lea	rax, [rip + 0x38953]    # 0x1400dec10
+1400a62bd:     	ret
+1400a62be:     	int3
+1400a62bf:     	lea	rax, [rip + 0x37192]    # 0x1400dd458
+1400a62c6:     	ret
+1400a62c7:     	int3
+1400a62c8:     	lea	rax, [rip + 0x38391]    # 0x1400de660
+1400a62cf:     	ret
+1400a62d0:     	int3
+1400a62d1:     	sub	ecx, 0x102
+1400a62d7:     	je	0x1400a633f <.text+0xa533f>
+1400a62d9:     	sub	ecx, 0x1
+1400a62dc:     	je	0x1400a6336 <.text+0xa5336>
+1400a62de:     	sub	ecx, 0x1
+1400a62e1:     	je	0x1400a632d <.text+0xa532d>
+1400a62e3:     	sub	ecx, 0x1
+1400a62e6:     	je	0x1400a6324 <.text+0xa5324>
+1400a62e8:     	sub	ecx, 0x1
+1400a62eb:     	je	0x1400a631b <.text+0xa531b>
+1400a62ed:     	sub	ecx, 0x1
+1400a62f0:     	je	0x1400a6312 <.text+0xa5312>
+1400a62f2:     	sub	ecx, 0x4
+1400a62f5:     	je	0x1400a6309 <.text+0xa5309>
+1400a62f7:     	cmp	ecx, 0x1
+1400a62fa:     	jne	0x1400a6781 <.text+0xa5781>
+1400a6300:     	lea	rax, [rip + 0x37321]    # 0x1400dd628
+1400a6307:     	ret
+1400a6308:     	int3
+1400a6309:     	lea	rax, [rip + 0x37340]    # 0x1400dd650
+1400a6310:     	ret
+1400a6311:     	int3
+1400a6312:     	lea	rax, [rip + 0x38257]    # 0x1400de570
+1400a6319:     	ret
+1400a631a:     	int3
+1400a631b:     	lea	rax, [rip + 0x38456]    # 0x1400de778
+1400a6322:     	ret
+1400a6323:     	int3
+1400a6324:     	lea	rax, [rip + 0x38425]    # 0x1400de750
+1400a632b:     	ret
+1400a632c:     	int3
+1400a632d:     	lea	rax, [rip + 0x381fc]    # 0x1400de530
+1400a6334:     	ret
+1400a6335:     	int3
+1400a6336:     	lea	rax, [rip + 0x364f3]    # 0x1400dc830
+1400a633d:     	ret
+1400a633e:     	int3
+1400a633f:     	lea	rax, [rip + 0x36d72]    # 0x1400dd0b8
+1400a6346:     	ret
+1400a6347:     	int3
+1400a6348:     	lea	rax, [rip + 0x372f1]    # 0x1400dd640
+1400a634f:     	ret
+1400a6350:     	int3
+1400a6351:     	add	ecx, 0xfffffef2
+1400a6357:     	cmp	ecx, 0x5e
+1400a635a:     	ja	0x1400a6781 <.text+0xa5781>
+1400a6360:     	lea	rdx, [rip - 0xa6367]    # 0x140000000
+1400a6367:     	mov	ecx, dword ptr [rdx + 4*rcx + 0xdf2f8]
+1400a636e:     	add	rcx, rdx
+1400a6371:     	jmp	rcx
+1400a6373:     	int3
+1400a6374:     	int3
+1400a6375:     	int3
+1400a6376:     	int3
+1400a6377:     	lea	rax, [rip + 0x35f6a]    # 0x1400dc2e8
+1400a637e:     	ret
+1400a637f:     	int3
+1400a6380:     	lea	rax, [rip + 0x35f91]    # 0x1400dc318
+1400a6387:     	ret
+1400a6388:     	int3
+1400a6389:     	lea	rax, [rip + 0x35fc0]    # 0x1400dc350
+1400a6390:     	ret
+1400a6391:     	int3
+1400a6392:     	lea	rax, [rip + 0x363cf]    # 0x1400dc768
+1400a6399:     	ret
+1400a639a:     	int3
+1400a639b:     	lea	rax, [rip + 0x36436]    # 0x1400dc7d8
+1400a63a2:     	ret
+1400a63a3:     	int3
+1400a63a4:     	lea	rax, [rip + 0x367e5]    # 0x1400dcb90
+1400a63ab:     	ret
+1400a63ac:     	int3
+1400a63ad:     	lea	rax, [rip + 0x367f4]    # 0x1400dcba8
+1400a63b4:     	ret
+1400a63b5:     	int3
+1400a63b6:     	lea	rax, [rip + 0x36d23]    # 0x1400dd0e0
+1400a63bd:     	ret
+1400a63be:     	int3
+1400a63bf:     	lea	rax, [rip + 0x36d62]    # 0x1400dd128
+1400a63c6:     	ret
+1400a63c7:     	int3
+1400a63c8:     	lea	rax, [rip + 0x36e01]    # 0x1400dd1d0
+1400a63cf:     	ret
+1400a63d0:     	int3
+1400a63d1:     	lea	rax, [rip + 0x36e18]    # 0x1400dd1f0
+1400a63d8:     	ret
+1400a63d9:     	int3
+1400a63da:     	lea	rax, [rip + 0x370af]    # 0x1400dd490
+1400a63e1:     	ret
+1400a63e2:     	int3
+1400a63e3:     	lea	rax, [rip + 0x370c6]    # 0x1400dd4b0
+1400a63ea:     	ret
+1400a63eb:     	int3
+1400a63ec:     	lea	rax, [rip + 0x370dd]    # 0x1400dd4d0
+1400a63f3:     	ret
+1400a63f4:     	int3
+1400a63f5:     	lea	rax, [rip + 0x371e4]    # 0x1400dd5e0
+1400a63fc:     	ret
+1400a63fd:     	int3
+1400a63fe:     	lea	rax, [rip + 0x371f3]    # 0x1400dd5f8
+1400a6405:     	ret
+1400a6406:     	int3
+1400a6407:     	lea	rax, [rip + 0x37252]    # 0x1400dd660
+1400a640e:     	ret
+1400a640f:     	int3
+1400a6410:     	lea	rax, [rip + 0x37269]    # 0x1400dd680
+1400a6417:     	ret
+1400a6418:     	int3
+1400a6419:     	lea	rax, [rip + 0x37280]    # 0x1400dd6a0
+1400a6420:     	ret
+1400a6421:     	int3
+1400a6422:     	lea	rax, [rip + 0x37297]    # 0x1400dd6c0
+1400a6429:     	ret
+1400a642a:     	int3
+1400a642b:     	lea	rax, [rip + 0x372a6]    # 0x1400dd6d8
+1400a6432:     	ret
+1400a6433:     	int3
+1400a6434:     	lea	rax, [rip + 0x372bd]    # 0x1400dd6f8
+1400a643b:     	ret
+1400a643c:     	int3
+1400a643d:     	lea	rax, [rip + 0x372d4]    # 0x1400dd718
+1400a6444:     	ret
+1400a6445:     	int3
+1400a6446:     	lea	rax, [rip + 0x372eb]    # 0x1400dd738
+1400a644d:     	ret
+1400a644e:     	int3
+1400a644f:     	lea	rax, [rip + 0x37302]    # 0x1400dd758
+1400a6456:     	ret
+1400a6457:     	int3
+1400a6458:     	lea	rax, [rip + 0x37321]    # 0x1400dd780
+1400a645f:     	ret
+1400a6460:     	int3
+1400a6461:     	lea	rax, [rip + 0x37340]    # 0x1400dd7a8
+1400a6468:     	ret
+1400a6469:     	int3
+1400a646a:     	lea	rax, [rip + 0x3735f]    # 0x1400dd7d0
+1400a6471:     	ret
+1400a6472:     	int3
+1400a6473:     	lea	rax, [rip + 0x3737e]    # 0x1400dd7f8
+1400a647a:     	ret
+1400a647b:     	int3
+1400a647c:     	lea	rax, [rip + 0x375d5]    # 0x1400dda58
+1400a6483:     	ret
+1400a6484:     	int3
+1400a6485:     	lea	rax, [rip + 0x375fc]    # 0x1400dda88
+1400a648c:     	ret
+1400a648d:     	int3
+1400a648e:     	lea	rax, [rip + 0x3760b]    # 0x1400ddaa0
+1400a6495:     	ret
+1400a6496:     	int3
+1400a6497:     	lea	rax, [rip + 0x3765a]    # 0x1400ddaf8
+1400a649e:     	ret
+1400a649f:     	int3
+1400a64a0:     	lea	rax, [rip + 0x37679]    # 0x1400ddb20
+1400a64a7:     	ret
+1400a64a8:     	int3
+1400a64a9:     	lea	rax, [rip + 0x37698]    # 0x1400ddb48
+1400a64b0:     	ret
+1400a64b1:     	int3
+1400a64b2:     	lea	rax, [rip + 0x3770f]    # 0x1400ddbc8
+1400a64b9:     	ret
+1400a64ba:     	int3
+1400a64bb:     	lea	rax, [rip + 0x37726]    # 0x1400ddbe8
+1400a64c2:     	ret
+1400a64c3:     	int3
+1400a64c4:     	lea	rax, [rip + 0x3773d]    # 0x1400ddc08
+1400a64cb:     	ret
+1400a64cc:     	int3
+1400a64cd:     	lea	rax, [rip + 0x3777c]    # 0x1400ddc50
+1400a64d4:     	ret
+1400a64d5:     	int3
+1400a64d6:     	lea	rax, [rip + 0x377a3]    # 0x1400ddc80
+1400a64dd:     	ret
+1400a64de:     	int3
+1400a64df:     	lea	rax, [rip + 0x377f2]    # 0x1400ddcd8
+1400a64e6:     	ret
+1400a64e7:     	int3
+1400a64e8:     	lea	rax, [rip + 0x378a9]    # 0x1400ddd98
+1400a64ef:     	ret
+1400a64f0:     	int3
+1400a64f1:     	lea	rax, [rip + 0x37a28]    # 0x1400ddf20
+1400a64f8:     	ret
+1400a64f9:     	int3
+1400a64fa:     	lea	rax, [rip + 0x37ddf]    # 0x1400de2e0
+1400a6501:     	ret
+1400a6502:     	int3
+1400a6503:     	lea	rax, [rip + 0x3807e]    # 0x1400de588
+1400a650a:     	ret
+1400a650b:     	int3
+1400a650c:     	lea	rax, [rip + 0x38095]    # 0x1400de5a8
+1400a6513:     	ret
+1400a6514:     	int3
+1400a6515:     	lea	rax, [rip + 0x380a4]    # 0x1400de5c0
+1400a651c:     	ret
+1400a651d:     	int3
+1400a651e:     	lea	rax, [rip + 0x380b3]    # 0x1400de5d8
+1400a6525:     	ret
+1400a6526:     	int3
+1400a6527:     	lea	rax, [rip + 0x380ca]    # 0x1400de5f8
+1400a652e:     	ret
+1400a652f:     	int3
+1400a6530:     	lea	rax, [rip + 0x380e1]    # 0x1400de618
+1400a6537:     	ret
+1400a6538:     	int3
+1400a6539:     	lea	rax, [rip + 0x381e8]    # 0x1400de728
+1400a6540:     	ret
+1400a6541:     	int3
+1400a6542:     	lea	rax, [rip + 0x3824f]    # 0x1400de798
+1400a6549:     	ret
+1400a654a:     	int3
+1400a654b:     	lea	rax, [rip + 0x38296]    # 0x1400de7e8
+1400a6552:     	ret
+1400a6553:     	int3
+1400a6554:     	lea	rax, [rip + 0x38335]    # 0x1400de890
+1400a655b:     	ret
+1400a655c:     	int3
+1400a655d:     	lea	rax, [rip + 0x38344]    # 0x1400de8a8
+1400a6564:     	ret
+1400a6565:     	int3
+1400a6566:     	lea	rax, [rip + 0x383ab]    # 0x1400de918
+1400a656d:     	ret
+1400a656e:     	int3
+1400a656f:     	lea	rax, [rip + 0x38422]    # 0x1400de998
+1400a6576:     	ret
+1400a6577:     	int3
+1400a6578:     	lea	rax, [rip + 0x38439]    # 0x1400de9b8
+1400a657f:     	ret

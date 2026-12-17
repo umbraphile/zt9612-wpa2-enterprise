@@ -1,0 +1,239 @@
+### decoded entropy per 4KB block
+img 0x000000  ent=6.880  zeros= 394  head=97d10500938101c0
+img 0x001000  ent=7.101  zeros= 244  head=6387e50098430145
+img 0x002000  ent=3.051  zeros=2822  head=f50026859d2c232a
+img 0x003000  ent=-0.000  zeros=4096  head=0000000000000000
+img 0x004000  ent=7.021  zeros= 298  head=97910200938101be
+img 0x005000  ent=7.055  zeros= 130  head=0020ef20e1391c40
+img 0x006000  ent=6.948  zeros= 168  head=8b47e5a289cbb387
+img 0x007000  ent=7.052  zeros= 147  head=8349140393f9e90f
+img 0x008000  ent=7.013  zeros= 167  head=f902b7c7feca232e
+img 0x009000  ent=7.066  zeros= 159  head=8327ca0183564b05
+img 0x00a000  ent=7.120  zeros= 149  head=1304c405e31385fc
+img 0x00b000  ent=7.080  zeros= 148  head=4903229583578700
+img 0x00c000  ent=7.006  zeros= 138  head=e4020bb9073cef80
+img 0x00d000  ent=6.940  zeros= 147  head=0346540183474401
+img 0x00e000  ent=6.968  zeros= 172  head=800b8b97e620a389
+img 0x00f000  ent=6.981  zeros= 185  head=93055700ccc73309
+img 0x010000  ent=7.037  zeros= 136  head=d72037b70f619306
+img 0x011000  ent=6.876  zeros=  88  head=3ac23aca138747a3
+img 0x012000  ent=6.867  zeros=  99  head=0bd0c540e39bd7fe
+img 0x013000  ent=6.972  zeros= 207  head=9453131775002205
+img 0x014000  ent=6.952  zeros= 163  head=b3850741f98d0357
+img 0x015000  ent=6.819  zeros= 120  head=668513f4fb0fefc0
+img 0x016000  ent=6.996  zeros= 127  head=13057005adb70bc6
+img 0x017000  ent=6.901  zeros= 274  head=2a01b3073901631b
+img 0x018000  ent=6.979  zeros= 260  head=2685eff0f0668547
+img 0x019000  ent=6.866  zeros= 198  head=01488327c7949386
+img 0x01a000  ent=6.992  zeros= 144  head=b7d90f6103a9c71f
+img 0x01b000  ent=6.964  zeros= 192  head=4db7034645068346
+img 0x01c000  ent=6.984  zeros= 163  head=b026832507120d8a
+img 0x01d000  ent=7.071  zeros= 177  head=f4067c5023030406
+img 0x01e000  ent=7.075  zeros= 169  head=c1012a89638de70c
+img 0x01f000  ent=7.082  zeros= 116  head=b3f737011d8b3a07
+img 0x020000  ent=6.826  zeros= 267  head=93f7f7075d8f8347
+img 0x021000  ent=7.053  zeros= 168  head=f400b7e70f6103a5
+img 0x022000  ent=7.015  zeros= 272  head=3517ef70ef8c83c7
+img 0x023000  ent=6.985  zeros= 135  head=4eecb7f70f6103c5
+img 0x024000  ent=6.904  zeros= 254  head=efd05ecb2286a685
+img 0x025000  ent=7.043  zeros= 169  head=8280834795012320
+img 0x026000  ent=6.977  zeros= 141  head=eff03f8b8547630c
+img 0x027000  ent=6.974  zeros= 236  head=af82aa8637854000
+img 0x028000  ent=7.012  zeros= 249  head=edb703d481e26c00
+img 0x029000  ent=5.302  zeros=1117  head=ca000d61dce80e61
+img 0x02a000  ent=2.696  zeros=2322  head=0001000000010000
+img 0x02b000  ent=5.568  zeros=1213  head=0800000009000000
+img 0x02c000  ent=2.357  zeros=3027  head=0000000000000000
+img 0x02d000  ent=-0.000  zeros=4096  head=0000000000000000
+img 0x02e000  ent=-0.000  zeros=4096  head=0000000000000000
+img 0x02f000  ent=-0.000  zeros=4096  head=0000000000000000
+img 0x030000  ent=-0.000  zeros=4096  head=0000000000000000
+img 0x031000  ent=-0.000  zeros=4096  head=0000000000000000
+img 0x032000  ent=-0.000  zeros=4096  head=0000000000000000
+img 0x033000  ent=3.310  zeros=2488  head=0000000000000000
+img 0x034000  ent=6.308  zeros= 861  head=c50100088f020030
+img 0x035000  ent=5.912  zeros= 297  head=3971014626da32c0
+
+-- img dump 0x0298f0 --
+0298f0  fa a3 0d 61 fa a3 0d 61 fa a3 0d 61 fa a3 0d 61   ...a...a...a...a
+029900  a2 a8 0d 61 53 54 41 52 54 00 00 00 56 45 52 53   ...aSTART...VERS
+029910  49 4f 4e 00 41 44 44 5f 49 46 00 00 52 45 4d 4f   ION.ADD_IF..REMO
+029920  56 45 5f 49 46 00 00 00 52 45 53 45 54 00 00 00   VE_IF...RESET...
+029930  53 45 54 5f 43 48 41 4e 4e 45 4c 00 53 45 54 5f   SET_CHANNEL.SET_
+029940  42 41 53 49 43 5f 52 41 54 45 53 00 53 45 54 5f   BASIC_RATES.SET_
+029950  42 45 41 43 4f 4e 5f 49 4e 54 00 00 53 45 54 5f   BEACON_INT..SET_
+029960  44 54 49 4d 00 00 00 00 53 45 54 5f 46 49 4c 54   DTIM....SET_FILT
+029970  45 52 00 00 53 45 54 5f 42 53 53 49 44 00 00 00   ER..SET_BSSID...
+029980  53 45 54 5f 45 44 43 41 00 00 00 00 53 45 54 5f   SET_EDCA....SET_
+029990  4d 55 5f 45 44 43 41 00 53 45 54 5f 55 4f 52 41   MU_EDCA.SET_UORA
+0299a0  00 00 00 00 53 45 54 5f 42 53 53 5f 43 4f 4c 4f   ....SET_BSS_COLO
+0299b0  52 00 00 00 53 45 54 5f 54 58 4f 50 5f 52 54 53   R...SET_TXOP_RTS
+0299c0  5f 54 48 52 45 53 00 00 53 45 54 5f 53 4c 4f 54   _THRES..SET_SLOT
+0299d0  54 49 4d 45 00 00 00 00 53 45 54 5f 4d 4f 44 45   TIME....SET_MODE
+0299e0  00 00 00 00 53 45 54 5f 56 49 46 5f 53 54 41 54   ....SET_VIF_STAT
+0299f0  45 00 00 00 44 42 47 5f 54 52 49 47 47 45 52 00   E...DBG_TRIGGER.
+029a00  53 45 54 5f 49 44 4c 45 00 00 00 00 46 4f 52 43   SET_IDLE....FORC
+
+-- img dump 0x02b3c0 --
+02b3c0  2e 63 00 00 4d 50 5f 4d 4f 44 45 00 54 58 5f 53   .c..MP_MODE.TX_S
+02b3d0  54 41 52 54 00 00 00 00 54 58 5f 53 54 4f 50 00   TART....TX_STOP.
+02b3e0  52 58 5f 53 54 41 52 54 00 00 00 00 52 58 5f 53   RX_START....RX_S
+02b3f0  54 4f 50 00 47 45 54 5f 54 52 58 5f 53 54 41 54   TOP.GET_TRX_STAT
+02b400  00 00 00 00 52 45 53 45 54 5f 54 52 58 5f 53 54   ....RESET_TRX_ST
+02b410  41 54 00 00 52 46 5f 54 52 58 5f 43 54 52 4c 00   AT..RF_TRX_CTRL.
+02b420  58 54 41 4c 5f 46 52 45 51 5f 43 41 4c 5f 53 45   XTAL_FREQ_CAL_SE
+02b430  54 00 00 00 58 54 41 4c 5f 46 52 45 51 5f 43 41   T...XTAL_FREQ_CA
+
+-- img dump 0x033780 --
+033780  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+033790  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0337a0  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0337b0  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0337c0  73 63 6d 5f 61 64 6d 69 6e 20 4a 75 6e 20 32 33   scm_admin Jun 23
+0337d0  20 32 30 32 36 20 32 32 3a 32 37 3a 30 39 20 30    2026 22:27:09 0
+0337e0  61 31 32 38 65 62 00 00 00 01 02 02 03 03 03 03   a128eb..........
+0337f0  04 04 04 04 04 04 04 04 05 05 05 05 05 05 05 05   ................
+
+-- img dump 0x0348e0 --
+0348e0  00 00 00 00 00 00 00 00 00 00 00 00 c2 f6 8b 15   ................
+0348f0  45 6e 74 65 72 20 69 6e 74 65 72 72 75 70 74 20   Enter interrupt 
+034900  64 65 66 61 75 6c 74 20 68 61 6e 64 6c 65 72 20   default handler 
+034910  25 78 0d 0a 00 00 00 00 0a 0d 55 6e 2d 68 61 6e   %x........Un-han
+034920  64 6c 65 64 20 45 78 63 65 70 74 69 6f 6e 20 6f   dled Exception o
+034930  6e 20 43 50 55 20 30 3a 0a 0d 00 00 63 61 75 73   n CPU 0:....caus
+034940  65 3a 20 30 78 25 38 78 2c 20 74 76 61 6c 20 3d   e: 0x%8x, tval =
+034950  20 30 78 25 38 78 2c 20 65 70 63 20 3d 20 30 78    0x%8x, epc = 0x
+034960  25 38 78 0a 0d 00 00 00 00 00 01 20 00 10 01 20   %8x........ ... 
+034970  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+034980  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+034990  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0349a0  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0349b0  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0349c0  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0349d0  23 2d 30 2b 20 00 00 00 68 6c 4c 00 65 66 67 45   #-0+ ...hlL.efgE
+0349e0  46 47 00 00 30 31 32 33 34 35 36 37 38 39 41 42   FG..0123456789AB
+0349f0  43 44 45 46 00 00 00 00 30 31 32 33 34 35 36 37   CDEF....01234567
+
+-- img dump 0x02c0e0 --
+02c0e0  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+02c0f0  00 00 00 00 9a 04 0f 61 9a 04 0f 61 9a 04 0f 61   .......a...a...a
+02c100  7a 74 39 36 31 32 5f 75 73 62 5f 67 61 64 67 65   zt9612_usb_gadge
+02c110  74 2e 63 00 48 ed 0f 61 10 ed 0f 61 68 61 6c 5f   t.c.H..a...ahal_
+02c120  75 73 62 2e 63 00 00 00 b4 22 0f 61 4e 23 0f 61   usb.c....".aN#.a
+02c130  98 23 0f 61 98 23 0f 61 4e 23 0f 61 8a 23 0f 61   .#.a.#.aN#.a.#.a
+02c140  98 23 0f 61 98 23 0f 61 7e 23 0f 61 12 01 00 02   .#.a.#.a~#.a....
+02c150  00 00 00 40 0b 35 12 96 00 02 01 02 03 01 09 02   ...@.5..........
+02c160  35 00 01 01 00 80 fa 09 04 00 00 05 ff ff ff 02   5...............
+02c170  07 05 84 02 00 02 00 07 05 05 02 00 02 00 07 05   ................
+
+-- img dump 0x02b980 --
+02b980  d8 76 0f 61 e6 46 0e 61 6d 61 63 69 66 2e 63 00   .v.a.F.amacif.c.
+02b990  03 02 01 00 04 03 00 00 6d 61 63 69 66 5f 75 73   ........macif_us
+02b9a0  62 2e 63 00 ba 78 0e 61 ba 78 0e 61 52 77 0e 61   b.c..x.a.x.aRw.a
+02b9b0  52 77 0e 61 02 78 0e 61 82 79 0e 61 46 79 0e 61   Rw.a.x.a.y.aFy.a
+02b9c0  ee 79 0e 61 60 7a 0e 61 60 7a 0e 61 6e 7a 0e 61   .y.a`z.a`z.anz.a
+02b9d0  6e 7a 0e 61 7c 7a 0e 61 ea 7a 0e 61 70 7b 0e 61   nz.a|z.a.z.ap{.a
+
+### slot layout probe near 0x2991c (offsets of NUL-terminated names)
+  img 0x02990e  len=5  RSION
+  img 0x029914  len=6  ADD_IF
+  img 0x02991c  len=9  REMOVE_IF
+  img 0x029928  len=5  RESET
+  img 0x029930  len=11  SET_CHANNEL
+  img 0x02993c  len=15  SET_BASIC_RATES
+  img 0x02994c  len=14  SET_BEACON_INT
+  img 0x02995c  len=8  SET_DTIM
+  img 0x029968  len=10  SET_FILTER
+  img 0x029974  len=9  SET_BSSID
+  img 0x029980  len=8  SET_EDCA
+  img 0x02998c  len=11  SET_MU_EDCA
+  img 0x029998  len=8  SET_UORA
+  img 0x0299a4  len=13  SET_BSS_COLOR
+  img 0x0299b4  len=18  SET_TXOP_RTS_THRES
+  img 0x0299c8  len=12  SET_SLOTTIME
+  img 0x0299d8  len=8  SET_MODE
+  img 0x0299e4  len=13  SET_VIF_STATE
+  img 0x0299f4  len=11  DBG_TRIGGER
+  img 0x029a00  len=8  SET_IDLE
+  img 0x029a0c  len=10  FORCE_IDLE
+  img 0x029a18  len=9  SET_POWER
+  img 0x029a24  len=7  KEY_ADD
+  img 0x029a2c  len=7  KEY_DEL
+  img 0x029a34  len=7  STA_ADD
+  img 0x029a3c  len=7  STA_DEL
+  img 0x029a44  len=6  BA_ADD
+  img 0x029a4c  len=6  BA_DEL
+  img 0x029a54  len=10  BCN_CHANGE
+  img 0x029a60  len=11  SET_PS_MODE
+  img 0x029a6c  len=14  SET_PS_OPTIONS
+  img 0x029a7c  len=8  BA_RESET
+  img 0x029a88  len=8  CFG_RSSI
+  img 0x029a94  len=9  TBTT_MOVE
+  img 0x029aa0  len=8  RD_EFUSE
+  img 0x029aac  len=11  BUFFER_INFO
+  img 0x029ab8  len=10  SCAN_STATE
+  img 0x029ac4  len=13  UPDATE_STA_RC
+  img 0x029ad4  len=12  TRACE_SWITCH
+  img 0x029ae4  len=14  SWITCH_TRX_BUF
+  img 0x029af4  len=10  SET_BTCOEX
+
+### pointer-looking u32 values (in 0x61070000..0x610B0000) count & first
+count: 112
+  img 0x0005bc = 0x610a3637 -> img off 0x033637
+  img 0x0005c8 = 0x610747b7 -> img off 0x0047b7
+  img 0x00066c = 0x610a4537 -> img off 0x034537
+  img 0x000670 = 0x610a47b7 -> img off 0x0347b7
+  img 0x000684 = 0x610a47b7 -> img off 0x0347b7
+  img 0x000688 = 0x610a4437 -> img off 0x034437
+  img 0x000c50 = 0x610a5537 -> img off 0x035537
+  img 0x000c60 = 0x610a5537 -> img off 0x035537
+  img 0x000c78 = 0x610a5537 -> img off 0x035537
+  img 0x000cc8 = 0x61071737 -> img off 0x001737
+  img 0x001180 = 0x610a5537 -> img off 0x035537
+  img 0x0011b4 = 0x610a5537 -> img off 0x035537
+  img 0x0011e4 = 0x610a5537 -> img off 0x035537
+  img 0x035580 = 0x61070b00 -> img off 0x000b00
+  img 0x035584 = 0x61070b00 -> img off 0x000b00
+  img 0x035588 = 0x61070b00 -> img off 0x000b00
+  img 0x03558c = 0x61070a40 -> img off 0x000a40
+  img 0x035590 = 0x61070b00 -> img off 0x000b00
+  img 0x035594 = 0x61070b00 -> img off 0x000b00
+  img 0x035598 = 0x61070b00 -> img off 0x000b00
+  img 0x03559c = 0x61070a40 -> img off 0x000a40
+  img 0x0355a0 = 0x61070b00 -> img off 0x000b00
+  img 0x0355a4 = 0x61070b00 -> img off 0x000b00
+  img 0x0355a8 = 0x61070b00 -> img off 0x000b00
+  img 0x0355ac = 0x61070b00 -> img off 0x000b00
+  img 0x0355b0 = 0x61070b00 -> img off 0x000b00
+  img 0x0355b4 = 0x61070b00 -> img off 0x000b00
+  img 0x0355b8 = 0x61070b00 -> img off 0x000b00
+  img 0x0355bc = 0x61070b00 -> img off 0x000b00
+  img 0x0355c0 = 0x61070a40 -> img off 0x000a40
+  img 0x0355c4 = 0x61070a40 -> img off 0x000a40
+  img 0x0355c8 = 0x61070a40 -> img off 0x000a40
+  img 0x0355cc = 0x61070a40 -> img off 0x000a40
+  img 0x0355d0 = 0x61070a40 -> img off 0x000a40
+  img 0x0355d4 = 0x61070a40 -> img off 0x000a40
+  img 0x0355d8 = 0x61070a40 -> img off 0x000a40
+  img 0x0355dc = 0x61070a40 -> img off 0x000a40
+  img 0x0355e0 = 0x61070a40 -> img off 0x000a40
+  img 0x0355e4 = 0x61070a40 -> img off 0x000a40
+  img 0x0355e8 = 0x61070a40 -> img off 0x000a40
+find scm_admin        -> 0x337c0
+find Un-handled       -> 0x3491a
+find Enter interrupt  -> 0x348f0
+find a99a             -> not found
+find ZTOP             -> not found
+find ztop             -> not found
+find ACE              -> 0x29ad6
+find acev             -> not found
+
+### first 8 u32 words of decoded image and RISC-V opcode field (bits 6:0)
+  img 0x0000 word=0x0005d197 opcode=0x17
+  img 0x0004 word=0xc0018193 opcode=0x13
+  img 0x0008 word=0x30047073 opcode=0x73
+  img 0x000c word=0xb0001073 opcode=0x73
+  img 0x0010 word=0xb8001073 opcode=0x73
+  img 0x0014 word=0xb0201073 opcode=0x73
+  img 0x0018 word=0xb8201073 opcode=0x73
+  img 0x001c word=0x00010001 opcode=0x01

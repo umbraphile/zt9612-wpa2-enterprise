@@ -1,0 +1,794 @@
+    0:d=0  hl=4 l=11737 cons: SEQUENCE          
+    4:d=1  hl=2 l=   9 prim:  OBJECT            :pkcs7-signedData
+   15:d=1  hl=4 l=11722 cons:  cont [ 0 ]        
+   19:d=2  hl=4 l=11718 cons:   SEQUENCE          
+   23:d=3  hl=2 l=   1 prim:    INTEGER           :01
+   26:d=3  hl=2 l=  15 cons:    SET               
+   28:d=4  hl=2 l=  13 cons:     SEQUENCE          
+   30:d=5  hl=2 l=   9 prim:      OBJECT            :sha256
+   41:d=5  hl=2 l=   0 prim:      NULL              
+   43:d=3  hl=4 l=1959 cons:    SEQUENCE          
+   47:d=4  hl=2 l=   9 prim:     OBJECT            :1.3.6.1.4.1.311.10.1
+   58:d=4  hl=4 l=1944 cons:     cont [ 0 ]        
+   62:d=5  hl=4 l=1940 cons:      SEQUENCE          
+   66:d=6  hl=2 l=  12 cons:       SEQUENCE          
+   68:d=7  hl=2 l=  10 prim:        OBJECT            :1.3.6.1.4.1.311.12.1.1
+   80:d=6  hl=2 l=  16 prim:       OCTET STRING      [HEX DUMP]:D2CB91447FE7DB4BABC342D4900169B1
+   98:d=6  hl=2 l=  13 prim:       UTCTIME           :260624094007Z
+  113:d=6  hl=2 l=  14 cons:       SEQUENCE          
+  115:d=7  hl=2 l=  10 prim:        OBJECT            :1.3.6.1.4.1.311.12.1.3
+  127:d=7  hl=2 l=   0 prim:        NULL              
+  129:d=6  hl=4 l= 912 cons:       SEQUENCE          
+  133:d=7  hl=4 l= 280 cons:        SEQUENCE          
+  137:d=8  hl=2 l=  32 prim:         OCTET STRING      [HEX DUMP]:0D4FD355670F7BE87A8227B5162BCA012B43E8078ACB1322043F7B3EF23EBF8C
+  171:d=8  hl=3 l= 243 cons:         SET               
+  174:d=9  hl=2 l=  16 cons:          SEQUENCE          
+  176:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.12.2.3
+  188:d=10 hl=2 l=   2 cons:           SET               
+  190:d=11 hl=2 l=   0 prim:            cont [ 0 ]        
+  192:d=9  hl=2 l=  52 cons:          SEQUENCE          
+  194:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.12.2.1
+  206:d=10 hl=2 l=  38 cons:           SET               
+  208:d=11 hl=2 l=  36 cons:            SEQUENCE          
+  210:d=12 hl=2 l=  12 prim:             BMPSTRING         
+  224:d=12 hl=2 l=   4 prim:             INTEGER           :10010001
+  230:d=12 hl=2 l=  14 prim:             OCTET STRING      [HEX DUMP]:32003A00310030002E0030000000
+  246:d=9  hl=2 l=  74 cons:          SEQUENCE          
+  248:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.12.2.1
+  260:d=10 hl=2 l=  60 cons:           SET               
+  262:d=11 hl=2 l=  58 cons:            SEQUENCE          
+  264:d=12 hl=2 l=   8 prim:             BMPSTRING         
+  274:d=12 hl=2 l=   4 prim:             INTEGER           :10010001
+  280:d=12 hl=2 l=  40 prim:             OCTET STRING      [HEX DUMP]:75007300620077006900660069005F006E006400690073003600350030002E007300790073000000
+  322:d=9  hl=2 l=  93 cons:          SEQUENCE          
+  324:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.2.1.4
+  336:d=10 hl=2 l=  79 cons:           SET               
+  338:d=11 hl=2 l=  77 cons:            SEQUENCE          
+  340:d=12 hl=2 l=  24 cons:             SEQUENCE          
+  342:d=13 hl=2 l=  10 prim:              OBJECT            :1.3.6.1.4.1.311.2.1.15
+  354:d=13 hl=2 l=  10 cons:              SEQUENCE          
+  356:d=14 hl=2 l=   2 prim:               BIT STRING        
+  360:d=14 hl=2 l=   4 cons:               cont [ 0 ]        
+  362:d=15 hl=2 l=   2 cons:                cont [ 2 ]        
+  364:d=16 hl=2 l=   0 prim:                 cont [ 0 ]        
+  366:d=12 hl=2 l=  49 cons:             SEQUENCE          
+  368:d=13 hl=2 l=  13 cons:              SEQUENCE          
+  370:d=14 hl=2 l=   9 prim:               OBJECT            :sha256
+  381:d=14 hl=2 l=   0 prim:               NULL              
+  383:d=13 hl=2 l=  32 prim:              OCTET STRING      [HEX DUMP]:0D4FD355670F7BE87A8227B5162BCA012B43E8078ACB1322043F7B3EF23EBF8C
+  417:d=7  hl=4 l= 272 cons:        SEQUENCE          
+  421:d=8  hl=2 l=  32 prim:         OCTET STRING      [HEX DUMP]:44B7D676B61D47C63A6B255FF634F61224D62D779E5C3B00E104B89CE56A46EA
+  455:d=8  hl=3 l= 235 cons:         SET               
+  458:d=9  hl=2 l=  16 cons:          SEQUENCE          
+  460:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.12.2.3
+  472:d=10 hl=2 l=   2 cons:           SET               
+  474:d=11 hl=2 l=   0 prim:            cont [ 2 ]        
+  476:d=9  hl=2 l=  52 cons:          SEQUENCE          
+  478:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.12.2.1
+  490:d=10 hl=2 l=  38 cons:           SET               
+  492:d=11 hl=2 l=  36 cons:            SEQUENCE          
+  494:d=12 hl=2 l=  12 prim:             BMPSTRING         
+  508:d=12 hl=2 l=   4 prim:             INTEGER           :10010001
+  514:d=12 hl=2 l=  14 prim:             OCTET STRING      [HEX DUMP]:32003A00310030002E0030000000
+  530:d=9  hl=2 l=  74 cons:          SEQUENCE          
+  532:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.12.2.1
+  544:d=10 hl=2 l=  60 cons:           SET               
+  546:d=11 hl=2 l=  58 cons:            SEQUENCE          
+  548:d=12 hl=2 l=   8 prim:             BMPSTRING         
+  558:d=12 hl=2 l=   4 prim:             INTEGER           :10010001
+  564:d=12 hl=2 l=  40 prim:             OCTET STRING      [HEX DUMP]:75007300620077006900660069005F006E006400690073003600350030002E0069006E0066000000
+  606:d=9  hl=2 l=  85 cons:          SEQUENCE          
+  608:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.2.1.4
+  620:d=10 hl=2 l=  71 cons:           SET               
+  622:d=11 hl=2 l=  69 cons:            SEQUENCE          
+  624:d=12 hl=2 l=  16 cons:             SEQUENCE          
+  626:d=13 hl=2 l=  10 prim:              OBJECT            :1.3.6.1.4.1.311.2.1.25
+  638:d=13 hl=2 l=   2 cons:              cont [ 2 ]        
+  640:d=14 hl=2 l=   0 prim:               cont [ 0 ]        
+  642:d=12 hl=2 l=  49 cons:             SEQUENCE          
+  644:d=13 hl=2 l=  13 cons:              SEQUENCE          
+  646:d=14 hl=2 l=   9 prim:               OBJECT            :sha256
+  657:d=14 hl=2 l=   0 prim:               NULL              
+  659:d=13 hl=2 l=  32 prim:              OCTET STRING      [HEX DUMP]:44B7D676B61D47C63A6B255FF634F61224D62D779E5C3B00E104B89CE56A46EA
+  693:d=7  hl=3 l= 173 cons:        SEQUENCE          
+  696:d=8  hl=2 l=  20 prim:         OCTET STRING      [HEX DUMP]:A15A4B22F2BFA841E5A2B9517755AD38B8D2C9AB
+  718:d=8  hl=3 l= 148 cons:         SET               
+  721:d=9  hl=2 l=  16 cons:          SEQUENCE          
+  723:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.12.2.3
+  735:d=10 hl=2 l=   2 cons:           SET               
+  737:d=11 hl=2 l=   0 prim:            cont [ 2 ]        
+  739:d=9  hl=2 l=  52 cons:          SEQUENCE          
+  741:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.12.2.1
+  753:d=10 hl=2 l=  38 cons:           SET               
+  755:d=11 hl=2 l=  36 cons:            SEQUENCE          
+  757:d=12 hl=2 l=  12 prim:             BMPSTRING         
+  771:d=12 hl=2 l=   4 prim:             INTEGER           :10010001
+  777:d=12 hl=2 l=  14 prim:             OCTET STRING      [HEX DUMP]:32003A00310030002E0030000000
+  793:d=9  hl=2 l=  74 cons:          SEQUENCE          
+  795:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.12.2.1
+  807:d=10 hl=2 l=  60 cons:           SET               
+  809:d=11 hl=2 l=  58 cons:            SEQUENCE          
+  811:d=12 hl=2 l=   8 prim:             BMPSTRING         
+  821:d=12 hl=2 l=   4 prim:             INTEGER           :10010001
+  827:d=12 hl=2 l=  40 prim:             OCTET STRING      [HEX DUMP]:75007300620077006900660069005F006E006400690073003600350030002E0069006E0066000000
+  869:d=7  hl=3 l= 173 cons:        SEQUENCE          
+  872:d=8  hl=2 l=  20 prim:         OCTET STRING      [HEX DUMP]:CBD1BC3B4F9FEB927A7186DDE5502D7F623E51C3
+  894:d=8  hl=3 l= 148 cons:         SET               
+  897:d=9  hl=2 l=  16 cons:          SEQUENCE          
+  899:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.12.2.3
+  911:d=10 hl=2 l=   2 cons:           SET               
+  913:d=11 hl=2 l=   0 prim:            cont [ 0 ]        
+  915:d=9  hl=2 l=  52 cons:          SEQUENCE          
+  917:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.12.2.1
+  929:d=10 hl=2 l=  38 cons:           SET               
+  931:d=11 hl=2 l=  36 cons:            SEQUENCE          
+  933:d=12 hl=2 l=  12 prim:             BMPSTRING         
+  947:d=12 hl=2 l=   4 prim:             INTEGER           :10010001
+  953:d=12 hl=2 l=  14 prim:             OCTET STRING      [HEX DUMP]:32003A00310030002E0030000000
+  969:d=9  hl=2 l=  74 cons:          SEQUENCE          
+  971:d=10 hl=2 l=  10 prim:           OBJECT            :1.3.6.1.4.1.311.12.2.1
+  983:d=10 hl=2 l=  60 cons:           SET               
+  985:d=11 hl=2 l=  58 cons:            SEQUENCE          
+  987:d=12 hl=2 l=   8 prim:             BMPSTRING         
+  997:d=12 hl=2 l=   4 prim:             INTEGER           :10010001
+ 1003:d=12 hl=2 l=  40 prim:             OCTET STRING      [HEX DUMP]:75007300620077006900660069005F006E006400690073003600350030002E007300790073000000
+ 1045:d=6  hl=4 l= 957 cons:       cont [ 0 ]        
+ 1049:d=7  hl=4 l= 953 cons:        SEQUENCE          
+ 1053:d=8  hl=2 l=  74 cons:         SEQUENCE          
+ 1055:d=9  hl=2 l=  10 prim:          OBJECT            :1.3.6.1.4.1.311.12.2.1
+ 1067:d=9  hl=2 l=  60 prim:          OCTET STRING      [HEX DUMP]:303A1E26005100750061006C0069006600690063006100740069006F006E0020004C006500760065006C020410010001040A31003000300030000000
+ 1129:d=8  hl=2 l=  36 cons:         SEQUENCE          
+ 1131:d=9  hl=2 l=  10 prim:          OBJECT            :1.3.6.1.4.1.311.12.2.1
+ 1143:d=9  hl=2 l=  22 prim:          OCTET STRING      [HEX DUMP]:30141E06004400540043020410010001040431000000
+ 1167:d=8  hl=3 l= 148 cons:         SEQUENCE          
+ 1170:d=9  hl=2 l=  10 prim:          OBJECT            :1.3.6.1.4.1.311.12.2.1
+ 1182:d=9  hl=3 l= 133 prim:          OCTET STRING      [HEX DUMP]:3081821E1A005300750062006D0069007300730069006F006E002000490044020410010001045E380030003700330034003700340030005F00310034003200340037003400390034003100390036003800350033003900310038005F0031003100350032003900320031003500300035003700300031003200390032003600320034000000
+ 1318:d=8  hl=2 l= 116 cons:         SEQUENCE          
+ 1320:d=9  hl=2 l=  10 prim:          OBJECT            :1.3.6.1.4.1.311.12.2.1
+ 1332:d=9  hl=2 l= 102 prim:          OCTET STRING      [HEX DUMP]:30641E1000420075006E0064006C006500490044020410010001044A630066003300300032003900350030002D0034003200360066002D0034003300620036002D0038003600330035002D003800390066003300320061003200340038003000650035000000
+ 1436:d=8  hl=2 l=  56 cons:         SEQUENCE          
+ 1438:d=9  hl=2 l=  10 prim:          OBJECT            :1.3.6.1.4.1.311.12.2.1
+ 1450:d=9  hl=2 l=  42 prim:          OCTET STRING      [HEX DUMP]:30281E120055006E006900760065007200730061006C020410010001040C460061006C00730065000000
+ 1494:d=8  hl=2 l=  60 cons:         SEQUENCE          
+ 1496:d=9  hl=2 l=  10 prim:          OBJECT            :1.3.6.1.4.1.311.12.2.1
+ 1508:d=9  hl=2 l=  46 prim:          OCTET STRING      [HEX DUMP]:302C1E16004400650063006C0061007200610074006900760065020410010001040C460061006C00730065000000
+ 1556:d=8  hl=2 l=  60 cons:         SEQUENCE          
+ 1558:d=9  hl=2 l=  10 prim:          OBJECT            :1.3.6.1.4.1.311.12.2.1
+ 1570:d=9  hl=2 l=  46 prim:          OCTET STRING      [HEX DUMP]:302C1E04004F0053020410010001041E5F0076003100300030005F005800360034005F0032003500480032000000
+ 1618:d=8  hl=2 l=  92 cons:         SEQUENCE          
+ 1620:d=9  hl=2 l=  10 prim:          OBJECT            :1.3.6.1.4.1.311.12.2.1
+ 1632:d=9  hl=2 l=  78 prim:          OCTET STRING      [HEX DUMP]:304C1E0A0048005700490044003402041001000104387500730062005C007600690064005F00330035003000620026007000690064005F00360031003200360026006D0069005F00300032000000
+ 1712:d=8  hl=2 l=  98 cons:         SEQUENCE          
+ 1714:d=9  hl=2 l=  10 prim:          OBJECT            :1.3.6.1.4.1.311.12.2.1
+ 1726:d=9  hl=2 l=  84 prim:          OCTET STRING      [HEX DUMP]:30521E0A00480057004900440033020410010001043E7500730062005C007600690064005F00330035003000620026007000690064005F00360031003200360026007200650076005F0030003200300030000000
+ 1812:d=8  hl=2 l=  92 cons:         SEQUENCE          
+ 1814:d=9  hl=2 l=  10 prim:          OBJECT            :1.3.6.1.4.1.311.12.2.1
+ 1826:d=9  hl=2 l=  78 prim:          OCTET STRING      [HEX DUMP]:304C1E0A0048005700490044003202041001000104387500730062005C007600690064005F00330035003000620026007000690064005F00390036003100320026006D0069005F00300032000000
+ 1906:d=8  hl=2 l=  98 cons:         SEQUENCE          
+ 1908:d=9  hl=2 l=  10 prim:          OBJECT            :1.3.6.1.4.1.311.12.2.1
+ 1920:d=9  hl=2 l=  84 prim:          OCTET STRING      [HEX DUMP]:30521E0A00480057004900440031020410010001043E7500730062005C007600690064005F00330035003000620026007000690064005F00390036003100320026007200650076005F0030003200300030000000
+ 2006:d=3  hl=4 l=2920 cons:    cont [ 0 ]        
+ 2010:d=4  hl=4 l=1407 cons:     SEQUENCE          
+ 2014:d=5  hl=4 l=1127 cons:      SEQUENCE          
+ 2018:d=6  hl=2 l=   3 cons:       cont [ 0 ]        
+ 2020:d=7  hl=2 l=   1 prim:        INTEGER           :02
+ 2023:d=6  hl=2 l=  19 prim:       INTEGER           :330000013C4A61FB3578D2B6DD00000000013C
+ 2044:d=6  hl=2 l=  13 cons:       SEQUENCE          
+ 2046:d=7  hl=2 l=   9 prim:        OBJECT            :sha256WithRSAEncryption
+ 2057:d=7  hl=2 l=   0 prim:        NULL              
+ 2059:d=6  hl=3 l= 142 cons:       SEQUENCE          
+ 2062:d=7  hl=2 l=  11 cons:        SET               
+ 2064:d=8  hl=2 l=   9 cons:         SEQUENCE          
+ 2066:d=9  hl=2 l=   3 prim:          OBJECT            :countryName
+ 2071:d=9  hl=2 l=   2 prim:          PRINTABLESTRING   :US
+ 2075:d=7  hl=2 l=  19 cons:        SET               
+ 2077:d=8  hl=2 l=  17 cons:         SEQUENCE          
+ 2079:d=9  hl=2 l=   3 prim:          OBJECT            :stateOrProvinceName
+ 2084:d=9  hl=2 l=  10 prim:          PRINTABLESTRING   :Washington
+ 2096:d=7  hl=2 l=  16 cons:        SET               
+ 2098:d=8  hl=2 l=  14 cons:         SEQUENCE          
+ 2100:d=9  hl=2 l=   3 prim:          OBJECT            :localityName
+ 2105:d=9  hl=2 l=   7 prim:          PRINTABLESTRING   :Redmond
+ 2114:d=7  hl=2 l=  30 cons:        SET               
+ 2116:d=8  hl=2 l=  28 cons:         SEQUENCE          
+ 2118:d=9  hl=2 l=   3 prim:          OBJECT            :organizationName
+ 2123:d=9  hl=2 l=  21 prim:          PRINTABLESTRING   :Microsoft Corporation
+ 2146:d=7  hl=2 l=  56 cons:        SET               
+ 2148:d=8  hl=2 l=  54 cons:         SEQUENCE          
+ 2150:d=9  hl=2 l=   3 prim:          OBJECT            :commonName
+ 2155:d=9  hl=2 l=  47 prim:          PRINTABLESTRING   :Microsoft Windows Third Party Component CA 2012
+ 2204:d=6  hl=2 l=  30 cons:       SEQUENCE          
+ 2206:d=7  hl=2 l=  13 prim:        UTCTIME           :251113195940Z
+ 2221:d=7  hl=2 l=  13 prim:        UTCTIME           :261110195940Z
+ 2236:d=6  hl=3 l= 145 cons:       SEQUENCE          
+ 2239:d=7  hl=2 l=  11 cons:        SET               
+ 2241:d=8  hl=2 l=   9 cons:         SEQUENCE          
+ 2243:d=9  hl=2 l=   3 prim:          OBJECT            :countryName
+ 2248:d=9  hl=2 l=   2 prim:          PRINTABLESTRING   :US
+ 2252:d=7  hl=2 l=  19 cons:        SET               
+ 2254:d=8  hl=2 l=  17 cons:         SEQUENCE          
+ 2256:d=9  hl=2 l=   3 prim:          OBJECT            :stateOrProvinceName
+ 2261:d=9  hl=2 l=  10 prim:          PRINTABLESTRING   :Washington
+ 2273:d=7  hl=2 l=  16 cons:        SET               
+ 2275:d=8  hl=2 l=  14 cons:         SEQUENCE          
+ 2277:d=9  hl=2 l=   3 prim:          OBJECT            :localityName
+ 2282:d=9  hl=2 l=   7 prim:          PRINTABLESTRING   :Redmond
+ 2291:d=7  hl=2 l=  30 cons:        SET               
+ 2293:d=8  hl=2 l=  28 cons:         SEQUENCE          
+ 2295:d=9  hl=2 l=   3 prim:          OBJECT            :organizationName
+ 2300:d=9  hl=2 l=  21 prim:          PRINTABLESTRING   :Microsoft Corporation
+ 2323:d=7  hl=2 l=  59 cons:        SET               
+ 2325:d=8  hl=2 l=  57 cons:         SEQUENCE          
+ 2327:d=9  hl=2 l=   3 prim:          OBJECT            :commonName
+ 2332:d=9  hl=2 l=  50 prim:          PRINTABLESTRING   :Microsoft Windows Hardware Compatibility Publisher
+ 2384:d=6  hl=4 l= 290 cons:       SEQUENCE          
+ 2388:d=7  hl=2 l=  13 cons:        SEQUENCE          
+ 2390:d=8  hl=2 l=   9 prim:         OBJECT            :rsaEncryption
+ 2401:d=8  hl=2 l=   0 prim:         NULL              
+ 2403:d=7  hl=4 l= 271 prim:        BIT STRING        
+ 2678:d=6  hl=4 l= 463 cons:       cont [ 3 ]        
+ 2682:d=7  hl=4 l= 459 cons:        SEQUENCE          
+ 2686:d=8  hl=2 l=  43 cons:         SEQUENCE          
+ 2688:d=9  hl=2 l=   3 prim:          OBJECT            :X509v3 Extended Key Usage
+ 2693:d=9  hl=2 l=  36 prim:          OCTET STRING      [HEX DUMP]:3022060A2B0601040182370A0327060A2B0601040182370A030506082B06010505070303
+ 2731:d=8  hl=2 l=  29 cons:         SEQUENCE          
+ 2733:d=9  hl=2 l=   3 prim:          OBJECT            :X509v3 Subject Key Identifier
+ 2738:d=9  hl=2 l=  22 prim:          OCTET STRING      [HEX DUMP]:0414FDBF203D7470E899802F993662FE57FCC54F1B36
+ 2762:d=8  hl=2 l=  84 cons:         SEQUENCE          
+ 2764:d=9  hl=2 l=   3 prim:          OBJECT            :X509v3 Subject Alternative Name
+ 2769:d=9  hl=2 l=  77 prim:          OCTET STRING      [HEX DUMP]:304BA4493047312D302B060355040B13244D6963726F736F6674204972656C616E64204F7065726174696F6E73204C696D69746564311630140603550405130D3233323832352B353036323434
+ 2848:d=8  hl=2 l=  31 cons:         SEQUENCE          
+ 2850:d=9  hl=2 l=   3 prim:          OBJECT            :X509v3 Authority Key Identifier
+ 2855:d=9  hl=2 l=  24 prim:          OCTET STRING      [HEX DUMP]:301680146171A787AFFF69D521764F52932800BE7912AB84
+ 2881:d=8  hl=2 l= 116 cons:         SEQUENCE          
+ 2883:d=9  hl=2 l=   3 prim:          OBJECT            :X509v3 CRL Distribution Points
+ 2888:d=9  hl=2 l= 109 prim:          OCTET STRING      [HEX DUMP]:306B3069A067A0658663687474703A2F2F7777772E6D6963726F736F66742E636F6D2F706B696F70732F63726C2F4D6963726F736F667425323057696E646F777325323054686972642532305061727479253230436F6D706F6E656E742532304341253230323031322E63726C
+ 2999:d=8  hl=3 l= 129 cons:         SEQUENCE          
+ 3002:d=9  hl=2 l=   8 prim:          OBJECT            :Authority Information Access
+ 3012:d=9  hl=2 l= 117 prim:          OCTET STRING      [HEX DUMP]:3073307106082B060105050730028665687474703A2F2F7777772E6D6963726F736F66742E636F6D2F706B696F70732F63657274732F4D6963726F736F667425323057696E646F777325323054686972642532305061727479253230436F6D706F6E656E742532304341253230323031322E637274
+ 3131:d=8  hl=2 l=  12 cons:         SEQUENCE          
+ 3133:d=9  hl=2 l=   3 prim:          OBJECT            :X509v3 Basic Constraints
+ 3138:d=9  hl=2 l=   1 prim:          BOOLEAN           :255
+ 3141:d=9  hl=2 l=   2 prim:          OCTET STRING      [HEX DUMP]:3000
+ 3145:d=5  hl=2 l=  13 cons:      SEQUENCE          
+ 3147:d=6  hl=2 l=   9 prim:       OBJECT            :sha256WithRSAEncryption
+ 3158:d=6  hl=2 l=   0 prim:       NULL              
+ 3160:d=5  hl=4 l= 257 prim:      BIT STRING        
+ 3421:d=4  hl=4 l=1505 cons:     SEQUENCE          
+ 3425:d=5  hl=4 l= 969 cons:      SEQUENCE          
+ 3429:d=6  hl=2 l=   3 cons:       cont [ 0 ]        
+ 3431:d=7  hl=2 l=   1 prim:        INTEGER           :02
+ 3434:d=6  hl=2 l=  10 prim:       INTEGER           :610BAAC1000000000009
+ 3446:d=6  hl=2 l=  13 cons:       SEQUENCE          
+ 3448:d=7  hl=2 l=   9 prim:        OBJECT            :sha256WithRSAEncryption
+ 3459:d=7  hl=2 l=   0 prim:        NULL              
+ 3461:d=6  hl=3 l= 136 cons:       SEQUENCE          
+ 3464:d=7  hl=2 l=  11 cons:        SET               
+ 3466:d=8  hl=2 l=   9 cons:         SEQUENCE          
+ 3468:d=9  hl=2 l=   3 prim:          OBJECT            :countryName
+ 3473:d=9  hl=2 l=   2 prim:          PRINTABLESTRING   :US
+ 3477:d=7  hl=2 l=  19 cons:        SET               
+ 3479:d=8  hl=2 l=  17 cons:         SEQUENCE          
+ 3481:d=9  hl=2 l=   3 prim:          OBJECT            :stateOrProvinceName
+ 3486:d=9  hl=2 l=  10 prim:          PRINTABLESTRING   :Washington
+ 3498:d=7  hl=2 l=  16 cons:        SET               
+ 3500:d=8  hl=2 l=  14 cons:         SEQUENCE          
+ 3502:d=9  hl=2 l=   3 prim:          OBJECT            :localityName
+ 3507:d=9  hl=2 l=   7 prim:          PRINTABLESTRING   :Redmond
+ 3516:d=7  hl=2 l=  30 cons:        SET               
+ 3518:d=8  hl=2 l=  28 cons:         SEQUENCE          
+ 3520:d=9  hl=2 l=   3 prim:          OBJECT            :organizationName
+ 3525:d=9  hl=2 l=  21 prim:          PRINTABLESTRING   :Microsoft Corporation
+ 3548:d=7  hl=2 l=  50 cons:        SET               
+ 3550:d=8  hl=2 l=  48 cons:         SEQUENCE          
+ 3552:d=9  hl=2 l=   3 prim:          OBJECT            :commonName
+ 3557:d=9  hl=2 l=  41 prim:          PRINTABLESTRING   :Microsoft Root Certificate Authority 2010
+ 3600:d=6  hl=2 l=  30 cons:       SEQUENCE          
+ 3602:d=7  hl=2 l=  13 prim:        UTCTIME           :120418234838Z
+ 3617:d=7  hl=2 l=  13 prim:        UTCTIME           :270418235838Z
+ 3632:d=6  hl=3 l= 142 cons:       SEQUENCE          
+ 3635:d=7  hl=2 l=  11 cons:        SET               
+ 3637:d=8  hl=2 l=   9 cons:         SEQUENCE          
+ 3639:d=9  hl=2 l=   3 prim:          OBJECT            :countryName
+ 3644:d=9  hl=2 l=   2 prim:          PRINTABLESTRING   :US
+ 3648:d=7  hl=2 l=  19 cons:        SET               
+ 3650:d=8  hl=2 l=  17 cons:         SEQUENCE          
+ 3652:d=9  hl=2 l=   3 prim:          OBJECT            :stateOrProvinceName
+ 3657:d=9  hl=2 l=  10 prim:          PRINTABLESTRING   :Washington
+ 3669:d=7  hl=2 l=  16 cons:        SET               
+ 3671:d=8  hl=2 l=  14 cons:         SEQUENCE          
+ 3673:d=9  hl=2 l=   3 prim:          OBJECT            :localityName
+ 3678:d=9  hl=2 l=   7 prim:          PRINTABLESTRING   :Redmond
+ 3687:d=7  hl=2 l=  30 cons:        SET               
+ 3689:d=8  hl=2 l=  28 cons:         SEQUENCE          
+ 3691:d=9  hl=2 l=   3 prim:          OBJECT            :organizationName
+ 3696:d=9  hl=2 l=  21 prim:          PRINTABLESTRING   :Microsoft Corporation
+ 3719:d=7  hl=2 l=  56 cons:        SET               
+ 3721:d=8  hl=2 l=  54 cons:         SEQUENCE          
+ 3723:d=9  hl=2 l=   3 prim:          OBJECT            :commonName
+ 3728:d=9  hl=2 l=  47 prim:          PRINTABLESTRING   :Microsoft Windows Third Party Component CA 2012
+ 3777:d=6  hl=4 l= 290 cons:       SEQUENCE          
+ 3781:d=7  hl=2 l=  13 cons:        SEQUENCE          
+ 3783:d=8  hl=2 l=   9 prim:         OBJECT            :rsaEncryption
+ 3794:d=8  hl=2 l=   0 prim:         NULL              
+ 3796:d=7  hl=4 l= 271 prim:        BIT STRING        
+ 4071:d=6  hl=4 l= 323 cons:       cont [ 3 ]        
+ 4075:d=7  hl=4 l= 319 cons:        SEQUENCE          
+ 4079:d=8  hl=2 l=  16 cons:         SEQUENCE          
+ 4081:d=9  hl=2 l=   9 prim:          OBJECT            :1.3.6.1.4.1.311.21.1
+ 4092:d=9  hl=2 l=   3 prim:          OCTET STRING      [HEX DUMP]:020100
+ 4097:d=8  hl=2 l=  29 cons:         SEQUENCE          
+ 4099:d=9  hl=2 l=   3 prim:          OBJECT            :X509v3 Subject Key Identifier
+ 4104:d=9  hl=2 l=  22 prim:          OCTET STRING      [HEX DUMP]:04146171A787AFFF69D521764F52932800BE7912AB84
+ 4128:d=8  hl=2 l=  25 cons:         SEQUENCE          
+ 4130:d=9  hl=2 l=   9 prim:          OBJECT            :1.3.6.1.4.1.311.20.2
+ 4141:d=9  hl=2 l=  12 prim:          OCTET STRING      [HEX DUMP]:1E0A00530075006200430041
+ 4155:d=8  hl=2 l=  11 cons:         SEQUENCE          
+ 4157:d=9  hl=2 l=   3 prim:          OBJECT            :X509v3 Key Usage
+ 4162:d=9  hl=2 l=   4 prim:          OCTET STRING      [HEX DUMP]:03020186
+ 4168:d=8  hl=2 l=  15 cons:         SEQUENCE          
+ 4170:d=9  hl=2 l=   3 prim:          OBJECT            :X509v3 Basic Constraints
+ 4175:d=9  hl=2 l=   1 prim:          BOOLEAN           :255
+ 4178:d=9  hl=2 l=   5 prim:          OCTET STRING      [HEX DUMP]:30030101FF
+ 4185:d=8  hl=2 l=  31 cons:         SEQUENCE          
+ 4187:d=9  hl=2 l=   3 prim:          OBJECT            :X509v3 Authority Key Identifier
+ 4192:d=9  hl=2 l=  24 prim:          OCTET STRING      [HEX DUMP]:30168014D5F656CB8FE8A25C6268D13D94905BD7CE9A18C4
+ 4218:d=8  hl=2 l=  86 cons:         SEQUENCE          
+ 4220:d=9  hl=2 l=   3 prim:          OBJECT            :X509v3 CRL Distribution Points
+ 4225:d=9  hl=2 l=  79 prim:          OCTET STRING      [HEX DUMP]:304D304BA049A0478645687474703A2F2F63726C2E6D6963726F736F66742E636F6D2F706B692F63726C2F70726F64756374732F4D6963526F6F4365724175745F323031302D30362D32332E63726C
+ 4306:d=8  hl=2 l=  90 cons:         SEQUENCE          
+ 4308:d=9  hl=2 l=   8 prim:          OBJECT            :Authority Information Access
+ 4318:d=9  hl=2 l=  78 prim:          OCTET STRING      [HEX DUMP]:304C304A06082B06010505073002863E687474703A2F2F7777772E6D6963726F736F66742E636F6D2F706B692F63657274732F4D6963526F6F4365724175745F323031302D30362D32332E637274
+ 4398:d=5  hl=2 l=  13 cons:      SEQUENCE          
+ 4400:d=6  hl=2 l=   9 prim:       OBJECT            :sha256WithRSAEncryption
+ 4411:d=6  hl=2 l=   0 prim:       NULL              
+ 4413:d=5  hl=4 l= 513 prim:      BIT STRING        
+ 4930:d=3  hl=4 l=6807 cons:    SET               
+ 4934:d=4  hl=4 l=6803 cons:     SEQUENCE          
+ 4938:d=5  hl=2 l=   1 prim:      INTEGER           :01
+ 4941:d=5  hl=3 l= 166 cons:      SEQUENCE          
+ 4944:d=6  hl=3 l= 142 cons:       SEQUENCE          
+ 4947:d=7  hl=2 l=  11 cons:        SET               
+ 4949:d=8  hl=2 l=   9 cons:         SEQUENCE          
+ 4951:d=9  hl=2 l=   3 prim:          OBJECT            :countryName
+ 4956:d=9  hl=2 l=   2 prim:          PRINTABLESTRING   :US
+ 4960:d=7  hl=2 l=  19 cons:        SET               
+ 4962:d=8  hl=2 l=  17 cons:         SEQUENCE          
+ 4964:d=9  hl=2 l=   3 prim:          OBJECT            :stateOrProvinceName
+ 4969:d=9  hl=2 l=  10 prim:          PRINTABLESTRING   :Washington
+ 4981:d=7  hl=2 l=  16 cons:        SET               
+ 4983:d=8  hl=2 l=  14 cons:         SEQUENCE          
+ 4985:d=9  hl=2 l=   3 prim:          OBJECT            :localityName
+ 4990:d=9  hl=2 l=   7 prim:          PRINTABLESTRING   :Redmond
+ 4999:d=7  hl=2 l=  30 cons:        SET               
+ 5001:d=8  hl=2 l=  28 cons:         SEQUENCE          
+ 5003:d=9  hl=2 l=   3 prim:          OBJECT            :organizationName
+ 5008:d=9  hl=2 l=  21 prim:          PRINTABLESTRING   :Microsoft Corporation
+ 5031:d=7  hl=2 l=  56 cons:        SET               
+ 5033:d=8  hl=2 l=  54 cons:         SEQUENCE          
+ 5035:d=9  hl=2 l=   3 prim:          OBJECT            :commonName
+ 5040:d=9  hl=2 l=  47 prim:          PRINTABLESTRING   :Microsoft Windows Third Party Component CA 2012
+ 5089:d=6  hl=2 l=  19 prim:       INTEGER           :330000013C4A61FB3578D2B6DD00000000013C
+ 5110:d=5  hl=2 l=  13 cons:      SEQUENCE          
+ 5112:d=6  hl=2 l=   9 prim:       OBJECT            :sha256
+ 5123:d=6  hl=2 l=   0 prim:       NULL              
+ 5125:d=5  hl=4 l= 272 cons:      cont [ 0 ]        
+ 5129:d=6  hl=2 l=  24 cons:       SEQUENCE          
+ 5131:d=7  hl=2 l=   9 prim:        OBJECT            :contentType
+ 5142:d=7  hl=2 l=  11 cons:        SET               
+ 5144:d=8  hl=2 l=   9 prim:         OBJECT            :1.3.6.1.4.1.311.10.1
+ 5155:d=6  hl=2 l=  28 cons:       SEQUENCE          
+ 5157:d=7  hl=2 l=  10 prim:        OBJECT            :1.3.6.1.4.1.311.2.1.11
+ 5169:d=7  hl=2 l=  14 cons:        SET               
+ 5171:d=8  hl=2 l=  12 cons:         SEQUENCE          
+ 5173:d=9  hl=2 l=  10 prim:          OBJECT            :Microsoft Individual Code Signing
+ 5185:d=6  hl=2 l=  47 cons:       SEQUENCE          
+ 5187:d=7  hl=2 l=   9 prim:        OBJECT            :messageDigest
+ 5198:d=7  hl=2 l=  34 cons:        SET               
+ 5200:d=8  hl=2 l=  32 prim:         OCTET STRING      [HEX DUMP]:32837E3B8AE15B249AE45CCBBB3C786FDD7D723E3DD2FB842D7A6FE687B3E7F9
+ 5234:d=6  hl=3 l= 164 cons:       SEQUENCE          
+ 5237:d=7  hl=2 l=  10 prim:        OBJECT            :1.3.6.1.4.1.311.2.1.12
+ 5249:d=7  hl=3 l= 149 cons:        SET               
+ 5252:d=8  hl=3 l= 146 cons:         SEQUENCE          
+ 5255:d=9  hl=2 l= 100 cons:          cont [ 0 ]        
+ 5257:d=10 hl=2 l=  98 prim:           cont [ 0 ]        
+ 5357:d=9  hl=2 l=  42 cons:          cont [ 1 ]        
+ 5359:d=10 hl=2 l=  40 prim:           cont [ 0 ]        
+ 5401:d=5  hl=2 l=  13 cons:      SEQUENCE          
+ 5403:d=6  hl=2 l=   9 prim:       OBJECT            :rsaEncryption
+ 5414:d=6  hl=2 l=   0 prim:       NULL              
+ 5416:d=5  hl=4 l= 256 prim:      OCTET STRING      [HEX DUMP]:7A4760531BD8697D40387635920C15E00B610C3C3EFB23D520264C4A244C940379CB7726B84235F8AE148F3E0956D2D95B3B6668565BF56782E1F3FF377C7419156F2F770AAD816B98B746657597398A72A03F40F040B16C3773A15C315880E9B266D9C4E579C1E66FB9EEC3101A5AC893D0417035225828A99D86A08D5EBE65250071AF1C6FD7DDB9EC90B205627A8C75C2A07385CC06C771EDE920177A8C475575A2272DBFE79B96F14DBE99F512C755FBC0E80903953BF100953E86D667224ED127851CF7005FF147082F78DCEB0BCB2A12F0B7928926A7D8ED24E97C021C547A8FC4C10BC7EE6041CAAB88A2CBA4D937DE89235E1BFECBA5A75F37D29955
+ 5676:d=5  hl=4 l=6061 cons:      cont [ 1 ]        
+ 5680:d=6  hl=4 l=6057 cons:       SEQUENCE          
+ 5684:d=7  hl=2 l=  10 prim:        OBJECT            :1.3.6.1.4.1.311.3.3.1
+ 5696:d=7  hl=4 l=6041 cons:        SET               
+ 5700:d=8  hl=4 l=6037 cons:         SEQUENCE          
+ 5704:d=9  hl=2 l=   9 prim:          OBJECT            :pkcs7-signedData
+ 5715:d=9  hl=4 l=6022 cons:          cont [ 0 ]        
+ 5719:d=10 hl=4 l=6018 cons:           SEQUENCE          
+ 5723:d=11 hl=2 l=   1 prim:            INTEGER           :03
+ 5726:d=11 hl=2 l=  15 cons:            SET               
+ 5728:d=12 hl=2 l=  13 cons:             SEQUENCE          
+ 5730:d=13 hl=2 l=   9 prim:              OBJECT            :sha256
+ 5741:d=13 hl=2 l=   0 prim:              NULL              
+ 5743:d=11 hl=4 l= 346 cons:            SEQUENCE          
+ 5747:d=12 hl=2 l=  11 prim:             OBJECT            :id-smime-ct-TSTInfo
+ 5760:d=12 hl=4 l= 329 cons:             cont [ 0 ]        
+ 5764:d=13 hl=4 l= 325 prim:              OCTET STRING      [HEX DUMP]:30820141020101060A2B0601040184590A03013031300D060960864801650304020105000420617BCBA0680F54EC595F680F1206FE371F2D2EC7484A774E2FB492A2967D8DF202066A354BC7CF84181332303236303632353131343231392E3930345A3004800201F4A081D9A481D63081D3310B3009060355040613025553311330110603550408130A57617368696E67746F6E3110300E060355040713075265646D6F6E64311E301C060355040A13154D6963726F736F667420436F72706F726174696F6E312D302B060355040B13244D6963726F736F6674204972656C616E64204F7065726174696F6E73204C696D6974656431273025060355040B131E6E536869656C64205453532045534E3A343031412D303545302D44393437312530230603550403131C4D6963726F736F66742054696D652D5374616D702053657276696365
+ 6093:d=11 hl=4 l=4603 cons:            cont [ 0 ]        
+ 6097:d=12 hl=4 l=1832 cons:             SEQUENCE          
+ 6101:d=13 hl=4 l=1296 cons:              SEQUENCE          
+ 6105:d=14 hl=2 l=   3 cons:               cont [ 0 ]        
+ 6107:d=15 hl=2 l=   1 prim:                INTEGER           :02
+ 6110:d=14 hl=2 l=  19 prim:               INTEGER           :33000002195EB2D85475F4B18D000100000219
+ 6131:d=14 hl=2 l=  13 cons:               SEQUENCE          
+ 6133:d=15 hl=2 l=   9 prim:                OBJECT            :sha256WithRSAEncryption
+ 6144:d=15 hl=2 l=   0 prim:                NULL              
+ 6146:d=14 hl=2 l= 124 cons:               SEQUENCE          
+ 6148:d=15 hl=2 l=  11 cons:                SET               
+ 6150:d=16 hl=2 l=   9 cons:                 SEQUENCE          
+ 6152:d=17 hl=2 l=   3 prim:                  OBJECT            :countryName
+ 6157:d=17 hl=2 l=   2 prim:                  PRINTABLESTRING   :US
+ 6161:d=15 hl=2 l=  19 cons:                SET               
+ 6163:d=16 hl=2 l=  17 cons:                 SEQUENCE          
+ 6165:d=17 hl=2 l=   3 prim:                  OBJECT            :stateOrProvinceName
+ 6170:d=17 hl=2 l=  10 prim:                  PRINTABLESTRING   :Washington
+ 6182:d=15 hl=2 l=  16 cons:                SET               
+ 6184:d=16 hl=2 l=  14 cons:                 SEQUENCE          
+ 6186:d=17 hl=2 l=   3 prim:                  OBJECT            :localityName
+ 6191:d=17 hl=2 l=   7 prim:                  PRINTABLESTRING   :Redmond
+ 6200:d=15 hl=2 l=  30 cons:                SET               
+ 6202:d=16 hl=2 l=  28 cons:                 SEQUENCE          
+ 6204:d=17 hl=2 l=   3 prim:                  OBJECT            :organizationName
+ 6209:d=17 hl=2 l=  21 prim:                  PRINTABLESTRING   :Microsoft Corporation
+ 6232:d=15 hl=2 l=  38 cons:                SET               
+ 6234:d=16 hl=2 l=  36 cons:                 SEQUENCE          
+ 6236:d=17 hl=2 l=   3 prim:                  OBJECT            :commonName
+ 6241:d=17 hl=2 l=  29 prim:                  PRINTABLESTRING   :Microsoft Time-Stamp PCA 2010
+ 6272:d=14 hl=2 l=  30 cons:               SEQUENCE          
+ 6274:d=15 hl=2 l=  13 prim:                UTCTIME           :250814184826Z
+ 6289:d=15 hl=2 l=  13 prim:                UTCTIME           :261113184826Z
+ 6304:d=14 hl=3 l= 211 cons:               SEQUENCE          
+ 6307:d=15 hl=2 l=  11 cons:                SET               
+ 6309:d=16 hl=2 l=   9 cons:                 SEQUENCE          
+ 6311:d=17 hl=2 l=   3 prim:                  OBJECT            :countryName
+ 6316:d=17 hl=2 l=   2 prim:                  PRINTABLESTRING   :US
+ 6320:d=15 hl=2 l=  19 cons:                SET               
+ 6322:d=16 hl=2 l=  17 cons:                 SEQUENCE          
+ 6324:d=17 hl=2 l=   3 prim:                  OBJECT            :stateOrProvinceName
+ 6329:d=17 hl=2 l=  10 prim:                  PRINTABLESTRING   :Washington
+ 6341:d=15 hl=2 l=  16 cons:                SET               
+ 6343:d=16 hl=2 l=  14 cons:                 SEQUENCE          
+ 6345:d=17 hl=2 l=   3 prim:                  OBJECT            :localityName
+ 6350:d=17 hl=2 l=   7 prim:                  PRINTABLESTRING   :Redmond
+ 6359:d=15 hl=2 l=  30 cons:                SET               
+ 6361:d=16 hl=2 l=  28 cons:                 SEQUENCE          
+ 6363:d=17 hl=2 l=   3 prim:                  OBJECT            :organizationName
+ 6368:d=17 hl=2 l=  21 prim:                  PRINTABLESTRING   :Microsoft Corporation
+ 6391:d=15 hl=2 l=  45 cons:                SET               
+ 6393:d=16 hl=2 l=  43 cons:                 SEQUENCE          
+ 6395:d=17 hl=2 l=   3 prim:                  OBJECT            :organizationalUnitName
+ 6400:d=17 hl=2 l=  36 prim:                  PRINTABLESTRING   :Microsoft Ireland Operations Limited
+ 6438:d=15 hl=2 l=  39 cons:                SET               
+ 6440:d=16 hl=2 l=  37 cons:                 SEQUENCE          
+ 6442:d=17 hl=2 l=   3 prim:                  OBJECT            :organizationalUnitName
+ 6447:d=17 hl=2 l=  30 prim:                  PRINTABLESTRING   :nShield TSS ESN:401A-05E0-D947
+ 6479:d=15 hl=2 l=  37 cons:                SET               
+ 6481:d=16 hl=2 l=  35 cons:                 SEQUENCE          
+ 6483:d=17 hl=2 l=   3 prim:                  OBJECT            :commonName
+ 6488:d=17 hl=2 l=  28 prim:                  PRINTABLESTRING   :Microsoft Time-Stamp Service
+ 6518:d=14 hl=4 l= 546 cons:               SEQUENCE          
+ 6522:d=15 hl=2 l=  13 cons:                SEQUENCE          
+ 6524:d=16 hl=2 l=   9 prim:                 OBJECT            :rsaEncryption
+ 6535:d=16 hl=2 l=   0 prim:                 NULL              
+ 6537:d=15 hl=4 l= 527 prim:                BIT STRING        
+ 7068:d=14 hl=4 l= 329 cons:               cont [ 3 ]        
+ 7072:d=15 hl=4 l= 325 cons:                SEQUENCE          
+ 7076:d=16 hl=2 l=  29 cons:                 SEQUENCE          
+ 7078:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 Subject Key Identifier
+ 7083:d=17 hl=2 l=  22 prim:                  OCTET STRING      [HEX DUMP]:04148068EA391D66AD373A999F5205D5F703EA7AF721
+ 7107:d=16 hl=2 l=  31 cons:                 SEQUENCE          
+ 7109:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 Authority Key Identifier
+ 7114:d=17 hl=2 l=  24 prim:                  OCTET STRING      [HEX DUMP]:301680149FA7155D005E625D83F4E5D265A71B533519E972
+ 7140:d=16 hl=2 l=  95 cons:                 SEQUENCE          
+ 7142:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 CRL Distribution Points
+ 7147:d=17 hl=2 l=  88 prim:                  OCTET STRING      [HEX DUMP]:30563054A052A050864E687474703A2F2F7777772E6D6963726F736F66742E636F6D2F706B696F70732F63726C2F4D6963726F736F667425323054696D652D5374616D70253230504341253230323031302831292E63726C
+ 7237:d=16 hl=2 l= 108 cons:                 SEQUENCE          
+ 7239:d=17 hl=2 l=   8 prim:                  OBJECT            :Authority Information Access
+ 7249:d=17 hl=2 l=  96 prim:                  OCTET STRING      [HEX DUMP]:305E305C06082B060105050730028650687474703A2F2F7777772E6D6963726F736F66742E636F6D2F706B696F70732F63657274732F4D6963726F736F667425323054696D652D5374616D70253230504341253230323031302831292E637274
+ 7347:d=16 hl=2 l=  12 cons:                 SEQUENCE          
+ 7349:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 Basic Constraints
+ 7354:d=17 hl=2 l=   1 prim:                  BOOLEAN           :255
+ 7357:d=17 hl=2 l=   2 prim:                  OCTET STRING      [HEX DUMP]:3000
+ 7361:d=16 hl=2 l=  22 cons:                 SEQUENCE          
+ 7363:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 Extended Key Usage
+ 7368:d=17 hl=2 l=   1 prim:                  BOOLEAN           :255
+ 7371:d=17 hl=2 l=  12 prim:                  OCTET STRING      [HEX DUMP]:300A06082B06010505070308
+ 7385:d=16 hl=2 l=  14 cons:                 SEQUENCE          
+ 7387:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 Key Usage
+ 7392:d=17 hl=2 l=   1 prim:                  BOOLEAN           :255
+ 7395:d=17 hl=2 l=   4 prim:                  OCTET STRING      [HEX DUMP]:03020780
+ 7401:d=13 hl=2 l=  13 cons:              SEQUENCE          
+ 7403:d=14 hl=2 l=   9 prim:               OBJECT            :sha256WithRSAEncryption
+ 7414:d=14 hl=2 l=   0 prim:               NULL              
+ 7416:d=13 hl=4 l= 513 prim:              BIT STRING        
+ 7933:d=12 hl=4 l=1905 cons:             SEQUENCE          
+ 7937:d=13 hl=4 l=1369 cons:              SEQUENCE          
+ 7941:d=14 hl=2 l=   3 cons:               cont [ 0 ]        
+ 7943:d=15 hl=2 l=   1 prim:                INTEGER           :02
+ 7946:d=14 hl=2 l=  19 prim:               INTEGER           :3300000015C5E76B9E029B4999000000000015
+ 7967:d=14 hl=2 l=  13 cons:               SEQUENCE          
+ 7969:d=15 hl=2 l=   9 prim:                OBJECT            :sha256WithRSAEncryption
+ 7980:d=15 hl=2 l=   0 prim:                NULL              
+ 7982:d=14 hl=3 l= 136 cons:               SEQUENCE          
+ 7985:d=15 hl=2 l=  11 cons:                SET               
+ 7987:d=16 hl=2 l=   9 cons:                 SEQUENCE          
+ 7989:d=17 hl=2 l=   3 prim:                  OBJECT            :countryName
+ 7994:d=17 hl=2 l=   2 prim:                  PRINTABLESTRING   :US
+ 7998:d=15 hl=2 l=  19 cons:                SET               
+ 8000:d=16 hl=2 l=  17 cons:                 SEQUENCE          
+ 8002:d=17 hl=2 l=   3 prim:                  OBJECT            :stateOrProvinceName
+ 8007:d=17 hl=2 l=  10 prim:                  PRINTABLESTRING   :Washington
+ 8019:d=15 hl=2 l=  16 cons:                SET               
+ 8021:d=16 hl=2 l=  14 cons:                 SEQUENCE          
+ 8023:d=17 hl=2 l=   3 prim:                  OBJECT            :localityName
+ 8028:d=17 hl=2 l=   7 prim:                  PRINTABLESTRING   :Redmond
+ 8037:d=15 hl=2 l=  30 cons:                SET               
+ 8039:d=16 hl=2 l=  28 cons:                 SEQUENCE          
+ 8041:d=17 hl=2 l=   3 prim:                  OBJECT            :organizationName
+ 8046:d=17 hl=2 l=  21 prim:                  PRINTABLESTRING   :Microsoft Corporation
+ 8069:d=15 hl=2 l=  50 cons:                SET               
+ 8071:d=16 hl=2 l=  48 cons:                 SEQUENCE          
+ 8073:d=17 hl=2 l=   3 prim:                  OBJECT            :commonName
+ 8078:d=17 hl=2 l=  41 prim:                  PRINTABLESTRING   :Microsoft Root Certificate Authority 2010
+ 8121:d=14 hl=2 l=  30 cons:               SEQUENCE          
+ 8123:d=15 hl=2 l=  13 prim:                UTCTIME           :210930182225Z
+ 8138:d=15 hl=2 l=  13 prim:                UTCTIME           :300930183225Z
+ 8153:d=14 hl=2 l= 124 cons:               SEQUENCE          
+ 8155:d=15 hl=2 l=  11 cons:                SET               
+ 8157:d=16 hl=2 l=   9 cons:                 SEQUENCE          
+ 8159:d=17 hl=2 l=   3 prim:                  OBJECT            :countryName
+ 8164:d=17 hl=2 l=   2 prim:                  PRINTABLESTRING   :US
+ 8168:d=15 hl=2 l=  19 cons:                SET               
+ 8170:d=16 hl=2 l=  17 cons:                 SEQUENCE          
+ 8172:d=17 hl=2 l=   3 prim:                  OBJECT            :stateOrProvinceName
+ 8177:d=17 hl=2 l=  10 prim:                  PRINTABLESTRING   :Washington
+ 8189:d=15 hl=2 l=  16 cons:                SET               
+ 8191:d=16 hl=2 l=  14 cons:                 SEQUENCE          
+ 8193:d=17 hl=2 l=   3 prim:                  OBJECT            :localityName
+ 8198:d=17 hl=2 l=   7 prim:                  PRINTABLESTRING   :Redmond
+ 8207:d=15 hl=2 l=  30 cons:                SET               
+ 8209:d=16 hl=2 l=  28 cons:                 SEQUENCE          
+ 8211:d=17 hl=2 l=   3 prim:                  OBJECT            :organizationName
+ 8216:d=17 hl=2 l=  21 prim:                  PRINTABLESTRING   :Microsoft Corporation
+ 8239:d=15 hl=2 l=  38 cons:                SET               
+ 8241:d=16 hl=2 l=  36 cons:                 SEQUENCE          
+ 8243:d=17 hl=2 l=   3 prim:                  OBJECT            :commonName
+ 8248:d=17 hl=2 l=  29 prim:                  PRINTABLESTRING   :Microsoft Time-Stamp PCA 2010
+ 8279:d=14 hl=4 l= 546 cons:               SEQUENCE          
+ 8283:d=15 hl=2 l=  13 cons:                SEQUENCE          
+ 8285:d=16 hl=2 l=   9 prim:                 OBJECT            :rsaEncryption
+ 8296:d=16 hl=2 l=   0 prim:                 NULL              
+ 8298:d=15 hl=4 l= 527 prim:                BIT STRING        
+ 8829:d=14 hl=4 l= 477 cons:               cont [ 3 ]        
+ 8833:d=15 hl=4 l= 473 cons:                SEQUENCE          
+ 8837:d=16 hl=2 l=  18 cons:                 SEQUENCE          
+ 8839:d=17 hl=2 l=   9 prim:                  OBJECT            :1.3.6.1.4.1.311.21.1
+ 8850:d=17 hl=2 l=   5 prim:                  OCTET STRING      [HEX DUMP]:0203010001
+ 8857:d=16 hl=2 l=  35 cons:                 SEQUENCE          
+ 8859:d=17 hl=2 l=   9 prim:                  OBJECT            :1.3.6.1.4.1.311.21.2
+ 8870:d=17 hl=2 l=  22 prim:                  OCTET STRING      [HEX DUMP]:04142AA752FE64C49ABE82913C463529CF10FF2F04EE
+ 8894:d=16 hl=2 l=  29 cons:                 SEQUENCE          
+ 8896:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 Subject Key Identifier
+ 8901:d=17 hl=2 l=  22 prim:                  OCTET STRING      [HEX DUMP]:04149FA7155D005E625D83F4E5D265A71B533519E972
+ 8925:d=16 hl=2 l=  92 cons:                 SEQUENCE          
+ 8927:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 Certificate Policies
+ 8932:d=17 hl=2 l=  85 prim:                  OCTET STRING      [HEX DUMP]:30533051060C2B0601040182374C837D01013041303F06082B060105050702011633687474703A2F2F7777772E6D6963726F736F66742E636F6D2F706B696F70732F446F63732F5265706F7369746F72792E68746D
+ 9019:d=16 hl=2 l=  19 cons:                 SEQUENCE          
+ 9021:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 Extended Key Usage
+ 9026:d=17 hl=2 l=  12 prim:                  OCTET STRING      [HEX DUMP]:300A06082B06010505070308
+ 9040:d=16 hl=2 l=  25 cons:                 SEQUENCE          
+ 9042:d=17 hl=2 l=   9 prim:                  OBJECT            :1.3.6.1.4.1.311.20.2
+ 9053:d=17 hl=2 l=  12 prim:                  OCTET STRING      [HEX DUMP]:1E0A00530075006200430041
+ 9067:d=16 hl=2 l=  11 cons:                 SEQUENCE          
+ 9069:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 Key Usage
+ 9074:d=17 hl=2 l=   4 prim:                  OCTET STRING      [HEX DUMP]:03020186
+ 9080:d=16 hl=2 l=  15 cons:                 SEQUENCE          
+ 9082:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 Basic Constraints
+ 9087:d=17 hl=2 l=   1 prim:                  BOOLEAN           :255
+ 9090:d=17 hl=2 l=   5 prim:                  OCTET STRING      [HEX DUMP]:30030101FF
+ 9097:d=16 hl=2 l=  31 cons:                 SEQUENCE          
+ 9099:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 Authority Key Identifier
+ 9104:d=17 hl=2 l=  24 prim:                  OCTET STRING      [HEX DUMP]:30168014D5F656CB8FE8A25C6268D13D94905BD7CE9A18C4
+ 9130:d=16 hl=2 l=  86 cons:                 SEQUENCE          
+ 9132:d=17 hl=2 l=   3 prim:                  OBJECT            :X509v3 CRL Distribution Points
+ 9137:d=17 hl=2 l=  79 prim:                  OCTET STRING      [HEX DUMP]:304D304BA049A0478645687474703A2F2F63726C2E6D6963726F736F66742E636F6D2F706B692F63726C2F70726F64756374732F4D6963526F6F4365724175745F323031302D30362D32332E63726C
+ 9218:d=16 hl=2 l=  90 cons:                 SEQUENCE          
+ 9220:d=17 hl=2 l=   8 prim:                  OBJECT            :Authority Information Access
+ 9230:d=17 hl=2 l=  78 prim:                  OCTET STRING      [HEX DUMP]:304C304A06082B06010505073002863E687474703A2F2F7777772E6D6963726F736F66742E636F6D2F706B692F63657274732F4D6963526F6F4365724175745F323031302D30362D32332E637274
+ 9310:d=13 hl=2 l=  13 cons:              SEQUENCE          
+ 9312:d=14 hl=2 l=   9 prim:               OBJECT            :sha256WithRSAEncryption
+ 9323:d=14 hl=2 l=   0 prim:               NULL              
+ 9325:d=13 hl=4 l= 513 prim:              BIT STRING        
+ 9842:d=12 hl=4 l= 854 cons:             cont [ 1 ]        
+ 9846:d=13 hl=4 l= 574 cons:              SEQUENCE          
+ 9850:d=14 hl=2 l=   1 prim:               INTEGER           :01
+ 9853:d=14 hl=4 l= 257 cons:               SEQUENCE          
+ 9857:d=15 hl=3 l= 217 cons:                cont [ 1 ]        
+ 9860:d=16 hl=3 l= 214 cons:                 cont [ 4 ]        
+ 9863:d=17 hl=3 l= 211 cons:                  SEQUENCE          
+ 9866:d=18 hl=2 l=  11 cons:                   SET               
+ 9868:d=19 hl=2 l=   9 cons:                    SEQUENCE          
+ 9870:d=20 hl=2 l=   3 prim:                     OBJECT            :countryName
+ 9875:d=20 hl=2 l=   2 prim:                     PRINTABLESTRING   :US
+ 9879:d=18 hl=2 l=  19 cons:                   SET               
+ 9881:d=19 hl=2 l=  17 cons:                    SEQUENCE          
+ 9883:d=20 hl=2 l=   3 prim:                     OBJECT            :stateOrProvinceName
+ 9888:d=20 hl=2 l=  10 prim:                     PRINTABLESTRING   :Washington
+ 9900:d=18 hl=2 l=  16 cons:                   SET               
+ 9902:d=19 hl=2 l=  14 cons:                    SEQUENCE          
+ 9904:d=20 hl=2 l=   3 prim:                     OBJECT            :localityName
+ 9909:d=20 hl=2 l=   7 prim:                     PRINTABLESTRING   :Redmond
+ 9918:d=18 hl=2 l=  30 cons:                   SET               
+ 9920:d=19 hl=2 l=  28 cons:                    SEQUENCE          
+ 9922:d=20 hl=2 l=   3 prim:                     OBJECT            :organizationName
+ 9927:d=20 hl=2 l=  21 prim:                     PRINTABLESTRING   :Microsoft Corporation
+ 9950:d=18 hl=2 l=  45 cons:                   SET               
+ 9952:d=19 hl=2 l=  43 cons:                    SEQUENCE          
+ 9954:d=20 hl=2 l=   3 prim:                     OBJECT            :organizationalUnitName
+ 9959:d=20 hl=2 l=  36 prim:                     PRINTABLESTRING   :Microsoft Ireland Operations Limited
+ 9997:d=18 hl=2 l=  39 cons:                   SET               
+ 9999:d=19 hl=2 l=  37 cons:                    SEQUENCE          
+10001:d=20 hl=2 l=   3 prim:                     OBJECT            :organizationalUnitName
+10006:d=20 hl=2 l=  30 prim:                     PRINTABLESTRING   :nShield TSS ESN:401A-05E0-D947
+10038:d=18 hl=2 l=  37 cons:                   SET               
+10040:d=19 hl=2 l=  35 cons:                    SEQUENCE          
+10042:d=20 hl=2 l=   3 prim:                     OBJECT            :commonName
+10047:d=20 hl=2 l=  28 prim:                     PRINTABLESTRING   :Microsoft Time-Stamp Service
+10077:d=15 hl=2 l=  35 cons:                cont [ 2 ]        
+10079:d=16 hl=2 l=   1 prim:                 ENUMERATED        :01
+10082:d=16 hl=2 l=   7 cons:                 SEQUENCE          
+10084:d=17 hl=2 l=   5 prim:                  OBJECT            :sha1
+10091:d=16 hl=2 l=  21 prim:                 BIT STRING        
+10114:d=14 hl=3 l= 131 cons:               cont [ 0 ]        
+10117:d=15 hl=3 l= 128 cons:                SEQUENCE          
+10120:d=16 hl=2 l= 126 cons:                 cont [ 4 ]        
+10122:d=17 hl=2 l= 124 cons:                  SEQUENCE          
+10124:d=18 hl=2 l=  11 cons:                   SET               
+10126:d=19 hl=2 l=   9 cons:                    SEQUENCE          
+10128:d=20 hl=2 l=   3 prim:                     OBJECT            :countryName
+10133:d=20 hl=2 l=   2 prim:                     PRINTABLESTRING   :US
+10137:d=18 hl=2 l=  19 cons:                   SET               
+10139:d=19 hl=2 l=  17 cons:                    SEQUENCE          
+10141:d=20 hl=2 l=   3 prim:                     OBJECT            :stateOrProvinceName
+10146:d=20 hl=2 l=  10 prim:                     PRINTABLESTRING   :Washington
+10158:d=18 hl=2 l=  16 cons:                   SET               
+10160:d=19 hl=2 l=  14 cons:                    SEQUENCE          
+10162:d=20 hl=2 l=   3 prim:                     OBJECT            :localityName
+10167:d=20 hl=2 l=   7 prim:                     PRINTABLESTRING   :Redmond
+10176:d=18 hl=2 l=  30 cons:                   SET               
+10178:d=19 hl=2 l=  28 cons:                    SEQUENCE          
+10180:d=20 hl=2 l=   3 prim:                     OBJECT            :organizationName
+10185:d=20 hl=2 l=  21 prim:                     PRINTABLESTRING   :Microsoft Corporation
+10208:d=18 hl=2 l=  38 cons:                   SET               
+10210:d=19 hl=2 l=  36 cons:                    SEQUENCE          
+10212:d=20 hl=2 l=   3 prim:                     OBJECT            :commonName
+10217:d=20 hl=2 l=  29 prim:                     PRINTABLESTRING   :Microsoft Time-Stamp PCA 2010
+10248:d=14 hl=2 l=  13 cons:               SEQUENCE          
+10250:d=15 hl=2 l=   9 prim:                OBJECT            :sha256WithRSAEncryption
+10261:d=15 hl=2 l=   0 prim:                NULL              
+10263:d=14 hl=2 l=   5 prim:               INTEGER           :EDE70A26
+10270:d=14 hl=2 l=  34 cons:               SEQUENCE          
+10272:d=15 hl=2 l=  15 prim:                GENERALIZEDTIME   :20260625020006Z
+10289:d=15 hl=2 l=  15 prim:                GENERALIZEDTIME   :20260626020006Z
+10306:d=14 hl=2 l= 116 cons:               SEQUENCE          
+10308:d=15 hl=2 l=  58 cons:                SEQUENCE          
+10310:d=16 hl=2 l=  10 prim:                 OBJECT            :1.3.6.1.4.1.601.10.4.1
+10322:d=16 hl=2 l=  44 cons:                 SET               
+10324:d=17 hl=2 l=  42 cons:                  SEQUENCE          
+10326:d=18 hl=2 l=  10 cons:                   SEQUENCE          
+10328:d=19 hl=2 l=   5 prim:                    INTEGER           :EDE70A26
+10335:d=19 hl=2 l=   1 prim:                    INTEGER           :00
+10338:d=18 hl=2 l=   7 cons:                   SEQUENCE          
+10340:d=19 hl=2 l=   1 prim:                    INTEGER           :00
+10343:d=19 hl=2 l=   2 prim:                    INTEGER           :066A
+10347:d=18 hl=2 l=   7 cons:                   SEQUENCE          
+10349:d=19 hl=2 l=   1 prim:                    INTEGER           :00
+10352:d=19 hl=2 l=   2 prim:                    INTEGER           :1284
+10356:d=18 hl=2 l=  10 cons:                   SEQUENCE          
+10358:d=19 hl=2 l=   5 prim:                    INTEGER           :EDE85BA6
+10365:d=19 hl=2 l=   1 prim:                    INTEGER           :00
+10368:d=15 hl=2 l=  54 cons:                SEQUENCE          
+10370:d=16 hl=2 l=  10 prim:                 OBJECT            :1.3.6.1.4.1.601.10.4.2
+10382:d=16 hl=2 l=  40 cons:                 SET               
+10384:d=17 hl=2 l=  38 cons:                  SEQUENCE          
+10386:d=18 hl=2 l=  12 cons:                   SEQUENCE          
+10388:d=19 hl=2 l=  10 prim:                    OBJECT            :1.3.6.1.4.1.601.10.3.2
+10400:d=18 hl=2 l=  10 cons:                   cont [ 0 ]        
+10402:d=19 hl=2 l=   8 cons:                    SEQUENCE          
+10404:d=20 hl=2 l=   1 prim:                     INTEGER           :00
+10407:d=20 hl=2 l=   3 prim:                     INTEGER           :07A120
+10412:d=18 hl=2 l=  10 cons:                   cont [ 1 ]        
+10414:d=19 hl=2 l=   8 cons:                    SEQUENCE          
+10416:d=20 hl=2 l=   1 prim:                     INTEGER           :00
+10419:d=20 hl=2 l=   3 prim:                     INTEGER           :0186A0
+10424:d=13 hl=2 l=  13 cons:              SEQUENCE          
+10426:d=14 hl=2 l=   9 prim:               OBJECT            :sha256WithRSAEncryption
+10437:d=14 hl=2 l=   0 prim:               NULL              
+10439:d=13 hl=4 l= 257 prim:              BIT STRING        
+10700:d=11 hl=4 l=1037 cons:            SET               
+10704:d=12 hl=4 l=1033 cons:             SEQUENCE          
+10708:d=13 hl=2 l=   1 prim:              INTEGER           :01
+10711:d=13 hl=3 l= 147 cons:              SEQUENCE          
+10714:d=14 hl=2 l= 124 cons:               SEQUENCE          
+10716:d=15 hl=2 l=  11 cons:                SET               
+10718:d=16 hl=2 l=   9 cons:                 SEQUENCE          
+10720:d=17 hl=2 l=   3 prim:                  OBJECT            :countryName
+10725:d=17 hl=2 l=   2 prim:                  PRINTABLESTRING   :US
+10729:d=15 hl=2 l=  19 cons:                SET               
+10731:d=16 hl=2 l=  17 cons:                 SEQUENCE          
+10733:d=17 hl=2 l=   3 prim:                  OBJECT            :stateOrProvinceName
+10738:d=17 hl=2 l=  10 prim:                  PRINTABLESTRING   :Washington
+10750:d=15 hl=2 l=  16 cons:                SET               
+10752:d=16 hl=2 l=  14 cons:                 SEQUENCE          
+10754:d=17 hl=2 l=   3 prim:                  OBJECT            :localityName
+10759:d=17 hl=2 l=   7 prim:                  PRINTABLESTRING   :Redmond
+10768:d=15 hl=2 l=  30 cons:                SET               
+10770:d=16 hl=2 l=  28 cons:                 SEQUENCE          
+10772:d=17 hl=2 l=   3 prim:                  OBJECT            :organizationName
+10777:d=17 hl=2 l=  21 prim:                  PRINTABLESTRING   :Microsoft Corporation
+10800:d=15 hl=2 l=  38 cons:                SET               
+10802:d=16 hl=2 l=  36 cons:                 SEQUENCE          
+10804:d=17 hl=2 l=   3 prim:                  OBJECT            :commonName
+10809:d=17 hl=2 l=  29 prim:                  PRINTABLESTRING   :Microsoft Time-Stamp PCA 2010
+10840:d=14 hl=2 l=  19 prim:               INTEGER           :33000002195EB2D85475F4B18D000100000219
+10861:d=13 hl=2 l=  13 cons:              SEQUENCE          
+10863:d=14 hl=2 l=   9 prim:               OBJECT            :sha256
+10874:d=14 hl=2 l=   0 prim:               NULL              
+10876:d=13 hl=4 l= 330 cons:              cont [ 0 ]        
+10880:d=14 hl=2 l=  26 cons:               SEQUENCE          
+10882:d=15 hl=2 l=   9 prim:                OBJECT            :contentType
+10893:d=15 hl=2 l=  13 cons:                SET               
+10895:d=16 hl=2 l=  11 prim:                 OBJECT            :id-smime-ct-TSTInfo
+10908:d=14 hl=2 l=  47 cons:               SEQUENCE          
+10910:d=15 hl=2 l=   9 prim:                OBJECT            :messageDigest
+10921:d=15 hl=2 l=  34 cons:                SET               
+10923:d=16 hl=2 l=  32 prim:                 OCTET STRING      [HEX DUMP]:0116CE333A956A18CB545ABF0C8A03EAA8F062571E0872372B2C3B9EC83A05A1
+10957:d=14 hl=3 l= 250 cons:               SEQUENCE          
+10960:d=15 hl=2 l=  11 prim:                OBJECT            :id-smime-aa-signingCertificateV2
+10973:d=15 hl=3 l= 234 cons:                SET               
+10976:d=16 hl=3 l= 231 cons:                 SEQUENCE          
+10979:d=17 hl=3 l= 228 cons:                  SEQUENCE          
+10982:d=18 hl=3 l= 189 cons:                   SEQUENCE          
+10985:d=19 hl=2 l=  32 prim:                    OCTET STRING      [HEX DUMP]:DC917EB7DC4D72D44177D95D7CCD072BB208F323DFB72DEEE696F93639E6ED86
+11019:d=19 hl=3 l= 152 cons:                    SEQUENCE          
+11022:d=20 hl=3 l= 128 cons:                     SEQUENCE          
+11025:d=21 hl=2 l= 126 cons:                      cont [ 4 ]        
+11027:d=22 hl=2 l= 124 cons:                       SEQUENCE          
+11029:d=23 hl=2 l=  11 cons:                        SET               
+11031:d=24 hl=2 l=   9 cons:                         SEQUENCE          
+11033:d=25 hl=2 l=   3 prim:                          OBJECT            :countryName
+11038:d=25 hl=2 l=   2 prim:                          PRINTABLESTRING   :US
+11042:d=23 hl=2 l=  19 cons:                        SET               
+11044:d=24 hl=2 l=  17 cons:                         SEQUENCE          
+11046:d=25 hl=2 l=   3 prim:                          OBJECT            :stateOrProvinceName
+11051:d=25 hl=2 l=  10 prim:                          PRINTABLESTRING   :Washington
+11063:d=23 hl=2 l=  16 cons:                        SET               
+11065:d=24 hl=2 l=  14 cons:                         SEQUENCE          
+11067:d=25 hl=2 l=   3 prim:                          OBJECT            :localityName
+11072:d=25 hl=2 l=   7 prim:                          PRINTABLESTRING   :Redmond
+11081:d=23 hl=2 l=  30 cons:                        SET               
+11083:d=24 hl=2 l=  28 cons:                         SEQUENCE          
+11085:d=25 hl=2 l=   3 prim:                          OBJECT            :organizationName
+11090:d=25 hl=2 l=  21 prim:                          PRINTABLESTRING   :Microsoft Corporation
+11113:d=23 hl=2 l=  38 cons:                        SET               
+11115:d=24 hl=2 l=  36 cons:                         SEQUENCE          
+11117:d=25 hl=2 l=   3 prim:                          OBJECT            :commonName
+11122:d=25 hl=2 l=  29 prim:                          PRINTABLESTRING   :Microsoft Time-Stamp PCA 2010
+11153:d=20 hl=2 l=  19 prim:                     INTEGER           :33000002195EB2D85475F4B18D000100000219
+11174:d=18 hl=2 l=  34 cons:                   SEQUENCE          
+11176:d=19 hl=2 l=  32 prim:                    OCTET STRING      [HEX DUMP]:F1C382AA34D7C18E2C88DAD6924C0E3E1D443FE3AEC136327C974FD6C3EF68E0
+11210:d=13 hl=2 l=  13 cons:              SEQUENCE          
+11212:d=14 hl=2 l=   9 prim:               OBJECT            :sha256WithRSAEncryption
+11223:d=14 hl=2 l=   0 prim:               NULL              
+11225:d=13 hl=4 l= 512 prim:              OCTET STRING      [HEX DUMP]:512D03C2858803403E6AEF6CCCE37366854C4728ABA62272D885C93E3F8A4693EFCD8C24C994D5C6F900E33AAE659E3567BABFAB4E225B7B1D9F483513037AAF90086A291BDFCDDBCA1B63914C6CBD21C16F5D6EFDFDF7907135A3549CBEF86F5770003CCFBF013229AD8A1C25B547474F1FC9B929B9BE9E27EAD7B828B59962E9BF13D068FD801964254FD1E86440963C42E6D74E3B132A0B5EB9A59F69B74175E6D0391011400B16096AF47BC28EC7DF95CE9CE7B1339DC75CCBAAF4B17BF3478261A3BB55336ABC95E418B3DA2DE95B2425179BC1B3BDA24EE2022E591547F56234D017BEEFD06C3E7BA659211EC7D8454CDC8FEA7A9983726CE70A59FEF5C2DC5D03D8331C6DAB258799E701C0904050BFC04ABA721DFC88FB0513F570FEE019DF44A93A71BD4AC5A68D729F7026BF18CD4C4FC6D9AF0ED219CF96757FE0BC187166D49BB60EE50EECDD87243E75A4DCA60BD0153509599C752187CE9D3440C3B717F704625B125A0DF6FE6D99FFFBA528658BAFC68A906C347A5A5C97D019E9CCF27DAFDD6F147C78546089C08BA5423A0DA4DF8B72EA90BC21D1A83E809E5F1C358E7694A7DC4A333F675A28408890B27705FE90A101EBBF238A3AC7FDF361F5B4C0CD7F375AA35738A64BCFF3A45C9FE309F63C5A1FC7DAF55EACFA9B95E69DF8282DC7C6E83492F1CF88FE63B06D973F6333A740D545C30E81F5D137

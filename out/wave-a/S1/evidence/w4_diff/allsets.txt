@@ -1,0 +1,153 @@
+cab1 uniq ascii strings: 7182
+cab2 uniq ascii strings: 7446
+cab3 uniq ascii strings: 6104
+cab4 uniq ascii strings: 6483
+
+cab1 vs cab2: inter=4220 only_cab1=2962 only_cab2=3226 jaccard=0.4055
+cab3 vs cab4: inter=3793 only_cab3=2311 only_cab4=2690 jaccard=0.4313
+cab1 vs cab3: inter=5675 only_cab1=1507 only_cab3=429 jaccard=0.7456
+cab2 vs cab4: inter=4241 only_cab2=3205 only_cab4=2242 jaccard=0.4378
+cab1 vs cab4: inter=3501 only_cab1=3681 only_cab4=2982 jaccard=0.3445
+cab2 vs cab3: inter=3498 only_cab2=3948 only_cab3=2606 jaccard=0.3480
+
+=== 8021X containing strings
+cab1 ['IEEE8021X_FAILED']
+cab2 ['IEEE8021X_FAILED']
+cab3 ['IEEE8021X_FAILED']
+cab4 ['IEEE8021X_FAILED']
+
+=== NDIS_VERSION_BASE / 6_50 / version check strings
+cab1 ['Ndis 6.5 configuration', '[%s][WDI], NDIS Version < NDIS_VERSION_BASE_6_50', '[%s][WDI], NDIS Version >= NDIS_VERSION_BASE_6_50']
+cab2 ['Ndis 6.5 configuration', '[%s][WDI], NDIS Version < NDIS_VERSION_BASE_6_50', '[%s][WDI], NDIS Version >= NDIS_VERSION_BASE_6_50']
+cab3 ['[%s]Allocate Ndis 6.2 ExtAPAttributes Fail', '[%s]Allocate Ndis 6.30 WFDAttributes Fail', '[%s]Allocate Ndis 6.30 pInterfaceAddressList Failure! ']
+cab4 ['[%s]Allocate Ndis 6.2 ExtAPAttributes Fail', '[%s]Allocate Ndis 6.30 WFDAttributes Fail', '[%s]Allocate Ndis 6.30 pInterfaceAddressList Failure! ']
+
+=== only cab3 vs cab4 (first 30)
+2311 [' 15o', ' ;M,', ' A]H', ' A^A\\_', ' A^A]_', ' A^H', ' A^_]', ' A^_^', ' A_A^A\\', ' A_A^A\\H', ' A_A^A\\_]', ' A_A^A\\_^', ' A_A^A]', ' A_A^A]A\\]', ' A_A^A]A\\^', ' A_A^A]A\\_', ' A_A^A]A\\_^[', ' A_A^A]A\\_^]', ' A_A^A]A\\_^]H', ' A_A^A]_^][', ' A_A^]', ' A_A^_', ' A_A^_H', ' D8{x', ' HcB', ' HcQ', ' HcY', ' Hcq', ' Hcr', ' fA;']
+=== only cab4 vs cab3 (first 30)
+2690 [' *!*"**#***********$*%***&***\'**********(***********)', ' 6yb-1', ' SU-', ' SVW', ' VhE', ' _[^', ' _^3', ' _^[]', ' w!P', '!0&0', '!<jt', '!VSR', '"3Dh', '"xrIr', '#0(0V0[0w0', '#PVSh', '$"<"t', '$+rX$', '$0)0u0z0', '$0<0u', '$1(1,1014181<1@1D1H1L1W1', '$Phr', '$SV3', '$SVW', '$^s g', '%3333', '%@XZ', '%Shr', '%UUUU', '%UUUU+']
+
+=== only cab1 vs cab2 excluding WDI_TLV (first 60)
+2627
+     A8~
+     A]H
+     A^A\_
+     A^A]_
+     A^H
+     A^_]
+     A^_^
+     A_A^A\
+     A_A^A\H
+     A_A^A\_]
+     A_A^A\_^
+     A_A^A]
+     A_A^A]A\]
+     A_A^A]A\^
+     A_A^A]A\_
+     A_A^A]A\_^[
+     A_A^A]A\_^]
+     A_A^A]A\_^]H
+     A_A^A]_^][
+     A_A^]
+     A_A^_
+     A_A^_H
+     D8{x
+     HcB
+     HcQ
+     HcY
+     Hcq
+     Hcr
+     W=o
+     fA;
+     r$A
+     r/A
+     t$D
+     t%@
+     t/H
+     t0A
+     t<H
+     t=A
+     tRH
+     tUA
+     u.H
+     u:3
+     u>A
+     uYI
+     u^H
+     u}H
+     u}I
+     v"L
+     v)@8=,
+     wit_
+    !D$0D
+    !D;g
+    !D;{
+    !\$XL
+    "3DA
+    "3DE
+    "b..@`
+    "fD#
+    "s#D9=
+    "t%H
+=== only cab2 vs cab1 (first 60)
+3226
+     #|'
+     *!*"**#***********$*%***&***'**********(***********)
+     74=
+     SVW
+     VhE
+     [_^
+     _[^
+     _^3
+     _^[]
+    !<jt
+    !VSR
+    !qP#
+    !{RFT
+    !{RFT~S
+    !{RRich
+    "3?mz
+    "3Dh
+    "h,(K
+    "z(nRZ4
+    #0(0:0I0q0v0
+    #0)0
+    #0T0
+    #@t;
+    #PVSh
+    #j'W
+    $"<"t
+    $0(080<0@0D0
+    $0<0u
+    $SV3
+    $SVW
+    $^[_
+    $_^[
+    $_^[]
+    %1,1
+    %3333
+    %UUUU
+    %UUUU+
+    %hqt
+    &e6Q
+    &h 3
+    '/)K
+    'HmP
+    ( U*
+    (SVW
+    (_[^]
+    (_^]
+    )0.0e0j0
+    )DNTp
+    ****
+    *****
+    ******
+    ********
+    **********
+    ***************
+    *****************
+    ***************************
+    *******************************
+    *04090R0\0a0k0
+    *SPWV
+    +FH;

@@ -1,0 +1,876 @@
+[
+ {
+  "tag": "cab1_ndis650_x64",
+  "path": "C:\\Users\\osakadrift\\wifi6-re\\cabs\\cab1\\usbwifi_ndis650.sys",
+  "sha256": "b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4",
+  "size": 1091048,
+  "machine": "0x8664",
+  "machine_name": "AMD64",
+  "characteristics": "0x22",
+  "timestamp_num": 1781189633,
+  "timestamp_iso": "2026-06-11T14:53:53+00:00",
+  "image_base": "0x140000000",
+  "size_of_image": 2199552,
+  "size_of_headers": 1024,
+  "entry_rva": "0xa7b00",
+  "checksum": "0x110612",
+  "subsystem": 1,
+  "subsystem_name": "NATIVE",
+  "major_os": 10,
+  "minor_os": 0,
+  "major_subsys": 10,
+  "minor_subsys": 0,
+  "dll_characteristics": "0x4160",
+  "sections": [
+   {
+    "name": ".text",
+    "vsize": 856529,
+    "vaddr": "0x1000",
+    "rawsize": 856576,
+    "rawptr": "0x400"
+   },
+   {
+    "name": ".rdata",
+    "vsize": 69612,
+    "vaddr": "0xd3000",
+    "rawsize": 69632,
+    "rawptr": "0xd1600"
+   },
+   {
+    "name": ".data",
+    "vsize": 1219508,
+    "vaddr": "0xe4000",
+    "rawsize": 106496,
+    "rawptr": "0xe2600"
+   },
+   {
+    "name": ".pdata",
+    "vsize": 26640,
+    "vaddr": "0x20e000",
+    "rawsize": 27136,
+    "rawptr": "0xfc600"
+   },
+   {
+    "name": "PAGE",
+    "vsize": 3776,
+    "vaddr": "0x215000",
+    "rawsize": 4096,
+    "rawptr": "0x103000"
+   },
+   {
+    "name": "INIT",
+    "vsize": 3418,
+    "vaddr": "0x216000",
+    "rawsize": 3584,
+    "rawptr": "0x104000"
+   },
+   {
+    "name": ".reloc",
+    "vsize": 4148,
+    "vaddr": "0x217000",
+    "rawsize": 4608,
+    "rawptr": "0x104e00"
+   }
+  ],
+  "imports": [
+   {
+    "dll": "NDIS.SYS",
+    "count": 32,
+    "names": [
+     "NdisSetEvent",
+     "NdisResetEvent",
+     "NdisWaitEvent",
+     "NdisReadConfiguration",
+     "NdisCloseConfiguration",
+     "NdisOpenConfigurationEx",
+     "NdisFreeNetBufferList",
+     "NdisAllocateNetBufferAndNetBufferList",
+     "NdisAllocateMdl",
+     "NdisFreeMdl",
+     "NdisWriteConfiguration",
+     "NdisMIndicateStatusEx",
+     "NdisGetVersion",
+     "NdisMDeregisterWdiMiniportDriver",
+     "NdisFreeMemory",
+     "NdisInitializeEvent",
+     "NdisAllocateTimerObject",
+     "NdisSetTimerObject",
+     "NdisCancelTimerObject",
+     "NdisFreeTimerObject",
+     "NdisMSleep",
+     "NdisAllocateIoWorkItem",
+     "NdisQueueIoWorkItem",
+     "NdisFreeIoWorkItem",
+     "NdisMOidRequestComplete",
+     "NdisMRegisterWdiMiniportDriver",
+     "NdisAllocateNetBufferListPool",
+     "NdisFreeNetBufferListPool",
+     "NdisMIndicateReceiveNetBufferLists",
+     "NdisAllocateMemoryWithTag",
+     "NdisAllocateMemoryWithTagPriority",
+     "NdisMGetDeviceProperty"
+    ]
+   },
+   {
+    "dll": "ntoskrnl.exe",
+    "count": 58,
+    "names": [
+     "ExFreePool",
+     "MmMapLockedPagesSpecifyCache",
+     "RtlTimeToTimeFields",
+     "KeQueryTimeIncrement",
+     "ExSystemTimeToLocalTime",
+     "RtlRandomEx",
+     "RtlInitAnsiString",
+     "RtlInitUnicodeString",
+     "IoGetDeviceProperty",
+     "RtlFreeUnicodeString",
+     "ZwCreateFile",
+     "ZwOpenFile",
+     "ZwQueryInformationFile",
+     "ZwReadFile",
+     "ZwWriteFile",
+     "ZwClose",
+     "KeDelayExecutionThread",
+     "KeInitializeEvent",
+     "KeSetEvent",
+     "ExAllocatePoolWithTag",
+     "ExFreePoolWithTag",
+     "ExpInterlockedPushEntrySList",
+     "MmBuildMdlForNonPagedPool",
+     "PsCreateSystemThread",
+     "PsTerminateSystemThread",
+     "IoAllocateIrp",
+     "IoAllocateMdl",
+     "IoFreeIrp",
+     "IoFreeMdl",
+     "IoReuseIrp",
+     "ObReferenceObjectByHandle",
+     "ObfDereferenceObject",
+     "KeInitializeDpc",
+     "KeInitializeTimer",
+     "KeCancelTimer",
+     "KeReadStateTimer",
+     "KeSetTimer",
+     "KeFlushQueuedDpcs",
+     "KeClearEvent",
+     "KeInitializeSemaphore",
+     "KeReleaseSemaphore",
+     "KeSetPriorityThread",
+     "KeLowerIrql",
+     "KfRaiseIrql",
+     "RtlCopyUnicodeString",
+     "DbgPrintEx",
+     "RtlUnicodeToMultiByteN",
+     "RtlAnsiCharToUnicodeChar",
+     "MmBadPointer",
+     "RtlAssert",
+     "KeReleaseSpinLock",
+     "KeAcquireSpinLockRaiseToDpc",
+     "KeInitializeSpinLock",
+     "KeWaitForSingleObject",
+     "KeReleaseMutex",
+     "KeInitializeMutex",
+     "DbgPrint",
+     "RtlAnsiStringToUnicodeString"
+    ]
+   },
+   {
+    "dll": "NETIO.SYS",
+    "count": 2,
+    "names": [
+     "WskReleaseProviderNPI",
+     "WskCaptureProviderNPI"
+    ]
+   },
+   {
+    "dll": "HAL.dll",
+    "count": 1,
+    "names": [
+     "KeStallExecutionProcessor"
+    ]
+   },
+   {
+    "dll": "WDFLDR.SYS",
+    "count": 4,
+    "names": [
+     "WdfVersionUnbindClass",
+     "WdfVersionBind",
+     "WdfVersionUnbind",
+     "WdfVersionBindClass"
+    ]
+   }
+  ],
+  "delay_imports": [],
+  "pdb_paths": [
+   "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\usbwifi_ndis650\\x64\\Release\\usbwifi_ndis650.pdb"
+  ],
+  "debug_entries": [
+   {
+    "type": 2,
+    "size": 157,
+    "addr": "0xdf474",
+    "ts": 1781189633,
+    "guid": "f3bb434fb715274ba1bdf381bd61fcd0",
+    "age": 1,
+    "pdb": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\usbwifi_ndis650\\x64\\Release\\usbwifi_ndis650.pdb"
+   },
+   {
+    "type": 13,
+    "size": 536,
+    "addr": "0xdf514",
+    "ts": 1781189633
+   }
+  ],
+  "version_info": {}
+ },
+ {
+  "tag": "cab2_ndis650_x86",
+  "path": "C:\\Users\\osakadrift\\wifi6-re\\cabs\\cab2\\usbwifi_ndis650.sys",
+  "sha256": "12f89a032eaf294ad595681e3c779d4f8057aae4c3fc24b9e8b9f0d594b57cdf",
+  "size": 1011208,
+  "machine": "0x14c",
+  "machine_name": "I386",
+  "characteristics": "0x102",
+  "timestamp_num": 1781189739,
+  "timestamp_iso": "2026-06-11T14:55:39+00:00",
+  "image_base": "0x400000",
+  "size_of_image": 1884160,
+  "size_of_headers": 1024,
+  "entry_rva": "0xa3d50",
+  "checksum": "0x103038",
+  "subsystem": 1,
+  "subsystem_name": "NATIVE",
+  "major_os": 10,
+  "minor_os": 0,
+  "major_subsys": 10,
+  "minor_subsys": 0,
+  "dll_characteristics": "0x4140",
+  "sections": [
+   {
+    "name": ".text",
+    "vsize": 813734,
+    "vaddr": "0x1000",
+    "rawsize": 814080,
+    "rawptr": "0x400"
+   },
+   {
+    "name": ".rdata",
+    "vsize": 30952,
+    "vaddr": "0xc8000",
+    "rawsize": 31232,
+    "rawptr": "0xc7000"
+   },
+   {
+    "name": ".data",
+    "vsize": 982324,
+    "vaddr": "0xd0000",
+    "rawsize": 99840,
+    "rawptr": "0xcea00"
+   },
+   {
+    "name": "PAGE",
+    "vsize": 3380,
+    "vaddr": "0x1c0000",
+    "rawsize": 3584,
+    "rawptr": "0xe7000"
+   },
+   {
+    "name": "INIT",
+    "vsize": 3026,
+    "vaddr": "0x1c1000",
+    "rawsize": 3072,
+    "rawptr": "0xe7e00"
+   },
+   {
+    "name": ".reloc",
+    "vsize": 40592,
+    "vaddr": "0x1c2000",
+    "rawsize": 40960,
+    "rawptr": "0xe8a00"
+   }
+  ],
+  "imports": [
+   {
+    "dll": "NDIS.SYS",
+    "count": 32,
+    "names": [
+     "NdisOpenConfigurationEx",
+     "NdisFreeNetBufferList",
+     "NdisAllocateNetBufferAndNetBufferList",
+     "NdisAllocateMdl",
+     "NdisFreeMdl",
+     "NdisWriteConfiguration",
+     "NdisMIndicateStatusEx",
+     "NdisGetVersion",
+     "NdisMDeregisterWdiMiniportDriver",
+     "NdisFreeMemory",
+     "NdisAllocateMemoryWithTagPriority",
+     "NdisAllocateTimerObject",
+     "NdisSetTimerObject",
+     "NdisCloseConfiguration",
+     "NdisFreeTimerObject",
+     "NdisMSleep",
+     "NdisAllocateIoWorkItem",
+     "NdisQueueIoWorkItem",
+     "NdisFreeIoWorkItem",
+     "NdisMOidRequestComplete",
+     "NdisMRegisterWdiMiniportDriver",
+     "NdisAllocateNetBufferListPool",
+     "NdisFreeNetBufferListPool",
+     "NdisMIndicateReceiveNetBufferLists",
+     "NdisAllocateMemoryWithTag",
+     "NdisReadConfiguration",
+     "NdisWaitEvent",
+     "NdisResetEvent",
+     "NdisSetEvent",
+     "NdisInitializeEvent",
+     "NdisCancelTimerObject",
+     "NdisMGetDeviceProperty"
+    ]
+   },
+   {
+    "dll": "ntoskrnl.exe",
+    "count": 57,
+    "names": [
+     "KeTickCount",
+     "RtlInitAnsiString",
+     "RtlInitUnicodeString",
+     "RtlAnsiStringToUnicodeString",
+     "RtlRandomEx",
+     "ZwCreateFile",
+     "ZwOpenFile",
+     "ZwQueryInformationFile",
+     "ZwReadFile",
+     "ZwWriteFile",
+     "ZwClose",
+     "KeDelayExecutionThread",
+     "KeInitializeEvent",
+     "KeSetEvent",
+     "ExAllocatePoolWithTag",
+     "ExFreePoolWithTag",
+     "InterlockedPushEntrySList",
+     "MmBuildMdlForNonPagedPool",
+     "PsCreateSystemThread",
+     "PsTerminateSystemThread",
+     "IoAllocateIrp",
+     "IoAllocateMdl",
+     "IoFreeIrp",
+     "IoFreeMdl",
+     "IoReuseIrp",
+     "ObReferenceObjectByHandle",
+     "ObfDereferenceObject",
+     "KeInitializeDpc",
+     "KeInitializeTimer",
+     "KeCancelTimer",
+     "KeReadStateTimer",
+     "KeSetTimer",
+     "KeFlushQueuedDpcs",
+     "KeClearEvent",
+     "KeInitializeSemaphore",
+     "KeReleaseSemaphore",
+     "KeSetPriorityThread",
+     "RtlCopyUnicodeString",
+     "DbgPrintEx",
+     "RtlUnwind",
+     "RtlUnicodeToMultiByteN",
+     "RtlAnsiCharToUnicodeChar",
+     "MmBadPointer",
+     "ExSystemTimeToLocalTime",
+     "KeQueryTimeIncrement",
+     "KeQuerySystemTime",
+     "RtlTimeToTimeFields",
+     "MmMapLockedPagesSpecifyCache",
+     "ExFreePool",
+     "IoGetDeviceProperty",
+     "RtlAssert",
+     "KeInitializeSpinLock",
+     "KeWaitForSingleObject",
+     "KeReleaseMutex",
+     "KeInitializeMutex",
+     "DbgPrint",
+     "RtlFreeUnicodeString"
+    ]
+   },
+   {
+    "dll": "NETIO.SYS",
+    "count": 2,
+    "names": [
+     "WskReleaseProviderNPI",
+     "WskCaptureProviderNPI"
+    ]
+   },
+   {
+    "dll": "HAL.dll",
+    "count": 6,
+    "names": [
+     "KfLowerIrql",
+     "KeStallExecutionProcessor",
+     "KfReleaseSpinLock",
+     "KfAcquireSpinLock",
+     "KeGetCurrentIrql",
+     "KfRaiseIrql"
+    ]
+   },
+   {
+    "dll": "WDFLDR.SYS",
+    "count": 4,
+    "names": [
+     "WdfVersionUnbindClass",
+     "WdfVersionBindClass",
+     "WdfVersionUnbind",
+     "WdfVersionBind"
+    ]
+   }
+  ],
+  "delay_imports": [],
+  "pdb_paths": [
+   "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\usbwifi_ndis650\\Release\\usbwifi_ndis650.pdb"
+  ],
+  "debug_entries": [
+   {
+    "type": 2,
+    "size": 153,
+    "addr": "0xcf660",
+    "ts": 1781189739,
+    "guid": "d0fc1266bac96b4eacc48aac694ed9fd",
+    "age": 1,
+    "pdb": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\usbwifi_ndis650\\Release\\usbwifi_ndis650.pdb"
+   },
+   {
+    "type": 13,
+    "size": 488,
+    "addr": "0xcf6fc",
+    "ts": 1781189739
+   }
+  ],
+  "version_info": {}
+ },
+ {
+  "tag": "cab3_ndis620_x64",
+  "path": "C:\\Users\\osakadrift\\wifi6-re\\cabs\\cab3\\usbwifi_ndis620.sys",
+  "sha256": "f723a6a68c223bf23ca9337b500b42d6385aec19cb05745569068a2ea08753ba",
+  "size": 919584,
+  "machine": "0x8664",
+  "machine_name": "AMD64",
+  "characteristics": "0x22",
+  "timestamp_num": 1781189844,
+  "timestamp_iso": "2026-06-11T14:57:24+00:00",
+  "image_base": "0x140000000",
+  "size_of_image": 2035712,
+  "size_of_headers": 1024,
+  "entry_rva": "0x11a0",
+  "checksum": "0xee10c",
+  "subsystem": 1,
+  "subsystem_name": "NATIVE",
+  "major_os": 10,
+  "minor_os": 0,
+  "major_subsys": 6,
+  "minor_subsys": 1,
+  "dll_characteristics": "0x4160",
+  "sections": [
+   {
+    "name": ".text",
+    "vsize": 730372,
+    "vaddr": "0x1000",
+    "rawsize": 730624,
+    "rawptr": "0x400"
+   },
+   {
+    "name": ".rdata",
+    "vsize": 36372,
+    "vaddr": "0xb4000",
+    "rawsize": 36864,
+    "rawptr": "0xb2a00"
+   },
+   {
+    "name": ".data",
+    "vsize": 1221908,
+    "vaddr": "0xbd000",
+    "rawsize": 105984,
+    "rawptr": "0xbba00"
+   },
+   {
+    "name": ".pdata",
+    "vsize": 21996,
+    "vaddr": "0x1e8000",
+    "rawsize": 22016,
+    "rawptr": "0xd5800"
+   },
+   {
+    "name": "PAGE",
+    "vsize": 1623,
+    "vaddr": "0x1ee000",
+    "rawsize": 2048,
+    "rawptr": "0xdae00"
+   },
+   {
+    "name": "INIT",
+    "vsize": 3266,
+    "vaddr": "0x1ef000",
+    "rawsize": 3584,
+    "rawptr": "0xdb600"
+   },
+   {
+    "name": ".reloc",
+    "vsize": 2612,
+    "vaddr": "0x1f0000",
+    "rawsize": 3072,
+    "rawptr": "0xdc400"
+   }
+  ],
+  "imports": [
+   {
+    "dll": "NDIS.SYS",
+    "count": 35,
+    "names": [
+     "NdisSetEvent",
+     "NdisResetEvent",
+     "NdisWaitEvent",
+     "NdisReadConfiguration",
+     "NdisCloseConfiguration",
+     "NdisOpenConfigurationEx",
+     "NdisFreeNetBufferList",
+     "NdisAllocateNetBufferAndNetBufferList",
+     "NdisAllocateMdl",
+     "NdisFreeMdl",
+     "NdisMSendNetBufferListsComplete",
+     "NdisMIndicateStatusEx",
+     "NdisMIndicateReceiveNetBufferLists",
+     "NdisGetVersion",
+     "NdisMDeregisterMiniportDriver",
+     "NdisInitializeEvent",
+     "NdisAllocateMemoryWithTagPriority",
+     "NdisAllocateTimerObject",
+     "NdisSetTimerObject",
+     "NdisCancelTimerObject",
+     "NdisFreeTimerObject",
+     "NdisMSleep",
+     "NdisAllocateIoWorkItem",
+     "NdisQueueIoWorkItem",
+     "NdisFreeIoWorkItem",
+     "NdisMOidRequestComplete",
+     "NdisMNetPnPEvent",
+     "NdisMAllocatePort",
+     "NdisMFreePort",
+     "NdisMSetMiniportAttributes",
+     "NdisAllocateNetBufferListPool",
+     "NdisFreeNetBufferListPool",
+     "NdisMRegisterMiniportDriver",
+     "NdisFreeMemory",
+     "NdisMGetDeviceProperty"
+    ]
+   },
+   {
+    "dll": "ntoskrnl.exe",
+    "count": 53,
+    "names": [
+     "RtlAssert",
+     "IoGetDeviceProperty",
+     "ExFreePool",
+     "MmMapLockedPagesSpecifyCache",
+     "RtlTimeToTimeFields",
+     "KeQueryTimeIncrement",
+     "ExSystemTimeToLocalTime",
+     "KeReleaseSpinLock",
+     "RtlInitAnsiString",
+     "RtlInitUnicodeString",
+     "RtlAnsiStringToUnicodeString",
+     "RtlFreeUnicodeString",
+     "ZwCreateFile",
+     "ZwOpenFile",
+     "ZwQueryInformationFile",
+     "ZwReadFile",
+     "ZwWriteFile",
+     "ZwClose",
+     "KeDelayExecutionThread",
+     "KeInitializeEvent",
+     "KeSetEvent",
+     "ExAllocatePoolWithTag",
+     "ExFreePoolWithTag",
+     "ExpInterlockedPushEntrySList",
+     "MmBuildMdlForNonPagedPool",
+     "PsCreateSystemThread",
+     "PsTerminateSystemThread",
+     "IoAllocateIrp",
+     "IoAllocateMdl",
+     "IoFreeIrp",
+     "IoFreeMdl",
+     "IoReuseIrp",
+     "ObReferenceObjectByHandle",
+     "ObfDereferenceObject",
+     "KeInitializeDpc",
+     "KeInitializeTimer",
+     "KeCancelTimer",
+     "KeReadStateTimer",
+     "KeSetTimer",
+     "KeFlushQueuedDpcs",
+     "KeClearEvent",
+     "KeSetPriorityThread",
+     "RtlCopyUnicodeString",
+     "RtlUnicodeToMultiByteN",
+     "RtlAnsiCharToUnicodeChar",
+     "KeBugCheckEx",
+     "MmBadPointer",
+     "KeAcquireSpinLockRaiseToDpc",
+     "KeWaitForSingleObject",
+     "KeReleaseMutex",
+     "KeInitializeMutex",
+     "DbgPrint",
+     "RtlRandomEx"
+    ]
+   },
+   {
+    "dll": "HAL.dll",
+    "count": 1,
+    "names": [
+     "KeStallExecutionProcessor"
+    ]
+   },
+   {
+    "dll": "WDFLDR.SYS",
+    "count": 4,
+    "names": [
+     "WdfVersionUnbind",
+     "WdfVersionBind",
+     "WdfVersionBindClass",
+     "WdfVersionUnbindClass"
+    ]
+   }
+  ],
+  "delay_imports": [],
+  "pdb_paths": [
+   "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis620\\usbwifi_ndis620\\x64\\Release\\usbwifi_ndis620.pdb"
+  ],
+  "debug_entries": [
+   {
+    "type": 2,
+    "size": 157,
+    "addr": "0xb8b08",
+    "ts": 1781189844,
+    "guid": "5a8edfda9a61ee4e811774354ab4ceea",
+    "age": 1,
+    "pdb": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis620\\usbwifi_ndis620\\x64\\Release\\usbwifi_ndis620.pdb"
+   },
+   {
+    "type": 13,
+    "size": 528,
+    "addr": "0xb8ba8",
+    "ts": 1781189844
+   }
+  ],
+  "version_info": {}
+ },
+ {
+  "tag": "cab4_ndis620_x86",
+  "path": "C:\\Users\\osakadrift\\wifi6-re\\cabs\\cab4\\usbwifi_ndis620.sys",
+  "sha256": "7d25884b7ca30b85e7f30be124ffcb94745b6510764fe64a90a295ab41913d4f",
+  "size": 875552,
+  "machine": "0x14c",
+  "machine_name": "I386",
+  "characteristics": "0x102",
+  "timestamp_num": 1781189933,
+  "timestamp_iso": "2026-06-11T14:58:53+00:00",
+  "image_base": "0x400000",
+  "size_of_image": 1765376,
+  "size_of_headers": 1024,
+  "entry_rva": "0x1140",
+  "checksum": "0xe005f",
+  "subsystem": 1,
+  "subsystem_name": "NATIVE",
+  "major_os": 10,
+  "minor_os": 0,
+  "major_subsys": 6,
+  "minor_subsys": 1,
+  "dll_characteristics": "0x4540",
+  "sections": [
+   {
+    "name": ".text",
+    "vsize": 705604,
+    "vaddr": "0x1000",
+    "rawsize": 706048,
+    "rawptr": "0x400"
+   },
+   {
+    "name": ".rdata",
+    "vsize": 16568,
+    "vaddr": "0xae000",
+    "rawsize": 16896,
+    "rawptr": "0xaca00"
+   },
+   {
+    "name": ".data",
+    "vsize": 983412,
+    "vaddr": "0xb3000",
+    "rawsize": 99328,
+    "rawptr": "0xb0c00"
+   },
+   {
+    "name": "PAGE",
+    "vsize": 1405,
+    "vaddr": "0x1a4000",
+    "rawsize": 1536,
+    "rawptr": "0xc9000"
+   },
+   {
+    "name": "INIT",
+    "vsize": 2858,
+    "vaddr": "0x1a5000",
+    "rawsize": 3072,
+    "rawptr": "0xc9600"
+   },
+   {
+    "name": ".reloc",
+    "vsize": 32944,
+    "vaddr": "0x1a6000",
+    "rawsize": 33280,
+    "rawptr": "0xca200"
+   }
+  ],
+  "imports": [
+   {
+    "dll": "NDIS.SYS",
+    "count": 35,
+    "names": [
+     "NdisOpenConfigurationEx",
+     "NdisFreeNetBufferList",
+     "NdisAllocateNetBufferAndNetBufferList",
+     "NdisAllocateMdl",
+     "NdisFreeMdl",
+     "NdisMSendNetBufferListsComplete",
+     "NdisMIndicateStatusEx",
+     "NdisMIndicateReceiveNetBufferLists",
+     "NdisGetVersion",
+     "NdisMDeregisterMiniportDriver",
+     "NdisFreeMemory",
+     "NdisAllocateMemoryWithTagPriority",
+     "NdisAllocateTimerObject",
+     "NdisCloseConfiguration",
+     "NdisCancelTimerObject",
+     "NdisFreeTimerObject",
+     "NdisMSleep",
+     "NdisAllocateIoWorkItem",
+     "NdisQueueIoWorkItem",
+     "NdisFreeIoWorkItem",
+     "NdisMOidRequestComplete",
+     "NdisMNetPnPEvent",
+     "NdisMAllocatePort",
+     "NdisMFreePort",
+     "NdisMSetMiniportAttributes",
+     "NdisAllocateNetBufferListPool",
+     "NdisFreeNetBufferListPool",
+     "NdisMRegisterMiniportDriver",
+     "NdisReadConfiguration",
+     "NdisWaitEvent",
+     "NdisResetEvent",
+     "NdisSetEvent",
+     "NdisInitializeEvent",
+     "NdisSetTimerObject",
+     "NdisMGetDeviceProperty"
+    ]
+   },
+   {
+    "dll": "ntoskrnl.exe",
+    "count": 54,
+    "names": [
+     "KeQueryTimeIncrement",
+     "ExSystemTimeToLocalTime",
+     "RtlRandomEx",
+     "KeTickCount",
+     "RtlInitAnsiString",
+     "KeQuerySystemTime",
+     "RtlAnsiStringToUnicodeString",
+     "RtlFreeUnicodeString",
+     "ZwCreateFile",
+     "ZwOpenFile",
+     "ZwQueryInformationFile",
+     "ZwReadFile",
+     "ZwWriteFile",
+     "ZwClose",
+     "KeDelayExecutionThread",
+     "KeInitializeEvent",
+     "KeSetEvent",
+     "ExAllocatePoolWithTag",
+     "ExFreePoolWithTag",
+     "InterlockedPushEntrySList",
+     "MmBuildMdlForNonPagedPool",
+     "PsCreateSystemThread",
+     "PsTerminateSystemThread",
+     "IoAllocateIrp",
+     "IoAllocateMdl",
+     "IoFreeIrp",
+     "IoFreeMdl",
+     "IoReuseIrp",
+     "ObReferenceObjectByHandle",
+     "ObfDereferenceObject",
+     "KeInitializeDpc",
+     "KeInitializeTimer",
+     "KeCancelTimer",
+     "KeReadStateTimer",
+     "KeSetTimer",
+     "KeFlushQueuedDpcs",
+     "KeClearEvent",
+     "KeSetPriorityThread",
+     "RtlCopyUnicodeString",
+     "RtlUnicodeToMultiByteN",
+     "RtlAnsiCharToUnicodeChar",
+     "MmBadPointer",
+     "RtlTimeToTimeFields",
+     "MmMapLockedPagesSpecifyCache",
+     "ExFreePool",
+     "IoGetDeviceProperty",
+     "RtlAssert",
+     "KeInitializeSpinLock",
+     "KeWaitForSingleObject",
+     "KeBugCheckEx",
+     "KeReleaseMutex",
+     "KeInitializeMutex",
+     "DbgPrint",
+     "RtlInitUnicodeString"
+    ]
+   },
+   {
+    "dll": "HAL.dll",
+    "count": 4,
+    "names": [
+     "KeStallExecutionProcessor",
+     "KfReleaseSpinLock",
+     "KfAcquireSpinLock",
+     "KeGetCurrentIrql"
+    ]
+   },
+   {
+    "dll": "WDFLDR.SYS",
+    "count": 4,
+    "names": [
+     "WdfVersionUnbindClass",
+     "WdfVersionBindClass",
+     "WdfVersionBind",
+     "WdfVersionUnbind"
+    ]
+   }
+  ],
+  "delay_imports": [],
+  "pdb_paths": [
+   "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis620\\usbwifi_ndis620\\Release\\usbwifi_ndis620.pdb"
+  ],
+  "debug_entries": [
+   {
+    "type": 2,
+    "size": 153,
+    "addr": "0xb1e3c",
+    "ts": 1781189933,
+    "guid": "5fd74b241149ec42af587e254ec18d9d",
+    "age": 1,
+    "pdb": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis620\\usbwifi_ndis620\\Release\\usbwifi_ndis620.pdb"
+   },
+   {
+    "type": 13,
+    "size": 480,
+    "addr": "0xb1ed8",
+    "ts": 1781189933
+   }
+  ],
+  "version_info": {}
+ }
+]

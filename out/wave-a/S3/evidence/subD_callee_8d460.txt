@@ -1,0 +1,110 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+14008d460:     	mov	qword ptr [rsp + 0x8], rsi
+14008d465:     	mov	r8, qword ptr [rdx]
+14008d468:     	lea	rsi, [rip + 0x6f021]    # 0x1400fc490
+14008d46f:     	mov	r9, rcx
+14008d472:     	mov	r11d, 0x1
+14008d478:     	and	dword ptr [r8 + 0xb48], 0x0
+14008d480:     	lea	r10, [r8 + 0xaa8]
+14008d487:     	mov	dword ptr [r10], r11d
+14008d48a:     	mov	byte ptr [r8 + 0xaac], r11b
+14008d491:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d498:     	mov	rdx, qword ptr [r8 + 0x840]
+14008d49f:     	add	rdx, 0x8
+14008d4a3:     	lea	rcx, [rax + 4*rax]
+14008d4a7:     	add	rcx, rcx
+14008d4aa:     	mov	qword ptr [r8 + 8*rcx + 0xab8], rdx
+14008d4b2:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d4b9:     	lea	rcx, [rax + 4*rax]
+14008d4bd:     	add	rcx, rcx
+14008d4c0:     	and	dword ptr [r8 + 8*rcx + 0xab0], 0x0
+14008d4c9:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d4d0:     	lea	rcx, [rax + 4*rax]
+14008d4d4:     	add	rcx, rcx
+14008d4d7:     	add	dword ptr [r8 + 8*rcx + 0xab0], r11d
+14008d4df:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d4e6:     	lea	rcx, [rax + 4*rax]
+14008d4ea:     	add	rcx, rcx
+14008d4ed:     	add	dword ptr [r8 + 8*rcx + 0xab0], r11d
+14008d4f5:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d4fc:     	lea	rcx, [rax + 4*rax]
+14008d500:     	add	rcx, rcx
+14008d503:     	add	dword ptr [r8 + 8*rcx + 0xab0], r11d
+14008d50b:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d512:     	lea	rcx, [rax + 4*rax]
+14008d516:     	add	rcx, rcx
+14008d519:     	mov	dword ptr [r8 + 8*rcx + 0xac8], 0xe
+14008d525:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d52c:     	lea	rcx, [rax + 4*rax]
+14008d530:     	add	rcx, rcx
+14008d533:     	lea	rax, [rip + 0x6ee26]    # 0x1400fc360
+14008d53a:     	mov	qword ptr [r8 + 8*rcx + 0xad0], rax
+14008d542:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d549:     	lea	rcx, [rax + 4*rax]
+14008d54d:     	add	rcx, rcx
+14008d550:     	mov	dword ptr [r8 + 8*rcx + 0xae0], 0x2
+14008d55c:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d563:     	lea	rcx, [rax + 4*rax]
+14008d567:     	add	rcx, rcx
+14008d56a:     	mov	qword ptr [r8 + 8*rcx + 0xae8], rsi
+14008d572:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d579:     	inc	eax
+14008d57b:     	mov	dword ptr [r8 + 0xb48], eax
+14008d582:     	lea	rax, [rax + 4*rax]
+14008d586:     	add	rax, rax
+14008d589:     	mov	dword ptr [r8 + 8*rax + 0xaa8], 0x2
+14008d595:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d59c:     	lea	rcx, [rax + 4*rax]
+14008d5a0:     	add	rcx, rcx
+14008d5a3:     	mov	byte ptr [r8 + 8*rcx + 0xaac], r11b
+14008d5ab:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d5b2:     	cmp	eax, r11d
+14008d5b5:     	jne	0x14008d5d6 <.text+0x8c5d6>
+14008d5b7:     	mov	ecx, dword ptr [r8 + 0xab0]
+14008d5be:     	mov	rax, qword ptr [r8 + 0x840]
+14008d5c5:     	add	rcx, 0x2
+14008d5c9:     	lea	rcx, [rax + 4*rcx]
+14008d5cd:     	mov	qword ptr [r8 + 0xb08], rcx
+14008d5d4:     	jmp	0x14008d5f0 <.text+0x8c5f0>
+14008d5d6:     	mov	rdx, qword ptr [r8 + 0x840]
+14008d5dd:     	lea	rcx, [rax + 4*rax]
+14008d5e1:     	add	rdx, 0x8
+14008d5e5:     	add	rcx, rcx
+14008d5e8:     	mov	qword ptr [r8 + 8*rcx + 0xab8], rdx
+14008d5f0:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d5f7:     	lea	rcx, [rax + 4*rax]
+14008d5fb:     	add	rcx, rcx
+14008d5fe:     	and	dword ptr [r8 + 8*rcx + 0xab0], 0x0
+14008d607:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d60e:     	lea	rcx, [rax + 4*rax]
+14008d612:     	add	rcx, rcx
+14008d615:     	add	dword ptr [r8 + 8*rcx + 0xab0], r11d
+14008d61d:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d624:     	lea	rcx, [rax + 4*rax]
+14008d628:     	add	rcx, rcx
+14008d62b:     	mov	dword ptr [r8 + 8*rcx + 0xac8], 0x18
+14008d637:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d63e:     	lea	rcx, [rax + 4*rax]
+14008d642:     	add	rcx, rcx
+14008d645:     	lea	rax, [rip + 0x6ed84]    # 0x1400fc3d0
+14008d64c:     	mov	qword ptr [r8 + 8*rcx + 0xad0], rax
+14008d654:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d65b:     	lea	rcx, [rax + 4*rax]
+14008d65f:     	add	rcx, rcx
+14008d662:     	mov	dword ptr [r8 + 8*rcx + 0xae0], 0x2
+14008d66e:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d675:     	lea	rcx, [rax + 4*rax]
+14008d679:     	add	rcx, rcx
+14008d67c:     	mov	qword ptr [r8 + 8*rcx + 0xae8], rsi
+14008d684:     	mov	eax, dword ptr [r8 + 0xb48]
+14008d68b:     	mov	rsi, qword ptr [rsp + 0x8]
+14008d690:     	inc	eax
+14008d692:     	mov	dword ptr [r8 + 0xb48], eax
+14008d699:     	mov	dword ptr [r9 + 0x1c8], eax
+14008d6a0:     	mov	qword ptr [r9 + 0x1d0], r10
+14008d6a7:     	ret

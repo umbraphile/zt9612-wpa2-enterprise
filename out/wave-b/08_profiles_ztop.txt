@@ -1,0 +1,11 @@
+
+Profiles on interface Беспроводная сеть 2:
+
+Group policy profiles (read only)
+---------------------------------
+    <None>
+
+User profiles
+-------------
+    Current User Profile : IKBFU-WiFi
+

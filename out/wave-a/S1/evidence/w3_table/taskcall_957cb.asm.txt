@@ -1,0 +1,12 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+1400957cb:     	mov	rax, qword ptr [rbx + 0x170]
+1400957d2:     	mov	rdx, rbx
+1400957d5:     	mov	rcx, rbp
+1400957d8:     	mov	rax, qword ptr [rax + 0x78]
+1400957dc:     	call	qword ptr [rip + 0x3db56] # 0x1400d3338
+1400957e2:     	or	byte ptr [rbx + 0x110], 0x40

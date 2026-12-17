@@ -1,0 +1,191 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+140058ba4:     	mov	qword ptr [rsp + 0x20], rbx
+140058ba9:     	push	rbp
+140058baa:     	push	rsi
+140058bab:     	push	rdi
+140058bac:     	push	r12
+140058bae:     	push	r13
+140058bb0:     	push	r14
+140058bb2:     	push	r15
+140058bb4:     	mov	rbp, rsp
+140058bb7:     	sub	rsp, 0x70
+140058bbb:     	mov	rax, qword ptr [rip + 0xa530e] # 0x1400fded0
+140058bc2:     	xor	rax, rsp
+140058bc5:     	mov	qword ptr [rbp - 0x10], rax
+140058bc9:     	xor	r13d, r13d
+140058bcc:     	mov	eax, 0x1
+140058bd1:     	mov	dword ptr [rbp - 0x30], eax
+140058bd4:     	mov	r12, r8
+140058bd7:     	xor	eax, eax
+140058bd9:     	mov	qword ptr [rbp - 0x28], r13
+140058bdd:     	mov	word ptr [rbp - 0x20], r13w
+140058be2:     	mov	rdi, rdx
+140058be5:     	mov	dword ptr [rbp - 0x1c], eax
+140058be8:     	mov	rbx, rcx
+140058beb:     	cmp	r8, 0x1e
+140058bef:     	jb	0x140058c95 <.text+0x57c95>
+140058bf5:     	mov	rdx, qword ptr [rcx + 0xce8]
+140058bfc:     	test	rdx, rdx
+140058bff:     	je	0x140058c95 <.text+0x57c95>
+140058c05:     	cmp	byte ptr [rdx + 0x27], r13b
+140058c09:     	jne	0x140058c95 <.text+0x57c95>
+140058c0f:     	mov	rcx, qword ptr [rdx]
+140058c12:     	mov	eax, dword ptr [rcx + 0x58]
+140058c15:     	mov	dword ptr [rbp - 0x18], eax
+140058c18:     	movzx	eax, word ptr [rcx + 0x5c]
+140058c1c:     	movzx	ecx, word ptr [rbp - 0x16]
+140058c20:     	xor	cx, word ptr [rdi + 0x12]
+140058c24:     	mov	word ptr [rbp - 0x14], ax
+140058c28:     	xor	ax, word ptr [rdi + 0x14]
+140058c2c:     	or	cx, ax
+140058c2f:     	movzx	eax, word ptr [rbp - 0x18]
+140058c33:     	xor	ax, word ptr [rdi + 0x10]
+140058c37:     	or	cx, ax
+140058c3a:     	jne	0x140058c95 <.text+0x57c95>
+140058c3c:     	movzx	r15d, word ptr [rdi + 0x18]
+140058c41:     	movzx	r9d, word ptr [rdx + 0x14]
+140058c46:     	movzx	r14d, word ptr [rdi + 0x1a]
+140058c4b:     	movzx	esi, word ptr [rdi + 0x1c]
+140058c4f:     	cmp	r15w, r9w
+140058c53:     	jne	0x140058c66 <.text+0x57c66>
+140058c55:     	movzx	r8d, word ptr [rdx + 0x16]
+140058c5a:     	cmp	r15d, 0x3
+140058c5e:     	je	0x140058cb9 <.text+0x57cb9>
+140058c60:     	cmp	r14w, r8w
+140058c64:     	je	0x140058cc5 <.text+0x57cc5>
+140058c66:     	movzx	eax, word ptr [rdx + 0x16]
+140058c6a:     	lea	r8, [rdi + 0xa]
+140058c6e:     	mov	dword ptr [rsp + 0x30], eax
+140058c72:     	lea	rdx, [rbx + 0x3c8]
+140058c79:     	mov	r10d, r9d
+140058c7c:     	mov	dword ptr [rsp + 0x28], r14d
+140058c81:     	mov	r9d, r15d
+140058c84:     	mov	dword ptr [rsp + 0x20], r10d
+140058c89:     	lea	rcx, [rip + 0x68560]    # 0x1400c11f0 <.text+0xc01f0>
+140058c90:     	call	0x1400a7a71 <.text+0xa6a71>
+140058c95:     	mov	rcx, qword ptr [rbp - 0x10]
+140058c99:     	xor	rcx, rsp
+140058c9c:     	call	0x1400a7aa0 <.text+0xa6aa0>
+140058ca1:     	mov	rbx, qword ptr [rsp + 0xc8]
+140058ca9:     	add	rsp, 0x70
+140058cad:     	pop	r15
+140058caf:     	pop	r14
+140058cb1:     	pop	r13
+140058cb3:     	pop	r12
+140058cb5:     	pop	rdi
+140058cb6:     	pop	rsi
+140058cb7:     	pop	rbp
+140058cb8:     	ret
+140058cb9:     	cmp	r14w, r8w
+140058cbd:     	jb	0x140058c66 <.text+0x57c66>
+140058cbf:     	cmp	r14d, 0x2
+140058cc3:     	ja	0x140058c66 <.text+0x57c66>
+140058cc5:     	test	si, si
+140058cc8:     	je	0x140058d68 <.text+0x57d68>
+140058cce:     	mov	rcx, qword ptr [rbx + 0x3b0]
+140058cd5:     	mov	r8, r12
+140058cd8:     	mov	rdx, rdi
+140058cdb:     	call	0x14007f85c <.text+0x7e85c>
+140058ce0:     	cmp	r15d, 0x3
+140058ce4:     	jne	0x140058d02 <.text+0x57d02>
+140058ce6:     	cmp	esi, 0x4c
+140058ce9:     	je	0x140058c95 <.text+0x57c95>
+140058ceb:     	mov	r15d, 0x1
+140058cf1:     	cmp	r14w, r15w
+140058cf5:     	jne	0x140058d08 <.text+0x57d08>
+140058cf7:     	lea	eax, [rsi - 0x7e]
+140058cfa:     	cmp	ax, r15w
+140058cfe:     	jbe	0x140058c95 <.text+0x57c95>
+140058d00:     	jmp	0x140058d08 <.text+0x57d08>
+140058d02:     	mov	r15d, 0x1
+140058d08:     	mov	r9d, esi
+140058d0b:     	lea	r8, [rdi + 0xa]
+140058d0f:     	lea	rdx, [rbx + 0x3c8]
+140058d16:     	lea	rcx, [rip + 0x68533]    # 0x1400c1250 <.text+0xc0250>
+140058d1d:     	call	0x1400a7a71 <.text+0xa6a71>
+140058d22:     	xor	edx, edx
+140058d24:     	mov	rcx, rbx
+140058d27:     	call	0x140054b24 <.text+0x53b24>
+140058d2c:     	mov	rcx, qword ptr [rbx + 0x3b8]
+140058d33:     	mov	dword ptr [rbp - 0x24], r15d
+140058d37:     	mov	word ptr [rbp - 0x20], si
+140058d3b:     	mov	rax, qword ptr [rcx + 0x1f0]
+140058d42:     	mov	rax, qword ptr [rax + 0x1e0]
+140058d49:     	test	rax, rax
+140058d4c:     	je	0x140058c95 <.text+0x57c95>
+140058d52:     	lea	rdx, [rbx + 0x1090]
+140058d59:     	lea	r8, [rbp - 0x30]
+140058d5d:     	call	qword ptr [rip + 0x7a5d5] # 0x1400d3338
+140058d63:     	jmp	0x140058c95 <.text+0x57c95>
+140058d68:     	mov	ecx, r9d
+140058d6b:     	test	r9d, r9d
+140058d6e:     	je	0x140058de9 <.text+0x57de9>
+140058d70:     	sub	ecx, 0x1
+140058d73:     	je	0x140058dcf <.text+0x57dcf>
+140058d75:     	sub	ecx, 0x1
+140058d78:     	je	0x140058de9 <.text+0x57de9>
+140058d7a:     	sub	ecx, 0x1
+140058d7d:     	je	0x140058de9 <.text+0x57de9>
+140058d7f:     	sub	ecx, 0x1
+140058d82:     	je	0x140058de9 <.text+0x57de9>
+140058d84:     	sub	ecx, 0x1
+140058d87:     	je	0x140058de9 <.text+0x57de9>
+140058d89:     	sub	ecx, 0x1
+140058d8c:     	je	0x140058de9 <.text+0x57de9>
+140058d8e:     	cmp	ecx, 0x7a
+140058d91:     	je	0x140058de9 <.text+0x57de9>
+140058d93:     	lea	r9, [rip + 0x51266]     # 0x1400aa000 <.text+0xa9000>
+140058d9a:     	mov	r8d, 0xbf7
+140058da0:     	lea	rdx, [rip + 0x67c19]    # 0x1400c09c0 <.text+0xbf9c0>
+140058da7:     	lea	rcx, [rip + 0x64912]    # 0x1400bd6c0 <.text+0xbc6c0>
+140058dae:     	call	0x1400a7a71 <.text+0xa6a71>
+140058db3:     	mov	rax, qword ptr [rbx + 0xce8]
+140058dba:     	lea	rcx, [rip + 0x684cf]    # 0x1400c1290 <.text+0xc0290>
+140058dc1:     	movzx	edx, word ptr [rax + 0x14]
+140058dc5:     	call	0x1400a7a71 <.text+0xa6a71>
+140058dca:     	jmp	0x140058c95 <.text+0x57c95>
+140058dcf:     	cmp	r8w, 0x4
+140058dd4:     	je	0x140058de9 <.text+0x57de9>
+140058dd6:     	mov	r8, r12
+140058dd9:     	mov	rdx, rdi
+140058ddc:     	mov	rcx, rbx
+140058ddf:     	call	0x140054184 <.text+0x53184>
+140058de4:     	jmp	0x140058c95 <.text+0x57c95>
+140058de9:     	mov	rcx, qword ptr [rbx + 0x3b8]
+140058df0:     	mov	dword ptr [rbp - 0x24], r13d
+140058df4:     	mov	rax, qword ptr [rcx + 0x1f0]
+140058dfb:     	mov	rax, qword ptr [rax + 0x1e0]
+140058e02:     	test	rax, rax
+140058e05:     	je	0x140058e1f <.text+0x57e1f>
+140058e07:     	lea	rdx, [rbx + 0x1090]
+140058e0e:     	lea	r8, [rbp - 0x30]
+140058e12:     	call	qword ptr [rip + 0x7a520] # 0x1400d3338
+140058e18:     	mov	rdx, qword ptr [rbx + 0xce8]
+140058e1f:     	cmp	word ptr [rdx + 0x14], 0x3
+140058e24:     	jne	0x140058e57 <.text+0x57e57>
+140058e26:     	cmp	r14d, 0x2
+140058e2a:     	jne	0x140058e6b <.text+0x57e6b>
+140058e2c:     	cmp	word ptr [rdx + 0x16], r14w
+140058e31:     	je	0x140058e57 <.text+0x57e57>
+140058e33:     	lea	rdx, [rbx + 0x3c8]
+140058e3a:     	lea	rcx, [rip + 0x6846f]    # 0x1400c12b0 <.text+0xc02b0>
+140058e41:     	call	0x1400a7a71 <.text+0xa6a71>
+140058e46:     	mov	rax, qword ptr [rbx + 0xce8]
+140058e4d:     	lea	r15d, [r14 - 0x1]
+140058e51:     	mov	byte ptr [rax + 0x28], r15b
+140058e55:     	jmp	0x140058e6b <.text+0x57e6b>
+140058e57:     	lea	rdx, [rbp - 0x18]
+140058e5b:     	mov	rcx, rbx
+140058e5e:     	call	0x140056050 <.text+0x55050>
+140058e63:     	test	al, al
+140058e65:     	je	0x140058c95 <.text+0x57c95>
+140058e6b:     	mov	rcx, qword ptr [rbx + 0x3b0]
+140058e72:     	mov	r8, r12
+140058e75:     	mov	rdx, rdi
+140058e78:     	call	0x14007f85c <.text+0x7e85c>
+140058e7d:     	jmp	0x140058c95 <.text+0x57c95>

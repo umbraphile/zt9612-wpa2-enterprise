@@ -1,0 +1,1 @@
+The following command was not found: wlan interface show interface "name=Беспроводная сеть 2".

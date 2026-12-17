@@ -1,0 +1,5 @@
+
+File: C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys
+Format: COFF-x86-64
+Arch: x86_64
+AddressSize: 64bit

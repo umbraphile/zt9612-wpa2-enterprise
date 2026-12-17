@@ -1,0 +1,604 @@
+[
+ {
+  "name": "OID_WDI_TASK_OPEN",
+  "string_rva": 1033400,
+  "string_off": 1026744,
+  "entry_rva": 1033352,
+  "entry_off": 1026696,
+  "ptrs": [
+   "0x16c1000000a5",
+   "0x2800000014",
+   "0xffffffff00000050",
+   "0xffffffff0000ffff"
+  ],
+  "num": "0xe4400001"
+ },
+ {
+  "name": "OID_WDI_TASK_CLOSE",
+  "string_rva": 1033568,
+  "string_off": 1026912,
+  "entry_rva": 1033520,
+  "entry_off": 1026864,
+  "ptrs": [
+   "0x140092150",
+   null,
+   null,
+   null
+  ],
+  "num": "0xe4400002"
+ },
+ {
+  "name": "OID_WDI_TASK_SCAN",
+  "string_rva": 1033736,
+  "string_off": 1027080,
+  "entry_rva": 1033688,
+  "entry_off": 1027032,
+  "ptrs": [
+   "0x140091470",
+   null,
+   null,
+   null
+  ],
+  "num": "0xe4400004"
+ },
+ {
+  "name": "OID_WDI_TASK_CONNECT",
+  "string_rva": 1033904,
+  "string_off": 1027248,
+  "entry_rva": 1033856,
+  "entry_off": 1027200,
+  "ptrs": [
+   "0x1400921f0",
+   "0x14008dc30",
+   "0x14008dc30",
+   "0x140092d50"
+  ],
+  "num": "0xe4400006"
+ },
+ {
+  "name": "OID_WDI_TASK_DOT11_RESET",
+  "string_rva": 1034072,
+  "string_off": 1027416,
+  "entry_rva": 1034024,
+  "entry_off": 1027368,
+  "ptrs": [
+   "0x1400914a0",
+   "0x14008dba0",
+   "0x14008dba0",
+   null
+  ],
+  "num": "0xe4400007"
+ },
+ {
+  "name": "OID_WDI_TASK_DISCONNECT",
+  "string_rva": 1034240,
+  "string_off": 1027584,
+  "entry_rva": 1034192,
+  "entry_off": 1027536,
+  "ptrs": [
+   "0x140091fe0",
+   null,
+   null,
+   null
+  ],
+  "num": "0xe4400008"
+ },
+ {
+  "name": "OID_WDI_TASK_SET_RADIO_STATE",
+  "string_rva": 1034408,
+  "string_off": 1027752,
+  "entry_rva": 1034360,
+  "entry_off": 1027704,
+  "ptrs": [
+   "0x140091eb0",
+   null,
+   null,
+   null
+  ],
+  "num": "0xe440000b"
+ },
+ {
+  "name": "OID_WDI_TASK_CREATE_PORT",
+  "string_rva": 1034576,
+  "string_off": 1027920,
+  "entry_rva": 1034528,
+  "entry_off": 1027872,
+  "ptrs": [
+   "0x140092a10",
+   null,
+   null,
+   null
+  ],
+  "num": "0xe440000c"
+ },
+ {
+  "name": "OID_WDI_TASK_DELETE_PORT",
+  "string_rva": 1034744,
+  "string_off": 1028088,
+  "entry_rva": 1034696,
+  "entry_off": 1028040,
+  "ptrs": [
+   "0x140091af0",
+   null,
+   null,
+   null
+  ],
+  "num": "0xe440000d"
+ },
+ {
+  "name": "OID_WDI_TASK_START_AP",
+  "string_rva": 1034912,
+  "string_off": 1028256,
+  "entry_rva": 1034864,
+  "entry_off": 1028208,
+  "ptrs": [
+   "0x140091d10",
+   null,
+   null,
+   null
+  ],
+  "num": "0xe440000e"
+ },
+ {
+  "name": "OID_WDI_TASK_STOP_AP",
+  "string_rva": 1035080,
+  "string_off": 1028424,
+  "entry_rva": 1035032,
+  "entry_off": 1028376,
+  "ptrs": [
+   "0x140092ad0",
+   "0x14008de00",
+   "0x14008de00",
+   null
+  ],
+  "num": "0xe440000f"
+ },
+ {
+  "name": "OID_WDI_TASK_SEND_AP_ASSOCIATION_RESPONSE",
+  "string_rva": 1035248,
+  "string_off": 1028592,
+  "entry_rva": 1035200,
+  "entry_off": 1028544,
+  "ptrs": [
+   "0x140092bb0",
+   null,
+   null,
+   null
+  ],
+  "num": "0xe4400011"
+ },
+ {
+  "name": "OID_WDI_TASK_CHANGE_OPERATION_MODE",
+  "string_rva": 1035416,
+  "string_off": 1028760,
+  "entry_rva": 1035368,
+  "entry_off": 1028712,
+  "ptrs": [
+   "0x1400927c0",
+   "0x14008dcb0",
+   "0x14008dcb0",
+   null
+  ],
+  "num": "0xe440005a"
+ },
+ {
+  "name": "OID_WDI_TASK_ROAM",
+  "string_rva": 1035584,
+  "string_off": 1028928,
+  "entry_rva": 1035536,
+  "entry_off": 1028880,
+  "ptrs": [
+   "0x140091290",
+   null,
+   null,
+   null
+  ],
+  "num": "0xe4400064"
+ },
+ {
+  "name": "OID_WDI_TASK_SEND_REQUEST_ACTION_FRAME",
+  "string_rva": 1035752,
+  "string_off": 1029096,
+  "entry_rva": 1035704,
+  "entry_off": 1029048,
+  "ptrs": [
+   "0x140092180",
+   null,
+   null,
+   null
+  ],
+  "num": "0xe4400066"
+ },
+ {
+  "name": "OID_WDI_TASK_SEND_RESPONSE_ACTION_FRAME",
+  "string_rva": 1035920,
+  "string_off": 1029264,
+  "entry_rva": 1035872,
+  "entry_off": 1029216,
+  "ptrs": [
+   "0x1400928a0",
+   "0x14008dd20",
+   "0x14008dd20",
+   null
+  ],
+  "num": "0xe4400069"
+ },
+ {
+  "name": "OID_WDI_SET_ADD_CIPHER_KEYS",
+  "string_rva": 1036088,
+  "string_off": 1029432,
+  "entry_rva": 1036040,
+  "entry_off": 1029384,
+  "ptrs": [
+   "0x140092990",
+   "0x14008dd90",
+   "0x14008dd90",
+   null
+  ],
+  "num": "0xe440001d"
+ },
+ {
+  "name": "OID_WDI_SET_DELETE_CIPHER_KEYS",
+  "string_rva": 1036216,
+  "string_off": 1029560,
+  "entry_rva": 1036168,
+  "entry_off": 1029512,
+  "ptrs": [
+   null,
+   "0x1400a33e0",
+   "0x1400a2c70",
+   "0x18"
+  ],
+  "num": "0xe440001e"
+ },
+ {
+  "name": "OID_WDI_SET_DEFAULT_KEY_ID",
+  "string_rva": 1036344,
+  "string_off": 1029688,
+  "entry_rva": 1036296,
+  "entry_off": 1029640,
+  "ptrs": [
+   null,
+   "0x1400a3560",
+   "0x1400a2be0",
+   "0x18"
+  ],
+  "num": "0xe440001f"
+ },
+ {
+  "name": "OID_WDI_SET_CONNECTION_QUALITY",
+  "string_rva": 1036472,
+  "string_off": 1029816,
+  "entry_rva": 1036424,
+  "entry_off": 1029768,
+  "ptrs": [
+   null,
+   "0x1400a3520",
+   "0x1400a2d30",
+   "0x4"
+  ],
+  "num": "0xe4400020"
+ },
+ {
+  "name": "OID_WDI_GET_AUTO_POWER_SAVE",
+  "string_rva": 1036600,
+  "string_off": 1029944,
+  "entry_rva": 1036552,
+  "entry_off": 1029896,
+  "ptrs": [
+   null,
+   "0x1400a34e0",
+   "0x1400a2bc0",
+   "0xc"
+  ],
+  "num": "0xe440004e"
+ },
+ {
+  "name": "OID_WDI_GET_STATISTICS",
+  "string_rva": 1036728,
+  "string_off": 1030072,
+  "entry_rva": 1036680,
+  "entry_off": 1030024,
+  "ptrs": [
+   null,
+   "0x1400a3350",
+   "0x1400a2bd0",
+   "0x1"
+  ],
+  "num": "0xe4400022"
+ },
+ {
+  "name": "OID_WDI_SET_RECEIVE_PACKET_FILTER",
+  "string_rva": 1036856,
+  "string_off": 1030200,
+  "entry_rva": 1036808,
+  "entry_off": 1030152,
+  "ptrs": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "num": "0xe4400024"
+ },
+ {
+  "name": "OID_WDI_GET_ADAPTER_CAPABILITIES",
+  "string_rva": 1036984,
+  "string_off": 1030328,
+  "entry_rva": 1036936,
+  "entry_off": 1030280,
+  "ptrs": [
+   null,
+   "0x1400a3720",
+   "0x1400a2d30",
+   "0x4"
+  ],
+  "num": "0xe4400025"
+ },
+ {
+  "name": "OID_WDI_SET_NETWORK_LIST_OFFLOAD",
+  "string_rva": 1037112,
+  "string_off": 1030456,
+  "entry_rva": 1037064,
+  "entry_off": 1030408,
+  "ptrs": [
+   "0x1",
+   null,
+   null,
+   null
+  ],
+  "num": "0xe4400029"
+ },
+ {
+  "name": "OID_WDI_SET_RECEIVE_COALESCING",
+  "string_rva": 1037240,
+  "string_off": 1030584,
+  "entry_rva": 1037192,
+  "entry_off": 1030536,
+  "ptrs": [
+   null,
+   "0x1400a3620",
+   "0x1400a2db0",
+   "0x30"
+  ],
+  "num": "0xe440002e"
+ },
+ {
+  "name": "OID_WDI_SET_PRIVACY_EXEMPTION_LIST",
+  "string_rva": 1037368,
+  "string_off": 1030712,
+  "entry_rva": 1037320,
+  "entry_off": 1030664,
+  "ptrs": [
+   null,
+   "0x1400a36e0",
+   "0x1400a2e00",
+   "0x28"
+  ],
+  "num": "0xe440001c"
+ },
+ {
+  "name": "OID_WDI_SET_POWER_STATE",
+  "string_rva": 1037496,
+  "string_off": 1030840,
+  "entry_rva": 1037448,
+  "entry_off": 1030792,
+  "ptrs": [
+   null,
+   "0x1400a36a0",
+   "0x1400a2d70",
+   "0x20"
+  ],
+  "num": "0xe4400013"
+ },
+ {
+  "name": "OID_WDI_ABORT_TASK",
+  "string_rva": 1037624,
+  "string_off": 1030968,
+  "entry_rva": 1037576,
+  "entry_off": 1030920,
+  "ptrs": [
+   "0x1",
+   "0x1400a3660",
+   "0x1400a2de0",
+   "0x1c"
+  ],
+  "num": "0xe440004b"
+ },
+ {
+  "name": "OID_WDI_SET_ADD_WOL_PATTERN",
+  "string_rva": 1037752,
+  "string_off": 1031096,
+  "entry_rva": 1037704,
+  "entry_off": 1031048,
+  "ptrs": [
+   null,
+   "0x1400a3310",
+   "0x1400a2bc0",
+   "0xc"
+  ],
+  "num": "0xe440004f"
+ },
+ {
+  "name": "OID_WDI_SET_REMOVE_WOL_PATTERN",
+  "string_rva": 1037880,
+  "string_off": 1031224,
+  "entry_rva": 1037832,
+  "entry_off": 1031176,
+  "ptrs": [
+   null,
+   "0x1400a3460",
+   "0x1400a2cd0",
+   "0x60"
+  ],
+  "num": "0xe4400050"
+ },
+ {
+  "name": "OID_WDI_SET_MULTICAST_LIST",
+  "string_rva": 1038008,
+  "string_off": 1031352,
+  "entry_rva": 1037960,
+  "entry_off": 1031304,
+  "ptrs": [
+   null,
+   "0x1400a37a0",
+   "0x1400a2d30",
+   "0x4"
+  ],
+  "num": "0xe4400051"
+ },
+ {
+  "name": "OID_WDI_SET_ADD_PM_PROTOCOL_OFFLOAD",
+  "string_rva": 1038136,
+  "string_off": 1031480,
+  "entry_rva": 1038088,
+  "entry_off": 1031432,
+  "ptrs": [
+   null,
+   "0x1400a35e0",
+   "0x1400a2d70",
+   "0x20"
+  ],
+  "num": "0xe4400052"
+ },
+ {
+  "name": "OID_WDI_SET_REMOVE_PM_PROTOCOL_OFFLOAD",
+  "string_rva": 1038264,
+  "string_off": 1031608,
+  "entry_rva": 1038216,
+  "entry_off": 1031560,
+  "ptrs": [
+   null,
+   "0x1400a3420",
+   "0x1400a2ca0",
+   "0xc8"
+  ],
+  "num": "0xe4400053"
+ },
+ {
+  "name": "OID_WDI_SET_ADAPTER_CONFIGURATION",
+  "string_rva": 1038392,
+  "string_off": 1031736,
+  "entry_rva": 1038344,
+  "entry_off": 1031688,
+  "ptrs": [
+   null,
+   "0x1400a3760",
+   "0x1400a2d30",
+   "0x4"
+  ],
+  "num": "0xe4400055"
+ },
+ {
+  "name": "OID_WDI_GET_RECEIVE_COALESCING_MATCH_COUNT",
+  "string_rva": 1038520,
+  "string_off": 1031864,
+  "entry_rva": 1038472,
+  "entry_off": 1031816,
+  "ptrs": [
+   "0x1",
+   "0x1400a33a0",
+   "0x1400a2c10",
+   "0x50"
+  ],
+  "num": "0xe4400056"
+ },
+ {
+  "name": "OID_WDI_SET_ADVERTISEMENT_INFORMATION",
+  "string_rva": 1038648,
+  "string_off": 1031992,
+  "entry_rva": 1038600,
+  "entry_off": 1031944,
+  "ptrs": [
+   null,
+   "0x1400a3350",
+   "0x1400a2bd0",
+   "0x1"
+  ],
+  "num": "0xe4400059"
+ },
+ {
+  "name": "OID_WDI_IHV_REQUEST",
+  "string_rva": 1038776,
+  "string_off": 1032120,
+  "entry_rva": 1038728,
+  "entry_off": 1032072,
+  "ptrs": [
+   null,
+   "0x1400a34a0",
+   "0x1400a2d00",
+   "0xd0"
+  ],
+  "num": "0xe440005d"
+ },
+ {
+  "name": "OID_WDI_GET_NEXT_ACTION_FRAME_DIALOG_TOKEN",
+  "string_rva": 1038904,
+  "string_off": 1032248,
+  "entry_rva": 1038856,
+  "entry_off": 1032200,
+  "ptrs": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "num": "0xe440006c"
+ },
+ {
+  "name": "OID_WDI_GET_BSS_ENTRY_LIST",
+  "string_rva": 1039032,
+  "string_off": 1032376,
+  "entry_rva": 1038984,
+  "entry_off": 1032328,
+  "ptrs": [
+   null,
+   "0x1400a3350",
+   "0x1400a2bd0",
+   "0x1"
+  ],
+  "num": "0xe440002f"
+ },
+ {
+  "name": "OID_WDI_SET_FAST_BSS_TRANSITION_PARAMETERS",
+  "string_rva": 1039160,
+  "string_off": 1032504,
+  "entry_rva": 1039112,
+  "entry_off": 1032456,
+  "ptrs": [
+   null,
+   "0x1400a3360",
+   "0x1400a2be0",
+   "0x18"
+  ],
+  "num": "0xe440007f"
+ },
+ {
+  "name": "OID_WDI_SET_SAE_AUTH_PARAMS",
+  "string_rva": 1039288,
+  "string_off": 1032632,
+  "entry_rva": 1039240,
+  "entry_off": 1032584,
+  "ptrs": [
+   "0x1",
+   "0x1400a35a0",
+   "0x1400a2d40",
+   "0x50"
+  ],
+  "num": "0xe4400087"
+ },
+ {
+  "name": "OID_WDI_DEVICE_SERVICE_COMMAND",
+  "string_rva": 1039416,
+  "string_off": 1032760,
+  "entry_rva": 1039368,
+  "entry_off": 1032712,
+  "ptrs": [
+   null,
+   "0x1400a37e0",
+   "0x1400a2e40",
+   "0x88"
+  ],
+  "num": "0xe4400083"
+ }
+]

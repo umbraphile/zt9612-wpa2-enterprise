@@ -1,0 +1,110 @@
+--- cabs/cab1/usbwifi_ndis650.inf	2026-06-24 02:33:46.000000000 +0200
++++ cabs/cab4/usbwifi_ndis620.inf	2026-06-24 02:33:46.000000000 +0200
+@@ -1,5 +1,5 @@
+ ;
+-; usbwifi_ndis650.inf
++; usbwifi_ndis620.inf
+ ;
+ 
+ [Version]
+@@ -9,8 +9,8 @@
+ ClassGuid	= {4d36e972-e325-11ce-bfc1-08002be10318}
+ Provider    = %ZTOP%
+ PnpLockdown = 1
+-CatalogFile	= usbwifi_ndis650.cat
+-DriverVer = 06/11/2026,22.52.6.815
++CatalogFile	= usbwifi_ndis620.cat
++DriverVer = 06/11/2026,22.57.28.461
+ 
+ [DestinationDirs]
+ ZTOP.CopyFiles          = 12
+@@ -63,12 +63,12 @@
+ *PhysicalMediaType = 9          ; NdisPhysicalMediumNative802_11
+ 
+ [ZTOP.ndi.NTx86.Services]
+-AddService = usbwifi_ndis650, 2, ZTOP.Service, ZTOP.EventLog
++AddService = usbwifi_ndis620, 2, ZTOP.Service, ZTOP.EventLog
+ Include         = netvwifibus.inf
+ Needs			= VWiFiBus.Services
+ 
+ [ZTOP.ndi.NTAMD64.Services]
+-AddService = usbwifi_ndis650, 2, ZTOP.Service, ZTOP.EventLog
++AddService = usbwifi_ndis620, 2, ZTOP.Service, ZTOP.EventLog
+ Include         = netvwifibus.inf
+ Needs			= VWiFiBus.Services
+ 
+@@ -81,7 +81,7 @@
+ Needs			= VWiFiBus.PnPFilterRegistration
+ 
+ [ZTOP.reg]
+-HKR, Ndi,                         Service,    0, "usbwifi_ndis650"
++HKR, Ndi,                         Service,    0, "usbwifi_ndis620"
+ 
+ HKR, Ndi\Interfaces,			  LowerRange, 0, "wlan,ethernet,vwifi"
+ 
+@@ -94,13 +94,6 @@
+ HKR, Ndi\params\TraceSwitch\enum,	  "0",		  0, "CLOSE"
+ HKR, Ndi\params\TraceSwitch\enum,	  "1",		  0, "OPEN"
+ 
+-HKR, Ndi\params\USBMode,		  ParamDesc,  0, "%USBMode%"
+-HKR, Ndi\params\USBMode,		  default,	  0, "2"
+-HKR, Ndi\params\USBMode,		  type,		  0, "enum"
+-HKR, Ndi\params\USBMode\enum,	  "0",		  0, "USB 2.0"
+-HKR, Ndi\params\USBMode\enum,	  "1",		  0, "USB 3.0"
+-HKR, Ndi\params\USBMode\enum,	  "2",		  0, "Auto"
+-
+ HKR, Ndi\params\WirelessMode_24G,			ParamDesc,		0,	"%WirelessMode_24G%"
+ HKR, Ndi\params\WirelessMode_24G,			default,		0,	"2"
+ HKR, Ndi\params\WirelessMode_24G,			type,			0,	"enum"
+@@ -133,7 +126,7 @@
+ ServiceType     = 1             ;SERVICE_KERNEL_DRIVER
+ StartType       = 3             ;SERVICE_DEMAND_START
+ ErrorControl    = 1             ;SERVICE_ERROR_NORMAL
+-ServiceBinary   = %12%\usbwifi_ndis650.sys
++ServiceBinary   = %12%\usbwifi_ndis620.sys
+ LoadOrderGroup  = NDIS
+ 
+ 
+@@ -147,13 +140,14 @@
+ 
+ 
+ [ZTOP.CopyFiles]
+-usbwifi_ndis650.sys,,,2
++usbwifi_ndis620.sys,,,2
+ 
+ [SourceDisksNames]
+-1 = %DiskDescription%,usbwifi_ndis650.sys,,
++;1 = %DiskDescription%,zt9101d_drv.sys,,
++1 = %DiskDescription%,usbwifi_ndis620.sys,,
+ 
+ [SourceDisksFiles]
+-usbwifi_ndis650.sys = 1,,
++usbwifi_ndis620.sys = 1,,
+ ;wdfcoinstaller$KMDFCOINSTALLERVERSION$.dll=1
+ 
+ ;-------------- WDF Coinstaller installation
+@@ -179,13 +173,13 @@
+ ;HKR,,CoInstallers32,0x00010000, "wdfcoinstaller01009.dll,WdfCoInstaller"
+ 
+ [ZTOP.ndi.NTx86.Wdf]
+-KmdfService = usbwifi_ndis650, ztopmicro_wdfsect
++KmdfService = usbwifi_ndis620, ztopmicro_wdfsect
+ 
+ [ZTOP.ndi.NTAMD64.Wdf]
+-KmdfService = usbwifi_ndis650, ztopmicro_wdfsect
++KmdfService = usbwifi_ndis620, ztopmicro_wdfsect
+ 
+ [ztopmicro_wdfsect]
+-KmdfLibraryVersion = 1.15
++KmdfLibraryVersion = 1.9
+ 
+ [Strings]
+ ZTOP                          = "ZTOP Microelectronics Corporation"
+@@ -194,7 +188,6 @@
+ DiskDescription               = "ZTOP Driver Disk"
+ 
+ TraceSwitch					= "Trace Switch"
+-USBMode						= "USB Mode"
+ WirelessMode_24G			= "2.4G Wireless Mode"
+ WirelessMode_5G				= "5G Wireless Mode"
+ HeMcsMap					= "HE Mcs Map"

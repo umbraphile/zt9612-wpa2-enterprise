@@ -1,0 +1,28 @@
+# Прошивки матплат, fastboot/Android и передача данных на уровне чипсета
+
+## Материнские паты/UEFI/BIOS (SPI-флеш)
+
+- Содержимое BIOS — SPI NOR 25-серии (SOIC-8/WSON-8, 8–32 МБ) рядом с чипсетом. Два способа дампа: софтом из ОС (`flashrom -p internal -r bios.bin`, `chipsec_util spi dump`) или клипсой CH341A/FT2232H (программные защиты не мешают; так же надёжно на кирпиче).
+- Образ не плоский: **Intel Flash Descriptor (IFD)** делит на регионы (Descriptor, BIOS/UEI volumes, ME, GbE), с правами R/W. Цепочка PCH → SPI-контроллер (PCI-функция, SPIBAR); читать/писать по `FADDR`, `FDATA0..`, `HSFC` (FCYCLE=00 read, FDBC, FGO); `chipsec_util` абстрагирует.
+- Разбор: `UEFITool` (GUI; использовать NE-сборки с базой GUID), `UEFIExtract`, `uefi-firmware-parser -e`, `UEFI_REtool`; извлечённые PE32-модули — в Ghidra. `ifdtool -d/-x` из coreboot вытаскивает регионы IFD/ME/GBE.
+- Уязвимости/проверки: Secure Boot (ключи в firmware; обходы через option ROM, шимы), SMM (ring −2), защита флеш от записи (`BIOS_CNTL`, protected ranges) — `chipsec_main`;
+- Полезные модели угроз: SMM/permanent implant; для диагноза — `chipsec`; физический доступ с клипсой ⇒ полный обход программных защит.
+- Источники: sentinelone labs «Dumping UEFI Firmware», hwhacking «UEFI and BIOS», florian-probst.de «UEFI Firmware Image Forensic Analysis», coreboot ifdtool docs, prjxray (для FPGA).
+
+## Fastboot, Android boot chain, загрузка своих модулей
+
+- **Bootloader (Android)**: инициализация памяти → Verified Boot → проверка boot/dtbo/init_boot/recovery по AVB → выбор слота A/B → загрузка `boot.img`, `vendor_boot.img`, `init_boot.img`. `boot` header v3 (Android 11) выносит вендорские части в `vendor_boot`; v4 (Android 12) — несколько vendor-ramdisk. `boot` содержит kernel+generic-ramdisk (GKI), `vendor_boot` — vendor ramdisk+DTB+таблицу+ть.
+- **AVB 2.0**: `vbmeta` хранит подписанные дескрипторы (hash/hashtree/chained); загрузчик проверяет подпись vbmeta и хеши `boot`/`system`/`vendor`; chained-дескрипторы делегируют ключи. Изменение boot-образа ⇒ нужна либо подпись своим ключом (тогда transfer-ключ/подпись vbmeta), либо `--disable-verity`/`--disable-verification` на разблокированном загрузчике.
+- **Kernel modules**: GKI — Android 11+; kernel-module signing для GKI vendor-модулей не поддерживается; при Verified Boot модули должны быть в разделах с dm-verity (только чтение); GKI-модули подписаны build-time ключом (`CONFIG_MODULE_SIG_ALL=y`), не-GKI — без авто-подписи; пути: `/system_dlkm/lib/modules` (GKI), `/vendor/lib/modules`, `/odm/lib/modules`. Неподписанные модули загружаются, если не используют символы вне allowlist (Android 13+). Загрузка сторонних модулей на стоковом устройстве — root/custom kernel, подпись ключом сборки или отключение проверки.
+- **Практические шаги для USB-Wi-Fi на телефоне**: (1) найти Linux-драйвер под VID:PID (`usb.ids`, github, mainline `drivers/net/wireless`); (2) проверить `usb_modeswitch` (если устройство сначала перечисляется как CD-ROM/чужая PID); (3) собрать модуль под ядро/GKI телефона (ABI, vermagic), подписать; (4) положить firmware (request_firmware) в `/vendor/firmware` или `/lib/firmware`; (5) SELinux policy; (6) проверить cfg80211/mac80211 в kernel config (`nl80211` девайс должен появиться), userspace wpa_supplicant уже умеет WPA3-Enterprise.
+- **Fastboot**: не надо путать fastboot с adb; fastboot — протокол загрузчика (host command → device), `fastboot devices`, `flash`, `boot`, `oem unlock`, `flashing unlock`; для реверса интересны `fastboot getvar all`, дампы разделов, `fastboot boot` тельного образа.
+- Источники: source.android.com (vendor_boot partitions, loadable-kernel-modules, bootloader overview), android.googlesource.com AVB README.
+
+## Передача данных: host ↔ чипсет
+
+- **USB**: дескрипторы (device/config/interface/endpoint, VID/PID), 4 типа трансферов (control/bulk/interrupt/isochronous), классы (HID 0x03, CDC 0x02, Mass Storage 0x08, **Vendor Specific 0xFF** — наш случай). Снятие трафика: Linux `usbmon` + Wireshark (`usbmon0`), Windows **USBPcap** + Wireshark, macOS — только внешний анализатор. Видны URBs: submit, callback, данные.
+- **Реверс вендорского протокола**: снять трафик на конкретном действии (кнопка/скан/подключение); найти framed-структуры: magic/синхронизация, length, type/opcode, payload, checksum/CRC; классифицировать opcode по диффам между каптурами; писать скрипт-реплей (pyusb/libusb). Формат «control + bulk» — типичен (прошивка/команды control, данные bulk).
+- **PCIe**: BAR'ы — окна MMIO в адресное пространство; BAR0 часто регистры устройства; TLP-транзакции (memory read/write, completions), DMA-кольца; снимать можно FPGA-снаффером (billauer.se пример по ТLP даımпа) или через рентгеновые сплиттеры — дорого. В Linux ищится через `lspci -vvv` (BAR), `setpci`, `devmem` — и по дампам TLP.
+- **Modem-пример (XMM7360)**: PCIe DMA ring buffers — 1 command ring + 16 TD rings, 8 queue pairs; статус модема 32-бит в MMIO BAR и в DMA control page (0x600df00d = OK, 0xfeedb007 = booting, 0xbadc0ded = crash dump); команды — свой RPC (ASN.1-подобный), диспетчер `rpc_unpack_table` в firmware; кольца дают имена/семантику. Это эталон того, как описывать «firmware/host protocol» в отчёте.
+- **Правила отчёта о протоколе**: адрес/WID/ring, направление, размер, пример hex, что меняется при действии, что известно/неизвестно. Каждый обмен — со ссылкой на каптюру.
+- Источники: benjojo «Writing userspace USB drivers for abandoned devices» (usbmon, firmware стрим через USB), datanoisetv «Practical Reverse Engineering — USB Protocol RE» (USB-приммер, USBPcap, фаззинг), xmm7360/reversing (README), billauer.se PCIe TLP dump.

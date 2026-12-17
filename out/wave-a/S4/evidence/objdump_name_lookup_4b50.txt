@@ -1,0 +1,62 @@
+
+cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+140004ac4: 48 89 5c 24 08              	movq	%rbx, 0x8(%rsp)
+140004ac9: 48 89 6c 24 10              	movq	%rbp, 0x10(%rsp)
+140004ace: 48 89 74 24 18              	movq	%rsi, 0x18(%rsp)
+140004ad3: 57                          	pushq	%rdi
+140004ad4: 48 83 ec 20                 	subq	$0x20, %rsp
+140004ad8: 49 8b f0                    	movq	%r8, %rsi
+140004adb: 48 8b ea                    	movq	%rdx, %rbp
+140004ade: 48 8b d9                    	movq	%rcx, %rbx
+140004ae1: 4d 85 c0                    	testq	%r8, %r8
+140004ae4: 75 04                       	jne	0x140004aea <.text+0x3aea>
+140004ae6: 33 c0                       	xorl	%eax, %eax
+140004ae8: eb 51                       	jmp	0x140004b3b <.text+0x3b3b>
+140004aea: 48 85 db                    	testq	%rbx, %rbx
+140004aed: 75 18                       	jne	0x140004b07 <.text+0x3b07>
+140004aef: 48 8d 15 5a 3f 0a 00        	leaq	0xa3f5a(%rip), %rdx     # 0x1400a8a50 <.text+0xa7a50>
+140004af6: 48 8d 0d 43 47 0a 00        	leaq	0xa4743(%rip), %rcx     # 0x1400a9240 <.text+0xa8240>
+140004afd: e8 6f 2f 0a 00              	callq	0x1400a7a71 <.text+0xa6a71>
+140004b02: 8d 43 01                    	leal	0x1(%rbx), %eax
+140004b05: eb 34                       	jmp	0x140004b3b <.text+0x3b3b>
+140004b07: 48 8d b9 a0 00 00 00        	leaq	0xa0(%rcx), %rdi
+140004b0e: 48 8b cf                    	movq	%rdi, %rcx
+140004b11: ff 15 d9 e7 0c 00           	callq	*0xce7d9(%rip)          # 0x1400d32f0
+140004b17: 88 47 08                    	movb	%al, 0x8(%rdi)
+140004b1a: 4c 8b c5                    	movq	%rbp, %r8
+140004b1d: 48 8b c6                    	movq	%rsi, %rax
+140004b20: 33 d2                       	xorl	%edx, %edx
+140004b22: 48 8b cb                    	movq	%rbx, %rcx
+140004b25: ff 15 0d e8 0c 00           	callq	*0xce80d(%rip)          # 0x1400d3338
+140004b2b: 8a 57 08                    	movb	0x8(%rdi), %dl
+140004b2e: 48 8b cf                    	movq	%rdi, %rcx
+140004b31: 8b d8                       	movl	%eax, %ebx
+140004b33: ff 15 af e7 0c 00           	callq	*0xce7af(%rip)          # 0x1400d32e8
+140004b39: 8b c3                       	movl	%ebx, %eax
+140004b3b: 48 8b 5c 24 30              	movq	0x30(%rsp), %rbx
+140004b40: 48 8b 6c 24 38              	movq	0x38(%rsp), %rbp
+140004b45: 48 8b 74 24 40              	movq	0x40(%rsp), %rsi
+140004b4a: 48 83 c4 20                 	addq	$0x20, %rsp
+140004b4e: 5f                          	popq	%rdi
+140004b4f: c3                          	retq
+140004b50: 0f b7 02                    	movzwl	(%rdx), %eax
+140004b53: 4c 8d 0d 16 00 0e 00        	leaq	0xe0016(%rip), %r9      # 0x1400e4b70
+140004b5a: 44 8b c0                    	movl	%eax, %r8d
+140004b5d: 25 ff 03 00 00              	andl	$0x3ff, %eax            # imm = 0x3FF
+140004b62: 49 c1 e8 0a                 	shrq	$0xa, %r8
+140004b66: 4f 8b 04 c1                 	movq	(%r9,%r8,8), %r8
+140004b6a: 4d 8b 04 c0                 	movq	(%r8,%rax,8), %r8
+140004b6e: e9 51 ff ff ff              	jmp	0x140004ac4 <.text+0x3ac4>
+140004b73: cc                          	int3
+140004b74: 48 8b 01                    	movq	(%rcx), %rax
+140004b77: 4c 8b c9                    	movq	%rcx, %r9
+140004b7a: 4c 8b d2                    	movq	%rdx, %r10
+140004b7d: 44 8a 00                    	movb	(%rax), %r8b
+140004b80: 44 88 02                    	movb	%r8b, (%rdx)
+140004b83: 48 63 41 08                 	movslq	0x8(%rcx), %rax
+140004b87: 48 8d 0d 4a f3 0c 00        	leaq	0xcf34a(%rip), %rcx     # 0x1400d3ed8
+140004b8e: 8a 04 81                    	movb	(%rcx,%rax,4), %al

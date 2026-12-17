@@ -1,0 +1,30 @@
+wrote C:/Users/osakadrift/wifi6-re\out/wave-a/S5/crosscheck.json 17581 bytes
+all checks ok: True
+OK  two_big_arrays_identical True
+OK  big_array_byte_len 176
+OK  bytes_per_pair 8
+OK  pairs_per_big_array 22
+OK  mgmt_array_byte_len 24
+OK  mgmt_array_pairs 3
+OK  boundary_array1_next_object_rva 0xfc140
+OK  boundary_array2_next_object_rva 0xfc1f0
+OK  boundary_mgmt_next_object_rva 0xfc208
+OK  count_field_0xc0_value 22
+OK  count_field_0xd8_value 22
+OK  count_field_0x128_value 22
+OK  count_field_0x140_value 22
+OK  count_field_0xf0_value 3
+OK  count_equals_named13+shared3+vendor6 22
+OK  cov_named_netsh [(1, 0), (1, 1), (1, 5), (1, 257), (3, 2), (3, 4), (4, 2), (4, 4), (6, 2), (6, 4), (7, 2), (7, 4), (9, 4)]
+OK  cov_shared [(2, 1), (2, 5), (2, 257)]
+OK  cov_vendor [(2147483649, 1), (2147483649, 2), (2147483649, 4), (2147483649, 5), (2147483664, 2147483664), (2147483665, 2147483664)]
+OK  absent_auth_wpa3_ent_192(8) False
+OK  absent_auth_owe(10) False
+OK  absent_auth_wpa3_ent(11) False
+OK  absent_cipher_gcmp_256(9) False
+OK  absent_cipher_ccmp_256(0xa) False
+OK  absent_cipher_bip_gmac_256(0xc) False
+OK  has_sae_ccmp(9,4) True
+OK  has_auth2_shared_keys 3
+OK  mgmt_pairs [(7, 6), (6, 6), (9, 6)]
+OK  mgmt_has_no_wpa3_ent(11) False

@@ -1,0 +1,5 @@
+C:/Users/osakadrift/wifi6-re/out/wave-a/cap_table.json 44139 8a29e975171355951096cb35ec43ca84462e3f5f4afb2e395876c6869fcbfd89
+C:/Users/osakadrift/wifi6-re/out/wave-a/oid_map.json 230556 388c2aeb7c31dc1cc1b383ed9773d61346d2d3ccfc6a5b66703fdc4ee605c718
+C:/Users/osakadrift/wifi6-re/out/wave-a/evidence/worker_verification.json 20760 3fd73dcd1a5109a335de13d9e0bad69a77351cc9bbab2c98178eb97af065ec8b
+byte checks ok: True arrays: [('0xfc090', 22), ('0xfc140', 22), ('0xfc1f0', 3)]
+table records: 43

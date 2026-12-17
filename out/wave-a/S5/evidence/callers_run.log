@@ -1,0 +1,8 @@
+abs ptr into 0xfc080..0xfc260: []
+callers: [('0x8d460', '0x8d9da', 'sub_8d460'), ('0x8d6a8', '0x8e186', 'cap_filler')]
+  call 0x8d460 from rva 0x8d9da
+  call 0x8d6a8 from rva 0x8e186
+caller site 0x8d9da in func (579240, 580502)
+caller site 0x8e186 in func (581888, 582330)
+caller funcs: ['0x8d6a8', '0x8e100']
+  call 0x8d6a8 (caller of cap_filler) from rva 0x8e186 in func (581888, 582330)

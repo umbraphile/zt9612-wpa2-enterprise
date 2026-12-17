@@ -1,0 +1,201 @@
+;
+; usbwifi_ndis650.inf
+;
+
+[Version]
+
+Signature	= "$WINDOWS NT$"
+Class		= Net
+ClassGuid	= {4d36e972-e325-11ce-bfc1-08002be10318}
+Provider    = %ZTOP%
+PnpLockdown = 1
+CatalogFile	= usbwifi_ndis650_patched.cat
+DriverVer = 12/17/2026,22.52.6.816
+
+[DestinationDirs]
+ZTOP.CopyFiles          = 12
+;DefaultDestDirs            = 12
+;CoInstaller_CopyFiles	   = 12
+
+[Manufacturer]
+%ZTOP%     = ZTOP, NTamd64, NTx86
+
+
+;[ControlFlags]
+;ExcludeFromSelect = *
+
+
+[ZTOP.NTx86]
+; DisplayName                   Section         DeviceID
+; -----------                   -------         --------
+%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\VID_350B&PID_9612&REV_0200
+%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\VID_350B&PID_9612&MI_02
+%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\VID_350B&PID_6126&REV_0200
+%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\VID_350B&PID_6126&MI_02
+[ZTOP.NTamd64]
+; DisplayName                   Section         DeviceID
+; -----------                   -------         --------
+%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\VID_350B&PID_9612&REV_0200
+%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\VID_350B&PID_9612&MI_02
+%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\VID_350B&PID_6126&REV_0200
+%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\VID_350B&PID_6126&MI_02
+
+[ZTOP.ndi.NTx86]
+Include         = netvwifibus.inf
+Needs			= VWiFiBus.CopyFiles
+Characteristics = 0x84
+BusType         = 15
+AddReg          = ZTOP.reg
+CopyFiles       = ZTOP.CopyFiles
+*IfType         = 71            ; IF_TYPE_IEEE80211
+*MediaType      = 16            ; NdisMediumNative802_11
+*PhysicalMediaType = 9          ; NdisPhysicalMediumNative802_11
+
+[ZTOP.ndi.NTAMD64]
+Include         = netvwifibus.inf
+Needs			= VWiFiBus.CopyFiles
+Characteristics = 0x84
+BusType         = 15
+AddReg          = ZTOP.reg
+CopyFiles       = ZTOP.CopyFiles
+*IfType         = 71            ; IF_TYPE_IEEE80211
+*MediaType      = 16            ; NdisMediumNative802_11
+*PhysicalMediaType = 9          ; NdisPhysicalMediumNative802_11
+
+[ZTOP.ndi.NTx86.Services]
+AddService = usbwifi_ndis650, 2, ZTOP.Service, ZTOP.EventLog
+Include         = netvwifibus.inf
+Needs			= VWiFiBus.Services
+
+[ZTOP.ndi.NTAMD64.Services]
+AddService = usbwifi_ndis650, 2, ZTOP.Service, ZTOP.EventLog
+Include         = netvwifibus.inf
+Needs			= VWiFiBus.Services
+
+[ZTOP.ndi.NTx86.HW]
+Include         = netvwifibus.inf
+Needs			= VWiFiBus.PnPFilterRegistration
+
+[ZTOP.ndi.NTAMD64.HW]
+Include         = netvwifibus.inf
+Needs			= VWiFiBus.PnPFilterRegistration
+
+[ZTOP.reg]
+HKR, Ndi,                         Service,    0, "usbwifi_ndis650"
+
+HKR, Ndi\Interfaces,			  LowerRange, 0, "wlan,ethernet,vwifi"
+
+HKR, Ndi\Interfaces,              UpperRange, 0, "ndis5"
+;HKR, Ndi\Interfaces,              LowerRange, 0, "wlan,ethernet"
+
+HKR, Ndi\params\TraceSwitch,		  ParamDesc,  0, "%TraceSwitch%"
+HKR, Ndi\params\TraceSwitch,		  default,	  0, "0"
+HKR, Ndi\params\TraceSwitch,		  type,		  0, "enum"
+HKR, Ndi\params\TraceSwitch\enum,	  "0",		  0, "CLOSE"
+HKR, Ndi\params\TraceSwitch\enum,	  "1",		  0, "OPEN"
+
+HKR, Ndi\params\USBMode,		  ParamDesc,  0, "%USBMode%"
+HKR, Ndi\params\USBMode,		  default,	  0, "2"
+HKR, Ndi\params\USBMode,		  type,		  0, "enum"
+HKR, Ndi\params\USBMode\enum,	  "0",		  0, "USB 2.0"
+HKR, Ndi\params\USBMode\enum,	  "1",		  0, "USB 3.0"
+HKR, Ndi\params\USBMode\enum,	  "2",		  0, "Auto"
+
+HKR, Ndi\params\WirelessMode_24G,			ParamDesc,		0,	"%WirelessMode_24G%"
+HKR, Ndi\params\WirelessMode_24G,			default,		0,	"2"
+HKR, Ndi\params\WirelessMode_24G,			type,			0,	"enum"
+HKR, Ndi\params\WirelessMode_24G\enum,		"0",			0,	"802.11b/g"
+HKR, Ndi\params\WirelessMode_24G\enum,		"1",			0,	"802.11b/g/n"
+HKR, Ndi\params\WirelessMode_24G\enum,		"2",			0,	"802.11b/g/n/ax"
+
+HKR, Ndi\params\WirelessMode_5G,			ParamDesc,		0,	"%WirelessMode_5G%"
+HKR, Ndi\params\WirelessMode_5G,			default,		0,	"3"
+HKR, Ndi\params\WirelessMode_5G,			type,			0,	"enum"
+HKR, Ndi\params\WirelessMode_5G\enum,		"0",			0,	"802.11a"
+HKR, Ndi\params\WirelessMode_5G\enum,		"1",			0,	"802.11a/n"
+HKR, Ndi\params\WirelessMode_5G\enum,		"2",			0,	"802.11a/n/ac"
+HKR, Ndi\params\WirelessMode_5G\enum,		"3",			0,	"802.11a/n/ac/ax"
+
+HKR, Ndi\params\HeMcsMap,			ParamDesc,		0,	"%HeMcsMap%"
+HKR, Ndi\params\HeMcsMap,			default,		0,	"0"
+HKR, Ndi\params\HeMcsMap,			type,			0,	"enum"
+HKR, Ndi\params\HeMcsMap\enum,		"0",			0,	"He Mcs11"
+HKR, Ndi\params\HeMcsMap\enum,		"1",			0,	"He Mcs9"
+
+HKR, Ndi\params\Vht24gOn,			ParamDesc,		0,	"%Vht24gOn%"
+HKR, Ndi\params\Vht24gOn,			default,		0,	"1"
+HKR, Ndi\params\Vht24gOn,			type,			0,	"enum"
+HKR, Ndi\params\Vht24gOn\enum,		"0",			0,	"Disable"
+HKR, Ndi\params\Vht24gOn\enum,		"1",			0,	"Enable"
+
+[ZTOP.Service]
+DisplayName     = %ZTOP.Service.DispName%
+ServiceType     = 1             ;SERVICE_KERNEL_DRIVER
+StartType       = 3             ;SERVICE_DEMAND_START
+ErrorControl    = 1             ;SERVICE_ERROR_NORMAL
+ServiceBinary   = %12%\usbwifi_ndis650.sys
+LoadOrderGroup  = NDIS
+
+
+
+[ZTOP.EventLog]
+AddReg = ZTOP.AddEventLog.reg
+
+[ZTOP.AddEventLog.reg]
+HKR, , EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll"
+HKR, , TypesSupported,   0x00010001, 7
+
+
+[ZTOP.CopyFiles]
+usbwifi_ndis650.sys,,,2
+
+[SourceDisksNames]
+1 = %DiskDescription%,usbwifi_ndis650.sys,,
+
+[SourceDisksFiles]
+usbwifi_ndis650.sys = 1,,
+;wdfcoinstaller$KMDFCOINSTALLERVERSION$.dll=1
+
+;-------------- WDF Coinstaller installation
+
+;[DestinationDirs]
+;CoInstaller_CopyFiles = 11
+
+[ZTOP.ndi.NTx86.CoInstallers]
+AddReg=CoInstaller_AddReg
+CopyFiles=CoInstaller_CopyFiles
+
+[ZTOP.ndi.NTAMD64.CoInstallers]
+AddReg=CoInstaller_AddReg
+CopyFiles=CoInstaller_CopyFiles
+
+[CoInstaller_CopyFiles]
+;wdfcoinstaller$KMDFCOINSTALLERVERSION$.dll
+
+;[SourceDisksFiles]
+;wdfcoinstaller$KMDFCOINSTALLERVERSION$.dll=1 ; make sure the number matches with SourceDisksNames
+
+[CoInstaller_AddReg]
+;HKR,,CoInstallers32,0x00010000, "wdfcoinstaller01009.dll,WdfCoInstaller"
+
+[ZTOP.ndi.NTx86.Wdf]
+KmdfService = usbwifi_ndis650, ztopmicro_wdfsect
+
+[ZTOP.ndi.NTAMD64.Wdf]
+KmdfService = usbwifi_ndis650, ztopmicro_wdfsect
+
+[ztopmicro_wdfsect]
+KmdfLibraryVersion = 1.15
+
+[Strings]
+ZTOP                          = "ZTOP Microelectronics Corporation"
+ZTOP.DeviceDesc               = "USB 802.11AX Wireless Adapter"
+ZTOP.Service.DispName         = "ZTOP 802.11 Wireless Device Driver"
+DiskDescription               = "ZTOP Driver Disk"
+
+TraceSwitch					= "Trace Switch"
+USBMode						= "USB Mode"
+WirelessMode_24G			= "2.4G Wireless Mode"
+WirelessMode_5G				= "5G Wireless Mode"
+HeMcsMap					= "HE Mcs Map"
+Vht24gOn					= "VHT 2.4G"

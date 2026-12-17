@@ -1,0 +1,45 @@
+=== baseline ===
+payload as-is                ent(all)=6.993 ent(first4k)=7.211 printable=0.305  nstr>=6=239
+first 32 as-is: 3e4b99be3a1b9d7edaea988eda8a9c0eda8a9c06da8abc0eda8abc06a89a9dbe
+ent per 4k (as-is): ['7.21', '7.45', '4.48', '2.00', '7.34']
+
+=== XOR with 4-periodic key a99a9cbe, 4 phases ===
+xor phase=0 key=a99a9cbe     ent(all)=6.380 ent(first4k)=6.880 printable=0.250  nstr>=6=157
+  head: 97d10500938101c073700430731000b0731000b8731020b0731020b801000100
+  ent/4k: ['6.88', '7.10', '3.05', '-0.00', '7.02', '7.06', '6.95', '7.05', '7.01', '7.07']
+  sample strings: ['o@Cqo@', '$ 4s)04', ' %?!F# ', '0tKAv}', '&|HAw}', '2GeHRF3', '\\T8DTX>', 'C4T%F:', '*XD7UAN', 'H"C2N]', 'EU"o@^', 'C#*u:# e<', '&IZAg}', 'EUE] UE', '\\OAv1e', 'NAu1fi', 'o @*o ', 'tx_swdesc.c', 'txl_buffer.c', 'txl_cntrl.c', 'txl_cfm.c', 'txl_frame.c', 'txl_agg.c', 'txl_he.c', 'arxl_cntrl.c']
+   TOKEN HIT: b'rwnx'
+   TOKEN HIT: b'FW'
+xor phase=1 key=9a9cbea9     ent(all)=7.027 ent(first4k)=7.272 printable=0.329  nstr>=6=299
+  head: a4d72717a08723d740762627401622a7401622af401602a7401602af32062317
+  ent/4k: ['7.27', '7.45', '4.49', '2.00', '7.32', '7.43', '7.35', '7.43', '7.41', '7.41']
+  sample strings: ['$"\'Zu_', "+r@&''@V", '*O;J*!0w', '6CK=Ra1', '\\Faf\\F', 'T2C1pt', 'B>S+NAC', 'V/E1b5', 'R$N2CGv', '$"\'Zu_', '>ZgE2T0', '1q5f1pt', '6c_0/k', '2R/X:Q', '2C/(6C', ' >C? "C/ \\', '/V) 4:', '5W) D[', "W83'+>", ') 4:A~', 'Q?R!18', '81%+Pk', 'F) 4:/', '),5:Ag', 'WG) 4:/']
+   TOKEN HIT: b'FW'
+xor phase=2 key=9cbea99a     ent(all)=6.655 ent(first4k)=7.017 printable=0.469  nstr>=6=1409
+  head: a2f53024a6a534e446543114463435944634359c463415944634159c34243424
+  ent/4k: ['7.02', '7.19', '3.73', '1.00', '7.10', '7.14', '7.06', '7.16', '7.13', '7.17']
+  sample strings: ['4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$4$"15$&!p', '"q6$&!ptF4@', 'V,\\WH7', 'W$<GVrF,2', "$H20'P", '3$&!5&', " '&2=%t", '"\'w\'&w6%', 'VB6%VP', '3$&"5&', '|=%&2=%t', 'VC2%VQ', 'S"\'w\'&w6%', 'VB6%VP', "q 'w#x", 'VC2%VQ', '6c2$&!5&', '$&a $8', 'VC2%VQ', '&r;%&|0%', '#8E&"CZ', '+>$%$:$', '+:45$>$5%:$', 'c?E&#0', 'TC&#"N']
+   TOKEN HIT: b'FW'
+xor phase=3 key=bea99a9c     ent(all)=7.027 ent(first4k)=7.278 printable=0.391  nstr>=6=309
+  head: 80e2032284b207e264430212642306926423069a642326926423269a16330722
+  ent/4k: ['7.28', '7.44', '4.49', '2.00', '7.33', '7.43', '7.35', '7.42', '7.41', '7.41']
+  sample strings: ['V3"d#S', '6Crd#s', 't;oQj ', '0D%$Pa"', 'xsESxs', 's$cd3&', "V]$'j-", '$6Sc$&', 'k~7{yt', 'e<b2{w', 'jie9R>{w', '3#$:?c', 'V3"d#S', 'b5ru"7', 'b5ru"7', '0D%$Pa"', 'H 86"42', '5>" 4&"', '31%33,', '(W55(R01)33', '*f91?G3', '1/G31x', '%!2{4f', 't5;025', '%P|5Gs2<']
+
+=== XOR with each of the top-10 frequent 4-byte words (as periodic key) ===
+a99a9cbe count=9399 -> ent=6.380 ent4k0=6.880
+a6fb0f3b count=116 -> ent=7.075 ent4k0=7.462
+a6fb0f39 count=112 -> ent=7.074 ent4k0=7.457
+b99a8cbe count=106 -> ent=6.645 ent4k0=7.008
+a89a9dbe count=98 -> ent=6.554 ent4k0=6.902
+a99b9cbe count=94 -> ent=6.551 ent4k0=6.959
+2cdf8fbb count=85 -> ent=6.932 ent4k0=7.276
+1e2d93df count=82 -> ent=6.982 ent4k0=7.406
+1e5d909f count=71 -> ent=7.106 ent4k0=7.421
+a19294b6 count=68 -> ent=6.380 ent4k0=6.880
+
+=== decoded sample around 0x2b000 if key applied (phase 0) ===
+off 0x02b000: 020400000400000030000000080000000f000000040600000a000a000800000009000000010000000007040002040000
+off 0x02c000: 630000007068795f637573746f6d5f72662e6300696e74632e6300000000000000000000000000000000000000000000
+off 0x034000: 8f8001380bedea0ec08300fe0080033800000034c301000805800228c50100088f0200309c200022c80100048f020020
+off 0x000000: 
+off 0x001000: fd1593f5f50f238cb70001458280b7570a619387879605478bc7a7446387e500984301456d9b98c38280984301451367

@@ -1,0 +1,398 @@
+{
+  "tool": "S1 assemble_inventory.py (pefile 2024.8.26, python 3.12.13)",
+  "target": {
+    "path": "C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys",
+    "sha256": "b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4",
+    "size": 1091048,
+    "expected_sha256": "b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4",
+    "sha256_ok": true
+  },
+  "pe_headers": {
+    "machine": "0x8664",
+    "machine_name": "IMAGE_FILE_MACHINE_AMD64",
+    "timestamp": 1781189633,
+    "timestamp_hex": "0x6a2acc01",
+    "timestamp_iso_utc": "2026-06-11T14:53:53Z",
+    "number_of_sections": 7,
+    "characteristics": "0x22",
+    "optional_magic": "0x20b",
+    "linker_version": "14.29",
+    "image_base": "0x140000000",
+    "size_of_image": "0x219000",
+    "size_of_headers": "0x400",
+    "entry": "0xa7b00",
+    "checksum": "0x110612",
+    "checksum_recomputed": "0x110612",
+    "subsystem": 1,
+    "subsystem_name": "IMAGE_SUBSYSTEM_NATIVE",
+    "dll_characteristics": "0x4160",
+    "dll_characteristics_flags": [
+      "HIGH_ENTROPY_VA",
+      "DYNAMIC_BASE",
+      "NX_COMPAT",
+      "WDM_DRIVER"
+    ],
+    "os_version": "10.0",
+    "image_version": "10.0",
+    "subsystem_version": "10.0",
+    "size_of_code": "0xd3000",
+    "size_of_initialized_data": "0x142800",
+    "number_of_rva_and_sizes": 16,
+    "section_alignment": "0x1000",
+    "file_alignment": "0x200"
+  },
+  "sections": [
+    {
+      "name": ".text",
+      "rva": "0x1000",
+      "vsize": "0xd11d1",
+      "raw_off": "0x400",
+      "raw_size": "0xd1200",
+      "chars": "0x68000020",
+      "chars_flags": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ]
+    },
+    {
+      "name": ".rdata",
+      "rva": "0xd3000",
+      "vsize": "0x10fec",
+      "raw_off": "0xd1600",
+      "raw_size": "0x11000",
+      "chars": "0x48000040",
+      "chars_flags": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ]
+    },
+    {
+      "name": ".data",
+      "rva": "0xe4000",
+      "vsize": "0x129bb4",
+      "raw_off": "0xe2600",
+      "raw_size": "0x1a000",
+      "chars": "0xc8000040",
+      "chars_flags": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ",
+        "MEM_WRITE"
+      ]
+    },
+    {
+      "name": ".pdata",
+      "rva": "0x20e000",
+      "vsize": "0x6810",
+      "raw_off": "0xfc600",
+      "raw_size": "0x6a00",
+      "chars": "0x48000040",
+      "chars_flags": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ]
+    },
+    {
+      "name": "PAGE",
+      "rva": "0x215000",
+      "vsize": "0xec0",
+      "raw_off": "0x103000",
+      "raw_size": "0x1000",
+      "chars": "0x60000020",
+      "chars_flags": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ]
+    },
+    {
+      "name": "INIT",
+      "rva": "0x216000",
+      "vsize": "0xd5a",
+      "raw_off": "0x104000",
+      "raw_size": "0xe00",
+      "chars": "0x62000020",
+      "chars_flags": [
+        "CNT_CODE",
+        "MEM_EXECUTE",
+        "MEM_READ"
+      ]
+    },
+    {
+      "name": ".reloc",
+      "rva": "0x217000",
+      "vsize": "0x1034",
+      "raw_off": "0x104e00",
+      "raw_size": "0x1200",
+      "chars": "0x42000040",
+      "chars_flags": [
+        "CNT_INITIALIZED_DATA",
+        "MEM_READ"
+      ]
+    }
+  ],
+  "data_directories": {
+    "IMAGE_DIRECTORY_ENTRY_IMPORT": {
+      "rva": "0x216130",
+      "size": "0x78"
+    },
+    "IMAGE_DIRECTORY_ENTRY_EXCEPTION": {
+      "rva": "0x20e000",
+      "size": "0x6810"
+    },
+    "IMAGE_DIRECTORY_ENTRY_SECURITY": {
+      "rva": "0x106000",
+      "size": "0x45e8"
+    },
+    "IMAGE_DIRECTORY_ENTRY_BASERELOC": {
+      "rva": "0x217000",
+      "size": "0x1034"
+    },
+    "IMAGE_DIRECTORY_ENTRY_DEBUG": {
+      "rva": "0xdf1a0",
+      "size": "0x38"
+    },
+    "IMAGE_DIRECTORY_ENTRY_LOAD_CONFIG": {
+      "rva": "0xdf1e0",
+      "size": "0x118"
+    },
+    "IMAGE_DIRECTORY_ENTRY_IAT": {
+      "rva": "0xd3000",
+      "size": "0x330"
+    }
+  },
+  "imports": [
+    {
+      "dll": "NDIS.SYS",
+      "funcs": [
+        "NdisSetEvent",
+        "NdisResetEvent",
+        "NdisWaitEvent",
+        "NdisReadConfiguration",
+        "NdisCloseConfiguration",
+        "NdisOpenConfigurationEx",
+        "NdisFreeNetBufferList",
+        "NdisAllocateNetBufferAndNetBufferList",
+        "NdisAllocateMdl",
+        "NdisFreeMdl",
+        "NdisWriteConfiguration",
+        "NdisMIndicateStatusEx",
+        "NdisGetVersion",
+        "NdisMDeregisterWdiMiniportDriver",
+        "NdisFreeMemory",
+        "NdisInitializeEvent",
+        "NdisAllocateTimerObject",
+        "NdisSetTimerObject",
+        "NdisCancelTimerObject",
+        "NdisFreeTimerObject",
+        "NdisMSleep",
+        "NdisAllocateIoWorkItem",
+        "NdisQueueIoWorkItem",
+        "NdisFreeIoWorkItem",
+        "NdisMOidRequestComplete",
+        "NdisMRegisterWdiMiniportDriver",
+        "NdisAllocateNetBufferListPool",
+        "NdisFreeNetBufferListPool",
+        "NdisMIndicateReceiveNetBufferLists",
+        "NdisAllocateMemoryWithTag",
+        "NdisAllocateMemoryWithTagPriority",
+        "NdisMGetDeviceProperty"
+      ]
+    },
+    {
+      "dll": "ntoskrnl.exe",
+      "funcs": [
+        "ExFreePool",
+        "MmMapLockedPagesSpecifyCache",
+        "RtlTimeToTimeFields",
+        "KeQueryTimeIncrement",
+        "ExSystemTimeToLocalTime",
+        "RtlRandomEx",
+        "RtlInitAnsiString",
+        "RtlInitUnicodeString",
+        "IoGetDeviceProperty",
+        "RtlFreeUnicodeString",
+        "ZwCreateFile",
+        "ZwOpenFile",
+        "ZwQueryInformationFile",
+        "ZwReadFile",
+        "ZwWriteFile",
+        "ZwClose",
+        "KeDelayExecutionThread",
+        "KeInitializeEvent",
+        "KeSetEvent",
+        "ExAllocatePoolWithTag",
+        "ExFreePoolWithTag",
+        "ExpInterlockedPushEntrySList",
+        "MmBuildMdlForNonPagedPool",
+        "PsCreateSystemThread",
+        "PsTerminateSystemThread",
+        "IoAllocateIrp",
+        "IoAllocateMdl",
+        "IoFreeIrp",
+        "IoFreeMdl",
+        "IoReuseIrp",
+        "ObReferenceObjectByHandle",
+        "ObfDereferenceObject",
+        "KeInitializeDpc",
+        "KeInitializeTimer",
+        "KeCancelTimer",
+        "KeReadStateTimer",
+        "KeSetTimer",
+        "KeFlushQueuedDpcs",
+        "KeClearEvent",
+        "KeInitializeSemaphore",
+        "KeReleaseSemaphore",
+        "KeSetPriorityThread",
+        "KeLowerIrql",
+        "KfRaiseIrql",
+        "RtlCopyUnicodeString",
+        "DbgPrintEx",
+        "RtlUnicodeToMultiByteN",
+        "RtlAnsiCharToUnicodeChar",
+        "MmBadPointer",
+        "RtlAssert",
+        "KeReleaseSpinLock",
+        "KeAcquireSpinLockRaiseToDpc",
+        "KeInitializeSpinLock",
+        "KeWaitForSingleObject",
+        "KeReleaseMutex",
+        "KeInitializeMutex",
+        "DbgPrint",
+        "RtlAnsiStringToUnicodeString"
+      ]
+    },
+    {
+      "dll": "NETIO.SYS",
+      "funcs": [
+        "WskReleaseProviderNPI",
+        "WskCaptureProviderNPI"
+      ]
+    },
+    {
+      "dll": "HAL.dll",
+      "funcs": [
+        "KeStallExecutionProcessor"
+      ]
+    },
+    {
+      "dll": "WDFLDR.SYS",
+      "funcs": [
+        "WdfVersionUnbindClass",
+        "WdfVersionBind",
+        "WdfVersionUnbind",
+        "WdfVersionBindClass"
+      ]
+    }
+  ],
+  "imports_summary": {
+    "NDIS.SYS": 32,
+    "ntoskrnl.exe": 58,
+    "NETIO.SYS": 2,
+    "HAL.dll": 1,
+    "WDFLDR.SYS": 4
+  },
+  "imports_total_funcs": 97,
+  "exports": [],
+  "exports_present": false,
+  "resources": {
+    "present": false,
+    "data_directory": {
+      "rva": "0x0",
+      "size": "0x0"
+    },
+    "vs_versioninfo_present": false,
+    "fileversion": null,
+    "productversion": null,
+    "companyname": null,
+    "originalfilename": null,
+    "probe_raw": {
+      "VS_VERSION_INFO": {
+        "ascii_file_off": null,
+        "utf16le_file_off": null
+      },
+      "StringFileInfo": {
+        "ascii_file_off": null,
+        "utf16le_file_off": null
+      },
+      "FileVersion": {
+        "ascii_file_off": null,
+        "utf16le_file_off": null
+      },
+      "ProductVersion": {
+        "ascii_file_off": null,
+        "utf16le_file_off": null
+      },
+      "CompanyName": {
+        "ascii_file_off": null,
+        "utf16le_file_off": null
+      },
+      "OriginalFilename": {
+        "ascii_file_off": null,
+        "utf16le_file_off": null
+      },
+      "FileDescription": {
+        "ascii_file_off": null,
+        "utf16le_file_off": null
+      },
+      "LegalCopyright": {
+        "ascii_file_off": null,
+        "utf16le_file_off": null
+      }
+    },
+    "note": "No IMAGE_DIRECTORY_ENTRY_RESOURCE; all 8 version-string probes = 0 in ASCII and 0 in UTF-16LE -> PE has no version metadata"
+  },
+  "debug_dir": {
+    "rva": "0xdf1a0",
+    "size": "0x38",
+    "file_off": "0xdd7a0",
+    "entries": [
+      {
+        "type": 2,
+        "type_name": "CodeView",
+        "timestamp": "0x6a2acc01",
+        "size_of_data": "0x9d",
+        "address_of_raw_data_rva": "0xdf474",
+        "pointer_to_raw_data": "0xdda74",
+        "codeview": {
+          "signature": "RSDS",
+          "guid_raw_hex": "f3bb434fb715274ba1bdf381bd61fcd0",
+          "guid": "{4F43BBF3-15B7-4B27-A1BD-F381BD61FCD0}",
+          "age": 1,
+          "pdb_path": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\usbwifi_ndis650\\x64\\Release\\usbwifi_ndis650.pdb"
+        }
+      },
+      {
+        "type": 13,
+        "type_name": "POGO",
+        "timestamp": "0x6a2acc01",
+        "size_of_data": "0x218",
+        "address_of_raw_data_rva": "0xdf514",
+        "pointer_to_raw_data": "0xddb14"
+      }
+    ],
+    "pdb_paths": [
+      "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\usbwifi_ndis650\\x64\\Release\\usbwifi_ndis650.pdb"
+    ],
+    "pdb_strings_in_file": [
+      {
+        "file_off": "0xdda8c",
+        "string": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\usbwifi_ndis650\\x64\\Release\\usbwifi_ndis650.pdb"
+      }
+    ],
+    "pdb_strings_utf16_count": 0
+  },
+  "certificate_table": {
+    "file_off": "0x106000",
+    "size": "0x45e8",
+    "overlay_bytes_after_last_section": 17896,
+    "note": "Authenticode WIN_CERTIFICATE (PKCS#7 signedData), see inf_cat_notes.md / w1_pe"
+  },
+  "driver_ver_from_inf": {
+    "value": "06/11/2026,22.52.6.815",
+    "inf_file": "C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.inf",
+    "inf_sha256": "44b7d676b61d47c63a6b255ff634f61224d62d779e5c3b00e104b89ce56a46ea",
+    "inf_file_off": "0xd4",
+    "field_off": "0xd4"
+  }
+}

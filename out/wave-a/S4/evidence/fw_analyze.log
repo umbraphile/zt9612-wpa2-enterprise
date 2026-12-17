@@ -1,0 +1,1446 @@
+==============================================================================
+0. FILE
+==============================================================================
+path   : C:/Users/osakadrift/wifi6-re/cabs/cab0/zt9612_fw.bin
+size   : 219076 bytes (0x357c4)
+sha256 : 05215d6e1770c15288affcdcac4f2eca485beb0d0933765ce8ddcf03fc3c065e
+
+==============================================================================
+1. CONTAINER HEADER
+==============================================================================
+
+1.1 first 64 bytes (hex)
+  0000: 5a 54 00 00 12 96 00 00 01 00 01 00 22 23 06 26
+  0010: 00 00 07 61 a8 57 03 00 1c 00 00 00 3e 4b 99 be
+  0020: 3a 1b 9d 7e da ea 98 8e da 8a 9c 0e da 8a 9c 06
+  0030: da 8a bc 0e da 8a bc 06 a8 9a 9d be a8 9a 9d be
+
+1.2 first 64 bytes as u16/u32 LE
+  off 0x00: u32=0x0000545a (21594)   u16[0]=0x545a u16[1]=0x0000
+  off 0x04: u32=0x00009612 (38418)   u16[0]=0x9612 u16[1]=0x0000
+  off 0x08: u32=0x00010001 (65537)   u16[0]=0x0001 u16[1]=0x0001
+  off 0x0c: u32=0x26062322 (637936418)   u16[0]=0x2322 u16[1]=0x2606
+  off 0x10: u32=0x61070000 (1627848704)   u16[0]=0x0000 u16[1]=0x6107
+  off 0x14: u32=0x000357a8 (219048)   u16[0]=0x57a8 u16[1]=0x0003
+  off 0x18: u32=0x0000001c (28)   u16[0]=0x001c u16[1]=0x0000
+  off 0x1c: u32=0xbe994b3e (3197717310)   u16[0]=0x4b3e u16[1]=0xbe99
+  off 0x20: u32=0x7e9d1b3a (2124225338)   u16[0]=0x1b3a u16[1]=0x7e9d
+  off 0x24: u32=0x8e98eada (2392386266)   u16[0]=0xeada u16[1]=0x8e98
+  off 0x28: u32=0x0e9c8ada (245140186)   u16[0]=0x8ada u16[1]=0x0e9c
+  off 0x2c: u32=0x069c8ada (110922458)   u16[0]=0x8ada u16[1]=0x069c
+  off 0x30: u32=0x0ebc8ada (247237338)   u16[0]=0x8ada u16[1]=0x0ebc
+  off 0x34: u32=0x06bc8ada (113019610)   u16[0]=0x8ada u16[1]=0x06bc
+  off 0x38: u32=0xbe9d9aa8 (3197999784)   u16[0]=0x9aa8 u16[1]=0xbe9d
+  off 0x3c: u32=0xbe9d9aa8 (3197999784)   u16[0]=0x9aa8 u16[1]=0xbe9d
+
+1.3 parsed container (layout confirmed by public Linux driver zt9612_fw.c; see notes)
+  file+0x00  u16  = 0x545a  b'ZT'  -> 'ZT' magic (driver: ZT_MAGIC 0x545A)
+  file+0x02  u16  = 0x0000  -> unused by driver
+  file+0x04  u32  = 0x00009612  -> driver prints pid=get_unaligned_le32(data+4)=0x9612
+  file+0x08  u8   = 1  -> count of 19-byte section entries (driver: count = fw->data[8])
+  entry[0] @ file+0x09 (19 bytes):
+    e+0  u8  = 0x00            -> run idx (driver: e[0])
+    e+1  u16 = 0x0001          -> run 'type' (driver: get_unaligned_le16(e+1))
+    e+3  4B  = 22230626 -> not parsed by driver; HYPOTHESIS: BCD date/time 26-06-23 22 (u32 LE 0x26062322)
+    e+7  u32 = 0x61070000    -> load address (driver: get_unaligned_le32(e+7))
+    e+11 u32 = 219048 (0x357a8) -> segment length (driver: e+11)
+    e+15 u32 = 28 (0x1c) -> file offset of segment (driver: e+15)
+    check: foff+len = 0x357c4 ; file size = 0x357c4 -> EXACT MATCH (file fully consumed)
+
+1.4 checksum/hash hypotheses for header fields (none matched)
+  md5(data[0x0:]) = bf435c44e2e235114b34b6a52f4f5f50
+  md5(data[0x1c:]) = df29c71ceb42be7794cc330fdb943f7b
+  sha1(data[0x0:]) = 733ebac4730e26e5684bec9ee07a3ff5
+  sha1(data[0x1c:]) = 8b802998f92611405f69210befabdc4d
+  crc32(data[0x1c:])   = 9db9eb08
+  adler32(data[0x1c:]) = 87379d3a
+  (bytes at 0x1c..0x2b look like random data; after XOR decode they are RISC-V code, see sec.5)
+
+==============================================================================
+2. RAW STRINGS (before any transformation)
+==============================================================================
+printable ASCII strings >=4 chars: 1518
+printable ASCII strings >=6 chars: 239
+
+2.1 strings >=6 (file offset : string)
+  0x00044f  9Oe^)k
+  0x0005cf  }JpY@+
+  0x000a97  @[zj\S~bX
+  0x000fa5  mIA"];
+  0x001261  Z"|k^Zx
+  0x001303  :\e/:m
+  0x001634  wD~bO@67
+  0x001e38  *=]a8Y
+  0x002164  *=]a8Y
+  0x002350  *=]a8Y
+  0x002378  *=]a8Y
+  0x004533  9Oe^)k
+  0x00486d  [B`KFvfGL
+  0x004bda  ?1}d?1Nd
+  0x004d2f  C5H/k=
+  0x0050e0  _em1UC
+  0x00513f  >Fh3i:
+  0x00559f  *Fh3/8
+  0x0056e0  X-s\Vas
+  0x0057ae  s\vj+9
+  0x0057f0  X%s\Vp+w
+  0x00591e  s\vC+y
+  0x0062e0  P-s\F!
+  0x00636a  >;FjSH*
+  0x006cb5  %sN&B+y
+  0x006cf5  'sN&N+y
+  0x006d54  |'sN&T+y
+  0x00728e  sNvC+y
+  0x007a8d  _s|vX+
+  0x007bbd  %s|v6+
+  0x007c9a  s^FOr;
+  0x008071  PbtFj<
+  0x0081ce  2:(q6;
+  0x0084f8  Fj#ht%
+  0x009017  (Fj3n*
+  0x009086  TA:lj]T
+  0x009817  :]%6*".h
+  0x009b17  ;FJcL*
+  0x009b8b  ;FJ#Ul%s
+  0x009f6e  Pi1ULa!Mda
+  0x00a00d  d>8"O:
+  0x00a8ae  s^Vf6:
+  0x00aa5c  ._!u*]{
+  0x00ab69  ZsNvtq
+  0x00b250  $'s,&\
+  0x00bf80  H%s<&i+
+  0x00bfd0  `z24F*
+  0x00c133  9.{/9]
+  0x00c1d0  t-s<FV+
+  0x00c233  wFj#oe
+  0x00c4ee  -1:\jA\
+  0x00c7e2  s>VZ+y
+  0x00ca04  :]{C5Z
+  0x00d916  #bJF*@
+  0x00e24c  Fz#>F:
+  0x00e37c  Fzc$F:L
+  0x00e617  y|-sn6Oe
+  0x00ee2e  Z(y]H}h'
+  0x00f13f  7 xe10Q
+  0x01010f  c:_iAT
+  0x0107e4  :mkI5R
+  0x010848  :mkO:}
+  0x0108e4  ^ee0]A
+  0x010912  !5\e+y
+  0x010a42  dxaIdxaIdx
+  0x0119d3  4hFsNF^sN
+  0x011b24  FjS}Fjc
+  0x012167  ;FjCnt-
+  0x012295  bI1"MY
+  0x0127a3  I^uQ1"Mz
+  0x012c7e  sN6vsN6r+
+  0x012cf7  9\ee0x
+  0x013560  _fM0=Q
+  0x0135bc  _fM0=U
+  0x013668  :lja}MH
+  0x013670  :ljQ}M
+  0x0136b4  "];>*_
+  0x0138a7  KFj#GFjCa
+  0x013944  VO6:Fj
+  0x013f1a  \A:mk]
+  0x014736  N;FJSs
+  0x014752  sNVwB;
+  0x0148b0  @-sL7z
+  0x01491f  ;Fjct(
+  0x014972  snv]>;
+  0x0149ab  ;FJc&,
+  0x0149b3  ;FJ#0,
+  0x0149c3  ;FJc>,
+  0x014ab3  ;FJ3@(
+  0x014cbe  z8Fj2X
+  0x014d00  5^a9u^
+  0x014def  ;FzS5 r.
+  0x014e20  ,%s^F$M
+  0x014f97  tFz#x8
+  0x015032  snf|>;
+  0x015153  ;Fzs>,
+  0x015212  sNv[63
+  0x0152b5  V"pFjs
+  0x015306  nxo^&|3Z
+  0x01542f  ;FJ#t*
+  0x015511  jr"FhR&
+  0x01569b  ;F*CT,
+  0x01570f  ;FJ#",
+  0x0157d9  Vsn&Ss~6
+  0x015a01  e*#:ga
+  0x015a70  l%s\7[
+  0x015ae6  s~&r:;
+  0x015af6  s~&q:;
+  0x015c52  s~f~>;
+  0x015dc1  z".Fxb2
+  0x015e67  ;FZCgFJC&
+  0x015e86  s~&RF;
+  0x015f1a  24Fz3[
+  0x01614b  ;FjCS:
+  0x016294  FZc#F*ch 
+  0x016323  ;F*#V@
+  0x01637e  sN&zs^
+  0x01640e  Z8FJ"O
+  0x016593  :Fz39,
+  0x01678c  !IHm9MHi
+  0x016896  v;Fj#u
+  0x016ac7  ;F*s[ 
+  0x016acf  ;F:CoF*
+  0x016c51  -sl7<+j
+  0x016e70  FjCQFj
+  0x016f01  JrCFHRG:
+  0x017479  >sNV>+i
+  0x0174db  $p%sNV
+  0x01766f  0H%6+:
+  0x01786b  Y"\h>"
+  0x017c0d  7s|w02:
+  0x017c61  2s|7?s
+  0x017f7c  h-s|gi
+  0x0188cb  0Fj#Z"
+  0x0189bb  >Fz##F:
+  0x018ddc  *=[\:m
+  0x018faf  }9]Dy=Q
+  0x018fba  Dq1IDi
+  0x019654  *=[) ]
+  0x019b96  X)$QsnV
+  0x019ca4  J`;BFz
+  0x019dc9  :B.F8b0
+  0x019f3a  s^V1s>
+  0x01a027  2%xs^6B
+  0x01a2db  &FzSOH'+
+  0x01a51b  >F8r'F
+  0x01a710  FjC^Fj#SFjcB
+  0x01a821  -s,7s+j
+  0x01a844  *=[\:m
+  0x01a8fc  *=[\:m
+  0x01aaa0  FzSZ,-s,
+  0x01ab6c  *=[\:m
+  0x01ad8e  eIFz3h*
+  0x01b7c9  ~snF8>'*]
+  0x01b9eb  ZFJS>*
+  0x01ba1b  ZFZCC;
+  0x01c064  (']m*L
+  0x01c087  ;Fz#P*M
+  0x01c0b3  ;FzcU*M
+  0x01c6cb  ;FzC^*
+  0x01cb5d  Ts^FB+Y
+  0x01d50a  :;FjCd*]
+  0x01d5fc  FjCu"]
+  0x01dc33  ;Fj#aFz
+  0x01dcce  sNVm+e
+  0x01e006  sN68+d
+  0x01e2c8  Jy[J(-
+  0x01e2e0  Jxz@"-
+  0x01e4db  ZF:So*\
+  0x01e837  ;FJscq
+  0x01ec13  ;Fz#sT,
+  0x01edee  b2FjCN
+  0x01ee3f  4FjCHL%s
+  0x01eff3  ;FjCPl%
+  0x01f1ef  XL%sNViQ
+  0x01fc9a  sNvc69
+  0x01fdae  sN6r69
+  0x020344  FjCfP%
+  0x020ecc  FjCDFj
+  0x021187  7Fj#J*
+  0x0211d7  xJxK@Fj
+  0x021403  8_em19
+  0x021b18  FJ3/FJ3
+  0x0220b1  ysNvXU
+  0x0220e0  0YsNv%
+  0x0226fe  A3Fj#e
+  0x022933  @[zj\S~bX
+  0x022b94  *=[\:m
+  0x022f4b  IFjCLF
+  0x023692  2<FjC]
+  0x0236ca  !50U+y
+  0x023b13  %1Y+yi
+  0x023b6a  $eFjS{0
+  0x023fe3  ;Fj#h 
+  0x0246ba  R?FhaA
+  0x02479a  i1l%+y
+  0x0249ed  -sLtVsN
+  0x024a1c  d-sLtSsNvM
+  0x024bd6  sNvm64
+  0x024fc0  *=[\:m
+  0x0250a3  >FhQa*
+  0x02518b  8?!i1:}
+  0x02528a  snV$+I
+  0x0253d1  /sLD6+J
+  0x025682  64|_+G
+  0x025e74  *=[\:m
+  0x025ed8  *=[\:m
+  0x025efa  y1,Y+y
+  0x026008  \-&9L-
+  0x026010  |-s\$p
+  0x02611f  NT-s\DM+9
+  0x02659b  eT-s\d
+  0x026732  sNFY69
+  0x026841  JaWFHA[
+  0x026883  8/F/9/
+  0x026a01  TslTS+w
+  0x027185  rsnV/o
+  0x02728c  *=[\"-+
+  0x0273ff  :Fz3u,
+  0x027ba9  -sNFn)
+  0x02816f  ;FZ#!:
+  0x0282cf  ;FZ#7<
+  0x0288fd  esNVms
+  0x028a8f  ;F:s)Fj
+  0x028afa  5W:mkC
+  0x028cc8   }sN6i
+  0x028cd1  ;sNVoy
+  0x028f76  eA:^eA
+  0x02b3ab  NA9Jh%)
+  0x034a55  K`A7J`A!K`A
+  0x034a65  J`AOK`A
+  0x034a6d  J`A7J`A
+  0x034a79  J`A9K`A)^
+  0x034d06  ";F*pm
+  0x034eea  e1tq+I
+  0x0350da  e1xu+I
+  0x035384  :mkB:}
+  0x035460  :mkq:}
+  0x035580  :mkq:}
+
+2.2 strings >=4: first 80 of 1518
+  0x00044f  9Oe^)k
+  0x0004a7  [Of}
+  0x000598  Jnt\
+  0x0005cf  }JpY@+
+  0x000782  }=LE
+  0x00085a  dmQA
+  0x0008f0  ^E$}+
+  0x000a97  @[zj\S~bX
+  0x000cc3  :"]{
+  0x000cdd  jsu:
+  0x000ddb  ("];
+  0x000e16  E0=YH
+  0x000e27  1qYH
+  0x000e57  1qYH
+  0x000e93  %q]H
+  0x000eba  Dy@%
+  0x000ee8  ^gD}
+  0x000f17  ("];
+  0x000fa5  mIA"];
+  0x000fdf  %1Ya
+  0x000ffb  ("];
+  0x00108c  :_iA
+  0x001092  e3eI
+  0x00114c  :mkE"
+  0x001160  :m{F"
+  0x001261  Z"|k^Zx
+  0x0012f6  Yb40
+  0x001303  :\e/:m
+  0x0014b7  >*MX
+  0x001634  wD~bO@67
+  0x001672  =50Y
+  0x0016fe  V:*]
+  0x0017fb  vH-/9
+  0x001ac2  ]9p%
+  0x001c0a  *48-
+  0x001d8e  =5`Y
+  0x001e10  4%>;
+  0x001e38  *=]a8Y
+  0x001edc  :m+C
+  0x002164  *=]a8Y
+  0x002224  >mcA:
+  0x002256  m%:}
+  0x002350  *=]a8Y
+  0x002378  *=]a8Y
+  0x004533  9Oe^)k
+  0x00458b  [Of}
+  0x00467c  Jnt\
+  0x0047a2  mH<-
+  0x004823  >:oi
+  0x004842  {>/`
+  0x00486d  [B`KFvfGL
+  0x00489d  ^/9<
+  0x004a14  ud/8N
+  0x004a20  JoaPk
+  0x004a5f  YNfn
+  0x004a99  d?1od
+  0x004aee  ?1md?
+  0x004b9b  YNfn
+  0x004bda  ?1}d?1Nd
+  0x004bfd  4K@8
+  0x004c31  d?1md
+  0x004c86  ?1md?
+  0x004c8c  ^d/9?
+  0x004d2f  C5H/k=
+  0x004e34  *=]\
+  0x004e44  hx+;<
+  0x004f53  NfbsL
+  0x004fa3  NfisL
+  0x0050e0  _em1UC
+  0x0050fe  M0]A
+  0x00510a  i1:}
+  0x00513f  >Fh3i:
+  0x005165  yq1x
+  0x00516b  yF*|
+  0x0051c1  jso:
+  0x005271  jsxFh
+  0x00527b  :0Q+
+  0x0052b3  NfXsL
+  0x0052bb  ;(ys
+  0x0052ea  +wWP
+
+2.3 version-like patterns in raw strings (x.y[.z])
+  0x0265d5  z1.1                           -> 1.1
+
+2.4 url/domain/email-like raw strings
+  0x0005cf  }JpY@+
+  0x000a97  @[zj\S~bX
+  0x000eba  Dy@%
+  0x001634  wD~bO@67
+  0x004bfd  4K@8
+  0x009937  5XI@
+  0x00bac7  1@-s<
+  0x00d5dc  Jm[@,
+  0x00d5e8  Jk[@ 
+  0x00d916  #bJF*@
+  0x00eaa2  i@*]
+  0x01066f  1Q@ 
+  0x0115b8  :]kA@
+  0x0143e4  FJ#U@
+  0x0148b0  @-sL7z
+  0x014ab3  ;FJ3@(
+  0x015a3f  @:mk
+  0x015ec6  sN6@
+  0x015fa4  J~y@
+  0x016323  ;F*#V@
+  0x01674f  hy@}
+  0x0176cb  ?FXb@
+  0x017ee4  @%s|
+  0x018580  FzS@
+  0x018b17  :-x@
+  0x018ecb  >F(r@
+  0x01907c  Jr{@
+  0x01b0d4  Jrj@ 
+  0x01cc00  J~K@
+  0x01e2e0  Jxz@"-
+  0x0211d7  xJxK@Fj
+  0x021eee  @|Fj
+  0x0225f6  @j-B
+  0x022933  @[zj\S~bX
+  0x022bbb  :-x@
+  0x023a7e  {@FjC
+  0x024b5c  :]kA@
+  0x02861d  @s|d
+  0x028d3b  0yQ@
+
+2.5 signature 0x5a54 ('ZT') occurrences in whole file
+  file 0x000000  ctx=5a540000129600000100010022230626
+  file 0x01e54f  ctx=5a548ce9311e9c9caefc158472aadda8
+  total: 2 (expected random hits ~3 in 219076 bytes)
+
+==============================================================================
+3. RAW ENTROPY AND 4-BYTE MAGICS
+==============================================================================
+
+3.x Shannon entropy, block size 4096, whole file (raw)
+  file 0x000000 len= 4096 ent=7.224 head8=5a54000012960000
+  file 0x001000 len= 4096 ent=7.445 head8=548f0f4b5c95bf32
+  file 0x002000 len= 4096 ent=4.521 head8=b05d61e9ca8e69be
+  file 0x003000 len= 4096 ent=2.000 head8=a99a9cbea99a9cbe
+  file 0x004000 len= 4096 ent=7.322 head8=a99a9cbea99a9cbe
+  file 0x005000 len= 4096 ent=7.402 head8=a6fb8fba6d1c1935
+  file 0x006000 len= 4096 ent=7.311 head8=c67a73539ecc93df
+  file 0x007000 len= 4096 ent=7.424 head8=2a538bbd3a9ddcb8
+  file 0x008000 len= 4096 ent=7.363 head8=ba9c9cba28dfb637
+  file 0x009000 len= 4096 ent=7.381 head8=ef9ebfaaa09abfb8
+  file 0x00a000 len= 4096 ent=7.477 head8=cf9ebf18bf9fbf16
+  file 0x00b000 len= 4096 ent=7.470 head8=ad9c61a98a9a68b8
+  file 0x00c000 len= 4096 ent=7.397 head8=ed4f9ff75d9819f9
+  file 0x00d000 len= 4096 ent=7.284 head8=8d9b5eb974171ff9
+  file 0x00e000 len= 4096 ent=7.332 head8=56749ff9bd9a0fb9
+  file 0x00f000 len= 4096 ent=7.363 head8=a1fd972b5fba05f9
+  file 0x010000 len= 4096 ent=7.390 head8=5995ffbf5e929ff6
+  file 0x011000 len= 4096 ent=7.300 head8=4a881841dc25738c
+  file 0x012000 len= 4096 ent=7.327 head8=22df9bff6c2dabd9
+  file 0x013000 len= 4096 ent=7.337 head8=e316523283133237
+  file 0x014000 len= 4096 ent=7.358 head8=2a4d98bfaac258be
+  file 0x015000 len= 4096 ent=7.235 head8=7fddba3b28d19774
+  file 0x016000 len= 4096 ent=7.341 head8=231a463be71f737e
+  file 0x017000 len= 4096 ent=7.305 head8=209effa2a39a2bbb
+  file 0x018000 len= 4096 ent=7.329 head8=a8eb1dfb1b13beba
+  file 0x019000 len= 4096 ent=7.305 head8=0e9e2b68a6fb8f38
+  file 0x01a000 len= 4096 ent=7.373 head8=2cdf8fbb7ca3734e
+  file 0x01b000 len= 4096 ent=7.395 head8=ee82955830114161
+  file 0x01c000 len= 4096 ent=7.356 head8=ad9a9f668d9a7f49
+  file 0x01d000 len= 4096 ent=7.438 head8=b1da26294a429b46
+  file 0x01e000 len= 4096 ent=7.434 head8=466a437afb1f734e
+  file 0x01f000 len= 4096 ent=7.494 head8=3a906cb1ba9119bf
+  file 0x020000 len= 4096 ent=7.268 head8=cc9a01f9ca7d7bb4
+  file 0x021000 len= 4096 ent=7.442 head8=3a1f09b0ba9f5949
+  file 0x022000 len= 4096 ent=7.367 head8=35d1323aba9e185c
+  file 0x023000 len= 4096 ent=7.354 head8=ab053e299e9d9ebe
+  file 0x024000 len= 4096 ent=7.342 head8=3a1d1b24ca0b65a2
+  file 0x025000 len= 4096 ent=7.416 head8=ba1c6a41ca175bbe
+  file 0x026000 len= 4096 ent=7.369 head8=5c9ae1a9402519f9
+  file 0x027000 len= 4096 ent=7.402 head8=2c110d7946ca3247
+  file 0x028000 len= 4096 ent=7.415 head8=9e9b99bbaf9fd62b
+  file 0x029000 len= 4096 ent=6.007 head8=297392df297392df
+  file 0x02a000 len= 4096 ent=4.114 head8=b99a8cbee99badbf
+  file 0x02b000 len= 4096 ent=6.152 head8=ab9e9cbead9a9cbe
+  file 0x02c000 len= 4096 ent=3.947 head8=ca9a9cbed9f2e5e1
+  file 0x02d000 len= 4096 ent=2.000 head8=a99a9cbea99a9cbe
+  file 0x02e000 len= 4096 ent=2.000 head8=a99a9cbea99a9cbe
+  file 0x02f000 len= 4096 ent=2.000 head8=a99a9cbea99a9cbe
+  file 0x030000 len= 4096 ent=2.000 head8=a99a9cbea99a9cbe
+  file 0x031000 len= 4096 ent=2.000 head8=a99a9cbea99a9cbe
+  file 0x032000 len= 4096 ent=2.000 head8=a99a9cbea99a9cbe
+  file 0x033000 len= 4096 ent=4.571 head8=a99a9cbea99a9cbe
+  file 0x034000 len= 4096 ent=6.739 head8=261a9d86a27776b0
+  file 0x035000 len= 1988 ent=6.571 head8=9e4c8ead222ddbaa
+  blocks=54 min=2.000 max=7.494 mean=6.369
+
+3.x Shannon entropy, block size 16384, whole file (raw)
+  file 0x000000 len=16384 ent=5.902 head8=5a54000012960000
+  file 0x004000 len=16384 ent=7.469 head8=a99a9cbea99a9cbe
+  file 0x008000 len=16384 ent=7.482 head8=ba9c9cba28dfb637
+  file 0x00c000 len=16384 ent=7.402 head8=ed4f9ff75d9819f9
+  file 0x010000 len=16384 ent=7.435 head8=5995ffbf5e929ff6
+  file 0x014000 len=16384 ent=7.397 head8=2a4d98bfaac258be
+  file 0x018000 len=16384 ent=7.437 head8=a8eb1dfb1b13beba
+  file 0x01c000 len=16384 ent=7.495 head8=ad9a9f668d9a7f49
+  file 0x020000 len=16384 ent=7.467 head8=cc9a01f9ca7d7bb4
+  file 0x024000 len=16384 ent=7.450 head8=3a1d1b24ca0b65a2
+  file 0x028000 len=16384 ent=6.461 head8=9e9b99bbaf9fd62b
+  file 0x02c000 len=16384 ent=2.630 head8=ca9a9cbed9f2e5e1
+  file 0x030000 len=16384 ent=2.858 head8=a99a9cbea99a9cbe
+  file 0x034000 len= 6084 ent=6.849 head8=261a9d86a27776b0
+  blocks=14 min=2.630 max=7.495 mean=6.552
+
+3.y most frequent 4-byte values, 4-byte aligned (top 30)
+  a99a9cbe count=9399 as_u32=0xbe9c9aa9
+  a6fb0f3b count=116 as_u32=0x3b0ffba6
+  a6fb0f39 count=112 as_u32=0x390ffba6
+  b99a8cbe count=106 as_u32=0xbe8c9ab9
+  a89a9dbe count=98 as_u32=0xbe9d9aa8
+  a99b9cbe count=94 as_u32=0xbe9c9ba9
+  2cdf8fbb count=85 as_u32=0xbb8fdf2c
+  1e2d93df count=82 as_u32=0xdf932d1e
+  1e5d909f count=71 as_u32=0x9f905d1e
+  a19294b6 count=68 as_u32=0xb69492a1
+  e9909bdf count=66 as_u32=0xdf9b90e9
+  757292df count=64 as_u32=0xdf927275
+  9e1f93df count=58 as_u32=0xdf931f9e
+  0b1fba3b count=49 as_u32=0x3bba1f0b
+  ad9a9cbe count=49 as_u32=0xbe9c9aad
+  1e6d93df count=46 as_u32=0xdf936d1e
+  aa9b9cbe count=46 as_u32=0xbe9c9baa
+  a89a9cbe count=43 as_u32=0xbe9c9aa8
+  1e9d2c98 count=41 as_u32=0x982c9d1e
+  a5bb1f19 count=41 as_u32=0x191fbba5
+  a6fb1f19 count=40 as_u32=0x191ffba6
+  9ecf93df count=37 as_u32=0xdf93cf9e
+  a19a9cbe count=37 as_u32=0xbe9c9aa1
+  a91a9d86 count=37 as_u32=0x869d1aa9
+  a8df1e3e count=34 as_u32=0x3e1edfa8
+  b99a9cbe count=34 as_u32=0xbe9c9ab9
+  28df8fbb count=33 as_u32=0xbb8fdf28
+  1e4d93df count=33 as_u32=0xdf934d1e
+  8b1f734e count=33 as_u32=0x4e731f8b
+  ab9e9cbe count=33 as_u32=0xbe9c9eab
+
+3.z most frequent 4-byte values, ANY offset (top 30)
+  a99a9cbe count=9399 as_u32=0xbe9c9aa9
+  9a9cbea9 count=9330 as_u32=0xa9be9c9a
+  9cbea99a count=9308 as_u32=0x9aa9be9c
+  bea99a9c count=9308 as_u32=0x9c9aa9be
+  93df3a1f count=135 as_u32=0x1f3adf93
+  a6fb0f3b count=116 as_u32=0x3b0ffba6
+  a6fb0f39 count=112 as_u32=0x390ffba6
+  93df3a1d count=110 as_u32=0x1d3adf93
+  b99a8cbe count=106 as_u32=0xbe8c9ab9
+  19fbba9f count=99 as_u32=0x9fbafb19
+  a89a9dbe count=98 as_u32=0xbe9d9aa8
+  dc19fbba count=98 as_u32=0xbafb19dc
+  a99b9cbe count=94 as_u32=0xbe9c9ba9
+  9a9dbea8 count=92 as_u32=0xa8be9d9a
+  9dbea89a count=92 as_u32=0x9aa8be9d
+  beb99a8c count=92 as_u32=0x8c9ab9be
+  bea89a9d count=91 as_u32=0x9d9aa8be
+  2cdf8fbb count=85 as_u32=0xbb8fdf2c
+  2b09a6fb count=84 as_u32=0xfba6092b
+  9cbeb99a count=84 as_u32=0x9ab9be9c
+  1e2d93df count=82 as_u32=0xdf932d1e
+  9b9cbea9 count=82 as_u32=0xa9be9c9b
+  f82cdf8f count=78 as_u32=0x8fdf2cf8
+  9cbea99b count=77 as_u32=0x9ba9be9c
+  bea99b9c count=76 as_u32=0x9c9ba9be
+  1e5d909f count=71 as_u32=0x9f905d1e
+  a19294b6 count=68 as_u32=0xb69492a1
+  9bdfe990 count=66 as_u32=0x90e9df9b
+  dfe9909b count=66 as_u32=0x9b90e9df
+  e9909bdf count=66 as_u32=0xdf9b90e9
+
+==============================================================================
+4. XOR LAYER: KEY DERIVATION + DECODE
+==============================================================================
+most frequent aligned 4-byte word in file: a99a9cbe  count=9399
+longest runs of that word in raw file:
+  file 0x02ca2c..0x0337dc  len=28080
+  file 0x00257c..0x00401c  len=6816
+  file 0x02c4bc..0x02c824  len=872
+  file 0x029f34..0x029fe4  len=176
+  file 0x02c40c..0x02c4a4  len=152
+  file 0x03498c..0x0349ec  len=96
+  file 0x035770..0x0357c0  len=80
+  file 0x000c1c..0x000c58  len=60
+  file 0x02b33c..0x02b378  len=60
+  file 0x000a2c..0x000a5c  len=48
+hypothesis: payload = plaintext XOR 4-byte periodic mask a99a9cbe (phase aligned at payload start)
+payload len=219048 ; decode => zeros=49989 (22.8%) ent(raw payload)=6.993 ent(decoded)=6.380
+decoded zero runs >=32 bytes:
+  img 0x000a0e..0x000a40 len=50  (file 0x000a2a)
+  img 0x000ad5..0x000b00 len=43  (file 0x000af1)
+  img 0x000c00..0x000c3e len=62  (file 0x000c1c)
+  img 0x002560..0x004000 len=6816  (file 0x00257c)
+  img 0x004ed4..0x004f00 len=44  (file 0x004ef0)
+  img 0x022ad8..0x022b02 len=42  (file 0x022af4)
+  img 0x028f8e..0x028fc0 len=50  (file 0x028faa)
+  img 0x029d0c..0x029d3c len=48  (file 0x029d28)
+  img 0x029f15..0x029fc8 len=179  (file 0x029f31)
+  img 0x02a85a..0x02a87c len=34  (file 0x02a876)
+  img 0x02a91a..0x02a93c len=34  (file 0x02a936)
+  img 0x02a9da..0x02a9fc len=34  (file 0x02a9f6)
+  img 0x02b21f..0x02b250 len=49  (file 0x02b23b)
+  img 0x02b320..0x02b35c len=60  (file 0x02b33c)
+  img 0x02bffe..0x02c028 len=42  (file 0x02c01a)
+  img 0x02c030..0x02c060 len=48  (file 0x02c04c)
+  img 0x02c0a4..0x02c0c8 len=36  (file 0x02c0c0)
+  img 0x02c3f0..0x02c488 len=152  (file 0x02c40c)
+  img 0x02c49d..0x02c808 len=875  (file 0x02c4b9)
+  img 0x02ca10..0x0337c0 len=28080  (file 0x02ca2c)
+  img 0x034970..0x0349d0 len=96  (file 0x03498c)
+  img 0x035754..0x0357a4 len=80  (file 0x035770)
+decoded first 64 bytes:
+  dump 0x000000 (64 bytes) (image offset; image base = 0x61070000)
+  000000  97 d1 05 00 93 81 01 c0 73 70 04 30 73 10 00 b0   ........sp.0s...
+  000010  73 10 00 b8 73 10 20 b0 73 10 20 b8 01 00 01 00   s...s. .s. .....
+  000020  01 00 01 00 01 00 01 00 01 00 01 00 01 00 01 00   ................
+  000030  01 00 01 00 01 00 01 00 01 00 01 00 01 00 01 00   ................
+=> ASCII source names / rwnx message names / RISC-V code appear (sec.5); key is 0xA99A9CBE as byte pattern A9 9A 9C BE (LE u32 = 0xBE9C9AA9).
+
+==============================================================================
+5. DECODED IMAGE (image offset = file offset - 0x1c)
+==============================================================================
+
+5.1 Shannon entropy per 4096, decoded
+  img 0x000000 len= 4096 ent=6.880 zeros= 394 head8=97d10500938101c0
+  img 0x001000 len= 4096 ent=7.101 zeros= 244 head8=6387e50098430145
+  img 0x002000 len= 4096 ent=3.051 zeros=2822 head8=f50026859d2c232a
+  img 0x003000 len= 4096 ent=-0.000 zeros=4096 head8=0000000000000000
+  img 0x004000 len= 4096 ent=7.021 zeros= 298 head8=97910200938101be
+  img 0x005000 len= 4096 ent=7.055 zeros= 130 head8=0020ef20e1391c40
+  img 0x006000 len= 4096 ent=6.948 zeros= 168 head8=8b47e5a289cbb387
+  img 0x007000 len= 4096 ent=7.052 zeros= 147 head8=8349140393f9e90f
+  img 0x008000 len= 4096 ent=7.013 zeros= 167 head8=f902b7c7feca232e
+  img 0x009000 len= 4096 ent=7.066 zeros= 159 head8=8327ca0183564b05
+  img 0x00a000 len= 4096 ent=7.120 zeros= 149 head8=1304c405e31385fc
+  img 0x00b000 len= 4096 ent=7.080 zeros= 148 head8=4903229583578700
+  img 0x00c000 len= 4096 ent=7.006 zeros= 138 head8=e4020bb9073cef80
+  img 0x00d000 len= 4096 ent=6.940 zeros= 147 head8=0346540183474401
+  img 0x00e000 len= 4096 ent=6.968 zeros= 172 head8=800b8b97e620a389
+  img 0x00f000 len= 4096 ent=6.981 zeros= 185 head8=93055700ccc73309
+  img 0x010000 len= 4096 ent=7.037 zeros= 136 head8=d72037b70f619306
+  img 0x011000 len= 4096 ent=6.876 zeros=  88 head8=3ac23aca138747a3
+  img 0x012000 len= 4096 ent=6.867 zeros=  99 head8=0bd0c540e39bd7fe
+  img 0x013000 len= 4096 ent=6.972 zeros= 207 head8=9453131775002205
+  img 0x014000 len= 4096 ent=6.952 zeros= 163 head8=b3850741f98d0357
+  img 0x015000 len= 4096 ent=6.819 zeros= 120 head8=668513f4fb0fefc0
+  img 0x016000 len= 4096 ent=6.996 zeros= 127 head8=13057005adb70bc6
+  img 0x017000 len= 4096 ent=6.901 zeros= 274 head8=2a01b3073901631b
+  img 0x018000 len= 4096 ent=6.979 zeros= 260 head8=2685eff0f0668547
+  img 0x019000 len= 4096 ent=6.866 zeros= 198 head8=01488327c7949386
+  img 0x01a000 len= 4096 ent=6.992 zeros= 144 head8=b7d90f6103a9c71f
+  img 0x01b000 len= 4096 ent=6.964 zeros= 192 head8=4db7034645068346
+  img 0x01c000 len= 4096 ent=6.984 zeros= 163 head8=b026832507120d8a
+  img 0x01d000 len= 4096 ent=7.071 zeros= 177 head8=f4067c5023030406
+  img 0x01e000 len= 4096 ent=7.075 zeros= 169 head8=c1012a89638de70c
+  img 0x01f000 len= 4096 ent=7.082 zeros= 116 head8=b3f737011d8b3a07
+  img 0x020000 len= 4096 ent=6.826 zeros= 267 head8=93f7f7075d8f8347
+  img 0x021000 len= 4096 ent=7.053 zeros= 168 head8=f400b7e70f6103a5
+  img 0x022000 len= 4096 ent=7.015 zeros= 272 head8=3517ef70ef8c83c7
+  img 0x023000 len= 4096 ent=6.985 zeros= 135 head8=4eecb7f70f6103c5
+  img 0x024000 len= 4096 ent=6.904 zeros= 254 head8=efd05ecb2286a685
+  img 0x025000 len= 4096 ent=7.043 zeros= 169 head8=8280834795012320
+  img 0x026000 len= 4096 ent=6.977 zeros= 141 head8=eff03f8b8547630c
+  img 0x027000 len= 4096 ent=6.974 zeros= 236 head8=af82aa8637854000
+  img 0x028000 len= 4096 ent=7.012 zeros= 249 head8=edb703d481e26c00
+  img 0x029000 len= 4096 ent=5.302 zeros=1117 head8=ca000d61dce80e61
+  img 0x02a000 len= 4096 ent=2.696 zeros=2322 head8=0001000000010000
+  img 0x02b000 len= 4096 ent=5.568 zeros=1213 head8=0800000009000000
+  img 0x02c000 len= 4096 ent=2.357 zeros=3027 head8=0000000000000000
+  img 0x02d000 len= 4096 ent=-0.000 zeros=4096 head8=0000000000000000
+  img 0x02e000 len= 4096 ent=-0.000 zeros=4096 head8=0000000000000000
+  img 0x02f000 len= 4096 ent=-0.000 zeros=4096 head8=0000000000000000
+  img 0x030000 len= 4096 ent=-0.000 zeros=4096 head8=0000000000000000
+  img 0x031000 len= 4096 ent=-0.000 zeros=4096 head8=0000000000000000
+  img 0x032000 len= 4096 ent=-0.000 zeros=4096 head8=0000000000000000
+  img 0x033000 len= 4096 ent=3.310 zeros=2488 head8=0000000000000000
+  img 0x034000 len= 4096 ent=6.308 zeros= 861 head8=c50100088f020030
+  img 0x035000 len= 1960 ent=5.912 zeros= 297 head8=3971014626da32c0
+  blocks=54 min=-0.000 max=7.120 mean=5.684
+
+5.1 Shannon entropy per 16384, decoded
+  img 0x000000 len=16384 ent=4.915 zeros=7556 head8=97d10500938101c0
+  img 0x004000 len=16384 ent=7.168 zeros= 743 head8=97910200938101be
+  img 0x008000 len=16384 ent=7.146 zeros= 623 head8=f902b7c7feca232e
+  img 0x00c000 len=16384 ent=7.051 zeros= 642 head8=e4020bb9073cef80
+  img 0x010000 len=16384 ent=7.066 zeros= 530 head8=d72037b70f619306
+  img 0x014000 len=16384 ent=7.035 zeros= 684 head8=b3850741f98d0357
+  img 0x018000 len=16384 ent=7.079 zeros= 794 head8=2685eff0f0668547
+  img 0x01c000 len=16384 ent=7.137 zeros= 625 head8=b026832507120d8a
+  img 0x020000 len=16384 ent=7.120 zeros= 842 head8=93f7f7075d8f8347
+  img 0x024000 len=16384 ent=7.069 zeros= 800 head8=efd05ecb2286a685
+  img 0x028000 len=16384 ent=5.727 zeros=4901 head8=edb703d481e26c00
+  img 0x02c000 len=16384 ent=0.730 zeros=15315 head8=0000000000000000
+  img 0x030000 len=16384 ent=1.049 zeros=14776 head8=0000000000000000
+  img 0x034000 len= 6056 ent=6.355 zeros=1158 head8=c50100088f020030
+  blocks=14 min=0.730 max=7.168 mean=5.903
+
+5.2 decoded printable ASCII strings: >=4:488  >=6:157  >=8:122
+  all decoded strings >=4 (img off / file off / text):
+  img 0x00008b file 0x0000a7  0is}
+  img 0x0000cb file 0x0000e7  0sP0
+  img 0x000189 file 0x0001a5  ccVs
+  img 0x000244 file 0x000260  Agcu
+  img 0x000314 file 0x000330  !E3W
+  img 0x000532 file 0x00054e  g@3s
+  img 0x000639 file 0x000655  ,m,y,
+  img 0x000658 file 0x000674  W0#"
+  img 0x0006ef file 0x00070b  07' 
+  img 0x000751 file 0x00076d  Ei*ag
+  img 0x00078e file 0x0007aa  7GXm
+  img 0x0008ec file 0x000908  o@Cqo@
+  img 0x000a84 file 0x000aa0  s% 4
+  img 0x000b05 file 0x000b21  " 4c
+  img 0x000bf1 file 0x000c0d  @"As
+  img 0x000c95 file 0x000cb1  $ 4s)04
+  img 0x001263 file 0x00127f  P"Taa
+  img 0x0013f1 file 0x00140d   %?!F# 
+  img 0x001542 file 0x00155e  -Fcv
+  img 0x001b3e file 0x001b5a  U3}Zc
+  img 0x001b55 file 0x001b71  JBKEa
+  img 0x001c48 file 0x001c64  \D2G
+  img 0x001c7f file 0x001c9b  @"DA
+  img 0x001c92 file 0x001cae  a%cI
+  img 0x001c9f file 0x001cbb  @"DA
+  img 0x001cf9 file 0x001d15  IBI&
+  img 0x001d27 file 0x001d43  @"DA
+  img 0x001d88 file 0x001da4  \HcF
+  img 0x001e25 file 0x001e41  @"DA
+  img 0x001e6e file 0x001e8a  %G# 
+  img 0x001f02 file 0x001f1e  TH#$
+  img 0x001f53 file 0x001f6f  @"DA
+  img 0x0020af file 0x0020cb  @"D&
+  img 0x002151 file 0x00216d  @"DA
+  img 0x00233d file 0x002359  @"DA
+  img 0x002365 file 0x002381  @"DA
+  img 0x00238b file 0x0023a7  @"DA
+  img 0x00408b file 0x0040a7  0is}
+  img 0x0041bb file 0x0041d7  @"As
+  img 0x004307 file 0x004323  @"As
+  img 0x004328 file 0x004344  Agcu
+  img 0x0043f8 file 0x004414  !E3W
+  img 0x004616 file 0x004632  g@3s
+  img 0x004676 file 0x004692  9qASj
+  img 0x004966 file 0x004982  'AcS
+  img 0x004a09 file 0x004a25  GRGc}
+  img 0x004f33 file 0x004f4f  PAzo
+  img 0x005135 file 0x005151  &t[7
+  img 0x0053cb file 0x0053e7  0!aE
+  img 0x005410 file 0x00542c  \A@M
+  img 0x005477 file 0x005493  0aVE
+  img 0x0054e9 file 0x005505  0"gJ
+  img 0x005575 file 0x005591  P`z\\
+  img 0x005a39 file 0x005a55  62Fa
+  img 0x005a69 file 0x005a85  &AG#
+  img 0x005a8d file 0x005aa9  &!G#
+  img 0x005ab7 file 0x005ad3  r2F)
+  img 0x005d21 file 0x005d3d  &AG#
+  img 0x005d2d file 0x005d49  &!G#
+  img 0x00603a file 0x006056  Qb<D
+  img 0x006386 file 0x0063a2  TG#"
+  img 0x006733 file 0x00674f  G\Ac
+  img 0x00697b file 0x006997   auu
+  img 0x006a07 file 0x006a23  &TSc
+  img 0x006a51 file 0x006a6d  &TSc
+  img 0x006e41 file 0x006e5d   @/)
+  img 0x006e4d file 0x006e69  E8Cc]
+  img 0x006e63 file 0x006e7f  S8CcD
+  img 0x006eb8 file 0x006ed4  qz2E7
+  img 0x0072ce file 0x0072ea  mG7[
+  img 0x007be9 file 0x007c05  M*Gc
+  img 0x007f78 file 0x007f94  }Gcg
+  img 0x008154 file 0x008170  \H#$
+  img 0x008162 file 0x00817e  XP# 
+  img 0x00834d file 0x008369  g#&T
+  img 0x00858a file 0x0085a6  GO3d
+  img 0x00862b file 0x008647  a"G*
+  img 0x0086f7 file 0x008713  %Uao
+  img 0x008701 file 0x00871d  dUao
+  img 0x008713 file 0x00872f  :t c
+  img 0x008760 file 0x00877c  GO3ed
+  img 0x0088a3 file 0x0088bf  D2G3
+  img 0x0088b3 file 0x0088cf  0cW0
+  img 0x0089a0 file 0x0089bc  JEc^0
+  img 0x008bca file 0x008be6  (K35
+  img 0x009062 file 0x00907e  X]#$
+  img 0x009108 file 0x009124  qU2E
+  img 0x0098c5 file 0x0098e1  T2Fc}
+  img 0x009aa0 file 0x009abc  \]Ag
+  img 0x009c23 file 0x009c3f  `A#2E
+  img 0x009ca3 file 0x009cbf  `a)2E
+  img 0x00a2ef file 0x00a30b  5#&4
+  img 0x00a4b5 file 0x00a4d1  'EC#&
+  img 0x00a86f file 0x00a88b  S8CcQ
+  img 0x00ab01 file 0x00ab1d  0tKAv}
+  img 0x00b34f file 0x00b36b    ^*
+  img 0x00b535 file 0x00b551  &|K"C
+  img 0x00b556 file 0x00b572  af"N
+  img 0x00b5a4 file 0x00b5c0  %$7U
+  img 0x00b8f7 file 0x00b913  GXG7
+  img 0x00bc0b file 0x00bc27  p!%&
+  img 0x00c66a file 0x00c686  Dr\C
+  img 0x00c692 file 0x00c6ae  @;\@
+  img 0x00cda7 file 0x00cdc3    0op
+  img 0x00ce58 file 0x00ce74  }X#.
+  img 0x00d173 file 0x00d18f  &}W#
+  img 0x00d1e4 file 0x00d200  0nop
+  img 0x00d53d file 0x00d559  8opO
+  img 0x00d85c file 0x00d878  `1\@
+  img 0x00d9ff file 0x00da1b  GyWc
+  img 0x00da1e file 0x00da3a  eA35
+  img 0x00dbfd file 0x00dc19  Eo`_
+  img 0x00deb5 file 0x00ded1  F2F5E
+  img 0x00e093 file 0x00e0af  PPE&
+  img 0x00e09d file 0x00e0b9  Eo`O
+  img 0x00e211 file 0x00e22d  Eo`o
+  img 0x00e297 file 0x00e2b3  @qQ#
+  img 0x00e34b file 0x00e367  aQG#
+  img 0x00e86f file 0x00e88b  !3ww
+  img 0x00ec28 file 0x00ec44  @uoP
+  img 0x00ed97 file 0x00edb3  gc}h
+  img 0x00f055 file 0x00f071  T:A#"
+  img 0x00f09c file 0x00f0b8   DoPO
+  img 0x00f0f5 file 0x00f111  aoPO
+  img 0x00f29f file 0x00f2bb  HrG#
+  img 0x00f2ab file 0x00f2c7  pP5bH
+  img 0x00f533 file 0x00f54f  hoPO
+  img 0x00f63b file 0x00f657  )oPo
+  img 0x00f7ef file 0x00f80b  !o@?
+  img 0x00f85d file 0x00f879  p@O*
+  img 0x00fb6f file 0x00fb8b  0a&o@
+  img 0x00fbb3 file 0x00fbcf  &|G7
+  img 0x00fbf9 file 0x00fc15  &|G7
+  img 0x00feda file 0x00fef6  =G\@c
+  img 0x00ffa3 file 0x00ffbf  EQ)o@
+  img 0x010621 file 0x01063d  ZAh}
+  img 0x010685 file 0x0106a1  7Gu3
+  img 0x010743 file 0x01075f  &|HAw}
+  img 0x010798 file 0x0107b4  |D}w}
+  img 0x0107a6 file 0x0107c2  |Dyw}
+  img 0x010815 file 0x010831  0AH=
+  img 0x010910 file 0x01092c  |JAw}
+  img 0x0109cc file 0x0109e8  |Dyw}
+  img 0x010a37 file 0x010a53  @2EA
+  img 0x010acf file 0x010aeb  []qy
+  img 0x010ba1 file 0x010bbd  XRX>
+  img 0x010ba7 file 0x010bc3  G"W7
+  img 0x010c1c file 0x010c38  u,7e
+  img 0x010c81 file 0x010c9d  XRX>
+  img 0x010cae file 0x010cca  U27e
+  img 0x010cbb file 0x010cd7  Kaao0
+  img 0x011155 file 0x011171  @cWg
+  img 0x011181 file 0x01119d  BsAY
+  img 0x01122b file 0x011247  j7w!
+  img 0x01124c file 0x011268  7GXm
+  img 0x01138e file 0x0113aa  2Gcu
+  img 0x01166d file 0x011689   7'  
+  img 0x01169f file 0x0116bb   7'  
+  img 0x011943 file 0x01195f  J# T
+  img 0x011b19 file 0x011b35   7G@@
+  img 0x011b5b file 0x011b77  EP@B
+  img 0x011b63 file 0x011b7f  @P@*
+  img 0x011e87 file 0x011ea3   MGcD
+  img 0x011eaf file 0x011ecb  Vd@TC
+  img 0x011f79 file 0x011f95  Wd@\B
+  img 0x011f8d file 0x011fa9  Ao O
+  img 0x012408 file 0x012424  Eao 
+  img 0x01244e file 0x01246a  Eao /
+  img 0x0126a4 file 0x0126c0  E 7g
+  img 0x012758 file 0x012774  G6YF
+  img 0x0129ce file 0x0129ea  GA#$
+  img 0x012e1f file 0x012e3b  0qbu
+  img 0x012f5a file 0x012f76  )M}Z
+  img 0x012f7d file 0x012f99  F2Fc
+  img 0x01344d file 0x013469  Pqw}
+  img 0x013483 file 0x01349f  RAu2
+  img 0x0134a1 file 0x0134bd  Pqw}
+  img 0x0134b1 file 0x0134cd  G2F7
+  img 0x0135d7 file 0x0135f3  @<WAv
+  img 0x01375f file 0x01377b  @!qc
+  img 0x01379f file 0x0137bb  @!mc
+  img 0x0138f1 file 0x01390d  E#*$
+  img 0x01391f file 0x01393b  P {o
+  img 0x0139a4 file 0x0139c0  )Gc@
+  img 0x0139da file 0x0139f6  !Gcv
+  img 0x013dfd file 0x013e19  P@-A
+  img 0x0141e7 file 0x014203  So0@5
+  img 0x014c31 file 0x014c4d  BPCcl
+  img 0x014c45 file 0x014c61  Eaao
+  img 0x0158d0 file 0x0158ec  2GeHRF3
+  img 0x01591f file 0x01593b  G"F37
+  img 0x01607f file 0x01609b  @bDRI
+  img 0x0161dc file 0x0161f8  7Act7
+  img 0x0162f8 file 0x016314  #"l#
+  img 0x016517 file 0x016533   2F&
+  img 0x0167ad file 0x0167c9  T# 7
+  img 0x0167f5 file 0x016811  b=G#
+  img 0x016815 file 0x016831  E#"9
+  img 0x0168e1 file 0x0168fd  GMIc
+  img 0x0169f1 file 0x016a0d  @#$'
+  img 0x016b9d file 0x016bb9  a3fV
+  img 0x01738f file 0x0173ab  C2EI
+  img 0x0178ad file 0x0178c9  F}w}
+  img 0x017938 file 0x017954  A"7'
+  img 0x017cbe file 0x017cda  \GTO
+  img 0x018305 file 0x018321  32E#
+  img 0x018597 file 0x0185b3  ;u!X@
+  img 0x018752 file 0x01876e  )C3^f
+  img 0x018834 file 0x018850  MCc`
+  img 0x0189ce file 0x0189ea  @'U.
+  img 0x018b20 file 0x018b3c  \T8DTX>
+  img 0x018b53 file 0x018b6f  C4T%F:
+  img 0x018b90 file 0x018bac  <SxO7
+  img 0x018c37 file 0x018c53  2a)o
+  img 0x0190c1 file 0x0190dd  a1F#
+  img 0x019471 file 0x01948d  WANU
+  img 0x0196b4 file 0x0196d0  7WAN
+  img 0x01974f file 0x01976b  o2EHA
+  img 0x0198f9 file 0x019915  G!G#
+  img 0x019f7c file 0x019f98  WEcpg
+  img 0x01a07d file 0x01a099  *XD7UAN
+  img 0x01a141 file 0x01a15d  Q!G7
+  img 0x01a1d4 file 0x01a1f0  rE%G
+  img 0x01a1f8 file 0x01a214  !Fcc
+  img 0x01a21c file 0x01a238  0BrE
+  img 0x01a3c6 file 0x01a3e2  aDAG
+  img 0x01acf2 file 0x01ad0e  @HrEq
+  img 0x01b47f file 0x01b49b  ,cne
+  img 0x01b4cd file 0x01b4e9  F}U)H
+  img 0x01b74c file 0x01b768  T&cm
+  img 0x01bcc5 file 0x01bce1  @7'L
+  img 0x01c168 file 0x01c184  u cw
+  img 0x01c3cb file 0x01c3e7  WG@c
+  img 0x01cf21 file 0x01cf3d  G9qc
+  img 0x01cfc6 file 0x01cfe2  !aop
+  img 0x01d1af file 0x01d1cb  @7'L
+  img 0x01d681 file 0x01d69d  A3w7
+  img 0x01d82f file 0x01d84b  8w *
+  img 0x01dc2b file 0x01dc47  @o`~
+  img 0x01ddaa file 0x01ddc6  "H2G=
+  img 0x01df3a file 0x01df56  "H2G
+  img 0x01e07d file 0x01e099  H"C2N]
+  img 0x01e2e9 file 0x01e305  7'I]
+  img 0x01e7eb file 0x01e807  E!aoP
+  img 0x01e91f file 0x01e93b   4P7
+  img 0x01e943 file 0x01e95f  P)F>
+  img 0x01ed8b file 0x01eda7  EoP~
+  img 0x01f18b file 0x01f1a7  EoP.
+  img 0x01f1cb file 0x01f1e7  EoPn
+  img 0x01f222 file 0x01f23e  LQqf6
+  img 0x01f483 file 0x01f49f  Ea-oP
+  img 0x01f49b file 0x01f4b7  FGC7G
+  img 0x01f6ee file 0x01f70a  \H7G
+  img 0x01f736 file 0x01f752  \H7G
+  img 0x01f876 file 0x01f892  'I3w
+  img 0x01f94b file 0x01f967  EU"o@^
+  img 0x01fa46 file 0x01fa62  #(e:
+  img 0x01fa5c file 0x01fa78  70#*
+  img 0x01fa65 file 0x01fa81  C#*u:# e<
+  img 0x01fa74 file 0x01fa90  #"u<#
+  img 0x01fca0 file 0x01fcbc  jCcJ
+  img 0x01fcba file 0x01fcd6  WCc\
+  img 0x01fec7 file 0x01fee3   py"
+  img 0x0200af file 0x0200cb  Eo@.
+  img 0x0201c9 file 0x0201e5   }W}
+  img 0x020201 file 0x02021d  GAi#
+  img 0x020421 file 0x02043d   }W#
+  img 0x020480 file 0x02049c  }_)N
+  img 0x020533 file 0x02054f   }W#
+  img 0x02064d file 0x020669  0PLm
+  img 0x020db4 file 0x020dd0  )ao0>
+  img 0x020f3a file 0x020f56  GCo0n
+  img 0x02107b file 0x021097  @|U#
+  img 0x0210af file 0x0210cb  Yo0.
+  img 0x0210ba file 0x0210d6  \MXA
+  img 0x02122f file 0x02124b  Wo0.
+  img 0x021275 file 0x021291  GIa=
+  img 0x0212af file 0x0212cb  &IZAg}
+  img 0x0213f7 file 0x021413  6&I:
+  img 0x02174e file 0x02176a  <@X\
+  img 0x021a7e file 0x021a9a  L\PX
+  img 0x021ab1 file 0x021acd  6&M&
+  img 0x021b2f file 0x021b4b  Po >
+  img 0x021f5c file 0x021f78  \MXA
+  img 0x022245 file 0x022261  Hyw}
+  img 0x02265e file 0x02267a  !ao .
+  img 0x02278f file 0x0227ab  0sP0
+  img 0x02284d file 0x022869  ccVs
+  img 0x022920 file 0x02293c  s% 4
+  img 0x0229d9 file 0x0229f5  " 4c
+  img 0x022ac9 file 0x022ae5  @"As
+  img 0x022c0c file 0x022c28  s'04
+  img 0x022c19 file 0x022c35  ETA7
+  img 0x022d3d file 0x022d59  %04.
+  img 0x022e97 file 0x022eb3  'P|7
+  img 0x022ff8 file 0x023014  9e35
+  img 0x023651 file 0x02366d  9}w}
+  img 0x023837 file 0x023853  @XP}
+  img 0x023938 file 0x023954  T\P\
+  img 0x023a7d file 0x023a99  87G@
+  img 0x023be7 file 0x023c03  U`p#(
+  img 0x023c73 file 0x023c8f  @pYo
+  img 0x024054 file 0x024070  4AcU
+  img 0x0246b3 file 0x0246cf  EUE] UE
+  img 0x0246ed file 0x024709  @ :*
+  img 0x024751 file 0x02476d  @@52F
+  img 0x02480d file 0x024829  E2Fc
+  img 0x024f86 file 0x024fa2  XE\M
+  img 0x0253dd file 0x0253f9  S)Dy
+  img 0x025682 file 0x02569e  yE3EU
+  img 0x025877 file 0x025893  0@47
+  img 0x025a30 file 0x025a4c  \OAv1e
+  img 0x025a61 file 0x025a7d  NAu1fi
+  img 0x025b1f file 0x025b3b  x1h3w
+  img 0x025f2f file 0x025f4b  u)Gc
+  img 0x0263e8 file 0x026404  D&cE
+  img 0x026801 file 0x02681d  <=)e
+  img 0x026c40 file 0x026c5c  o @*o 
+  img 0x026d68 file 0x026d84  WA#"
+  img 0x027053 file 0x02706f  P%!1)
+  img 0x027c38 file 0x027c54  \H37
+  img 0x028022 file 0x02803e  =Gcw
+  img 0x02843a file 0x028456  %DaEE
+  img 0x0284eb file 0x028507  EEao
+  img 0x0292d4 file 0x0292f0  tx_swdesc.c
+  img 0x0292e0 file 0x0292fc  txl_buffer.c
+  img 0x0292f0 file 0x02930c  txl_cntrl.c
+  img 0x029364 file 0x029380  txl_cfm.c
+  img 0x029394 file 0x0293b0  txl_frame.c
+  img 0x0293a0 file 0x0293bc  txl_agg.c
+  img 0x0294a8 file 0x0294c4  !%BJ
+  img 0x0294b0 file 0x0294cc  %)JR
+  img 0x0294b8 file 0x0294d4  ,1Xb
+  img 0x0294c0 file 0x0294dc  17bm
+  img 0x0294f4 file 0x029510  txl_he.c
+  img 0x02972b file 0x029747  arxl_cntrl.c
+  img 0x029738 file 0x029754  rxl_hwdesc.c
+  img 0x02980f file 0x02982b  avif_mgmt.c
+  img 0x02981c file 0x029838  mm.c
+  img 0x029847 file 0x029863  amm_task.c
+  img 0x029903 file 0x02991f  aSTART
+  img 0x02990c file 0x029928  VERSION
+  img 0x029914 file 0x029930  ADD_IF
+  img 0x02991c file 0x029938  REMOVE_IF
+  img 0x029928 file 0x029944  RESET
+  img 0x029930 file 0x02994c  SET_CHANNEL
+  img 0x02993c file 0x029958  SET_BASIC_RATES
+  img 0x02994c file 0x029968  SET_BEACON_INT
+  img 0x02995c file 0x029978  SET_DTIM
+  img 0x029968 file 0x029984  SET_FILTER
+  img 0x029974 file 0x029990  SET_BSSID
+  img 0x029980 file 0x02999c  SET_EDCA
+  img 0x02998c file 0x0299a8  SET_MU_EDCA
+  img 0x029998 file 0x0299b4  SET_UORA
+  img 0x0299a4 file 0x0299c0  SET_BSS_COLOR
+  img 0x0299b4 file 0x0299d0  SET_TXOP_RTS_THRES
+  img 0x0299c8 file 0x0299e4  SET_SLOTTIME
+  img 0x0299d8 file 0x0299f4  SET_MODE
+  img 0x0299e4 file 0x029a00  SET_VIF_STATE
+  img 0x0299f4 file 0x029a10  DBG_TRIGGER
+  img 0x029a00 file 0x029a1c  SET_IDLE
+  img 0x029a0c file 0x029a28  FORCE_IDLE
+  img 0x029a18 file 0x029a34  SET_POWER
+  img 0x029a24 file 0x029a40  KEY_ADD
+  img 0x029a2c file 0x029a48  KEY_DEL
+  img 0x029a34 file 0x029a50  STA_ADD
+  img 0x029a3c file 0x029a58  STA_DEL
+  img 0x029a44 file 0x029a60  BA_ADD
+  img 0x029a4c file 0x029a68  BA_DEL
+  img 0x029a54 file 0x029a70  BCN_CHANGE
+  img 0x029a60 file 0x029a7c  SET_PS_MODE
+  img 0x029a6c file 0x029a88  SET_PS_OPTIONS
+  img 0x029a7c file 0x029a98  BA_RESET
+  img 0x029a88 file 0x029aa4  CFG_RSSI
+  img 0x029a94 file 0x029ab0  TBTT_MOVE
+  img 0x029aa0 file 0x029abc  RD_EFUSE
+  img 0x029aac file 0x029ac8  BUFFER_INFO
+  img 0x029ab8 file 0x029ad4  SCAN_STATE
+  img 0x029ac4 file 0x029ae0  UPDATE_STA_RC
+  img 0x029ad4 file 0x029af0  TRACE_SWITCH
+  img 0x029ae4 file 0x029b00  SWITCH_TRX_BUF
+  img 0x029af4 file 0x029b10  SET_BTCOEX
+  img 0x029d3c file 0x029d58  mm_timer.c
+  img 0x029d48 file 0x029d64  mm_bcn.c
+  img 0x029d54 file 0x029d70  ps.c
+  img 0x029d5c file 0x029d78  td.c
+  img 0x029d64 file 0x029d80  hal_machw.c
+  img 0x02b140 file 0x02b15c  baw.c
+  img 0x02b1d0 file 0x02b1ec  ke_timer.c
+  img 0x02b1dc file 0x02b1f8  ke_msg.c
+  img 0x02b1e8 file 0x02b204  ke_mem.c
+  img 0x02b1f4 file 0x02b210  ke_task.c
+  img 0x02b250 file 0x02b26c  ke_event.c
+  img 0x02b35c file 0x02b378  co_list.c
+  img 0x02b37d file 0x02b399  QkkXa
+  img 0x02b3b8 file 0x02b3d4  dbg_task.c
+  img 0x02b3c4 file 0x02b3e0  MP_MODE
+  img 0x02b3cc file 0x02b3e8  TX_START
+  img 0x02b3d8 file 0x02b3f4  TX_STOP
+  img 0x02b3e0 file 0x02b3fc  RX_START
+  img 0x02b3ec file 0x02b408  RX_STOP
+  img 0x02b3f4 file 0x02b410  GET_TRX_STAT
+  img 0x02b404 file 0x02b420  RESET_TRX_STAT
+  img 0x02b414 file 0x02b430  RF_TRX_CTRL
+  img 0x02b420 file 0x02b43c  XTAL_FREQ_CAL_SET
+  img 0x02b434 file 0x02b450  XTAL_FREQ_CAL_GET
+  img 0x02b448 file 0x02b464  TEMP_GET
+  img 0x02b454 file 0x02b470  RX_ANT_SET
+  img 0x02b460 file 0x02b47c  USB_U3_ENUM
+  img 0x02b46c file 0x02b488  SAMPLE_SET
+  img 0x02b478 file 0x02b494  RX_GAIN_FIX
+  img 0x02b484 file 0x02b4a0  TSENSOR_SET
+  img 0x02b490 file 0x02b4ac  INI_SET
+  img 0x02b498 file 0x02b4b4  GET_RX_PER
+  img 0x02b4a4 file 0x02b4c0  RD_WIFI_REG
+  img 0x02b4b0 file 0x02b4cc  WR_WIFI_REG
+  img 0x02b4bc file 0x02b4d8  RD_WIFI_MEM
+  img 0x02b4c8 file 0x02b4e4  WR_WIFI_MEM
+  img 0x02b4d4 file 0x02b4f0  GET_EFUSE_FREE_PHYSPACE
+  img 0x02b4ec file 0x02b508  RD_LOGIC_EFUSE
+  img 0x02b4fc file 0x02b518  WR_LOGIC_EFUSE
+  img 0x02b50c file 0x02b528  RD_PHYSICAL_EFUSE
+  img 0x02b520 file 0x02b53c  WR_PHYSICAL_EFUSE
+  img 0x02b534 file 0x02b550  EFUSE_GET
+  img 0x02b540 file 0x02b55c  EFUSE_SET
+  img 0x02b54c file 0x02b568  GET_SYS_STAT
+  img 0x02b55c file 0x02b578  RRM_CFG_RATE_INFO
+  img 0x02b570 file 0x02b58c  RRM_CFG_FEC_CODING
+  img 0x02b584 file 0x02b5a0  RRM_CFG_NTX_ANTANSET
+  img 0x02b59c file 0x02b5b8  RRM_CFG_TPC_CODE
+  img 0x02b5b0 file 0x02b5cc  RRM_CFG_PROT_MODE
+  img 0x02b5c4 file 0x02b5e0  RRM_CFG_DBG_LEVEL
+  img 0x02b5d8 file 0x02b5f4  RRM_CFG_STBC
+  img 0x02b5e8 file 0x02b604  RRM_CFG_SR
+  img 0x02b5f4 file 0x02b610  RRM_CFG_AMPDU_DUR
+  img 0x02b608 file 0x02b624  TRX_TEST_CFG
+  img 0x02b618 file 0x02b634  GET_LOG_LEVEL
+  img 0x02b628 file 0x02b644  SET_LOG_LEVEL
+  img 0x02b638 file 0x02b654  GET_LOG_STATIS
+  img 0x02b648 file 0x02b664  GET_FW_STAT
+  img 0x02b654 file 0x02b670  GET_FW_BUILD_VER
+  img 0x02b668 file 0x02b684  RF_CTRL_MODE
+  img 0x02b678 file 0x02b694  RF_GAIN_SET
+  img 0x02b684 file 0x02b6a0  RF_SIGNLE_TONE_GEN
+  img 0x02b698 file 0x02b6b4  RF_TONE_DETECTOR_PARAM
+  img 0x02b6b0 file 0x02b6cc  RF_TONE_DETECTOR_POS
+  img 0x02b6c8 file 0x02b6e4  DBB_CTRL_SET
+  img 0x02b6d8 file 0x02b6f4  RF_CALI
+  img 0x02b987 file 0x02b9a3  amacif.c
+  img 0x02b998 file 0x02b9b4  macif_usb.c
+  img 0x02be3f file 0x02be5b  arrm_rc.c
+  img 0x02beab file 0x02bec7  arrm_tpc.c
+  img 0x02beb8 file 0x02bed4  rrm_rts.c
+  img 0x02bee3 file 0x02beff  arrm_txmode.c
+  img 0x02bef4 file 0x02bf10  rrm_sr.c
+  img 0x02bf00 file 0x02bf1c  rrm_common.c
+  img 0x02bf10 file 0x02bf2c  rrm_cfg.c
+  img 0x02bf7b file 0x02bf97  arrm.c
+  img 0x02bfc3 file 0x02bfdf  abtcoex.c
+  img 0x02bfd0 file 0x02bfec  rwnx_platform.c
+  img 0x02bfe0 file 0x02bffc  crm.c
+  img 0x02bfe8 file 0x02c004  phy_custom_rf.c
+  img 0x02bff8 file 0x02c014  intc.c
+  img 0x02c0ff file 0x02c11b  azt9612_usb_gadget.c
+  img 0x02c11b file 0x02c137  ahal_usb.c
+  img 0x02c3cf file 0x02c3eb  ahal_ipc.c
+  img 0x02c900 file 0x02c91c  dO?2'
+  img 0x0337c0 file 0x0337dc  scm_admin Jun 23 2026 22:27:09 0a128eb
+  img 0x033a53 file 0x033a6f  0}Fp0
+  img 0x033ce3 file 0x033cff  81   
+  img 0x033d83 file 0x033d9f  0q   '
+  img 0x033f67 file 0x033f83  PrrrE
+  img 0x034513 file 0x03452f  81   
+  img 0x0345af file 0x0345cb  0q   2
+  img 0x03476f file 0x03478b  PrrrE
+  img 0x0348f0 file 0x03490c  Enter interrupt default handler %x
+  img 0x03491a file 0x034936  Un-handled Exception on CPU 0:
+  img 0x03493c file 0x034958  cause: 0x%8x, tval = 0x%8x, epc = 0x%8x
+  img 0x0349d0 file 0x0349ec  #-0+ 
+  img 0x0349dc file 0x0349f8  efgEFG
+  img 0x0349e4 file 0x034a00  0123456789ABCDEF
+  img 0x0349f8 file 0x034a14  0123456789abcdef
+  img 0x034a89 file 0x034aa5  C7eb
+  img 0x034abf file 0x034adb  C7eb
+  img 0x034c70 file 0x034c8c  bF2T
+  img 0x034e31 file 0x034e4d  JBKEa
+  img 0x03504b file 0x035067  F7+N
+  img 0x0351b7 file 0x0351d3  C7fb
+
+5.3 decoded source-file names (*.c):
+  img 0x0292d4 file 0x0292f0  tx_swdesc.c
+  img 0x0292e0 file 0x0292fc  txl_buffer.c
+  img 0x0292f0 file 0x02930c  txl_cntrl.c
+  img 0x029364 file 0x029380  txl_cfm.c
+  img 0x029394 file 0x0293b0  txl_frame.c
+  img 0x0293a0 file 0x0293bc  txl_agg.c
+  img 0x0294f4 file 0x029510  txl_he.c
+  img 0x02972b file 0x029747  arxl_cntrl.c
+  img 0x029738 file 0x029754  rxl_hwdesc.c
+  img 0x02980f file 0x02982b  avif_mgmt.c
+  img 0x02981c file 0x029838  mm.c
+  img 0x029847 file 0x029863  amm_task.c
+  img 0x029d3c file 0x029d58  mm_timer.c
+  img 0x029d48 file 0x029d64  mm_bcn.c
+  img 0x029d54 file 0x029d70  ps.c
+  img 0x029d5c file 0x029d78  td.c
+  img 0x029d64 file 0x029d80  hal_machw.c
+  img 0x02b140 file 0x02b15c  baw.c
+  img 0x02b1d0 file 0x02b1ec  ke_timer.c
+  img 0x02b1dc file 0x02b1f8  ke_msg.c
+  img 0x02b1e8 file 0x02b204  ke_mem.c
+  img 0x02b1f4 file 0x02b210  ke_task.c
+  img 0x02b250 file 0x02b26c  ke_event.c
+  img 0x02b35c file 0x02b378  co_list.c
+  img 0x02b3b8 file 0x02b3d4  dbg_task.c
+  img 0x02b987 file 0x02b9a3  amacif.c
+  img 0x02b998 file 0x02b9b4  macif_usb.c
+  img 0x02be3f file 0x02be5b  arrm_rc.c
+  img 0x02beab file 0x02bec7  arrm_tpc.c
+  img 0x02beb8 file 0x02bed4  rrm_rts.c
+  img 0x02bee3 file 0x02beff  arrm_txmode.c
+  img 0x02bef4 file 0x02bf10  rrm_sr.c
+  img 0x02bf00 file 0x02bf1c  rrm_common.c
+  img 0x02bf10 file 0x02bf2c  rrm_cfg.c
+  img 0x02bf7b file 0x02bf97  arrm.c
+  img 0x02bfc3 file 0x02bfdf  abtcoex.c
+  img 0x02bfd0 file 0x02bfec  rwnx_platform.c
+  img 0x02bfe0 file 0x02bffc  crm.c
+  img 0x02bfe8 file 0x02c004  phy_custom_rf.c
+  img 0x02bff8 file 0x02c014  intc.c
+  img 0x02c0ff file 0x02c11b  azt9612_usb_gadget.c
+  img 0x02c11b file 0x02c137  ahal_usb.c
+  img 0x02c3cf file 0x02c3eb  ahal_ipc.c
+  count=43
+
+5.4 message-name / token search in decoded image (case-sensitive token counts)
+  MM_        count=0
+  MM_SET     count=0
+  MM_GET     count=0
+  SM_        count=0
+  LMAC       count=0
+  rwnx       count=1
+  RWNX       count=0
+  Riviera    count=0
+  WLAN       count=0
+  FW         count=3
+  SET_       count=21
+  GET_       count=8
+  _CFM       count=0
+  _REQ       count=0
+  VERSION    count=1
+  RESET      count=3
+  START      count=3
+
+5.5 decoded strings matching message-name style (UPPER_SNAKE with '_', len>=5)
+  count=91
+  img 0x029914 file 0x029930  ADD_IF
+  img 0x02991c file 0x029938  REMOVE_IF
+  img 0x029930 file 0x02994c  SET_CHANNEL
+  img 0x02993c file 0x029958  SET_BASIC_RATES
+  img 0x02994c file 0x029968  SET_BEACON_INT
+  img 0x02995c file 0x029978  SET_DTIM
+  img 0x029968 file 0x029984  SET_FILTER
+  img 0x029974 file 0x029990  SET_BSSID
+  img 0x029980 file 0x02999c  SET_EDCA
+  img 0x02998c file 0x0299a8  SET_MU_EDCA
+  img 0x029998 file 0x0299b4  SET_UORA
+  img 0x0299a4 file 0x0299c0  SET_BSS_COLOR
+  img 0x0299b4 file 0x0299d0  SET_TXOP_RTS_THRES
+  img 0x0299c8 file 0x0299e4  SET_SLOTTIME
+  img 0x0299d8 file 0x0299f4  SET_MODE
+  img 0x0299e4 file 0x029a00  SET_VIF_STATE
+  img 0x0299f4 file 0x029a10  DBG_TRIGGER
+  img 0x029a00 file 0x029a1c  SET_IDLE
+  img 0x029a0c file 0x029a28  FORCE_IDLE
+  img 0x029a18 file 0x029a34  SET_POWER
+  img 0x029a24 file 0x029a40  KEY_ADD
+  img 0x029a2c file 0x029a48  KEY_DEL
+  img 0x029a34 file 0x029a50  STA_ADD
+  img 0x029a3c file 0x029a58  STA_DEL
+  img 0x029a44 file 0x029a60  BA_ADD
+  img 0x029a4c file 0x029a68  BA_DEL
+  img 0x029a54 file 0x029a70  BCN_CHANGE
+  img 0x029a60 file 0x029a7c  SET_PS_MODE
+  img 0x029a6c file 0x029a88  SET_PS_OPTIONS
+  img 0x029a7c file 0x029a98  BA_RESET
+  img 0x029a88 file 0x029aa4  CFG_RSSI
+  img 0x029a94 file 0x029ab0  TBTT_MOVE
+  img 0x029aa0 file 0x029abc  RD_EFUSE
+  img 0x029aac file 0x029ac8  BUFFER_INFO
+  img 0x029ab8 file 0x029ad4  SCAN_STATE
+  img 0x029ac4 file 0x029ae0  UPDATE_STA_RC
+  img 0x029ad4 file 0x029af0  TRACE_SWITCH
+  img 0x029ae4 file 0x029b00  SWITCH_TRX_BUF
+  img 0x029af4 file 0x029b10  SET_BTCOEX
+  img 0x02b3c4 file 0x02b3e0  MP_MODE
+  img 0x02b3cc file 0x02b3e8  TX_START
+  img 0x02b3d8 file 0x02b3f4  TX_STOP
+  img 0x02b3e0 file 0x02b3fc  RX_START
+  img 0x02b3ec file 0x02b408  RX_STOP
+  img 0x02b3f4 file 0x02b410  GET_TRX_STAT
+  img 0x02b404 file 0x02b420  RESET_TRX_STAT
+  img 0x02b414 file 0x02b430  RF_TRX_CTRL
+  img 0x02b420 file 0x02b43c  XTAL_FREQ_CAL_SET
+  img 0x02b434 file 0x02b450  XTAL_FREQ_CAL_GET
+  img 0x02b448 file 0x02b464  TEMP_GET
+  img 0x02b454 file 0x02b470  RX_ANT_SET
+  img 0x02b460 file 0x02b47c  USB_U3_ENUM
+  img 0x02b46c file 0x02b488  SAMPLE_SET
+  img 0x02b478 file 0x02b494  RX_GAIN_FIX
+  img 0x02b484 file 0x02b4a0  TSENSOR_SET
+  img 0x02b490 file 0x02b4ac  INI_SET
+  img 0x02b498 file 0x02b4b4  GET_RX_PER
+  img 0x02b4a4 file 0x02b4c0  RD_WIFI_REG
+  img 0x02b4b0 file 0x02b4cc  WR_WIFI_REG
+  img 0x02b4bc file 0x02b4d8  RD_WIFI_MEM
+  img 0x02b4c8 file 0x02b4e4  WR_WIFI_MEM
+  img 0x02b4d4 file 0x02b4f0  GET_EFUSE_FREE_PHYSPACE
+  img 0x02b4ec file 0x02b508  RD_LOGIC_EFUSE
+  img 0x02b4fc file 0x02b518  WR_LOGIC_EFUSE
+  img 0x02b50c file 0x02b528  RD_PHYSICAL_EFUSE
+  img 0x02b520 file 0x02b53c  WR_PHYSICAL_EFUSE
+  img 0x02b534 file 0x02b550  EFUSE_GET
+  img 0x02b540 file 0x02b55c  EFUSE_SET
+  img 0x02b54c file 0x02b568  GET_SYS_STAT
+  img 0x02b55c file 0x02b578  RRM_CFG_RATE_INFO
+  img 0x02b570 file 0x02b58c  RRM_CFG_FEC_CODING
+  img 0x02b584 file 0x02b5a0  RRM_CFG_NTX_ANTANSET
+  img 0x02b59c file 0x02b5b8  RRM_CFG_TPC_CODE
+  img 0x02b5b0 file 0x02b5cc  RRM_CFG_PROT_MODE
+  img 0x02b5c4 file 0x02b5e0  RRM_CFG_DBG_LEVEL
+  img 0x02b5d8 file 0x02b5f4  RRM_CFG_STBC
+  img 0x02b5e8 file 0x02b604  RRM_CFG_SR
+  img 0x02b5f4 file 0x02b610  RRM_CFG_AMPDU_DUR
+  img 0x02b608 file 0x02b624  TRX_TEST_CFG
+  img 0x02b618 file 0x02b634  GET_LOG_LEVEL
+  img 0x02b628 file 0x02b644  SET_LOG_LEVEL
+  img 0x02b638 file 0x02b654  GET_LOG_STATIS
+  img 0x02b648 file 0x02b664  GET_FW_STAT
+  img 0x02b654 file 0x02b670  GET_FW_BUILD_VER
+  img 0x02b668 file 0x02b684  RF_CTRL_MODE
+  img 0x02b678 file 0x02b694  RF_GAIN_SET
+  img 0x02b684 file 0x02b6a0  RF_SIGNLE_TONE_GEN
+  img 0x02b698 file 0x02b6b4  RF_TONE_DETECTOR_PARAM
+  img 0x02b6b0 file 0x02b6cc  RF_TONE_DETECTOR_POS
+  img 0x02b6c8 file 0x02b6e4  DBB_CTRL_SET
+  img 0x02b6d8 file 0x02b6f4  RF_CALI
+  clusters: img 0x029000-0x02a000 -> 39 names ; img 0x02b000-0x02c000 -> 52 names
+
+5.6 KEYWORD SEARCH (case-insensitive) - raw file and decoded image
+  'sae': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  'wpa3': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  '802': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  '1x': raw_ci_approx=6 decoded_bytes=1 decoded_string_hits=[('0x294b8', ',1Xb')]
+      img 0x0294b9  ctx=213b41080910112125424a090a111325294a520a0b15172c3158620b0d17193137626d90280721d01f072110170721b01207 |!;A....!%BJ....%)JR....,1Xb....17bm.(.!...!...!...|
+  'enterprise': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  'gcmp': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  'pmk': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  'owe': raw_ci_approx=0 decoded_bytes=1 decoded_string_hits=[('0x29a18', 'SET_POWER')]
+      img 0x029a1d  ctx=444c4500000000464f5243455f49444c4500005345545f504f5745520000004b45595f414444004b45595f44454c005354415f |DLE....FORCE_IDLE..SET_POWER...KEY_ADD.KEY_DEL.STA_|
+  'suite': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  'bip': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  'bip-gmac': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  'ccmp': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  'tkip': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  'auth': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  'eapol': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+  'rsn': raw_ci_approx=1 decoded_bytes=0 decoded_string_hits=[]
+  'akm': raw_ci_approx=0 decoded_bytes=0 decoded_string_hits=[]
+
+5.7 version / build-stamp search in decoded image
+  strings with x.y pattern: none
+  /Jun \d+ \d{4}/ img 0x0337ca: |..............scm_admin Jun 23 2026 22:27:09 0a128eb.......|
+  /[A-Z][a-z]{2} [ 0-9]\d \d{4}/ img 0x0337ca: |..............scm_admin Jun 23 2026 22:27:09 0a128eb.......|
+  /[0-9a-f]{7}/ img 0x0337df: |in Jun 23 2026 22:27:09 0a128eb........................|
+  /[0-9a-f]{7}/ img 0x0349e4: |....#-0+ ...hlL.efgEFG..0123456789ABCDEF....0123456789a|
+  /[0-9a-f]{7}/ img 0x0349f8: |FG..0123456789ABCDEF....0123456789abcdef....J...`... ..|
+  /[0-9a-f]{7}/ img 0x0349ff: |3456789ABCDEF....0123456789abcdef....J...`... ... ... .|
+  /scm_admin/ img 0x0337c0: |........................scm_admin Jun 23 2026 22:27:09 0a|
+
+5.8 top-20 'meaningful' decoded strings (len>=8; text/%/,  .c names, UPPER_SNAKE)
+  len=39 img 0x03493c file 0x034958  cause: 0x%8x, tval = 0x%8x, epc = 0x%8x
+  len=38 img 0x0337c0 file 0x0337dc  scm_admin Jun 23 2026 22:27:09 0a128eb
+  len=34 img 0x0348f0 file 0x03490c  Enter interrupt default handler %x
+  len=30 img 0x03491a file 0x034936  Un-handled Exception on CPU 0:
+  len=23 img 0x02b4d4 file 0x02b4f0  GET_EFUSE_FREE_PHYSPACE
+  len=22 img 0x02b698 file 0x02b6b4  RF_TONE_DETECTOR_PARAM
+  len=20 img 0x02b584 file 0x02b5a0  RRM_CFG_NTX_ANTANSET
+  len=20 img 0x02b6b0 file 0x02b6cc  RF_TONE_DETECTOR_POS
+  len=20 img 0x02c0ff file 0x02c11b  azt9612_usb_gadget.c
+  len=18 img 0x0299b4 file 0x0299d0  SET_TXOP_RTS_THRES
+  len=18 img 0x02b570 file 0x02b58c  RRM_CFG_FEC_CODING
+  len=18 img 0x02b684 file 0x02b6a0  RF_SIGNLE_TONE_GEN
+  len=17 img 0x02b420 file 0x02b43c  XTAL_FREQ_CAL_SET
+  len=17 img 0x02b434 file 0x02b450  XTAL_FREQ_CAL_GET
+  len=17 img 0x02b50c file 0x02b528  RD_PHYSICAL_EFUSE
+  len=17 img 0x02b520 file 0x02b53c  WR_PHYSICAL_EFUSE
+  len=17 img 0x02b55c file 0x02b578  RRM_CFG_RATE_INFO
+  len=17 img 0x02b5b0 file 0x02b5cc  RRM_CFG_PROT_MODE
+  len=17 img 0x02b5c4 file 0x02b5e0  RRM_CFG_DBG_LEVEL
+  len=17 img 0x02b5f4 file 0x02b610  RRM_CFG_AMPDU_DUR
+
+5.9 RISC-V plausibility: first 8 u32 words (opcode = bits 6:0)
+  img 0x0000 word=0x0005d197 opcode=0x17
+  img 0x0004 word=0xc0018193 opcode=0x13
+  img 0x0008 word=0x30047073 opcode=0x73
+  img 0x000c word=0xb0001073 opcode=0x73
+  img 0x0010 word=0xb8001073 opcode=0x73
+  img 0x0014 word=0xb0201073 opcode=0x73
+  img 0x0018 word=0xb8201073 opcode=0x73
+  img 0x001c word=0x00010001 opcode=0x01
+  (0x17=AUIPC, 0x13=OP-IMM, 0x73=SYSTEM(csr*)) - see fw_decoded.disasm.txt for llvm-objdump output)
+
+5.10 pointer-like u32 values in decoded image (0x61000000..0x610FFFFF)
+  count=1517 min=0x61000000 max=0x610ffcb7
+
+5.11 embedded USB device descriptor (search 18-byte pattern)
+  img 0x02c14c file 0x02c168 : 12010002000000400b351296000201020301
+    bLength=18 bDescType=1 bcdUSB=0x0200 bDeviceClass=0/0/0 bMaxPacketSize0=64
+    idVendor=0x350b idProduct=0x9612 bcdDevice=0x0200 iMfr=1 iProd=2 iSerial=3 bNumCfg=1
+  next 9 bytes (config descriptor?) @ img 0x02c15e: 0902350001010080fa
+    bLength=9 type=2 wTotalLength=53 bNumIf=1 bCfgVal=1 bmAttr=0x80 bMaxPower=250
+  interface descriptor @ img 0x02c167: 0904000005ffffff02 -> bNumEndpoints=5 class=0xFF/0xFF/0xFF
+    endpoint: addr=0x84 attr=0x02 maxpkt=512
+    endpoint: addr=0x05 attr=0x02 maxpkt=512
+    endpoint: addr=0x06 attr=0x02 maxpkt=512
+    endpoint: addr=0x07 attr=0x02 maxpkt=512
+    endpoint: addr=0x08 attr=0x02 maxpkt=512
+    endpoints found: 5
+
+==============================================================================
+6. COMMANDS (reproduce)
+==============================================================================
+  python fw_analyze.py cabs/cab0/zt9612_fw.bin            # this report
+  python fw_make_elf.py                                   # wrap decoded image into ELF32 riscv32
+  "C:/Program Files/LLVM/bin/llvm-objdump.exe" -d --triple=riscv32 --mattr=+c,+m fw_decoded.elf
+  python fw_probe.py   # CRC/hash/transform probes, compression magic scan
+  python fw_xor_probe.py  # 4-phase XOR probe
+  python fw_structure_probe.py / fw_more_probe.py / fw_decoded_explore.py  # extra probes
+==============================================================================

@@ -1,0 +1,4 @@
+wrote C:/Users/osakadrift/wifi6-re/out/wave-a/S1/inventory.json 10938 bytes
+sha ok: True | driver_ver: 06/11/2026,22.52.6.815
+imports: {'NDIS.SYS': 32, 'ntoskrnl.exe': 58, 'NETIO.SYS': 2, 'HAL.dll': 1, 'WDFLDR.SYS': 4} | sections: ['.text', '.rdata', '.data', '.pdata', 'PAGE', 'INIT', '.reloc']
+exports: [] | resources.present: False | pdb: ['D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\usbwifi_ndis650\\x64\\Release\\usbwifi_ndis650.pdb']

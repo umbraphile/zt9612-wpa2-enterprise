@@ -1,0 +1,99 @@
+{
+ "865088": {
+  "disp_positions": [],
+  "verified": []
+ },
+ "914160": {
+  "disp_positions": [],
+  "verified": []
+ },
+ "914168": {
+  "disp_positions": [],
+  "verified": []
+ },
+ "881464": {
+  "disp_positions": [],
+  "verified": []
+ },
+ "881592": {
+  "disp_positions": [],
+  "verified": []
+ },
+ "1033168": {
+  "disp_positions": [
+   579144
+  ],
+  "verified": [
+   [
+    579141,
+    "lea",
+    "rax, [rip + 0x6ed84]"
+   ]
+  ]
+ },
+ "894976": {
+  "disp_positions": [
+   651056,
+   672415,
+   672461,
+   683548,
+   685434
+  ],
+  "verified": [
+   [
+    672412,
+    "lea",
+    "rdx, [rip + 0x3655d]"
+   ],
+   [
+    672458,
+    "lea",
+    "rdx, [rip + 0x3652f]"
+   ],
+   [
+    683545,
+    "lea",
+    "rcx, [rip + 0x339e0]"
+   ],
+   [
+    685431,
+    "lea",
+    "rcx, [rip + 0x33282]"
+   ]
+  ]
+ },
+ "1028048": {
+  "disp_positions": [
+   119988,
+   120018
+  ],
+  "verified": [
+   [
+    119985,
+    "lea",
+    "rdx, [rip + 0xddb18]"
+   ],
+   [
+    120015,
+    "mov",
+    "rax, qword ptr [rip + 0xddafa]"
+   ]
+  ]
+ },
+ "1029936": {
+  "disp_positions": [
+   152381
+  ],
+  "verified": [
+   [
+    152378,
+    "lea",
+    "rcx, [rip + 0xd63ef]"
+   ]
+  ]
+ },
+ "895816": {
+  "disp_positions": [],
+  "verified": []
+ }
+}

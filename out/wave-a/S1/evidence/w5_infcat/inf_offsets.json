@@ -1,0 +1,3966 @@
+{
+ "cab1": {
+  "path": "cabs/cab1/usbwifi_ndis650.inf",
+  "size": 6709,
+  "sha256": "44b7d676b61d47c63a6b255ff634f61224d62d779e5c3b00e104b89ce56a46ea",
+  "crlf": 201,
+  "lf": 201,
+  "bom": false,
+  "offsets": {
+   "[Version]": [
+    {
+     "line": 5,
+     "off_hex": "0x1f",
+     "off_dec": 31,
+     "text": "[Version]"
+    }
+   ],
+   "Signature": [
+    {
+     "line": 7,
+     "off_hex": "0x2c",
+     "off_dec": 44,
+     "text": "Signature\t= \"$WINDOWS NT$\""
+    }
+   ],
+   "Class": [
+    {
+     "line": 8,
+     "off_hex": "0x48",
+     "off_dec": 72,
+     "text": "Class\t\t= Net"
+    },
+    {
+     "line": 9,
+     "off_hex": "0x56",
+     "off_dec": 86,
+     "text": "ClassGuid\t= {4d36e972-e325-11ce-bfc1-08002be10318}"
+    }
+   ],
+   "ClassGuid": [
+    {
+     "line": 9,
+     "off_hex": "0x56",
+     "off_dec": 86,
+     "text": "ClassGuid\t= {4d36e972-e325-11ce-bfc1-08002be10318}"
+    }
+   ],
+   "Provider": [
+    {
+     "line": 10,
+     "off_hex": "0x8a",
+     "off_dec": 138,
+     "text": "Provider    = %ZTOP%"
+    }
+   ],
+   "%ZTOP%": [
+    {
+     "line": 10,
+     "off_hex": "0x8a",
+     "off_dec": 138,
+     "text": "Provider    = %ZTOP%"
+    },
+    {
+     "line": 21,
+     "off_hex": "0x17f",
+     "off_dec": 383,
+     "text": "%ZTOP%     = ZTOP, NTamd64, NTx86"
+    }
+   ],
+   "PnpLockdown": [
+    {
+     "line": 11,
+     "off_hex": "0xa0",
+     "off_dec": 160,
+     "text": "PnpLockdown = 1"
+    }
+   ],
+   "CatalogFile": [
+    {
+     "line": 12,
+     "off_hex": "0xb1",
+     "off_dec": 177,
+     "text": "CatalogFile\t= usbwifi_ndis650.cat"
+    }
+   ],
+   "DriverVer": [
+    {
+     "line": 13,
+     "off_hex": "0xd4",
+     "off_dec": 212,
+     "text": "DriverVer = 06/11/2026,22.52.6.815"
+    }
+   ],
+   "[DestinationDirs]": [
+    {
+     "line": 15,
+     "off_hex": "0xfa",
+     "off_dec": 250,
+     "text": "[DestinationDirs]"
+    },
+    {
+     "line": 161,
+     "off_hex": "0x1582",
+     "off_dec": 5506,
+     "text": ";[DestinationDirs]"
+    }
+   ],
+   "CopyFiles": [
+    {
+     "line": 16,
+     "off_hex": "0x10d",
+     "off_dec": 269,
+     "text": "ZTOP.CopyFiles          = 12"
+    },
+    {
+     "line": 18,
+     "off_hex": "0x14d",
+     "off_dec": 333,
+     "text": ";CoInstaller_CopyFiles\t   = 12"
+    },
+    {
+     "line": 45,
+     "off_hex": "0x54c",
+     "off_dec": 1356,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 49,
+     "off_hex": "0x5b4",
+     "off_dec": 1460,
+     "text": "CopyFiles       = ZTOP.CopyFiles"
+    },
+    {
+     "line": 56,
+     "off_hex": "0x6c0",
+     "off_dec": 1728,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 60,
+     "off_hex": "0x728",
+     "off_dec": 1832,
+     "text": "CopyFiles       = ZTOP.CopyFiles"
+    },
+    {
+     "line": 149,
+     "off_hex": "0x1482",
+     "off_dec": 5250,
+     "text": "[ZTOP.CopyFiles]"
+    },
+    {
+     "line": 162,
+     "off_hex": "0x1596",
+     "off_dec": 5526,
+     "text": ";CoInstaller_CopyFiles = 11"
+    },
+    {
+     "line": 166,
+     "off_hex": "0x15ef",
+     "off_dec": 5615,
+     "text": "CopyFiles=CoInstaller_CopyFiles"
+    },
+    {
+     "line": 170,
+     "off_hex": "0x164e",
+     "off_dec": 5710,
+     "text": "CopyFiles=CoInstaller_CopyFiles"
+    },
+    {
+     "line": 172,
+     "off_hex": "0x1671",
+     "off_dec": 5745,
+     "text": "[CoInstaller_CopyFiles]"
+    }
+   ],
+   "ZTOP.CopyFiles          = 12": [
+    {
+     "line": 16,
+     "off_hex": "0x10d",
+     "off_dec": 269,
+     "text": "ZTOP.CopyFiles          = 12"
+    }
+   ],
+   "[Manufacturer]": [
+    {
+     "line": 20,
+     "off_hex": "0x16f",
+     "off_dec": 367,
+     "text": "[Manufacturer]"
+    }
+   ],
+   "[ZTOP.NTx86]": [
+    {
+     "line": 28,
+     "off_hex": "0x1d3",
+     "off_dec": 467,
+     "text": "[ZTOP.NTx86]"
+    }
+   ],
+   "USB\\VID_350B&PID_9612&REV_0200": [
+    {
+     "line": 31,
+     "off_hex": "0x255",
+     "off_dec": 597,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    },
+    {
+     "line": 38,
+     "off_hex": "0x3f7",
+     "off_dec": 1015,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    }
+   ],
+   "ZTOP.DeviceDesc": [
+    {
+     "line": 31,
+     "off_hex": "0x255",
+     "off_dec": 597,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    },
+    {
+     "line": 32,
+     "off_hex": "0x29e",
+     "off_dec": 670,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    },
+    {
+     "line": 33,
+     "off_hex": "0x2e4",
+     "off_dec": 740,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    },
+    {
+     "line": 34,
+     "off_hex": "0x32d",
+     "off_dec": 813,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    },
+    {
+     "line": 38,
+     "off_hex": "0x3f7",
+     "off_dec": 1015,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    },
+    {
+     "line": 39,
+     "off_hex": "0x440",
+     "off_dec": 1088,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    },
+    {
+     "line": 40,
+     "off_hex": "0x486",
+     "off_dec": 1158,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    },
+    {
+     "line": 41,
+     "off_hex": "0x4cf",
+     "off_dec": 1231,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    },
+    {
+     "line": 192,
+     "off_hex": "0x18af",
+     "off_dec": 6319,
+     "text": "ZTOP.DeviceDesc               = \"USB 802.11AX Wireless Adapter\""
+    }
+   ],
+   "USB\\VID_350B&PID_9612&MI_02": [
+    {
+     "line": 32,
+     "off_hex": "0x29e",
+     "off_dec": 670,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    },
+    {
+     "line": 39,
+     "off_hex": "0x440",
+     "off_dec": 1088,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    }
+   ],
+   "USB\\VID_350B&PID_6126&REV_0200": [
+    {
+     "line": 33,
+     "off_hex": "0x2e4",
+     "off_dec": 740,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    },
+    {
+     "line": 40,
+     "off_hex": "0x486",
+     "off_dec": 1158,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    }
+   ],
+   "USB\\VID_350B&PID_6126&MI_02": [
+    {
+     "line": 34,
+     "off_hex": "0x32d",
+     "off_dec": 813,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    },
+    {
+     "line": 41,
+     "off_hex": "0x4cf",
+     "off_dec": 1231,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    }
+   ],
+   "[ZTOP.NTamd64]": [
+    {
+     "line": 35,
+     "off_hex": "0x373",
+     "off_dec": 883,
+     "text": "[ZTOP.NTamd64]"
+    }
+   ],
+   "[ZTOP.ndi.NTx86]": [
+    {
+     "line": 43,
+     "off_hex": "0x517",
+     "off_dec": 1303,
+     "text": "[ZTOP.ndi.NTx86]"
+    }
+   ],
+   "Include": [
+    {
+     "line": 44,
+     "off_hex": "0x529",
+     "off_dec": 1321,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 55,
+     "off_hex": "0x69d",
+     "off_dec": 1693,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 67,
+     "off_hex": "0x856",
+     "off_dec": 2134,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 72,
+     "off_hex": "0x8f3",
+     "off_dec": 2291,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 76,
+     "off_hex": "0x94a",
+     "off_dec": 2378,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 80,
+     "off_hex": "0x9b0",
+     "off_dec": 2480,
+     "text": "Include         = netvwifibus.inf"
+    }
+   ],
+   "Needs": [
+    {
+     "line": 45,
+     "off_hex": "0x54c",
+     "off_dec": 1356,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 56,
+     "off_hex": "0x6c0",
+     "off_dec": 1728,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 68,
+     "off_hex": "0x879",
+     "off_dec": 2169,
+     "text": "Needs\t\t\t= VWiFiBus.Services"
+    },
+    {
+     "line": 73,
+     "off_hex": "0x916",
+     "off_dec": 2326,
+     "text": "Needs\t\t\t= VWiFiBus.Services"
+    },
+    {
+     "line": 77,
+     "off_hex": "0x96d",
+     "off_dec": 2413,
+     "text": "Needs\t\t\t= VWiFiBus.PnPFilterRegistration"
+    },
+    {
+     "line": 81,
+     "off_hex": "0x9d3",
+     "off_dec": 2515,
+     "text": "Needs\t\t\t= VWiFiBus.PnPFilterRegistration"
+    }
+   ],
+   "Characteristics": [
+    {
+     "line": 46,
+     "off_hex": "0x56a",
+     "off_dec": 1386,
+     "text": "Characteristics = 0x84"
+    },
+    {
+     "line": 57,
+     "off_hex": "0x6de",
+     "off_dec": 1758,
+     "text": "Characteristics = 0x84"
+    }
+   ],
+   "BusType": [
+    {
+     "line": 47,
+     "off_hex": "0x582",
+     "off_dec": 1410,
+     "text": "BusType         = 15"
+    },
+    {
+     "line": 58,
+     "off_hex": "0x6f6",
+     "off_dec": 1782,
+     "text": "BusType         = 15"
+    }
+   ],
+   "AddReg": [
+    {
+     "line": 48,
+     "off_hex": "0x598",
+     "off_dec": 1432,
+     "text": "AddReg          = ZTOP.reg"
+    },
+    {
+     "line": 59,
+     "off_hex": "0x70c",
+     "off_dec": 1804,
+     "text": "AddReg          = ZTOP.reg"
+    },
+    {
+     "line": 142,
+     "off_hex": "0x13d0",
+     "off_dec": 5072,
+     "text": "AddReg = ZTOP.AddEventLog.reg"
+    },
+    {
+     "line": 165,
+     "off_hex": "0x15d4",
+     "off_dec": 5588,
+     "text": "AddReg=CoInstaller_AddReg"
+    },
+    {
+     "line": 169,
+     "off_hex": "0x1633",
+     "off_dec": 5683,
+     "text": "AddReg=CoInstaller_AddReg"
+    },
+    {
+     "line": 178,
+     "off_hex": "0x1734",
+     "off_dec": 5940,
+     "text": "[CoInstaller_AddReg]"
+    }
+   ],
+   "*IfType": [
+    {
+     "line": 50,
+     "off_hex": "0x5d6",
+     "off_dec": 1494,
+     "text": "*IfType         = 71            ; IF_TYPE_IEEE80211"
+    },
+    {
+     "line": 61,
+     "off_hex": "0x74a",
+     "off_dec": 1866,
+     "text": "*IfType         = 71            ; IF_TYPE_IEEE80211"
+    }
+   ],
+   "*MediaType": [
+    {
+     "line": 51,
+     "off_hex": "0x60b",
+     "off_dec": 1547,
+     "text": "*MediaType      = 16            ; NdisMediumNative802_11"
+    },
+    {
+     "line": 62,
+     "off_hex": "0x77f",
+     "off_dec": 1919,
+     "text": "*MediaType      = 16            ; NdisMediumNative802_11"
+    }
+   ],
+   "*PhysicalMediaType": [
+    {
+     "line": 52,
+     "off_hex": "0x645",
+     "off_dec": 1605,
+     "text": "*PhysicalMediaType = 9          ; NdisPhysicalMediumNative802_11"
+    },
+    {
+     "line": 63,
+     "off_hex": "0x7b9",
+     "off_dec": 1977,
+     "text": "*PhysicalMediaType = 9          ; NdisPhysicalMediumNative802_11"
+    }
+   ],
+   "[ZTOP.ndi.NTAMD64]": [
+    {
+     "line": 54,
+     "off_hex": "0x689",
+     "off_dec": 1673,
+     "text": "[ZTOP.ndi.NTAMD64]"
+    }
+   ],
+   "AddService": [
+    {
+     "line": 66,
+     "off_hex": "0x818",
+     "off_dec": 2072,
+     "text": "AddService = usbwifi_ndis650, 2, ZTOP.Service, ZTOP.EventLog"
+    },
+    {
+     "line": 71,
+     "off_hex": "0x8b5",
+     "off_dec": 2229,
+     "text": "AddService = usbwifi_ndis650, 2, ZTOP.Service, ZTOP.EventLog"
+    }
+   ],
+   "Ndi,": [
+    {
+     "line": 84,
+     "off_hex": "0xa0b",
+     "off_dec": 2571,
+     "text": "HKR, Ndi,                         Service,    0, \"usbwifi_ndis650\""
+    }
+   ],
+   "LowerRange": [
+    {
+     "line": 86,
+     "off_hex": "0xa51",
+     "off_dec": 2641,
+     "text": "HKR, Ndi\\Interfaces,\t\t\t  LowerRange, 0, \"wlan,ethernet,vwifi\""
+    },
+    {
+     "line": 89,
+     "off_hex": "0xacc",
+     "off_dec": 2764,
+     "text": ";HKR, Ndi\\Interfaces,              LowerRange, 0, \"wlan,ethernet\""
+    }
+   ],
+   "UpperRange": [
+    {
+     "line": 88,
+     "off_hex": "0xa92",
+     "off_dec": 2706,
+     "text": "HKR, Ndi\\Interfaces,              UpperRange, 0, \"ndis5\""
+    }
+   ],
+   "TraceSwitch": [
+    {
+     "line": 91,
+     "off_hex": "0xb11",
+     "off_dec": 2833,
+     "text": "HKR, Ndi\\params\\TraceSwitch,\t\t  ParamDesc,  0, \"%TraceSwitch%\""
+    },
+    {
+     "line": 92,
+     "off_hex": "0xb51",
+     "off_dec": 2897,
+     "text": "HKR, Ndi\\params\\TraceSwitch,\t\t  default,\t  0, \"0\""
+    },
+    {
+     "line": 93,
+     "off_hex": "0xb84",
+     "off_dec": 2948,
+     "text": "HKR, Ndi\\params\\TraceSwitch,\t\t  type,\t\t  0, \"enum\""
+    },
+    {
+     "line": 94,
+     "off_hex": "0xbb8",
+     "off_dec": 3000,
+     "text": "HKR, Ndi\\params\\TraceSwitch\\enum,\t  \"0\",\t\t  0, \"CLOSE\""
+    },
+    {
+     "line": 95,
+     "off_hex": "0xbf0",
+     "off_dec": 3056,
+     "text": "HKR, Ndi\\params\\TraceSwitch\\enum,\t  \"1\",\t\t  0, \"OPEN\""
+    },
+    {
+     "line": 196,
+     "off_hex": "0x196c",
+     "off_dec": 6508,
+     "text": "TraceSwitch\t\t\t\t\t= \"Trace Switch\""
+    }
+   ],
+   "USBMode": [
+    {
+     "line": 97,
+     "off_hex": "0xc29",
+     "off_dec": 3113,
+     "text": "HKR, Ndi\\params\\USBMode,\t\t  ParamDesc,  0, \"%USBMode%\""
+    },
+    {
+     "line": 98,
+     "off_hex": "0xc61",
+     "off_dec": 3169,
+     "text": "HKR, Ndi\\params\\USBMode,\t\t  default,\t  0, \"2\""
+    },
+    {
+     "line": 99,
+     "off_hex": "0xc90",
+     "off_dec": 3216,
+     "text": "HKR, Ndi\\params\\USBMode,\t\t  type,\t\t  0, \"enum\""
+    },
+    {
+     "line": 100,
+     "off_hex": "0xcc0",
+     "off_dec": 3264,
+     "text": "HKR, Ndi\\params\\USBMode\\enum,\t  \"0\",\t\t  0, \"USB 2.0\""
+    },
+    {
+     "line": 101,
+     "off_hex": "0xcf6",
+     "off_dec": 3318,
+     "text": "HKR, Ndi\\params\\USBMode\\enum,\t  \"1\",\t\t  0, \"USB 3.0\""
+    },
+    {
+     "line": 102,
+     "off_hex": "0xd2c",
+     "off_dec": 3372,
+     "text": "HKR, Ndi\\params\\USBMode\\enum,\t  \"2\",\t\t  0, \"Auto\""
+    },
+    {
+     "line": 197,
+     "off_hex": "0x198e",
+     "off_dec": 6542,
+     "text": "USBMode\t\t\t\t\t\t= \"USB Mode\""
+    }
+   ],
+   "WirelessMode_24G": [
+    {
+     "line": 104,
+     "off_hex": "0xd61",
+     "off_dec": 3425,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G,\t\t\tParamDesc,\t\t0,\t\"%WirelessMode_24G%\""
+    },
+    {
+     "line": 105,
+     "off_hex": "0xdaa",
+     "off_dec": 3498,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G,\t\t\tdefault,\t\t0,\t\"2\""
+    },
+    {
+     "line": 106,
+     "off_hex": "0xde0",
+     "off_dec": 3552,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 107,
+     "off_hex": "0xe17",
+     "off_dec": 3607,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G\\enum,\t\t\"0\",\t\t\t0,\t\"802.11b/g\""
+    },
+    {
+     "line": 108,
+     "off_hex": "0xe56",
+     "off_dec": 3670,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G\\enum,\t\t\"1\",\t\t\t0,\t\"802.11b/g/n\""
+    },
+    {
+     "line": 109,
+     "off_hex": "0xe97",
+     "off_dec": 3735,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G\\enum,\t\t\"2\",\t\t\t0,\t\"802.11b/g/n/ax\""
+    },
+    {
+     "line": 198,
+     "off_hex": "0x19a9",
+     "off_dec": 6569,
+     "text": "WirelessMode_24G\t\t\t= \"2.4G Wireless Mode\""
+    }
+   ],
+   "WirelessMode_5G": [
+    {
+     "line": 111,
+     "off_hex": "0xedd",
+     "off_dec": 3805,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G,\t\t\tParamDesc,\t\t0,\t\"%WirelessMode_5G%\""
+    },
+    {
+     "line": 112,
+     "off_hex": "0xf24",
+     "off_dec": 3876,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G,\t\t\tdefault,\t\t0,\t\"3\""
+    },
+    {
+     "line": 113,
+     "off_hex": "0xf59",
+     "off_dec": 3929,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 114,
+     "off_hex": "0xf8f",
+     "off_dec": 3983,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"0\",\t\t\t0,\t\"802.11a\""
+    },
+    {
+     "line": 115,
+     "off_hex": "0xfcb",
+     "off_dec": 4043,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"1\",\t\t\t0,\t\"802.11a/n\""
+    },
+    {
+     "line": 116,
+     "off_hex": "0x1009",
+     "off_dec": 4105,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"2\",\t\t\t0,\t\"802.11a/n/ac\""
+    },
+    {
+     "line": 117,
+     "off_hex": "0x104a",
+     "off_dec": 4170,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"3\",\t\t\t0,\t\"802.11a/n/ac/ax\""
+    },
+    {
+     "line": 199,
+     "off_hex": "0x19d4",
+     "off_dec": 6612,
+     "text": "WirelessMode_5G\t\t\t\t= \"5G Wireless Mode\""
+    }
+   ],
+   "HeMcsMap": [
+    {
+     "line": 119,
+     "off_hex": "0x1090",
+     "off_dec": 4240,
+     "text": "HKR, Ndi\\params\\HeMcsMap,\t\t\tParamDesc,\t\t0,\t\"%HeMcsMap%\""
+    },
+    {
+     "line": 120,
+     "off_hex": "0x10c9",
+     "off_dec": 4297,
+     "text": "HKR, Ndi\\params\\HeMcsMap,\t\t\tdefault,\t\t0,\t\"0\""
+    },
+    {
+     "line": 121,
+     "off_hex": "0x10f7",
+     "off_dec": 4343,
+     "text": "HKR, Ndi\\params\\HeMcsMap,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 122,
+     "off_hex": "0x1126",
+     "off_dec": 4390,
+     "text": "HKR, Ndi\\params\\HeMcsMap\\enum,\t\t\"0\",\t\t\t0,\t\"He Mcs11\""
+    },
+    {
+     "line": 123,
+     "off_hex": "0x115c",
+     "off_dec": 4444,
+     "text": "HKR, Ndi\\params\\HeMcsMap\\enum,\t\t\"1\",\t\t\t0,\t\"He Mcs9\""
+    },
+    {
+     "line": 200,
+     "off_hex": "0x19fd",
+     "off_dec": 6653,
+     "text": "HeMcsMap\t\t\t\t\t= \"HE Mcs Map\""
+    }
+   ],
+   "Vht24gOn": [
+    {
+     "line": 125,
+     "off_hex": "0x1193",
+     "off_dec": 4499,
+     "text": "HKR, Ndi\\params\\Vht24gOn,\t\t\tParamDesc,\t\t0,\t\"%Vht24gOn%\""
+    },
+    {
+     "line": 126,
+     "off_hex": "0x11cc",
+     "off_dec": 4556,
+     "text": "HKR, Ndi\\params\\Vht24gOn,\t\t\tdefault,\t\t0,\t\"1\""
+    },
+    {
+     "line": 127,
+     "off_hex": "0x11fa",
+     "off_dec": 4602,
+     "text": "HKR, Ndi\\params\\Vht24gOn,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 128,
+     "off_hex": "0x1229",
+     "off_dec": 4649,
+     "text": "HKR, Ndi\\params\\Vht24gOn\\enum,\t\t\"0\",\t\t\t0,\t\"Disable\""
+    },
+    {
+     "line": 129,
+     "off_hex": "0x125e",
+     "off_dec": 4702,
+     "text": "HKR, Ndi\\params\\Vht24gOn\\enum,\t\t\"1\",\t\t\t0,\t\"Enable\""
+    },
+    {
+     "line": 201,
+     "off_hex": "0x1a1a",
+     "off_dec": 6682,
+     "text": "Vht24gOn\t\t\t\t\t= \"VHT 2.4G\""
+    }
+   ],
+   "ZTOP.Service.DispName": [
+    {
+     "line": 132,
+     "off_hex": "0x12a4",
+     "off_dec": 4772,
+     "text": "DisplayName     = %ZTOP.Service.DispName%"
+    },
+    {
+     "line": 193,
+     "off_hex": "0x18f0",
+     "off_dec": 6384,
+     "text": "ZTOP.Service.DispName         = \"ZTOP 802.11 Wireless Device Driver\""
+    }
+   ],
+   "ServiceType": [
+    {
+     "line": 133,
+     "off_hex": "0x12cf",
+     "off_dec": 4815,
+     "text": "ServiceType     = 1             ;SERVICE_KERNEL_DRIVER"
+    }
+   ],
+   "StartType": [
+    {
+     "line": 134,
+     "off_hex": "0x1307",
+     "off_dec": 4871,
+     "text": "StartType       = 3             ;SERVICE_DEMAND_START"
+    }
+   ],
+   "ErrorControl": [
+    {
+     "line": 135,
+     "off_hex": "0x133e",
+     "off_dec": 4926,
+     "text": "ErrorControl    = 1             ;SERVICE_ERROR_NORMAL"
+    }
+   ],
+   "ServiceBinary": [
+    {
+     "line": 136,
+     "off_hex": "0x1375",
+     "off_dec": 4981,
+     "text": "ServiceBinary   = %12%\\usbwifi_ndis650.sys"
+    }
+   ],
+   "LoadOrderGroup": [
+    {
+     "line": 137,
+     "off_hex": "0x13a1",
+     "off_dec": 5025,
+     "text": "LoadOrderGroup  = NDIS"
+    }
+   ],
+   "EventMessageFile": [
+    {
+     "line": 145,
+     "off_hex": "0x1409",
+     "off_dec": 5129,
+     "text": "HKR, , EventMessageFile, 0x00020000, \"%%SystemRoot%%\\System32\\netevent.dll\""
+    }
+   ],
+   "TypesSupported": [
+    {
+     "line": 146,
+     "off_hex": "0x1456",
+     "off_dec": 5206,
+     "text": "HKR, , TypesSupported,   0x00010001, 7"
+    }
+   ],
+   "SourceDisksNames": [
+    {
+     "line": 152,
+     "off_hex": "0x14af",
+     "off_dec": 5295,
+     "text": "[SourceDisksNames]"
+    },
+    {
+     "line": 176,
+     "off_hex": "0x16ce",
+     "off_dec": 5838,
+     "text": ";wdfcoinstaller$KMDFCOINSTALLERVERSION$.dll=1 ; make sure the number matches with SourceDisksNames"
+    }
+   ],
+   "DiskDescription": [
+    {
+     "line": 153,
+     "off_hex": "0x14c3",
+     "off_dec": 5315,
+     "text": "1 = %DiskDescription%,usbwifi_ndis650.sys,,"
+    },
+    {
+     "line": 194,
+     "off_hex": "0x1936",
+     "off_dec": 6454,
+     "text": "DiskDescription               = \"ZTOP Driver Disk\""
+    }
+   ],
+   "SourceDisksFiles": [
+    {
+     "line": 155,
+     "off_hex": "0x14f2",
+     "off_dec": 5362,
+     "text": "[SourceDisksFiles]"
+    },
+    {
+     "line": 175,
+     "off_hex": "0x16b9",
+     "off_dec": 5817,
+     "text": ";[SourceDisksFiles]"
+    }
+   ],
+   "KmdfService": [
+    {
+     "line": 182,
+     "off_hex": "0x17ad",
+     "off_dec": 6061,
+     "text": "KmdfService = usbwifi_ndis650, ztopmicro_wdfsect"
+    },
+    {
+     "line": 185,
+     "off_hex": "0x17f9",
+     "off_dec": 6137,
+     "text": "KmdfService = usbwifi_ndis650, ztopmicro_wdfsect"
+    }
+   ],
+   "ztopmicro_wdfsect": [
+    {
+     "line": 182,
+     "off_hex": "0x17ad",
+     "off_dec": 6061,
+     "text": "KmdfService = usbwifi_ndis650, ztopmicro_wdfsect"
+    },
+    {
+     "line": 185,
+     "off_hex": "0x17f9",
+     "off_dec": 6137,
+     "text": "KmdfService = usbwifi_ndis650, ztopmicro_wdfsect"
+    },
+    {
+     "line": 187,
+     "off_hex": "0x182d",
+     "off_dec": 6189,
+     "text": "[ztopmicro_wdfsect]"
+    }
+   ],
+   "KmdfLibraryVersion": [
+    {
+     "line": 188,
+     "off_hex": "0x1842",
+     "off_dec": 6210,
+     "text": "KmdfLibraryVersion = 1.15"
+    }
+   ],
+   "[Strings]": [
+    {
+     "line": 190,
+     "off_hex": "0x185f",
+     "off_dec": 6239,
+     "text": "[Strings]"
+    }
+   ],
+   "ZTOP                          =": [
+    {
+     "line": 191,
+     "off_hex": "0x186a",
+     "off_dec": 6250,
+     "text": "ZTOP                          = \"ZTOP Microelectronics Corporation\""
+    }
+   ],
+   "ZTOP Microelectronics Corporation": [
+    {
+     "line": 191,
+     "off_hex": "0x186a",
+     "off_dec": 6250,
+     "text": "ZTOP                          = \"ZTOP Microelectronics Corporation\""
+    }
+   ],
+   "USB 802.11AX Wireless Adapter": [
+    {
+     "line": 192,
+     "off_hex": "0x18af",
+     "off_dec": 6319,
+     "text": "ZTOP.DeviceDesc               = \"USB 802.11AX Wireless Adapter\""
+    }
+   ],
+   "ZTOP 802.11 Wireless Device Driver": [
+    {
+     "line": 193,
+     "off_hex": "0x18f0",
+     "off_dec": 6384,
+     "text": "ZTOP.Service.DispName         = \"ZTOP 802.11 Wireless Device Driver\""
+    }
+   ]
+  }
+ },
+ "cab2": {
+  "path": "cabs/cab2/usbwifi_ndis650.inf",
+  "size": 6708,
+  "sha256": "d8b97d0d36d6113bce36ef07863691bae2a6ed29111885c8cafbf17f71f7111d",
+  "crlf": 201,
+  "lf": 201,
+  "bom": false,
+  "offsets": {
+   "[Version]": [
+    {
+     "line": 5,
+     "off_hex": "0x1f",
+     "off_dec": 31,
+     "text": "[Version]"
+    }
+   ],
+   "Signature": [
+    {
+     "line": 7,
+     "off_hex": "0x2c",
+     "off_dec": 44,
+     "text": "Signature\t= \"$WINDOWS NT$\""
+    }
+   ],
+   "Class": [
+    {
+     "line": 8,
+     "off_hex": "0x48",
+     "off_dec": 72,
+     "text": "Class\t\t= Net"
+    },
+    {
+     "line": 9,
+     "off_hex": "0x56",
+     "off_dec": 86,
+     "text": "ClassGuid\t= {4d36e972-e325-11ce-bfc1-08002be10318}"
+    }
+   ],
+   "ClassGuid": [
+    {
+     "line": 9,
+     "off_hex": "0x56",
+     "off_dec": 86,
+     "text": "ClassGuid\t= {4d36e972-e325-11ce-bfc1-08002be10318}"
+    }
+   ],
+   "Provider": [
+    {
+     "line": 10,
+     "off_hex": "0x8a",
+     "off_dec": 138,
+     "text": "Provider    = %ZTOP%"
+    }
+   ],
+   "%ZTOP%": [
+    {
+     "line": 10,
+     "off_hex": "0x8a",
+     "off_dec": 138,
+     "text": "Provider    = %ZTOP%"
+    },
+    {
+     "line": 21,
+     "off_hex": "0x17e",
+     "off_dec": 382,
+     "text": "%ZTOP%     = ZTOP, NTamd64, NTx86"
+    }
+   ],
+   "PnpLockdown": [
+    {
+     "line": 11,
+     "off_hex": "0xa0",
+     "off_dec": 160,
+     "text": "PnpLockdown = 1"
+    }
+   ],
+   "CatalogFile": [
+    {
+     "line": 12,
+     "off_hex": "0xb1",
+     "off_dec": 177,
+     "text": "CatalogFile\t= usbwifi_ndis650.cat"
+    }
+   ],
+   "DriverVer": [
+    {
+     "line": 13,
+     "off_hex": "0xd4",
+     "off_dec": 212,
+     "text": "DriverVer = 06/11/2026,22.54.0.65"
+    }
+   ],
+   "[DestinationDirs]": [
+    {
+     "line": 15,
+     "off_hex": "0xf9",
+     "off_dec": 249,
+     "text": "[DestinationDirs]"
+    },
+    {
+     "line": 161,
+     "off_hex": "0x1581",
+     "off_dec": 5505,
+     "text": ";[DestinationDirs]"
+    }
+   ],
+   "CopyFiles": [
+    {
+     "line": 16,
+     "off_hex": "0x10c",
+     "off_dec": 268,
+     "text": "ZTOP.CopyFiles          = 12"
+    },
+    {
+     "line": 18,
+     "off_hex": "0x14c",
+     "off_dec": 332,
+     "text": ";CoInstaller_CopyFiles\t   = 12"
+    },
+    {
+     "line": 45,
+     "off_hex": "0x54b",
+     "off_dec": 1355,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 49,
+     "off_hex": "0x5b3",
+     "off_dec": 1459,
+     "text": "CopyFiles       = ZTOP.CopyFiles"
+    },
+    {
+     "line": 56,
+     "off_hex": "0x6bf",
+     "off_dec": 1727,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 60,
+     "off_hex": "0x727",
+     "off_dec": 1831,
+     "text": "CopyFiles       = ZTOP.CopyFiles"
+    },
+    {
+     "line": 149,
+     "off_hex": "0x1481",
+     "off_dec": 5249,
+     "text": "[ZTOP.CopyFiles]"
+    },
+    {
+     "line": 162,
+     "off_hex": "0x1595",
+     "off_dec": 5525,
+     "text": ";CoInstaller_CopyFiles = 11"
+    },
+    {
+     "line": 166,
+     "off_hex": "0x15ee",
+     "off_dec": 5614,
+     "text": "CopyFiles=CoInstaller_CopyFiles"
+    },
+    {
+     "line": 170,
+     "off_hex": "0x164d",
+     "off_dec": 5709,
+     "text": "CopyFiles=CoInstaller_CopyFiles"
+    },
+    {
+     "line": 172,
+     "off_hex": "0x1670",
+     "off_dec": 5744,
+     "text": "[CoInstaller_CopyFiles]"
+    }
+   ],
+   "ZTOP.CopyFiles          = 12": [
+    {
+     "line": 16,
+     "off_hex": "0x10c",
+     "off_dec": 268,
+     "text": "ZTOP.CopyFiles          = 12"
+    }
+   ],
+   "[Manufacturer]": [
+    {
+     "line": 20,
+     "off_hex": "0x16e",
+     "off_dec": 366,
+     "text": "[Manufacturer]"
+    }
+   ],
+   "[ZTOP.NTx86]": [
+    {
+     "line": 28,
+     "off_hex": "0x1d2",
+     "off_dec": 466,
+     "text": "[ZTOP.NTx86]"
+    }
+   ],
+   "USB\\VID_350B&PID_9612&REV_0200": [
+    {
+     "line": 31,
+     "off_hex": "0x254",
+     "off_dec": 596,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    },
+    {
+     "line": 38,
+     "off_hex": "0x3f6",
+     "off_dec": 1014,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    }
+   ],
+   "ZTOP.DeviceDesc": [
+    {
+     "line": 31,
+     "off_hex": "0x254",
+     "off_dec": 596,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    },
+    {
+     "line": 32,
+     "off_hex": "0x29d",
+     "off_dec": 669,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    },
+    {
+     "line": 33,
+     "off_hex": "0x2e3",
+     "off_dec": 739,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    },
+    {
+     "line": 34,
+     "off_hex": "0x32c",
+     "off_dec": 812,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    },
+    {
+     "line": 38,
+     "off_hex": "0x3f6",
+     "off_dec": 1014,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    },
+    {
+     "line": 39,
+     "off_hex": "0x43f",
+     "off_dec": 1087,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    },
+    {
+     "line": 40,
+     "off_hex": "0x485",
+     "off_dec": 1157,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    },
+    {
+     "line": 41,
+     "off_hex": "0x4ce",
+     "off_dec": 1230,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    },
+    {
+     "line": 192,
+     "off_hex": "0x18ae",
+     "off_dec": 6318,
+     "text": "ZTOP.DeviceDesc               = \"USB 802.11AX Wireless Adapter\""
+    }
+   ],
+   "USB\\VID_350B&PID_9612&MI_02": [
+    {
+     "line": 32,
+     "off_hex": "0x29d",
+     "off_dec": 669,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    },
+    {
+     "line": 39,
+     "off_hex": "0x43f",
+     "off_dec": 1087,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    }
+   ],
+   "USB\\VID_350B&PID_6126&REV_0200": [
+    {
+     "line": 33,
+     "off_hex": "0x2e3",
+     "off_dec": 739,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    },
+    {
+     "line": 40,
+     "off_hex": "0x485",
+     "off_dec": 1157,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    }
+   ],
+   "USB\\VID_350B&PID_6126&MI_02": [
+    {
+     "line": 34,
+     "off_hex": "0x32c",
+     "off_dec": 812,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    },
+    {
+     "line": 41,
+     "off_hex": "0x4ce",
+     "off_dec": 1230,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    }
+   ],
+   "[ZTOP.NTamd64]": [
+    {
+     "line": 35,
+     "off_hex": "0x372",
+     "off_dec": 882,
+     "text": "[ZTOP.NTamd64]"
+    }
+   ],
+   "[ZTOP.ndi.NTx86]": [
+    {
+     "line": 43,
+     "off_hex": "0x516",
+     "off_dec": 1302,
+     "text": "[ZTOP.ndi.NTx86]"
+    }
+   ],
+   "Include": [
+    {
+     "line": 44,
+     "off_hex": "0x528",
+     "off_dec": 1320,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 55,
+     "off_hex": "0x69c",
+     "off_dec": 1692,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 67,
+     "off_hex": "0x855",
+     "off_dec": 2133,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 72,
+     "off_hex": "0x8f2",
+     "off_dec": 2290,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 76,
+     "off_hex": "0x949",
+     "off_dec": 2377,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 80,
+     "off_hex": "0x9af",
+     "off_dec": 2479,
+     "text": "Include         = netvwifibus.inf"
+    }
+   ],
+   "Needs": [
+    {
+     "line": 45,
+     "off_hex": "0x54b",
+     "off_dec": 1355,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 56,
+     "off_hex": "0x6bf",
+     "off_dec": 1727,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 68,
+     "off_hex": "0x878",
+     "off_dec": 2168,
+     "text": "Needs\t\t\t= VWiFiBus.Services"
+    },
+    {
+     "line": 73,
+     "off_hex": "0x915",
+     "off_dec": 2325,
+     "text": "Needs\t\t\t= VWiFiBus.Services"
+    },
+    {
+     "line": 77,
+     "off_hex": "0x96c",
+     "off_dec": 2412,
+     "text": "Needs\t\t\t= VWiFiBus.PnPFilterRegistration"
+    },
+    {
+     "line": 81,
+     "off_hex": "0x9d2",
+     "off_dec": 2514,
+     "text": "Needs\t\t\t= VWiFiBus.PnPFilterRegistration"
+    }
+   ],
+   "Characteristics": [
+    {
+     "line": 46,
+     "off_hex": "0x569",
+     "off_dec": 1385,
+     "text": "Characteristics = 0x84"
+    },
+    {
+     "line": 57,
+     "off_hex": "0x6dd",
+     "off_dec": 1757,
+     "text": "Characteristics = 0x84"
+    }
+   ],
+   "BusType": [
+    {
+     "line": 47,
+     "off_hex": "0x581",
+     "off_dec": 1409,
+     "text": "BusType         = 15"
+    },
+    {
+     "line": 58,
+     "off_hex": "0x6f5",
+     "off_dec": 1781,
+     "text": "BusType         = 15"
+    }
+   ],
+   "AddReg": [
+    {
+     "line": 48,
+     "off_hex": "0x597",
+     "off_dec": 1431,
+     "text": "AddReg          = ZTOP.reg"
+    },
+    {
+     "line": 59,
+     "off_hex": "0x70b",
+     "off_dec": 1803,
+     "text": "AddReg          = ZTOP.reg"
+    },
+    {
+     "line": 142,
+     "off_hex": "0x13cf",
+     "off_dec": 5071,
+     "text": "AddReg = ZTOP.AddEventLog.reg"
+    },
+    {
+     "line": 165,
+     "off_hex": "0x15d3",
+     "off_dec": 5587,
+     "text": "AddReg=CoInstaller_AddReg"
+    },
+    {
+     "line": 169,
+     "off_hex": "0x1632",
+     "off_dec": 5682,
+     "text": "AddReg=CoInstaller_AddReg"
+    },
+    {
+     "line": 178,
+     "off_hex": "0x1733",
+     "off_dec": 5939,
+     "text": "[CoInstaller_AddReg]"
+    }
+   ],
+   "*IfType": [
+    {
+     "line": 50,
+     "off_hex": "0x5d5",
+     "off_dec": 1493,
+     "text": "*IfType         = 71            ; IF_TYPE_IEEE80211"
+    },
+    {
+     "line": 61,
+     "off_hex": "0x749",
+     "off_dec": 1865,
+     "text": "*IfType         = 71            ; IF_TYPE_IEEE80211"
+    }
+   ],
+   "*MediaType": [
+    {
+     "line": 51,
+     "off_hex": "0x60a",
+     "off_dec": 1546,
+     "text": "*MediaType      = 16            ; NdisMediumNative802_11"
+    },
+    {
+     "line": 62,
+     "off_hex": "0x77e",
+     "off_dec": 1918,
+     "text": "*MediaType      = 16            ; NdisMediumNative802_11"
+    }
+   ],
+   "*PhysicalMediaType": [
+    {
+     "line": 52,
+     "off_hex": "0x644",
+     "off_dec": 1604,
+     "text": "*PhysicalMediaType = 9          ; NdisPhysicalMediumNative802_11"
+    },
+    {
+     "line": 63,
+     "off_hex": "0x7b8",
+     "off_dec": 1976,
+     "text": "*PhysicalMediaType = 9          ; NdisPhysicalMediumNative802_11"
+    }
+   ],
+   "[ZTOP.ndi.NTAMD64]": [
+    {
+     "line": 54,
+     "off_hex": "0x688",
+     "off_dec": 1672,
+     "text": "[ZTOP.ndi.NTAMD64]"
+    }
+   ],
+   "AddService": [
+    {
+     "line": 66,
+     "off_hex": "0x817",
+     "off_dec": 2071,
+     "text": "AddService = usbwifi_ndis650, 2, ZTOP.Service, ZTOP.EventLog"
+    },
+    {
+     "line": 71,
+     "off_hex": "0x8b4",
+     "off_dec": 2228,
+     "text": "AddService = usbwifi_ndis650, 2, ZTOP.Service, ZTOP.EventLog"
+    }
+   ],
+   "Ndi,": [
+    {
+     "line": 84,
+     "off_hex": "0xa0a",
+     "off_dec": 2570,
+     "text": "HKR, Ndi,                         Service,    0, \"usbwifi_ndis650\""
+    }
+   ],
+   "LowerRange": [
+    {
+     "line": 86,
+     "off_hex": "0xa50",
+     "off_dec": 2640,
+     "text": "HKR, Ndi\\Interfaces,\t\t\t  LowerRange, 0, \"wlan,ethernet,vwifi\""
+    },
+    {
+     "line": 89,
+     "off_hex": "0xacb",
+     "off_dec": 2763,
+     "text": ";HKR, Ndi\\Interfaces,              LowerRange, 0, \"wlan,ethernet\""
+    }
+   ],
+   "UpperRange": [
+    {
+     "line": 88,
+     "off_hex": "0xa91",
+     "off_dec": 2705,
+     "text": "HKR, Ndi\\Interfaces,              UpperRange, 0, \"ndis5\""
+    }
+   ],
+   "TraceSwitch": [
+    {
+     "line": 91,
+     "off_hex": "0xb10",
+     "off_dec": 2832,
+     "text": "HKR, Ndi\\params\\TraceSwitch,\t\t  ParamDesc,  0, \"%TraceSwitch%\""
+    },
+    {
+     "line": 92,
+     "off_hex": "0xb50",
+     "off_dec": 2896,
+     "text": "HKR, Ndi\\params\\TraceSwitch,\t\t  default,\t  0, \"0\""
+    },
+    {
+     "line": 93,
+     "off_hex": "0xb83",
+     "off_dec": 2947,
+     "text": "HKR, Ndi\\params\\TraceSwitch,\t\t  type,\t\t  0, \"enum\""
+    },
+    {
+     "line": 94,
+     "off_hex": "0xbb7",
+     "off_dec": 2999,
+     "text": "HKR, Ndi\\params\\TraceSwitch\\enum,\t  \"0\",\t\t  0, \"CLOSE\""
+    },
+    {
+     "line": 95,
+     "off_hex": "0xbef",
+     "off_dec": 3055,
+     "text": "HKR, Ndi\\params\\TraceSwitch\\enum,\t  \"1\",\t\t  0, \"OPEN\""
+    },
+    {
+     "line": 196,
+     "off_hex": "0x196b",
+     "off_dec": 6507,
+     "text": "TraceSwitch\t\t\t\t\t= \"Trace Switch\""
+    }
+   ],
+   "USBMode": [
+    {
+     "line": 97,
+     "off_hex": "0xc28",
+     "off_dec": 3112,
+     "text": "HKR, Ndi\\params\\USBMode,\t\t  ParamDesc,  0, \"%USBMode%\""
+    },
+    {
+     "line": 98,
+     "off_hex": "0xc60",
+     "off_dec": 3168,
+     "text": "HKR, Ndi\\params\\USBMode,\t\t  default,\t  0, \"2\""
+    },
+    {
+     "line": 99,
+     "off_hex": "0xc8f",
+     "off_dec": 3215,
+     "text": "HKR, Ndi\\params\\USBMode,\t\t  type,\t\t  0, \"enum\""
+    },
+    {
+     "line": 100,
+     "off_hex": "0xcbf",
+     "off_dec": 3263,
+     "text": "HKR, Ndi\\params\\USBMode\\enum,\t  \"0\",\t\t  0, \"USB 2.0\""
+    },
+    {
+     "line": 101,
+     "off_hex": "0xcf5",
+     "off_dec": 3317,
+     "text": "HKR, Ndi\\params\\USBMode\\enum,\t  \"1\",\t\t  0, \"USB 3.0\""
+    },
+    {
+     "line": 102,
+     "off_hex": "0xd2b",
+     "off_dec": 3371,
+     "text": "HKR, Ndi\\params\\USBMode\\enum,\t  \"2\",\t\t  0, \"Auto\""
+    },
+    {
+     "line": 197,
+     "off_hex": "0x198d",
+     "off_dec": 6541,
+     "text": "USBMode\t\t\t\t\t\t= \"USB Mode\""
+    }
+   ],
+   "WirelessMode_24G": [
+    {
+     "line": 104,
+     "off_hex": "0xd60",
+     "off_dec": 3424,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G,\t\t\tParamDesc,\t\t0,\t\"%WirelessMode_24G%\""
+    },
+    {
+     "line": 105,
+     "off_hex": "0xda9",
+     "off_dec": 3497,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G,\t\t\tdefault,\t\t0,\t\"2\""
+    },
+    {
+     "line": 106,
+     "off_hex": "0xddf",
+     "off_dec": 3551,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 107,
+     "off_hex": "0xe16",
+     "off_dec": 3606,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G\\enum,\t\t\"0\",\t\t\t0,\t\"802.11b/g\""
+    },
+    {
+     "line": 108,
+     "off_hex": "0xe55",
+     "off_dec": 3669,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G\\enum,\t\t\"1\",\t\t\t0,\t\"802.11b/g/n\""
+    },
+    {
+     "line": 109,
+     "off_hex": "0xe96",
+     "off_dec": 3734,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G\\enum,\t\t\"2\",\t\t\t0,\t\"802.11b/g/n/ax\""
+    },
+    {
+     "line": 198,
+     "off_hex": "0x19a8",
+     "off_dec": 6568,
+     "text": "WirelessMode_24G\t\t\t= \"2.4G Wireless Mode\""
+    }
+   ],
+   "WirelessMode_5G": [
+    {
+     "line": 111,
+     "off_hex": "0xedc",
+     "off_dec": 3804,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G,\t\t\tParamDesc,\t\t0,\t\"%WirelessMode_5G%\""
+    },
+    {
+     "line": 112,
+     "off_hex": "0xf23",
+     "off_dec": 3875,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G,\t\t\tdefault,\t\t0,\t\"3\""
+    },
+    {
+     "line": 113,
+     "off_hex": "0xf58",
+     "off_dec": 3928,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 114,
+     "off_hex": "0xf8e",
+     "off_dec": 3982,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"0\",\t\t\t0,\t\"802.11a\""
+    },
+    {
+     "line": 115,
+     "off_hex": "0xfca",
+     "off_dec": 4042,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"1\",\t\t\t0,\t\"802.11a/n\""
+    },
+    {
+     "line": 116,
+     "off_hex": "0x1008",
+     "off_dec": 4104,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"2\",\t\t\t0,\t\"802.11a/n/ac\""
+    },
+    {
+     "line": 117,
+     "off_hex": "0x1049",
+     "off_dec": 4169,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"3\",\t\t\t0,\t\"802.11a/n/ac/ax\""
+    },
+    {
+     "line": 199,
+     "off_hex": "0x19d3",
+     "off_dec": 6611,
+     "text": "WirelessMode_5G\t\t\t\t= \"5G Wireless Mode\""
+    }
+   ],
+   "HeMcsMap": [
+    {
+     "line": 119,
+     "off_hex": "0x108f",
+     "off_dec": 4239,
+     "text": "HKR, Ndi\\params\\HeMcsMap,\t\t\tParamDesc,\t\t0,\t\"%HeMcsMap%\""
+    },
+    {
+     "line": 120,
+     "off_hex": "0x10c8",
+     "off_dec": 4296,
+     "text": "HKR, Ndi\\params\\HeMcsMap,\t\t\tdefault,\t\t0,\t\"0\""
+    },
+    {
+     "line": 121,
+     "off_hex": "0x10f6",
+     "off_dec": 4342,
+     "text": "HKR, Ndi\\params\\HeMcsMap,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 122,
+     "off_hex": "0x1125",
+     "off_dec": 4389,
+     "text": "HKR, Ndi\\params\\HeMcsMap\\enum,\t\t\"0\",\t\t\t0,\t\"He Mcs11\""
+    },
+    {
+     "line": 123,
+     "off_hex": "0x115b",
+     "off_dec": 4443,
+     "text": "HKR, Ndi\\params\\HeMcsMap\\enum,\t\t\"1\",\t\t\t0,\t\"He Mcs9\""
+    },
+    {
+     "line": 200,
+     "off_hex": "0x19fc",
+     "off_dec": 6652,
+     "text": "HeMcsMap\t\t\t\t\t= \"HE Mcs Map\""
+    }
+   ],
+   "Vht24gOn": [
+    {
+     "line": 125,
+     "off_hex": "0x1192",
+     "off_dec": 4498,
+     "text": "HKR, Ndi\\params\\Vht24gOn,\t\t\tParamDesc,\t\t0,\t\"%Vht24gOn%\""
+    },
+    {
+     "line": 126,
+     "off_hex": "0x11cb",
+     "off_dec": 4555,
+     "text": "HKR, Ndi\\params\\Vht24gOn,\t\t\tdefault,\t\t0,\t\"1\""
+    },
+    {
+     "line": 127,
+     "off_hex": "0x11f9",
+     "off_dec": 4601,
+     "text": "HKR, Ndi\\params\\Vht24gOn,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 128,
+     "off_hex": "0x1228",
+     "off_dec": 4648,
+     "text": "HKR, Ndi\\params\\Vht24gOn\\enum,\t\t\"0\",\t\t\t0,\t\"Disable\""
+    },
+    {
+     "line": 129,
+     "off_hex": "0x125d",
+     "off_dec": 4701,
+     "text": "HKR, Ndi\\params\\Vht24gOn\\enum,\t\t\"1\",\t\t\t0,\t\"Enable\""
+    },
+    {
+     "line": 201,
+     "off_hex": "0x1a19",
+     "off_dec": 6681,
+     "text": "Vht24gOn\t\t\t\t\t= \"VHT 2.4G\""
+    }
+   ],
+   "ZTOP.Service.DispName": [
+    {
+     "line": 132,
+     "off_hex": "0x12a3",
+     "off_dec": 4771,
+     "text": "DisplayName     = %ZTOP.Service.DispName%"
+    },
+    {
+     "line": 193,
+     "off_hex": "0x18ef",
+     "off_dec": 6383,
+     "text": "ZTOP.Service.DispName         = \"ZTOP 802.11 Wireless Device Driver\""
+    }
+   ],
+   "ServiceType": [
+    {
+     "line": 133,
+     "off_hex": "0x12ce",
+     "off_dec": 4814,
+     "text": "ServiceType     = 1             ;SERVICE_KERNEL_DRIVER"
+    }
+   ],
+   "StartType": [
+    {
+     "line": 134,
+     "off_hex": "0x1306",
+     "off_dec": 4870,
+     "text": "StartType       = 3             ;SERVICE_DEMAND_START"
+    }
+   ],
+   "ErrorControl": [
+    {
+     "line": 135,
+     "off_hex": "0x133d",
+     "off_dec": 4925,
+     "text": "ErrorControl    = 1             ;SERVICE_ERROR_NORMAL"
+    }
+   ],
+   "ServiceBinary": [
+    {
+     "line": 136,
+     "off_hex": "0x1374",
+     "off_dec": 4980,
+     "text": "ServiceBinary   = %12%\\usbwifi_ndis650.sys"
+    }
+   ],
+   "LoadOrderGroup": [
+    {
+     "line": 137,
+     "off_hex": "0x13a0",
+     "off_dec": 5024,
+     "text": "LoadOrderGroup  = NDIS"
+    }
+   ],
+   "EventMessageFile": [
+    {
+     "line": 145,
+     "off_hex": "0x1408",
+     "off_dec": 5128,
+     "text": "HKR, , EventMessageFile, 0x00020000, \"%%SystemRoot%%\\System32\\netevent.dll\""
+    }
+   ],
+   "TypesSupported": [
+    {
+     "line": 146,
+     "off_hex": "0x1455",
+     "off_dec": 5205,
+     "text": "HKR, , TypesSupported,   0x00010001, 7"
+    }
+   ],
+   "SourceDisksNames": [
+    {
+     "line": 152,
+     "off_hex": "0x14ae",
+     "off_dec": 5294,
+     "text": "[SourceDisksNames]"
+    },
+    {
+     "line": 176,
+     "off_hex": "0x16cd",
+     "off_dec": 5837,
+     "text": ";wdfcoinstaller$KMDFCOINSTALLERVERSION$.dll=1 ; make sure the number matches with SourceDisksNames"
+    }
+   ],
+   "DiskDescription": [
+    {
+     "line": 153,
+     "off_hex": "0x14c2",
+     "off_dec": 5314,
+     "text": "1 = %DiskDescription%,usbwifi_ndis650.sys,,"
+    },
+    {
+     "line": 194,
+     "off_hex": "0x1935",
+     "off_dec": 6453,
+     "text": "DiskDescription               = \"ZTOP Driver Disk\""
+    }
+   ],
+   "SourceDisksFiles": [
+    {
+     "line": 155,
+     "off_hex": "0x14f1",
+     "off_dec": 5361,
+     "text": "[SourceDisksFiles]"
+    },
+    {
+     "line": 175,
+     "off_hex": "0x16b8",
+     "off_dec": 5816,
+     "text": ";[SourceDisksFiles]"
+    }
+   ],
+   "KmdfService": [
+    {
+     "line": 182,
+     "off_hex": "0x17ac",
+     "off_dec": 6060,
+     "text": "KmdfService = usbwifi_ndis650, ztopmicro_wdfsect"
+    },
+    {
+     "line": 185,
+     "off_hex": "0x17f8",
+     "off_dec": 6136,
+     "text": "KmdfService = usbwifi_ndis650, ztopmicro_wdfsect"
+    }
+   ],
+   "ztopmicro_wdfsect": [
+    {
+     "line": 182,
+     "off_hex": "0x17ac",
+     "off_dec": 6060,
+     "text": "KmdfService = usbwifi_ndis650, ztopmicro_wdfsect"
+    },
+    {
+     "line": 185,
+     "off_hex": "0x17f8",
+     "off_dec": 6136,
+     "text": "KmdfService = usbwifi_ndis650, ztopmicro_wdfsect"
+    },
+    {
+     "line": 187,
+     "off_hex": "0x182c",
+     "off_dec": 6188,
+     "text": "[ztopmicro_wdfsect]"
+    }
+   ],
+   "KmdfLibraryVersion": [
+    {
+     "line": 188,
+     "off_hex": "0x1841",
+     "off_dec": 6209,
+     "text": "KmdfLibraryVersion = 1.15"
+    }
+   ],
+   "[Strings]": [
+    {
+     "line": 190,
+     "off_hex": "0x185e",
+     "off_dec": 6238,
+     "text": "[Strings]"
+    }
+   ],
+   "ZTOP                          =": [
+    {
+     "line": 191,
+     "off_hex": "0x1869",
+     "off_dec": 6249,
+     "text": "ZTOP                          = \"ZTOP Microelectronics Corporation\""
+    }
+   ],
+   "ZTOP Microelectronics Corporation": [
+    {
+     "line": 191,
+     "off_hex": "0x1869",
+     "off_dec": 6249,
+     "text": "ZTOP                          = \"ZTOP Microelectronics Corporation\""
+    }
+   ],
+   "USB 802.11AX Wireless Adapter": [
+    {
+     "line": 192,
+     "off_hex": "0x18ae",
+     "off_dec": 6318,
+     "text": "ZTOP.DeviceDesc               = \"USB 802.11AX Wireless Adapter\""
+    }
+   ],
+   "ZTOP 802.11 Wireless Device Driver": [
+    {
+     "line": 193,
+     "off_hex": "0x18ef",
+     "off_dec": 6383,
+     "text": "ZTOP.Service.DispName         = \"ZTOP 802.11 Wireless Device Driver\""
+    }
+   ]
+  }
+ },
+ "cab3": {
+  "path": "cabs/cab3/usbwifi_ndis620.inf",
+  "size": 6412,
+  "sha256": "73ea06c80522205a724f5280be2a2f4c30b70cd409f6196d6c879b7abca84773",
+  "crlf": 194,
+  "lf": 194,
+  "bom": false,
+  "offsets": {
+   "[Version]": [
+    {
+     "line": 5,
+     "off_hex": "0x1f",
+     "off_dec": 31,
+     "text": "[Version]"
+    }
+   ],
+   "Signature": [
+    {
+     "line": 7,
+     "off_hex": "0x2c",
+     "off_dec": 44,
+     "text": "Signature\t= \"$WINDOWS NT$\""
+    }
+   ],
+   "Class": [
+    {
+     "line": 8,
+     "off_hex": "0x48",
+     "off_dec": 72,
+     "text": "Class\t\t= Net"
+    },
+    {
+     "line": 9,
+     "off_hex": "0x56",
+     "off_dec": 86,
+     "text": "ClassGuid\t= {4d36e972-e325-11ce-bfc1-08002be10318}"
+    }
+   ],
+   "ClassGuid": [
+    {
+     "line": 9,
+     "off_hex": "0x56",
+     "off_dec": 86,
+     "text": "ClassGuid\t= {4d36e972-e325-11ce-bfc1-08002be10318}"
+    }
+   ],
+   "Provider": [
+    {
+     "line": 10,
+     "off_hex": "0x8a",
+     "off_dec": 138,
+     "text": "Provider    = %ZTOP%"
+    }
+   ],
+   "%ZTOP%": [
+    {
+     "line": 10,
+     "off_hex": "0x8a",
+     "off_dec": 138,
+     "text": "Provider    = %ZTOP%"
+    },
+    {
+     "line": 21,
+     "off_hex": "0x180",
+     "off_dec": 384,
+     "text": "%ZTOP%     = ZTOP, NTamd64, NTx86"
+    }
+   ],
+   "PnpLockdown": [
+    {
+     "line": 11,
+     "off_hex": "0xa0",
+     "off_dec": 160,
+     "text": "PnpLockdown = 1"
+    }
+   ],
+   "CatalogFile": [
+    {
+     "line": 12,
+     "off_hex": "0xb1",
+     "off_dec": 177,
+     "text": "CatalogFile\t= usbwifi_ndis620.cat"
+    }
+   ],
+   "DriverVer": [
+    {
+     "line": 13,
+     "off_hex": "0xd4",
+     "off_dec": 212,
+     "text": "DriverVer = 06/11/2026,22.55.51.119"
+    }
+   ],
+   "[DestinationDirs]": [
+    {
+     "line": 15,
+     "off_hex": "0xfb",
+     "off_dec": 251,
+     "text": "[DestinationDirs]"
+    },
+    {
+     "line": 155,
+     "off_hex": "0x1475",
+     "off_dec": 5237,
+     "text": ";[DestinationDirs]"
+    }
+   ],
+   "CopyFiles": [
+    {
+     "line": 16,
+     "off_hex": "0x10e",
+     "off_dec": 270,
+     "text": "ZTOP.CopyFiles          = 12"
+    },
+    {
+     "line": 18,
+     "off_hex": "0x14e",
+     "off_dec": 334,
+     "text": ";CoInstaller_CopyFiles\t   = 12"
+    },
+    {
+     "line": 45,
+     "off_hex": "0x54d",
+     "off_dec": 1357,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 49,
+     "off_hex": "0x5b5",
+     "off_dec": 1461,
+     "text": "CopyFiles       = ZTOP.CopyFiles"
+    },
+    {
+     "line": 56,
+     "off_hex": "0x6c1",
+     "off_dec": 1729,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 60,
+     "off_hex": "0x729",
+     "off_dec": 1833,
+     "text": "CopyFiles       = ZTOP.CopyFiles"
+    },
+    {
+     "line": 142,
+     "off_hex": "0x134b",
+     "off_dec": 4939,
+     "text": "[ZTOP.CopyFiles]"
+    },
+    {
+     "line": 156,
+     "off_hex": "0x1489",
+     "off_dec": 5257,
+     "text": ";CoInstaller_CopyFiles = 11"
+    },
+    {
+     "line": 160,
+     "off_hex": "0x14e2",
+     "off_dec": 5346,
+     "text": "CopyFiles=CoInstaller_CopyFiles"
+    },
+    {
+     "line": 164,
+     "off_hex": "0x1541",
+     "off_dec": 5441,
+     "text": "CopyFiles=CoInstaller_CopyFiles"
+    },
+    {
+     "line": 166,
+     "off_hex": "0x1564",
+     "off_dec": 5476,
+     "text": "[CoInstaller_CopyFiles]"
+    }
+   ],
+   "ZTOP.CopyFiles          = 12": [
+    {
+     "line": 16,
+     "off_hex": "0x10e",
+     "off_dec": 270,
+     "text": "ZTOP.CopyFiles          = 12"
+    }
+   ],
+   "[Manufacturer]": [
+    {
+     "line": 20,
+     "off_hex": "0x170",
+     "off_dec": 368,
+     "text": "[Manufacturer]"
+    }
+   ],
+   "[ZTOP.NTx86]": [
+    {
+     "line": 28,
+     "off_hex": "0x1d4",
+     "off_dec": 468,
+     "text": "[ZTOP.NTx86]"
+    }
+   ],
+   "USB\\VID_350B&PID_9612&REV_0200": [
+    {
+     "line": 31,
+     "off_hex": "0x256",
+     "off_dec": 598,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    },
+    {
+     "line": 38,
+     "off_hex": "0x3f8",
+     "off_dec": 1016,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    }
+   ],
+   "ZTOP.DeviceDesc": [
+    {
+     "line": 31,
+     "off_hex": "0x256",
+     "off_dec": 598,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    },
+    {
+     "line": 32,
+     "off_hex": "0x29f",
+     "off_dec": 671,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    },
+    {
+     "line": 33,
+     "off_hex": "0x2e5",
+     "off_dec": 741,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    },
+    {
+     "line": 34,
+     "off_hex": "0x32e",
+     "off_dec": 814,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    },
+    {
+     "line": 38,
+     "off_hex": "0x3f8",
+     "off_dec": 1016,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    },
+    {
+     "line": 39,
+     "off_hex": "0x441",
+     "off_dec": 1089,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    },
+    {
+     "line": 40,
+     "off_hex": "0x487",
+     "off_dec": 1159,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    },
+    {
+     "line": 41,
+     "off_hex": "0x4d0",
+     "off_dec": 1232,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    },
+    {
+     "line": 186,
+     "off_hex": "0x17a1",
+     "off_dec": 6049,
+     "text": "ZTOP.DeviceDesc               = \"USB 802.11AX Wireless Adapter\""
+    }
+   ],
+   "USB\\VID_350B&PID_9612&MI_02": [
+    {
+     "line": 32,
+     "off_hex": "0x29f",
+     "off_dec": 671,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    },
+    {
+     "line": 39,
+     "off_hex": "0x441",
+     "off_dec": 1089,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    }
+   ],
+   "USB\\VID_350B&PID_6126&REV_0200": [
+    {
+     "line": 33,
+     "off_hex": "0x2e5",
+     "off_dec": 741,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    },
+    {
+     "line": 40,
+     "off_hex": "0x487",
+     "off_dec": 1159,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    }
+   ],
+   "USB\\VID_350B&PID_6126&MI_02": [
+    {
+     "line": 34,
+     "off_hex": "0x32e",
+     "off_dec": 814,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    },
+    {
+     "line": 41,
+     "off_hex": "0x4d0",
+     "off_dec": 1232,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    }
+   ],
+   "[ZTOP.NTamd64]": [
+    {
+     "line": 35,
+     "off_hex": "0x374",
+     "off_dec": 884,
+     "text": "[ZTOP.NTamd64]"
+    }
+   ],
+   "[ZTOP.ndi.NTx86]": [
+    {
+     "line": 43,
+     "off_hex": "0x518",
+     "off_dec": 1304,
+     "text": "[ZTOP.ndi.NTx86]"
+    }
+   ],
+   "Include": [
+    {
+     "line": 44,
+     "off_hex": "0x52a",
+     "off_dec": 1322,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 55,
+     "off_hex": "0x69e",
+     "off_dec": 1694,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 67,
+     "off_hex": "0x857",
+     "off_dec": 2135,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 72,
+     "off_hex": "0x8f4",
+     "off_dec": 2292,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 76,
+     "off_hex": "0x94b",
+     "off_dec": 2379,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 80,
+     "off_hex": "0x9b1",
+     "off_dec": 2481,
+     "text": "Include         = netvwifibus.inf"
+    }
+   ],
+   "Needs": [
+    {
+     "line": 45,
+     "off_hex": "0x54d",
+     "off_dec": 1357,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 56,
+     "off_hex": "0x6c1",
+     "off_dec": 1729,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 68,
+     "off_hex": "0x87a",
+     "off_dec": 2170,
+     "text": "Needs\t\t\t= VWiFiBus.Services"
+    },
+    {
+     "line": 73,
+     "off_hex": "0x917",
+     "off_dec": 2327,
+     "text": "Needs\t\t\t= VWiFiBus.Services"
+    },
+    {
+     "line": 77,
+     "off_hex": "0x96e",
+     "off_dec": 2414,
+     "text": "Needs\t\t\t= VWiFiBus.PnPFilterRegistration"
+    },
+    {
+     "line": 81,
+     "off_hex": "0x9d4",
+     "off_dec": 2516,
+     "text": "Needs\t\t\t= VWiFiBus.PnPFilterRegistration"
+    }
+   ],
+   "Characteristics": [
+    {
+     "line": 46,
+     "off_hex": "0x56b",
+     "off_dec": 1387,
+     "text": "Characteristics = 0x84"
+    },
+    {
+     "line": 57,
+     "off_hex": "0x6df",
+     "off_dec": 1759,
+     "text": "Characteristics = 0x84"
+    }
+   ],
+   "BusType": [
+    {
+     "line": 47,
+     "off_hex": "0x583",
+     "off_dec": 1411,
+     "text": "BusType         = 15"
+    },
+    {
+     "line": 58,
+     "off_hex": "0x6f7",
+     "off_dec": 1783,
+     "text": "BusType         = 15"
+    }
+   ],
+   "AddReg": [
+    {
+     "line": 48,
+     "off_hex": "0x599",
+     "off_dec": 1433,
+     "text": "AddReg          = ZTOP.reg"
+    },
+    {
+     "line": 59,
+     "off_hex": "0x70d",
+     "off_dec": 1805,
+     "text": "AddReg          = ZTOP.reg"
+    },
+    {
+     "line": 135,
+     "off_hex": "0x1299",
+     "off_dec": 4761,
+     "text": "AddReg = ZTOP.AddEventLog.reg"
+    },
+    {
+     "line": 159,
+     "off_hex": "0x14c7",
+     "off_dec": 5319,
+     "text": "AddReg=CoInstaller_AddReg"
+    },
+    {
+     "line": 163,
+     "off_hex": "0x1526",
+     "off_dec": 5414,
+     "text": "AddReg=CoInstaller_AddReg"
+    },
+    {
+     "line": 172,
+     "off_hex": "0x1627",
+     "off_dec": 5671,
+     "text": "[CoInstaller_AddReg]"
+    }
+   ],
+   "*IfType": [
+    {
+     "line": 50,
+     "off_hex": "0x5d7",
+     "off_dec": 1495,
+     "text": "*IfType         = 71            ; IF_TYPE_IEEE80211"
+    },
+    {
+     "line": 61,
+     "off_hex": "0x74b",
+     "off_dec": 1867,
+     "text": "*IfType         = 71            ; IF_TYPE_IEEE80211"
+    }
+   ],
+   "*MediaType": [
+    {
+     "line": 51,
+     "off_hex": "0x60c",
+     "off_dec": 1548,
+     "text": "*MediaType      = 16            ; NdisMediumNative802_11"
+    },
+    {
+     "line": 62,
+     "off_hex": "0x780",
+     "off_dec": 1920,
+     "text": "*MediaType      = 16            ; NdisMediumNative802_11"
+    }
+   ],
+   "*PhysicalMediaType": [
+    {
+     "line": 52,
+     "off_hex": "0x646",
+     "off_dec": 1606,
+     "text": "*PhysicalMediaType = 9          ; NdisPhysicalMediumNative802_11"
+    },
+    {
+     "line": 63,
+     "off_hex": "0x7ba",
+     "off_dec": 1978,
+     "text": "*PhysicalMediaType = 9          ; NdisPhysicalMediumNative802_11"
+    }
+   ],
+   "[ZTOP.ndi.NTAMD64]": [
+    {
+     "line": 54,
+     "off_hex": "0x68a",
+     "off_dec": 1674,
+     "text": "[ZTOP.ndi.NTAMD64]"
+    }
+   ],
+   "AddService": [
+    {
+     "line": 66,
+     "off_hex": "0x819",
+     "off_dec": 2073,
+     "text": "AddService = usbwifi_ndis620, 2, ZTOP.Service, ZTOP.EventLog"
+    },
+    {
+     "line": 71,
+     "off_hex": "0x8b6",
+     "off_dec": 2230,
+     "text": "AddService = usbwifi_ndis620, 2, ZTOP.Service, ZTOP.EventLog"
+    }
+   ],
+   "Ndi,": [
+    {
+     "line": 84,
+     "off_hex": "0xa0c",
+     "off_dec": 2572,
+     "text": "HKR, Ndi,                         Service,    0, \"usbwifi_ndis620\""
+    }
+   ],
+   "LowerRange": [
+    {
+     "line": 86,
+     "off_hex": "0xa52",
+     "off_dec": 2642,
+     "text": "HKR, Ndi\\Interfaces,\t\t\t  LowerRange, 0, \"wlan,ethernet,vwifi\""
+    },
+    {
+     "line": 89,
+     "off_hex": "0xacd",
+     "off_dec": 2765,
+     "text": ";HKR, Ndi\\Interfaces,              LowerRange, 0, \"wlan,ethernet\""
+    }
+   ],
+   "UpperRange": [
+    {
+     "line": 88,
+     "off_hex": "0xa93",
+     "off_dec": 2707,
+     "text": "HKR, Ndi\\Interfaces,              UpperRange, 0, \"ndis5\""
+    }
+   ],
+   "TraceSwitch": [
+    {
+     "line": 91,
+     "off_hex": "0xb12",
+     "off_dec": 2834,
+     "text": "HKR, Ndi\\params\\TraceSwitch,\t\t  ParamDesc,  0, \"%TraceSwitch%\""
+    },
+    {
+     "line": 92,
+     "off_hex": "0xb52",
+     "off_dec": 2898,
+     "text": "HKR, Ndi\\params\\TraceSwitch,\t\t  default,\t  0, \"0\""
+    },
+    {
+     "line": 93,
+     "off_hex": "0xb85",
+     "off_dec": 2949,
+     "text": "HKR, Ndi\\params\\TraceSwitch,\t\t  type,\t\t  0, \"enum\""
+    },
+    {
+     "line": 94,
+     "off_hex": "0xbb9",
+     "off_dec": 3001,
+     "text": "HKR, Ndi\\params\\TraceSwitch\\enum,\t  \"0\",\t\t  0, \"CLOSE\""
+    },
+    {
+     "line": 95,
+     "off_hex": "0xbf1",
+     "off_dec": 3057,
+     "text": "HKR, Ndi\\params\\TraceSwitch\\enum,\t  \"1\",\t\t  0, \"OPEN\""
+    },
+    {
+     "line": 190,
+     "off_hex": "0x185e",
+     "off_dec": 6238,
+     "text": "TraceSwitch\t\t\t\t\t= \"Trace Switch\""
+    }
+   ],
+   "WirelessMode_24G": [
+    {
+     "line": 97,
+     "off_hex": "0xc2a",
+     "off_dec": 3114,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G,\t\t\tParamDesc,\t\t0,\t\"%WirelessMode_24G%\""
+    },
+    {
+     "line": 98,
+     "off_hex": "0xc73",
+     "off_dec": 3187,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G,\t\t\tdefault,\t\t0,\t\"2\""
+    },
+    {
+     "line": 99,
+     "off_hex": "0xca9",
+     "off_dec": 3241,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 100,
+     "off_hex": "0xce0",
+     "off_dec": 3296,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G\\enum,\t\t\"0\",\t\t\t0,\t\"802.11b/g\""
+    },
+    {
+     "line": 101,
+     "off_hex": "0xd1f",
+     "off_dec": 3359,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G\\enum,\t\t\"1\",\t\t\t0,\t\"802.11b/g/n\""
+    },
+    {
+     "line": 102,
+     "off_hex": "0xd60",
+     "off_dec": 3424,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G\\enum,\t\t\"2\",\t\t\t0,\t\"802.11b/g/n/ax\""
+    },
+    {
+     "line": 191,
+     "off_hex": "0x1880",
+     "off_dec": 6272,
+     "text": "WirelessMode_24G\t\t\t= \"2.4G Wireless Mode\""
+    }
+   ],
+   "WirelessMode_5G": [
+    {
+     "line": 104,
+     "off_hex": "0xda6",
+     "off_dec": 3494,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G,\t\t\tParamDesc,\t\t0,\t\"%WirelessMode_5G%\""
+    },
+    {
+     "line": 105,
+     "off_hex": "0xded",
+     "off_dec": 3565,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G,\t\t\tdefault,\t\t0,\t\"3\""
+    },
+    {
+     "line": 106,
+     "off_hex": "0xe22",
+     "off_dec": 3618,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 107,
+     "off_hex": "0xe58",
+     "off_dec": 3672,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"0\",\t\t\t0,\t\"802.11a\""
+    },
+    {
+     "line": 108,
+     "off_hex": "0xe94",
+     "off_dec": 3732,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"1\",\t\t\t0,\t\"802.11a/n\""
+    },
+    {
+     "line": 109,
+     "off_hex": "0xed2",
+     "off_dec": 3794,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"2\",\t\t\t0,\t\"802.11a/n/ac\""
+    },
+    {
+     "line": 110,
+     "off_hex": "0xf13",
+     "off_dec": 3859,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"3\",\t\t\t0,\t\"802.11a/n/ac/ax\""
+    },
+    {
+     "line": 192,
+     "off_hex": "0x18ab",
+     "off_dec": 6315,
+     "text": "WirelessMode_5G\t\t\t\t= \"5G Wireless Mode\""
+    }
+   ],
+   "HeMcsMap": [
+    {
+     "line": 112,
+     "off_hex": "0xf59",
+     "off_dec": 3929,
+     "text": "HKR, Ndi\\params\\HeMcsMap,\t\t\tParamDesc,\t\t0,\t\"%HeMcsMap%\""
+    },
+    {
+     "line": 113,
+     "off_hex": "0xf92",
+     "off_dec": 3986,
+     "text": "HKR, Ndi\\params\\HeMcsMap,\t\t\tdefault,\t\t0,\t\"0\""
+    },
+    {
+     "line": 114,
+     "off_hex": "0xfc0",
+     "off_dec": 4032,
+     "text": "HKR, Ndi\\params\\HeMcsMap,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 115,
+     "off_hex": "0xfef",
+     "off_dec": 4079,
+     "text": "HKR, Ndi\\params\\HeMcsMap\\enum,\t\t\"0\",\t\t\t0,\t\"He Mcs11\""
+    },
+    {
+     "line": 116,
+     "off_hex": "0x1025",
+     "off_dec": 4133,
+     "text": "HKR, Ndi\\params\\HeMcsMap\\enum,\t\t\"1\",\t\t\t0,\t\"He Mcs9\""
+    },
+    {
+     "line": 193,
+     "off_hex": "0x18d4",
+     "off_dec": 6356,
+     "text": "HeMcsMap\t\t\t\t\t= \"HE Mcs Map\""
+    }
+   ],
+   "Vht24gOn": [
+    {
+     "line": 118,
+     "off_hex": "0x105c",
+     "off_dec": 4188,
+     "text": "HKR, Ndi\\params\\Vht24gOn,\t\t\tParamDesc,\t\t0,\t\"%Vht24gOn%\""
+    },
+    {
+     "line": 119,
+     "off_hex": "0x1095",
+     "off_dec": 4245,
+     "text": "HKR, Ndi\\params\\Vht24gOn,\t\t\tdefault,\t\t0,\t\"1\""
+    },
+    {
+     "line": 120,
+     "off_hex": "0x10c3",
+     "off_dec": 4291,
+     "text": "HKR, Ndi\\params\\Vht24gOn,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 121,
+     "off_hex": "0x10f2",
+     "off_dec": 4338,
+     "text": "HKR, Ndi\\params\\Vht24gOn\\enum,\t\t\"0\",\t\t\t0,\t\"Disable\""
+    },
+    {
+     "line": 122,
+     "off_hex": "0x1127",
+     "off_dec": 4391,
+     "text": "HKR, Ndi\\params\\Vht24gOn\\enum,\t\t\"1\",\t\t\t0,\t\"Enable\""
+    },
+    {
+     "line": 194,
+     "off_hex": "0x18f1",
+     "off_dec": 6385,
+     "text": "Vht24gOn\t\t\t\t\t= \"VHT 2.4G\""
+    }
+   ],
+   "ZTOP.Service.DispName": [
+    {
+     "line": 125,
+     "off_hex": "0x116d",
+     "off_dec": 4461,
+     "text": "DisplayName     = %ZTOP.Service.DispName%"
+    },
+    {
+     "line": 187,
+     "off_hex": "0x17e2",
+     "off_dec": 6114,
+     "text": "ZTOP.Service.DispName         = \"ZTOP 802.11 Wireless Device Driver\""
+    }
+   ],
+   "ServiceType": [
+    {
+     "line": 126,
+     "off_hex": "0x1198",
+     "off_dec": 4504,
+     "text": "ServiceType     = 1             ;SERVICE_KERNEL_DRIVER"
+    }
+   ],
+   "StartType": [
+    {
+     "line": 127,
+     "off_hex": "0x11d0",
+     "off_dec": 4560,
+     "text": "StartType       = 3             ;SERVICE_DEMAND_START"
+    }
+   ],
+   "ErrorControl": [
+    {
+     "line": 128,
+     "off_hex": "0x1207",
+     "off_dec": 4615,
+     "text": "ErrorControl    = 1             ;SERVICE_ERROR_NORMAL"
+    }
+   ],
+   "ServiceBinary": [
+    {
+     "line": 129,
+     "off_hex": "0x123e",
+     "off_dec": 4670,
+     "text": "ServiceBinary   = %12%\\usbwifi_ndis620.sys"
+    }
+   ],
+   "LoadOrderGroup": [
+    {
+     "line": 130,
+     "off_hex": "0x126a",
+     "off_dec": 4714,
+     "text": "LoadOrderGroup  = NDIS"
+    }
+   ],
+   "EventMessageFile": [
+    {
+     "line": 138,
+     "off_hex": "0x12d2",
+     "off_dec": 4818,
+     "text": "HKR, , EventMessageFile, 0x00020000, \"%%SystemRoot%%\\System32\\netevent.dll\""
+    }
+   ],
+   "TypesSupported": [
+    {
+     "line": 139,
+     "off_hex": "0x131f",
+     "off_dec": 4895,
+     "text": "HKR, , TypesSupported,   0x00010001, 7"
+    }
+   ],
+   "SourceDisksNames": [
+    {
+     "line": 145,
+     "off_hex": "0x1378",
+     "off_dec": 4984,
+     "text": "[SourceDisksNames]"
+    },
+    {
+     "line": 170,
+     "off_hex": "0x15c1",
+     "off_dec": 5569,
+     "text": ";wdfcoinstaller$KMDFCOINSTALLERVERSION$.dll=1 ; make sure the number matches with SourceDisksNames"
+    }
+   ],
+   "DiskDescription": [
+    {
+     "line": 146,
+     "off_hex": "0x138c",
+     "off_dec": 5004,
+     "text": ";1 = %DiskDescription%,zt9101d_drv.sys,,"
+    },
+    {
+     "line": 147,
+     "off_hex": "0x13b6",
+     "off_dec": 5046,
+     "text": "1 = %DiskDescription%,usbwifi_ndis620.sys,,"
+    },
+    {
+     "line": 188,
+     "off_hex": "0x1828",
+     "off_dec": 6184,
+     "text": "DiskDescription               = \"ZTOP Driver Disk\""
+    }
+   ],
+   "SourceDisksFiles": [
+    {
+     "line": 149,
+     "off_hex": "0x13e5",
+     "off_dec": 5093,
+     "text": "[SourceDisksFiles]"
+    },
+    {
+     "line": 169,
+     "off_hex": "0x15ac",
+     "off_dec": 5548,
+     "text": ";[SourceDisksFiles]"
+    }
+   ],
+   "KmdfService": [
+    {
+     "line": 176,
+     "off_hex": "0x16a0",
+     "off_dec": 5792,
+     "text": "KmdfService = usbwifi_ndis620, ztopmicro_wdfsect"
+    },
+    {
+     "line": 179,
+     "off_hex": "0x16ec",
+     "off_dec": 5868,
+     "text": "KmdfService = usbwifi_ndis620, ztopmicro_wdfsect"
+    }
+   ],
+   "ztopmicro_wdfsect": [
+    {
+     "line": 176,
+     "off_hex": "0x16a0",
+     "off_dec": 5792,
+     "text": "KmdfService = usbwifi_ndis620, ztopmicro_wdfsect"
+    },
+    {
+     "line": 179,
+     "off_hex": "0x16ec",
+     "off_dec": 5868,
+     "text": "KmdfService = usbwifi_ndis620, ztopmicro_wdfsect"
+    },
+    {
+     "line": 181,
+     "off_hex": "0x1720",
+     "off_dec": 5920,
+     "text": "[ztopmicro_wdfsect]"
+    }
+   ],
+   "KmdfLibraryVersion": [
+    {
+     "line": 182,
+     "off_hex": "0x1735",
+     "off_dec": 5941,
+     "text": "KmdfLibraryVersion = 1.9"
+    }
+   ],
+   "[Strings]": [
+    {
+     "line": 184,
+     "off_hex": "0x1751",
+     "off_dec": 5969,
+     "text": "[Strings]"
+    }
+   ],
+   "ZTOP                          =": [
+    {
+     "line": 185,
+     "off_hex": "0x175c",
+     "off_dec": 5980,
+     "text": "ZTOP                          = \"ZTOP Microelectronics Corporation\""
+    }
+   ],
+   "ZTOP Microelectronics Corporation": [
+    {
+     "line": 185,
+     "off_hex": "0x175c",
+     "off_dec": 5980,
+     "text": "ZTOP                          = \"ZTOP Microelectronics Corporation\""
+    }
+   ],
+   "USB 802.11AX Wireless Adapter": [
+    {
+     "line": 186,
+     "off_hex": "0x17a1",
+     "off_dec": 6049,
+     "text": "ZTOP.DeviceDesc               = \"USB 802.11AX Wireless Adapter\""
+    }
+   ],
+   "ZTOP 802.11 Wireless Device Driver": [
+    {
+     "line": 187,
+     "off_hex": "0x17e2",
+     "off_dec": 6114,
+     "text": "ZTOP.Service.DispName         = \"ZTOP 802.11 Wireless Device Driver\""
+    }
+   ]
+  }
+ },
+ "cab4": {
+  "path": "cabs/cab4/usbwifi_ndis620.inf",
+  "size": 6412,
+  "sha256": "2d8680e382c8753b6ad0475b1dcf1646d585bd42e6668d1b82c94a59fc5b1bee",
+  "crlf": 194,
+  "lf": 194,
+  "bom": false,
+  "offsets": {
+   "[Version]": [
+    {
+     "line": 5,
+     "off_hex": "0x1f",
+     "off_dec": 31,
+     "text": "[Version]"
+    }
+   ],
+   "Signature": [
+    {
+     "line": 7,
+     "off_hex": "0x2c",
+     "off_dec": 44,
+     "text": "Signature\t= \"$WINDOWS NT$\""
+    }
+   ],
+   "Class": [
+    {
+     "line": 8,
+     "off_hex": "0x48",
+     "off_dec": 72,
+     "text": "Class\t\t= Net"
+    },
+    {
+     "line": 9,
+     "off_hex": "0x56",
+     "off_dec": 86,
+     "text": "ClassGuid\t= {4d36e972-e325-11ce-bfc1-08002be10318}"
+    }
+   ],
+   "ClassGuid": [
+    {
+     "line": 9,
+     "off_hex": "0x56",
+     "off_dec": 86,
+     "text": "ClassGuid\t= {4d36e972-e325-11ce-bfc1-08002be10318}"
+    }
+   ],
+   "Provider": [
+    {
+     "line": 10,
+     "off_hex": "0x8a",
+     "off_dec": 138,
+     "text": "Provider    = %ZTOP%"
+    }
+   ],
+   "%ZTOP%": [
+    {
+     "line": 10,
+     "off_hex": "0x8a",
+     "off_dec": 138,
+     "text": "Provider    = %ZTOP%"
+    },
+    {
+     "line": 21,
+     "off_hex": "0x180",
+     "off_dec": 384,
+     "text": "%ZTOP%     = ZTOP, NTamd64, NTx86"
+    }
+   ],
+   "PnpLockdown": [
+    {
+     "line": 11,
+     "off_hex": "0xa0",
+     "off_dec": 160,
+     "text": "PnpLockdown = 1"
+    }
+   ],
+   "CatalogFile": [
+    {
+     "line": 12,
+     "off_hex": "0xb1",
+     "off_dec": 177,
+     "text": "CatalogFile\t= usbwifi_ndis620.cat"
+    }
+   ],
+   "DriverVer": [
+    {
+     "line": 13,
+     "off_hex": "0xd4",
+     "off_dec": 212,
+     "text": "DriverVer = 06/11/2026,22.57.28.461"
+    }
+   ],
+   "[DestinationDirs]": [
+    {
+     "line": 15,
+     "off_hex": "0xfb",
+     "off_dec": 251,
+     "text": "[DestinationDirs]"
+    },
+    {
+     "line": 155,
+     "off_hex": "0x1475",
+     "off_dec": 5237,
+     "text": ";[DestinationDirs]"
+    }
+   ],
+   "CopyFiles": [
+    {
+     "line": 16,
+     "off_hex": "0x10e",
+     "off_dec": 270,
+     "text": "ZTOP.CopyFiles          = 12"
+    },
+    {
+     "line": 18,
+     "off_hex": "0x14e",
+     "off_dec": 334,
+     "text": ";CoInstaller_CopyFiles\t   = 12"
+    },
+    {
+     "line": 45,
+     "off_hex": "0x54d",
+     "off_dec": 1357,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 49,
+     "off_hex": "0x5b5",
+     "off_dec": 1461,
+     "text": "CopyFiles       = ZTOP.CopyFiles"
+    },
+    {
+     "line": 56,
+     "off_hex": "0x6c1",
+     "off_dec": 1729,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 60,
+     "off_hex": "0x729",
+     "off_dec": 1833,
+     "text": "CopyFiles       = ZTOP.CopyFiles"
+    },
+    {
+     "line": 142,
+     "off_hex": "0x134b",
+     "off_dec": 4939,
+     "text": "[ZTOP.CopyFiles]"
+    },
+    {
+     "line": 156,
+     "off_hex": "0x1489",
+     "off_dec": 5257,
+     "text": ";CoInstaller_CopyFiles = 11"
+    },
+    {
+     "line": 160,
+     "off_hex": "0x14e2",
+     "off_dec": 5346,
+     "text": "CopyFiles=CoInstaller_CopyFiles"
+    },
+    {
+     "line": 164,
+     "off_hex": "0x1541",
+     "off_dec": 5441,
+     "text": "CopyFiles=CoInstaller_CopyFiles"
+    },
+    {
+     "line": 166,
+     "off_hex": "0x1564",
+     "off_dec": 5476,
+     "text": "[CoInstaller_CopyFiles]"
+    }
+   ],
+   "ZTOP.CopyFiles          = 12": [
+    {
+     "line": 16,
+     "off_hex": "0x10e",
+     "off_dec": 270,
+     "text": "ZTOP.CopyFiles          = 12"
+    }
+   ],
+   "[Manufacturer]": [
+    {
+     "line": 20,
+     "off_hex": "0x170",
+     "off_dec": 368,
+     "text": "[Manufacturer]"
+    }
+   ],
+   "[ZTOP.NTx86]": [
+    {
+     "line": 28,
+     "off_hex": "0x1d4",
+     "off_dec": 468,
+     "text": "[ZTOP.NTx86]"
+    }
+   ],
+   "USB\\VID_350B&PID_9612&REV_0200": [
+    {
+     "line": 31,
+     "off_hex": "0x256",
+     "off_dec": 598,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    },
+    {
+     "line": 38,
+     "off_hex": "0x3f8",
+     "off_dec": 1016,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    }
+   ],
+   "ZTOP.DeviceDesc": [
+    {
+     "line": 31,
+     "off_hex": "0x256",
+     "off_dec": 598,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    },
+    {
+     "line": 32,
+     "off_hex": "0x29f",
+     "off_dec": 671,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    },
+    {
+     "line": 33,
+     "off_hex": "0x2e5",
+     "off_dec": 741,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    },
+    {
+     "line": 34,
+     "off_hex": "0x32e",
+     "off_dec": 814,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    },
+    {
+     "line": 38,
+     "off_hex": "0x3f8",
+     "off_dec": 1016,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&REV_0200"
+    },
+    {
+     "line": 39,
+     "off_hex": "0x441",
+     "off_dec": 1089,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    },
+    {
+     "line": 40,
+     "off_hex": "0x487",
+     "off_dec": 1159,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    },
+    {
+     "line": 41,
+     "off_hex": "0x4d0",
+     "off_dec": 1232,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    },
+    {
+     "line": 186,
+     "off_hex": "0x17a1",
+     "off_dec": 6049,
+     "text": "ZTOP.DeviceDesc               = \"USB 802.11AX Wireless Adapter\""
+    }
+   ],
+   "USB\\VID_350B&PID_9612&MI_02": [
+    {
+     "line": 32,
+     "off_hex": "0x29f",
+     "off_dec": 671,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    },
+    {
+     "line": 39,
+     "off_hex": "0x441",
+     "off_dec": 1089,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_9612&MI_02"
+    }
+   ],
+   "USB\\VID_350B&PID_6126&REV_0200": [
+    {
+     "line": 33,
+     "off_hex": "0x2e5",
+     "off_dec": 741,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    },
+    {
+     "line": 40,
+     "off_hex": "0x487",
+     "off_dec": 1159,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&REV_0200"
+    }
+   ],
+   "USB\\VID_350B&PID_6126&MI_02": [
+    {
+     "line": 34,
+     "off_hex": "0x32e",
+     "off_dec": 814,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    },
+    {
+     "line": 41,
+     "off_hex": "0x4d0",
+     "off_dec": 1232,
+     "text": "%ZTOP.DeviceDesc%           = ZTOP.ndi,  USB\\VID_350B&PID_6126&MI_02"
+    }
+   ],
+   "[ZTOP.NTamd64]": [
+    {
+     "line": 35,
+     "off_hex": "0x374",
+     "off_dec": 884,
+     "text": "[ZTOP.NTamd64]"
+    }
+   ],
+   "[ZTOP.ndi.NTx86]": [
+    {
+     "line": 43,
+     "off_hex": "0x518",
+     "off_dec": 1304,
+     "text": "[ZTOP.ndi.NTx86]"
+    }
+   ],
+   "Include": [
+    {
+     "line": 44,
+     "off_hex": "0x52a",
+     "off_dec": 1322,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 55,
+     "off_hex": "0x69e",
+     "off_dec": 1694,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 67,
+     "off_hex": "0x857",
+     "off_dec": 2135,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 72,
+     "off_hex": "0x8f4",
+     "off_dec": 2292,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 76,
+     "off_hex": "0x94b",
+     "off_dec": 2379,
+     "text": "Include         = netvwifibus.inf"
+    },
+    {
+     "line": 80,
+     "off_hex": "0x9b1",
+     "off_dec": 2481,
+     "text": "Include         = netvwifibus.inf"
+    }
+   ],
+   "Needs": [
+    {
+     "line": 45,
+     "off_hex": "0x54d",
+     "off_dec": 1357,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 56,
+     "off_hex": "0x6c1",
+     "off_dec": 1729,
+     "text": "Needs\t\t\t= VWiFiBus.CopyFiles"
+    },
+    {
+     "line": 68,
+     "off_hex": "0x87a",
+     "off_dec": 2170,
+     "text": "Needs\t\t\t= VWiFiBus.Services"
+    },
+    {
+     "line": 73,
+     "off_hex": "0x917",
+     "off_dec": 2327,
+     "text": "Needs\t\t\t= VWiFiBus.Services"
+    },
+    {
+     "line": 77,
+     "off_hex": "0x96e",
+     "off_dec": 2414,
+     "text": "Needs\t\t\t= VWiFiBus.PnPFilterRegistration"
+    },
+    {
+     "line": 81,
+     "off_hex": "0x9d4",
+     "off_dec": 2516,
+     "text": "Needs\t\t\t= VWiFiBus.PnPFilterRegistration"
+    }
+   ],
+   "Characteristics": [
+    {
+     "line": 46,
+     "off_hex": "0x56b",
+     "off_dec": 1387,
+     "text": "Characteristics = 0x84"
+    },
+    {
+     "line": 57,
+     "off_hex": "0x6df",
+     "off_dec": 1759,
+     "text": "Characteristics = 0x84"
+    }
+   ],
+   "BusType": [
+    {
+     "line": 47,
+     "off_hex": "0x583",
+     "off_dec": 1411,
+     "text": "BusType         = 15"
+    },
+    {
+     "line": 58,
+     "off_hex": "0x6f7",
+     "off_dec": 1783,
+     "text": "BusType         = 15"
+    }
+   ],
+   "AddReg": [
+    {
+     "line": 48,
+     "off_hex": "0x599",
+     "off_dec": 1433,
+     "text": "AddReg          = ZTOP.reg"
+    },
+    {
+     "line": 59,
+     "off_hex": "0x70d",
+     "off_dec": 1805,
+     "text": "AddReg          = ZTOP.reg"
+    },
+    {
+     "line": 135,
+     "off_hex": "0x1299",
+     "off_dec": 4761,
+     "text": "AddReg = ZTOP.AddEventLog.reg"
+    },
+    {
+     "line": 159,
+     "off_hex": "0x14c7",
+     "off_dec": 5319,
+     "text": "AddReg=CoInstaller_AddReg"
+    },
+    {
+     "line": 163,
+     "off_hex": "0x1526",
+     "off_dec": 5414,
+     "text": "AddReg=CoInstaller_AddReg"
+    },
+    {
+     "line": 172,
+     "off_hex": "0x1627",
+     "off_dec": 5671,
+     "text": "[CoInstaller_AddReg]"
+    }
+   ],
+   "*IfType": [
+    {
+     "line": 50,
+     "off_hex": "0x5d7",
+     "off_dec": 1495,
+     "text": "*IfType         = 71            ; IF_TYPE_IEEE80211"
+    },
+    {
+     "line": 61,
+     "off_hex": "0x74b",
+     "off_dec": 1867,
+     "text": "*IfType         = 71            ; IF_TYPE_IEEE80211"
+    }
+   ],
+   "*MediaType": [
+    {
+     "line": 51,
+     "off_hex": "0x60c",
+     "off_dec": 1548,
+     "text": "*MediaType      = 16            ; NdisMediumNative802_11"
+    },
+    {
+     "line": 62,
+     "off_hex": "0x780",
+     "off_dec": 1920,
+     "text": "*MediaType      = 16            ; NdisMediumNative802_11"
+    }
+   ],
+   "*PhysicalMediaType": [
+    {
+     "line": 52,
+     "off_hex": "0x646",
+     "off_dec": 1606,
+     "text": "*PhysicalMediaType = 9          ; NdisPhysicalMediumNative802_11"
+    },
+    {
+     "line": 63,
+     "off_hex": "0x7ba",
+     "off_dec": 1978,
+     "text": "*PhysicalMediaType = 9          ; NdisPhysicalMediumNative802_11"
+    }
+   ],
+   "[ZTOP.ndi.NTAMD64]": [
+    {
+     "line": 54,
+     "off_hex": "0x68a",
+     "off_dec": 1674,
+     "text": "[ZTOP.ndi.NTAMD64]"
+    }
+   ],
+   "AddService": [
+    {
+     "line": 66,
+     "off_hex": "0x819",
+     "off_dec": 2073,
+     "text": "AddService = usbwifi_ndis620, 2, ZTOP.Service, ZTOP.EventLog"
+    },
+    {
+     "line": 71,
+     "off_hex": "0x8b6",
+     "off_dec": 2230,
+     "text": "AddService = usbwifi_ndis620, 2, ZTOP.Service, ZTOP.EventLog"
+    }
+   ],
+   "Ndi,": [
+    {
+     "line": 84,
+     "off_hex": "0xa0c",
+     "off_dec": 2572,
+     "text": "HKR, Ndi,                         Service,    0, \"usbwifi_ndis620\""
+    }
+   ],
+   "LowerRange": [
+    {
+     "line": 86,
+     "off_hex": "0xa52",
+     "off_dec": 2642,
+     "text": "HKR, Ndi\\Interfaces,\t\t\t  LowerRange, 0, \"wlan,ethernet,vwifi\""
+    },
+    {
+     "line": 89,
+     "off_hex": "0xacd",
+     "off_dec": 2765,
+     "text": ";HKR, Ndi\\Interfaces,              LowerRange, 0, \"wlan,ethernet\""
+    }
+   ],
+   "UpperRange": [
+    {
+     "line": 88,
+     "off_hex": "0xa93",
+     "off_dec": 2707,
+     "text": "HKR, Ndi\\Interfaces,              UpperRange, 0, \"ndis5\""
+    }
+   ],
+   "TraceSwitch": [
+    {
+     "line": 91,
+     "off_hex": "0xb12",
+     "off_dec": 2834,
+     "text": "HKR, Ndi\\params\\TraceSwitch,\t\t  ParamDesc,  0, \"%TraceSwitch%\""
+    },
+    {
+     "line": 92,
+     "off_hex": "0xb52",
+     "off_dec": 2898,
+     "text": "HKR, Ndi\\params\\TraceSwitch,\t\t  default,\t  0, \"0\""
+    },
+    {
+     "line": 93,
+     "off_hex": "0xb85",
+     "off_dec": 2949,
+     "text": "HKR, Ndi\\params\\TraceSwitch,\t\t  type,\t\t  0, \"enum\""
+    },
+    {
+     "line": 94,
+     "off_hex": "0xbb9",
+     "off_dec": 3001,
+     "text": "HKR, Ndi\\params\\TraceSwitch\\enum,\t  \"0\",\t\t  0, \"CLOSE\""
+    },
+    {
+     "line": 95,
+     "off_hex": "0xbf1",
+     "off_dec": 3057,
+     "text": "HKR, Ndi\\params\\TraceSwitch\\enum,\t  \"1\",\t\t  0, \"OPEN\""
+    },
+    {
+     "line": 190,
+     "off_hex": "0x185e",
+     "off_dec": 6238,
+     "text": "TraceSwitch\t\t\t\t\t= \"Trace Switch\""
+    }
+   ],
+   "WirelessMode_24G": [
+    {
+     "line": 97,
+     "off_hex": "0xc2a",
+     "off_dec": 3114,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G,\t\t\tParamDesc,\t\t0,\t\"%WirelessMode_24G%\""
+    },
+    {
+     "line": 98,
+     "off_hex": "0xc73",
+     "off_dec": 3187,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G,\t\t\tdefault,\t\t0,\t\"2\""
+    },
+    {
+     "line": 99,
+     "off_hex": "0xca9",
+     "off_dec": 3241,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 100,
+     "off_hex": "0xce0",
+     "off_dec": 3296,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G\\enum,\t\t\"0\",\t\t\t0,\t\"802.11b/g\""
+    },
+    {
+     "line": 101,
+     "off_hex": "0xd1f",
+     "off_dec": 3359,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G\\enum,\t\t\"1\",\t\t\t0,\t\"802.11b/g/n\""
+    },
+    {
+     "line": 102,
+     "off_hex": "0xd60",
+     "off_dec": 3424,
+     "text": "HKR, Ndi\\params\\WirelessMode_24G\\enum,\t\t\"2\",\t\t\t0,\t\"802.11b/g/n/ax\""
+    },
+    {
+     "line": 191,
+     "off_hex": "0x1880",
+     "off_dec": 6272,
+     "text": "WirelessMode_24G\t\t\t= \"2.4G Wireless Mode\""
+    }
+   ],
+   "WirelessMode_5G": [
+    {
+     "line": 104,
+     "off_hex": "0xda6",
+     "off_dec": 3494,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G,\t\t\tParamDesc,\t\t0,\t\"%WirelessMode_5G%\""
+    },
+    {
+     "line": 105,
+     "off_hex": "0xded",
+     "off_dec": 3565,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G,\t\t\tdefault,\t\t0,\t\"3\""
+    },
+    {
+     "line": 106,
+     "off_hex": "0xe22",
+     "off_dec": 3618,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 107,
+     "off_hex": "0xe58",
+     "off_dec": 3672,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"0\",\t\t\t0,\t\"802.11a\""
+    },
+    {
+     "line": 108,
+     "off_hex": "0xe94",
+     "off_dec": 3732,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"1\",\t\t\t0,\t\"802.11a/n\""
+    },
+    {
+     "line": 109,
+     "off_hex": "0xed2",
+     "off_dec": 3794,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"2\",\t\t\t0,\t\"802.11a/n/ac\""
+    },
+    {
+     "line": 110,
+     "off_hex": "0xf13",
+     "off_dec": 3859,
+     "text": "HKR, Ndi\\params\\WirelessMode_5G\\enum,\t\t\"3\",\t\t\t0,\t\"802.11a/n/ac/ax\""
+    },
+    {
+     "line": 192,
+     "off_hex": "0x18ab",
+     "off_dec": 6315,
+     "text": "WirelessMode_5G\t\t\t\t= \"5G Wireless Mode\""
+    }
+   ],
+   "HeMcsMap": [
+    {
+     "line": 112,
+     "off_hex": "0xf59",
+     "off_dec": 3929,
+     "text": "HKR, Ndi\\params\\HeMcsMap,\t\t\tParamDesc,\t\t0,\t\"%HeMcsMap%\""
+    },
+    {
+     "line": 113,
+     "off_hex": "0xf92",
+     "off_dec": 3986,
+     "text": "HKR, Ndi\\params\\HeMcsMap,\t\t\tdefault,\t\t0,\t\"0\""
+    },
+    {
+     "line": 114,
+     "off_hex": "0xfc0",
+     "off_dec": 4032,
+     "text": "HKR, Ndi\\params\\HeMcsMap,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 115,
+     "off_hex": "0xfef",
+     "off_dec": 4079,
+     "text": "HKR, Ndi\\params\\HeMcsMap\\enum,\t\t\"0\",\t\t\t0,\t\"He Mcs11\""
+    },
+    {
+     "line": 116,
+     "off_hex": "0x1025",
+     "off_dec": 4133,
+     "text": "HKR, Ndi\\params\\HeMcsMap\\enum,\t\t\"1\",\t\t\t0,\t\"He Mcs9\""
+    },
+    {
+     "line": 193,
+     "off_hex": "0x18d4",
+     "off_dec": 6356,
+     "text": "HeMcsMap\t\t\t\t\t= \"HE Mcs Map\""
+    }
+   ],
+   "Vht24gOn": [
+    {
+     "line": 118,
+     "off_hex": "0x105c",
+     "off_dec": 4188,
+     "text": "HKR, Ndi\\params\\Vht24gOn,\t\t\tParamDesc,\t\t0,\t\"%Vht24gOn%\""
+    },
+    {
+     "line": 119,
+     "off_hex": "0x1095",
+     "off_dec": 4245,
+     "text": "HKR, Ndi\\params\\Vht24gOn,\t\t\tdefault,\t\t0,\t\"1\""
+    },
+    {
+     "line": 120,
+     "off_hex": "0x10c3",
+     "off_dec": 4291,
+     "text": "HKR, Ndi\\params\\Vht24gOn,\t\t\ttype,\t\t\t0,\t\"enum\""
+    },
+    {
+     "line": 121,
+     "off_hex": "0x10f2",
+     "off_dec": 4338,
+     "text": "HKR, Ndi\\params\\Vht24gOn\\enum,\t\t\"0\",\t\t\t0,\t\"Disable\""
+    },
+    {
+     "line": 122,
+     "off_hex": "0x1127",
+     "off_dec": 4391,
+     "text": "HKR, Ndi\\params\\Vht24gOn\\enum,\t\t\"1\",\t\t\t0,\t\"Enable\""
+    },
+    {
+     "line": 194,
+     "off_hex": "0x18f1",
+     "off_dec": 6385,
+     "text": "Vht24gOn\t\t\t\t\t= \"VHT 2.4G\""
+    }
+   ],
+   "ZTOP.Service.DispName": [
+    {
+     "line": 125,
+     "off_hex": "0x116d",
+     "off_dec": 4461,
+     "text": "DisplayName     = %ZTOP.Service.DispName%"
+    },
+    {
+     "line": 187,
+     "off_hex": "0x17e2",
+     "off_dec": 6114,
+     "text": "ZTOP.Service.DispName         = \"ZTOP 802.11 Wireless Device Driver\""
+    }
+   ],
+   "ServiceType": [
+    {
+     "line": 126,
+     "off_hex": "0x1198",
+     "off_dec": 4504,
+     "text": "ServiceType     = 1             ;SERVICE_KERNEL_DRIVER"
+    }
+   ],
+   "StartType": [
+    {
+     "line": 127,
+     "off_hex": "0x11d0",
+     "off_dec": 4560,
+     "text": "StartType       = 3             ;SERVICE_DEMAND_START"
+    }
+   ],
+   "ErrorControl": [
+    {
+     "line": 128,
+     "off_hex": "0x1207",
+     "off_dec": 4615,
+     "text": "ErrorControl    = 1             ;SERVICE_ERROR_NORMAL"
+    }
+   ],
+   "ServiceBinary": [
+    {
+     "line": 129,
+     "off_hex": "0x123e",
+     "off_dec": 4670,
+     "text": "ServiceBinary   = %12%\\usbwifi_ndis620.sys"
+    }
+   ],
+   "LoadOrderGroup": [
+    {
+     "line": 130,
+     "off_hex": "0x126a",
+     "off_dec": 4714,
+     "text": "LoadOrderGroup  = NDIS"
+    }
+   ],
+   "EventMessageFile": [
+    {
+     "line": 138,
+     "off_hex": "0x12d2",
+     "off_dec": 4818,
+     "text": "HKR, , EventMessageFile, 0x00020000, \"%%SystemRoot%%\\System32\\netevent.dll\""
+    }
+   ],
+   "TypesSupported": [
+    {
+     "line": 139,
+     "off_hex": "0x131f",
+     "off_dec": 4895,
+     "text": "HKR, , TypesSupported,   0x00010001, 7"
+    }
+   ],
+   "SourceDisksNames": [
+    {
+     "line": 145,
+     "off_hex": "0x1378",
+     "off_dec": 4984,
+     "text": "[SourceDisksNames]"
+    },
+    {
+     "line": 170,
+     "off_hex": "0x15c1",
+     "off_dec": 5569,
+     "text": ";wdfcoinstaller$KMDFCOINSTALLERVERSION$.dll=1 ; make sure the number matches with SourceDisksNames"
+    }
+   ],
+   "DiskDescription": [
+    {
+     "line": 146,
+     "off_hex": "0x138c",
+     "off_dec": 5004,
+     "text": ";1 = %DiskDescription%,zt9101d_drv.sys,,"
+    },
+    {
+     "line": 147,
+     "off_hex": "0x13b6",
+     "off_dec": 5046,
+     "text": "1 = %DiskDescription%,usbwifi_ndis620.sys,,"
+    },
+    {
+     "line": 188,
+     "off_hex": "0x1828",
+     "off_dec": 6184,
+     "text": "DiskDescription               = \"ZTOP Driver Disk\""
+    }
+   ],
+   "SourceDisksFiles": [
+    {
+     "line": 149,
+     "off_hex": "0x13e5",
+     "off_dec": 5093,
+     "text": "[SourceDisksFiles]"
+    },
+    {
+     "line": 169,
+     "off_hex": "0x15ac",
+     "off_dec": 5548,
+     "text": ";[SourceDisksFiles]"
+    }
+   ],
+   "KmdfService": [
+    {
+     "line": 176,
+     "off_hex": "0x16a0",
+     "off_dec": 5792,
+     "text": "KmdfService = usbwifi_ndis620, ztopmicro_wdfsect"
+    },
+    {
+     "line": 179,
+     "off_hex": "0x16ec",
+     "off_dec": 5868,
+     "text": "KmdfService = usbwifi_ndis620, ztopmicro_wdfsect"
+    }
+   ],
+   "ztopmicro_wdfsect": [
+    {
+     "line": 176,
+     "off_hex": "0x16a0",
+     "off_dec": 5792,
+     "text": "KmdfService = usbwifi_ndis620, ztopmicro_wdfsect"
+    },
+    {
+     "line": 179,
+     "off_hex": "0x16ec",
+     "off_dec": 5868,
+     "text": "KmdfService = usbwifi_ndis620, ztopmicro_wdfsect"
+    },
+    {
+     "line": 181,
+     "off_hex": "0x1720",
+     "off_dec": 5920,
+     "text": "[ztopmicro_wdfsect]"
+    }
+   ],
+   "KmdfLibraryVersion": [
+    {
+     "line": 182,
+     "off_hex": "0x1735",
+     "off_dec": 5941,
+     "text": "KmdfLibraryVersion = 1.9"
+    }
+   ],
+   "[Strings]": [
+    {
+     "line": 184,
+     "off_hex": "0x1751",
+     "off_dec": 5969,
+     "text": "[Strings]"
+    }
+   ],
+   "ZTOP                          =": [
+    {
+     "line": 185,
+     "off_hex": "0x175c",
+     "off_dec": 5980,
+     "text": "ZTOP                          = \"ZTOP Microelectronics Corporation\""
+    }
+   ],
+   "ZTOP Microelectronics Corporation": [
+    {
+     "line": 185,
+     "off_hex": "0x175c",
+     "off_dec": 5980,
+     "text": "ZTOP                          = \"ZTOP Microelectronics Corporation\""
+    }
+   ],
+   "USB 802.11AX Wireless Adapter": [
+    {
+     "line": 186,
+     "off_hex": "0x17a1",
+     "off_dec": 6049,
+     "text": "ZTOP.DeviceDesc               = \"USB 802.11AX Wireless Adapter\""
+    }
+   ],
+   "ZTOP 802.11 Wireless Device Driver": [
+    {
+     "line": 187,
+     "off_hex": "0x17e2",
+     "off_dec": 6114,
+     "text": "ZTOP.Service.DispName         = \"ZTOP 802.11 Wireless Device Driver\""
+    }
+   ]
+  }
+ }
+}

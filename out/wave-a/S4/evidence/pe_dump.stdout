@@ -1,0 +1,384 @@
+C:\Users\osakadrift\wifi6-re\out\wave-a\S4\evidence\pe_dump.py:64: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+  return datetime.datetime.utcfromtimestamp(ts).strftime("%Y-%m-%d %H:%M:%S UTC")
+pe_dump.py static analysis; pefile 2024.8.26; root=C:\Users\osakadrift\wifi6-re
+==============================================================================
+FILE: Ztopusbswsrvc.exe  size: 138704  sha256: a6dadcdcc8c7db7ee1313cc39518d8ff6ea48d3e40714c2e878045ec9a2761ab
+------------------------------------------------------------------------------
+PE_HEADER:
+  Machine                : 0x014c (I386)
+  NumberOfSections       : 5
+  TimeDateStamp          : 0x69f19e40 (2026-04-29 05:59:28 UTC)
+  PointerToSymbolTable   : 0x0
+  NumberOfSymbols        : 0
+  SizeOfOptionalHeader   : 0xe0
+  Characteristics        : 0x0102
+  Characteristics flags  : EXECUTABLE_IMAGE, 32BIT_MACHINE
+OPTIONAL_HEADER:
+  Magic                  : 0x010b (PE32)
+  Subsystem              : 3 (WINDOWS_CUI)
+  DllCharacteristics     : 0x8140
+  DllCharacteristics flg : DYNAMIC_BASE, NX_COMPAT, TERMINAL_SERVER_AWARE
+  ImageBase              : 0x400000
+  AddressOfEntryPoint    : 0x2a12
+  SizeOfImage            : 0x24000
+  SizeOfHeaders          : 0x400
+  CheckSum               : 0x2d506
+  MajorSubsystemVersion  : 5.1
+  MajorOperatingSystemVer: 5.1
+  .NET CLR (COM Descriptor dir[14]): RVA=0x0 Size=0x0 -> NATIVE (no CLR header)
+  Security dir[4] (Authenticode): RVA=0x1f400 Size=0x29d0 -> PRESENT (10704 bytes)
+    WIN_CERTIFICATE: dwLength=10704 wRevision=0x0200 wCertificateType=0x0002 (at file off 0x1f400)
+  DEBUG dir: type=2 size=104 timestamp=0x69f19e40 pdb='D:\\Code\\bin\\wifi_6\\tools\\windows-tools\\udisk\\usb_srvc\\Release\\Ztopusbswsrvc.pdb'
+  DEBUG dir: type=12 size=20 timestamp=0x69f19e40 pdb=''
+  DEBUG dir: type=13 size=680 timestamp=0x69f19e40 pdb=''
+------------------------------------------------------------------------------
+SECTIONS: name | VA | VSize | RawOffset | RawSize | entropy | flags
+  .text    VA=0x00001000 VSize=0x000161af RawOff=0x00000400 RawSize=0x00016200 ent=6.6093  CODE,EXECUTE,READ
+  .rdata   VA=0x00018000 VSize=0x00006d72 RawOff=0x00016600 RawSize=0x00006e00 ent=5.2702  IDATA,READ
+  .data    VA=0x0001f000 VSize=0x0000184c RawOff=0x0001d400 RawSize=0x00000c00 ent=2.9776  IDATA,READ,WRITE
+  .rsrc    VA=0x00021000 VSize=0x000001e8 RawOff=0x0001e000 RawSize=0x00000200 ent=4.7720  IDATA,READ
+  .reloc   VA=0x00022000 VSize=0x000011b4 RawOff=0x0001e200 RawSize=0x00001200 ent=6.5603  IDATA,DISCARDABLE,READ
+  OVERLAY: none
+------------------------------------------------------------------------------
+IMPORTS (grouped by DLL):
+  KERNEL32.dll  (78 functions)  IAT RVA=0x1801c
+      UnmapViewOfFile
+      lstrcpyA
+      lstrcatA
+      OpenFileMappingA
+      MapViewOfFile
+      GetWindowsDirectoryA
+      GetFullPathNameA
+      WideCharToMultiByte
+      WriteConsoleW
+      GetTickCount
+      GetLocalTime
+      CloseHandle
+      Sleep
+      GetLastError
+      ReadConsoleW
+      ReadFile
+      SetEndOfFile
+      SetFilePointerEx
+      HeapReAlloc
+      HeapSize
+      GetConsoleMode
+      GetConsoleCP
+      FlushFileBuffers
+      CreateFileW
+      GetProcessHeap
+      SetStdHandle
+      LCMapStringW
+      CompareStringW
+      SetEnvironmentVariableA
+      FreeEnvironmentStringsW
+      GetEnvironmentStringsW
+      GetCPInfo
+      GetOEMCP
+      UnhandledExceptionFilter
+      SetUnhandledExceptionFilter
+      GetCurrentProcess
+      TerminateProcess
+      IsProcessorFeaturePresent
+      QueryPerformanceCounter
+      GetCurrentProcessId
+      GetCurrentThreadId
+      GetSystemTimeAsFileTime
+      InitializeSListHead
+      IsDebuggerPresent
+      GetStartupInfoW
+      GetModuleHandleW
+      RtlUnwind
+      SetLastError
+      EnterCriticalSection
+      LeaveCriticalSection
+      DeleteCriticalSection
+      InitializeCriticalSectionAndSpinCount
+      TlsAlloc
+      TlsGetValue
+      TlsSetValue
+      TlsFree
+      FreeLibrary
+      GetProcAddress
+      LoadLibraryExW
+      RaiseException
+      GetStdHandle
+      WriteFile
+      GetModuleFileNameA
+      MultiByteToWideChar
+      ExitProcess
+      GetModuleHandleExW
+      GetCommandLineA
+      GetCommandLineW
+      GetACP
+      GetStringTypeW
+      HeapFree
+      HeapAlloc
+      GetFileType
+      FindClose
+      FindFirstFileExA
+      FindNextFileA
+      IsValidCodePage
+      DecodePointer
+  ADVAPI32.dll  (6 functions)  IAT RVA=0x18000
+      SetServiceStatus
+      RegisterServiceCtrlHandlerA
+      RegQueryValueExW
+      RegOpenKeyExW
+      RegCloseKey
+      StartServiceCtrlDispatcherA
+  ole32.dll  (1 functions)  IAT RVA=0x1819c
+      StringFromGUID2
+  Wlanapi.dll  (10 functions)  IAT RVA=0x18170
+      WlanGetProfileList
+      WlanGetProfile
+      WlanConnect
+      WlanGetAvailableNetworkList
+      WlanScan
+      WlanQueryInterface
+      WlanEnumInterfaces
+      WlanCloseHandle
+      WlanOpenHandle
+      WlanFreeMemory
+  SETUPAPI.dll  (5 functions)  IAT RVA=0x18158
+      SetupGetStringFieldA
+      SetupFindNextLine
+      SetupFindFirstLineA
+      SetupCloseInfFile
+      SetupOpenInfFileA
+------------------------------------------------------------------------------
+EXPORTS:
+  (none)
+------------------------------------------------------------------------------
+RESOURCES:
+  Resource type MANIFEST: 1 entries
+    id=1 size=392 rva=0x21060 (file off 0x1e060)
+    MANIFEST (first 2500 chars):
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='requireAdministrator' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+
+------------------------------------------------------------------------------
+STRINGS: 1041 total (ASCII>=5, UTF-16LE>=4) -> C:\Users\osakadrift\wifi6-re\out\wave-a\S4\evidence\ztopusb_strings.txt
+==============================================================================
+FILE: Auto_eject.exe  size: 129488  sha256: b7f134f3c3d630c32beabe1092e1c0ef7592809793cb67bf219cecd1b2877664
+------------------------------------------------------------------------------
+PE_HEADER:
+  Machine                : 0x014c (I386)
+  NumberOfSections       : 5
+  TimeDateStamp          : 0x696dcc86 (2026-01-19 06:17:42 UTC)
+  PointerToSymbolTable   : 0x0
+  NumberOfSymbols        : 0
+  SizeOfOptionalHeader   : 0xe0
+  Characteristics        : 0x0102
+  Characteristics flags  : EXECUTABLE_IMAGE, 32BIT_MACHINE
+OPTIONAL_HEADER:
+  Magic                  : 0x010b (PE32)
+  Subsystem              : 3 (WINDOWS_CUI)
+  DllCharacteristics     : 0x8140
+  DllCharacteristics flg : DYNAMIC_BASE, NX_COMPAT, TERMINAL_SERVER_AWARE
+  ImageBase              : 0x400000
+  AddressOfEntryPoint    : 0x2167
+  SizeOfImage            : 0x21000
+  SizeOfHeaders          : 0x400
+  CheckSum               : 0x23eac
+  MajorSubsystemVersion  : 5.1
+  MajorOperatingSystemVer: 5.1
+  .NET CLR (COM Descriptor dir[14]): RVA=0x0 Size=0x0 -> NATIVE (no CLR header)
+  Security dir[4] (Authenticode): RVA=0x1d000 Size=0x29d0 -> PRESENT (10704 bytes)
+    WIN_CERTIFICATE: dwLength=10704 wRevision=0x0200 wCertificateType=0x0002 (at file off 0x1d000)
+  DEBUG dir: type=2 size=118 timestamp=0x696dcc86 pdb='D:\\0_Work\\0_Project\\1_List\\2_Code\\tools\\windows-tools\\udisk\\Auto_eject\\Release\\Auto_eject.pdb'
+  DEBUG dir: type=12 size=20 timestamp=0x696dcc86 pdb=''
+  DEBUG dir: type=13 size=680 timestamp=0x696dcc86 pdb=''
+------------------------------------------------------------------------------
+SECTIONS: name | VA | VSize | RawOffset | RawSize | entropy | flags
+  .text    VA=0x00001000 VSize=0x00013e5f RawOff=0x00000400 RawSize=0x00014000 ent=6.6048  CODE,EXECUTE,READ
+  .rdata   VA=0x00015000 VSize=0x00006b36 RawOff=0x00014400 RawSize=0x00006c00 ent=5.2526  IDATA,READ
+  .data    VA=0x0001c000 VSize=0x000014dc RawOff=0x0001b000 RawSize=0x00000c00 ent=2.7233  IDATA,READ,WRITE
+  .rsrc    VA=0x0001e000 VSize=0x000001e8 RawOff=0x0001bc00 RawSize=0x00000200 ent=4.7644  IDATA,READ
+  .reloc   VA=0x0001f000 VSize=0x000010d4 RawOff=0x0001be00 RawSize=0x00001200 ent=6.3879  IDATA,DISCARDABLE,READ
+  OVERLAY: none
+------------------------------------------------------------------------------
+IMPORTS (grouped by DLL):
+  KERNEL32.dll  (80 functions)  IAT RVA=0x15010
+      GetLocalTime, MapViewOfFile, UnmapViewOfFile, lstrcpyA, lstrcatA, CloseHandle, GetDriveTypeA, GetWindowsDirectoryA, GetFullPathNameA, CreateFileA, WriteConsoleW, DeviceIoControl, Sleep, OpenFileMappingA, GetLastError, SetFilePointerEx, ReadConsoleW, ReadFile, SetEndOfFile, HeapReAlloc, HeapSize, GetConsoleMode, GetConsoleCP, FlushFileBuffers, CreateFileW, GetProcessHeap, GetStringTypeW, SetStdHandle, UnhandledExceptionFilter, SetUnhandledExceptionFilter, GetCurrentProcess, TerminateProcess, IsProcessorFeaturePresent, QueryPerformanceCounter, GetCurrentProcessId, GetCurrentThreadId, GetSystemTimeAsFileTime, InitializeSListHead, IsDebuggerPresent, GetStartupInfoW, GetModuleHandleW, RtlUnwind, SetLastError, EnterCriticalSection, LeaveCriticalSection, DeleteCriticalSection, InitializeCriticalSectionAndSpinCount, TlsAlloc, TlsGetValue, TlsSetValue, TlsFree, FreeLibrary, GetProcAddress, LoadLibraryExW, RaiseException, GetStdHandle, WriteFile, GetModuleFileNameA, MultiByteToWideChar, WideCharToMultiByte, ExitProcess, GetModuleHandleExW, GetCommandLineA, GetCommandLineW, GetACP, HeapFree, HeapAlloc, GetFileType, FindClose, FindFirstFileExA, FindNextFileA, IsValidCodePage, GetOEMCP, GetCPInfo, GetEnvironmentStringsW, FreeEnvironmentStringsW, SetEnvironmentVariableA, CompareStringW, LCMapStringW, DecodePointer
+  ADVAPI32.dll  (3 functions)  IAT RVA=0x15000
+      SetServiceStatus, RegisterServiceCtrlHandlerA, StartServiceCtrlDispatcherA
+  SETUPAPI.dll  (13 functions)  IAT RVA=0x15154
+      CM_Get_Device_ID_List_SizeA, CM_Get_Device_ID_ListA, CM_Get_Child, SetupDiGetClassDevsA, SetupDiGetDeviceInterfaceDetailA, CM_Locate_DevNodeA, SetupDiDestroyDeviceInfoList, SetupGetStringFieldA, SetupFindNextLine, SetupFindFirstLineA, SetupCloseInfFile, SetupOpenInfFileA, SetupDiEnumDeviceInterfaces
+------------------------------------------------------------------------------
+EXPORTS:
+  (none)
+------------------------------------------------------------------------------
+RESOURCES:
+  Resource type MANIFEST: 1 entries
+------------------------------------------------------------------------------
+STRINGS (interesting subset, 855 total):
+  0x0000004d ASCII    !This program cannot be run in DOS mode.
+  0x0001522c UTF-16LE mscoree.dll
+  0x00015fee UTF-16LE Aapi-ms-win-appmodel-runtime-l1-1-1
+  0x00019e80 ASCII    D:\0_Work\0_Project\1_List\2_Code\tools\windows-tools\udisk\Auto_eject\Release\Auto_eject.pdb
+  0x0001a7f2 ASCII    DeviceIoControl
+  0x0001a8b8 ASCII    KERNEL32.dll
+  0x0001a8c8 ASCII    RegisterServiceCtrlHandlerA
+  0x0001a8e6 ASCII    SetServiceStatus
+  0x0001a8fa ASCII    StartServiceCtrlDispatcherA
+  0x0001a916 ASCII    ADVAPI32.dll
+  0x0001a926 ASCII    SetupOpenInfFileA
+  0x0001a93a ASCII    SetupCloseInfFile
+  0x0001a94e ASCII    SetupFindFirstLineA
+  0x0001a964 ASCII    SetupFindNextLine
+  0x0001a978 ASCII    SetupGetStringFieldA
+  0x0001a990 ASCII    SetupDiDestroyDeviceInfoList
+  0x0001a9b0 ASCII    SetupDiEnumDeviceInterfaces
+  0x0001a9ce ASCII    SetupDiGetDeviceInterfaceDetailA
+  0x0001a9f2 ASCII    SetupDiGetClassDevsA
+  0x0001aa1a ASCII    CM_Get_Device_ID_ListA
+  0x0001aa34 ASCII    CM_Get_Device_ID_List_SizeA
+  0x0001aa66 ASCII    SETUPAPI.dll
+  0x0001ab7e ASCII    GetStartupInfoW
+  0x0001aeac ASCII    GetConsoleMode
+  0x0001b034 ASCII    C:\Windows\Temp\service_log.txt
+  0x0001b054 ASCII    %04d-%02d-%02d %02d:%02d:%02d.%03d [eject] 
+  0x0001b094 ASCII    usbwifi_ndis
+  0x0001b0e4 ASCII    \\.\?:
+  0x0001b0ec ASCII    eject path=%s
+  0x0001b134 ASCII    \\.\?:
+  0x0001b140 ASCII    Auto_eject
+  0x0001b14c ASCII    service start
+  0x0001b15c ASCII    Global\ZTopProcMsg
+  0x0001b170 ASCII    receive msg from install exe
+  0x0001b1e0 ASCII    drv installed
+  0x0001b1f0 ASCII    Auto_eject
+  0x0001ccdb ASCII    0 0(00080@0H0P0X0`0h0p0x0
+  0x0001ce69 ASCII    080X0x0
+  0x0001d8eb ASCII    (Shandong ZTop Microelectronics Co., Ltd.110/
+  0x0001d91e ASCII    (Shandong ZTop Microelectronics Co., Ltd.0
+  -> 40 keyword hits
+==============================================================================
+FILE: uninstall.exe  size: 132560  sha256: 7aaad06863af99bbd8b82ef32aa421e2267043e86cdcb325f84a7f8e8eddd9fe
+------------------------------------------------------------------------------
+PE_HEADER:
+  Machine                : 0x014c (I386)
+  NumberOfSections       : 6
+  TimeDateStamp          : 0x69d5c2e3 (2026-04-08 02:52:19 UTC)
+  PointerToSymbolTable   : 0x0
+  NumberOfSymbols        : 0
+  SizeOfOptionalHeader   : 0xe0
+  Characteristics        : 0x0102
+  Characteristics flags  : EXECUTABLE_IMAGE, 32BIT_MACHINE
+OPTIONAL_HEADER:
+  Magic                  : 0x010b (PE32)
+  Subsystem              : 2 (WINDOWS_GUI)
+  DllCharacteristics     : 0x8140
+  DllCharacteristics flg : DYNAMIC_BASE, NX_COMPAT, TERMINAL_SERVER_AWARE
+  ImageBase              : 0x400000
+  AddressOfEntryPoint    : 0x2b07
+  SizeOfImage            : 0x23000
+  SizeOfHeaders          : 0x400
+  CheckSum               : 0x20b00
+  MajorSubsystemVersion  : 5.1
+  MajorOperatingSystemVer: 5.1
+  .NET CLR (COM Descriptor dir[14]): RVA=0x0 Size=0x0 -> NATIVE (no CLR header)
+  Security dir[4] (Authenticode): RVA=0x1dc00 Size=0x29d0 -> PRESENT (10704 bytes)
+    WIN_CERTIFICATE: dwLength=10704 wRevision=0x0200 wCertificateType=0x0002 (at file off 0x1dc00)
+  DEBUG dir: type=2 size=101 timestamp=0x69d5c2e3 pdb='D:\\Code\\bin\\wifi_6\\tools\\windows-tools\\udisk\\uninstall\\Release\\uninstall.pdb'
+  DEBUG dir: type=12 size=20 timestamp=0x69d5c2e3 pdb=''
+  DEBUG dir: type=13 size=700 timestamp=0x69d5c2e3 pdb=''
+------------------------------------------------------------------------------
+SECTIONS: name | VA | VSize | RawOffset | RawSize | entropy | flags
+  .text    VA=0x00001000 VSize=0x00013f2f RawOff=0x00000400 RawSize=0x00014000 ent=6.6011  CODE,EXECUTE,READ
+  .rdata   VA=0x00015000 VSize=0x000075f6 RawOff=0x00014400 RawSize=0x00007600 ent=5.3731  IDATA,READ
+  .data    VA=0x0001d000 VSize=0x00001c58 RawOff=0x0001ba00 RawSize=0x00000a00 ent=1.8932  IDATA,READ,WRITE
+  .msvcjmc VA=0x0001f000 VSize=0x0000002d RawOff=0x0001c400 RawSize=0x00000200 ent=0.4294  IDATA,READ,WRITE
+  .rsrc    VA=0x00020000 VSize=0x000003a8 RawOff=0x0001c600 RawSize=0x00000400 ent=5.1407  IDATA,READ
+  .reloc   VA=0x00021000 VSize=0x000011ec RawOff=0x0001ca00 RawSize=0x00001200 ent=6.6173  IDATA,DISCARDABLE,READ
+  OVERLAY: none
+------------------------------------------------------------------------------
+IMPORTS (grouped by DLL):
+  KERNEL32.dll  (88 functions)  IAT RVA=0x15030
+      GetFileAttributesA, DeleteFileA, FindFirstFileA, FindNextFileA, LocalAlloc, LocalFree, lstrlenA, GetWindowsDirectoryA, GetFullPathNameA, ReadConsoleW, ReadFile, SetEndOfFile, HeapReAlloc, RemoveDirectoryA, WriteConsoleW, SetFilePointerEx, CreateFileW, GetProcessHeap, GetStringTypeW, SetStdHandle, LCMapStringW, GetTempPathA, CreateProcessA, CreateFileMappingA, lstrcatA, lstrcpyA, lstrcmpA, UnmapViewOfFile, MapViewOfFile, GetLocalTime, GetNativeSystemInfo, CloseHandle, FindClose, Sleep, WaitForSingleObject, GetLastError, HeapSize, CreateThread, FreeEnvironmentStringsW, GetEnvironmentStringsW, GetCommandLineW, GetCommandLineA, GetCPInfo, GetOEMCP, IsValidCodePage, GetCurrentThreadId, UnhandledExceptionFilter, SetUnhandledExceptionFilter, GetCurrentProcess, TerminateProcess, IsProcessorFeaturePresent, QueryPerformanceCounter, GetCurrentProcessId, GetSystemTimeAsFileTime, InitializeSListHead, IsDebuggerPresent, GetStartupInfoW, GetModuleHandleW, RtlUnwind, SetLastError, EnterCriticalSection, LeaveCriticalSection, DeleteCriticalSection, InitializeCriticalSectionAndSpinCount, TlsAlloc, TlsGetValue, TlsSetValue, TlsFree, FreeLibrary, GetProcAddress, LoadLibraryExW, RaiseException, GetStdHandle, WriteFile, GetModuleFileNameA, MultiByteToWideChar, WideCharToMultiByte, ExitProcess, GetModuleHandleExW, GetACP, HeapFree, FlushFileBuffers, GetConsoleCP, GetConsoleMode, HeapAlloc, GetFileType, FindFirstFileExA, DecodePointer
+  USER32.dll  (14 functions)  IAT RVA=0x151c4
+      LoadIconA, LoadCursorA, SetDlgItemTextA, CreateWindowExA, RegisterClassA, PostQuitMessage, DefWindowProcA, SendMessageA, UpdateWindow, ShowWindow, DispatchMessageA, TranslateMessage, GetMessageA, MessageBoxA
+  GDI32.dll  (4 functions)  IAT RVA=0x1501c
+      SetTextColor, SetBkColor, CreateSolidBrush, CreateFontA
+  ADVAPI32.dll  (6 functions)  IAT RVA=0x15000
+      RegOpenKeyExA, RegDeleteValueA, RegCloseKey, SetSecurityDescriptorDacl, InitializeSecurityDescriptor, RegDeleteTreeW
+  SETUPAPI.dll  (11 functions)  IAT RVA=0x15194
+      SetupDiRemoveDevice, SetupDiGetClassDevsA, SetupDiDestroyDeviceInfoList, SetupDiEnumDeviceInfo, SetupDiGetDeviceRegistryPropertyA, SetupGetStringFieldA, SetupFindNextLine, SetupFindFirstLineA, SetupCloseInfFile, SetupOpenInfFileA, SetupUninstallOEMInfA
+------------------------------------------------------------------------------
+EXPORTS:
+  (none)
+------------------------------------------------------------------------------
+RESOURCES:
+  Resource type MANIFEST: 1 entries
+------------------------------------------------------------------------------
+STRINGS (interesting subset, 933 total):
+  0x0000004d ASCII    !This program cannot be run in DOS mode.
+  0x00014768 ASCII    CheckAndDeleteFile: GetFileAttributes failed for %s, Error=0x%08X
+  0x00014818 ASCII    CheckAndDeleteFile: DeleteFile failed for %s, Error=0x%08X
+  0x00014890 ASCII    \service_log.txt
+  0x000148a4 ASCII    \ZTOPMICRO
+  0x000148b0 ASCII    \install_log.txt
+  0x000148cc ASCII    TASKKILL /F /IM Auto_eject.exe /T
+  0x000148f0 ASCII    sc stop Auto_eject >nul
+  0x00014908 ASCII    sc delete Auto_eject >nul
+  0x00014924 ASCII    TASKKILL /F /IM Ztopbtswsrvc.exe /T
+  0x00014948 ASCII    sc stop Ztopbtswsrvc >nul
+  0x00014964 ASCII    sc delete Ztopbtswsrvc >nul
+  0x00014980 ASCII    TASKKILL /F /IM Ztopusbswsrvc.exe /T
+  0x000149a8 ASCII    sc stop Ztopusbswsrvc >nul
+  0x000149c4 ASCII    sc delete Ztopusbswsrvc >nul
+  0x000149e4 ASCII    Global\ZTopProcMsg
+  0x00014a18 ASCII    uninstall_temp.bat
+  0x00014af0 ASCII    WIFI6 USB 802.11AX Wireless Adapter Uninstall
+  0x00014b28 ASCII    USB\VID_%04X&PID_%04X&REV_0200
+  0x00014b48 ASCII    USB\VID_%04X&PID_%04X&REV_0300
+  0x00014b68 ASCII    USB\VID_%04X&PID_%04X&REV_0300&MI_00
+  0x00014b90 ASCII    USB\VID_%04X&PID_%04X&REV_0300&MI_02
+  0x00014bb8 ASCII    GetClassDevs(All Devices)
+  0x00014bd4 ASCII    GetDeviceRegistryProperty
+  0x00014bf0 ASCII    CallClassInstaller(REMOVE)
+  0x00014c0c ASCII    CallClassInstaller(REMOVE)2
+  0x00014c2c ASCII    EnumDeviceInfo
+  0x00014c44 ASCII    usbwifi_ndis650
+  0x00014c54 ASCII    usbwifi_ndis620
+  0x00014c64 ASCII    ZTfilter
+  0x00014c84 ASCII    Uninstall usbwifi_ndis650:%d
+  0x00014cc0 ASCII    Uninstall usbwifi_ndis620:%d
+  0x00014ce0 ASCII    Uninstall ZTfilter:%d
+  0x00014cf8 ASCII    SOFTWARE\Policies\Microsoft\Windows\WcmSvc\GroupPolicy
+  0x00014d48 UTF-16LE SOFTWARE\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\ZTOPMICRO9612
+  0x00014de8 UTF-16LE SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\ZTOPMICRO9612
+  0x00015aa4 UTF-16LE mscoree.dll
+  0x00016266 UTF-16LE Aapi-ms-win-appmodel-runtime-l1-1-1
+  0x0001a6d0 ASCII    D:\Code\bin\wifi_6\tools\windows-tools\udisk\uninstall\Release\uninstall.pdb
+  0x0001b28c ASCII    KERNEL32.dll
+  0x0001b380 ASCII    USER32.dll
+  0x0001b3cc ASCII    GDI32.dll
+  0x0001b454 ASCII    ADVAPI32.dll
+  0x0001b464 ASCII    SetupOpenInfFileA
+  0x0001b478 ASCII    SetupCloseInfFile
+  0x0001b48c ASCII    SetupFindFirstLineA
+  0x0001b4a2 ASCII    SetupFindNextLine
+  0x0001b4b6 ASCII    SetupGetStringFieldA
+  0x0001b4ce ASCII    SetupUninstallOEMInfA
+  0x0001b4e6 ASCII    SetupDiEnumDeviceInfo
+  0x0001b4fe ASCII    SetupDiDestroyDeviceInfoList
+  0x0001b51e ASCII    SetupDiGetClassDevsA
+  0x0001b536 ASCII    SetupDiRemoveDevice
+  0x0001b54c ASCII    SetupDiGetDeviceRegistryPropertyA
+  0x0001b56e ASCII    SETUPAPI.dll
+  0x0001b686 ASCII    GetStartupInfoW
+  0x0001b86a ASCII    GetConsoleMode
+  0x0001e4eb ASCII    (Shandong ZTop Microelectronics Co., Ltd.110/
+  0x0001e51e ASCII    (Shandong ZTop Microelectronics Co., Ltd.0
+  -> 59 keyword hits
+WROTE C:\Users\osakadrift\wifi6-re\out\wave-a\S4\evidence\pe_dump.log

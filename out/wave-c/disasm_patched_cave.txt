@@ -1,0 +1,32 @@
+
+dist/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+1400a8086: 83 f8 03                    	cmp	eax, 0x3
+1400a8089: 0f 85 4c dc fc ff           	jne	0x140075cdb <.text+0x74cdb>
+1400a808f: 8a 44 24 51                 	mov	al, byte ptr [rsp + 0x51]
+1400a8093: f6 d8                       	neg	al
+1400a8095: 19 c9                       	sbb	ecx, ecx
+1400a8097: 83 e1 02                    	and	ecx, 0x2
+1400a809a: 89 4d bc                    	mov	dword ptr [rbp - 0x44], ecx
+1400a809d: c7 45 e4 01 ac 0f 00        	mov	dword ptr [rbp - 0x1c], 0xfac01
+1400a80a4: c7 45 e0 01 00 00 00        	mov	dword ptr [rbp - 0x20], 0x1
+1400a80ab: e9 02 db fc ff              	jmp	0x140075bb2 <.text+0x74bb2>
+1400a80b0: cc                          	int3
+1400a80b1: cc                          	int3
+1400a80b2: cc                          	int3
+1400a80b3: cc                          	int3
+1400a80b4: cc                          	int3
+1400a80b5: cc                          	int3
+1400a80b6: cc                          	int3
+1400a80b7: cc                          	int3
+1400a80b8: cc                          	int3
+1400a80b9: cc                          	int3
+1400a80ba: cc                          	int3
+1400a80bb: cc                          	int3
+1400a80bc: cc                          	int3
+1400a80bd: cc                          	int3
+1400a80be: cc                          	int3
+1400a80bf: cc                          	int3

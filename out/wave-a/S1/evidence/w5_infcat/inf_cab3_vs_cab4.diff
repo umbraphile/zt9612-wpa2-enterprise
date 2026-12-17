@@ -1,0 +1,11 @@
+--- cabs/cab3/usbwifi_ndis620.inf	2026-06-24 02:33:46.000000000 +0200
++++ cabs/cab4/usbwifi_ndis620.inf	2026-06-24 02:33:46.000000000 +0200
+@@ -10,7 +10,7 @@
+ Provider    = %ZTOP%
+ PnpLockdown = 1
+ CatalogFile	= usbwifi_ndis620.cat
+-DriverVer = 06/11/2026,22.55.51.119
++DriverVer = 06/11/2026,22.57.28.461
+ 
+ [DestinationDirs]
+ ZTOP.CopyFiles          = 12

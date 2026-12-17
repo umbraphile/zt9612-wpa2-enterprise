@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+*.pfx
+# temp / scratch
+out/wave-c/sign_test/__pycache__/

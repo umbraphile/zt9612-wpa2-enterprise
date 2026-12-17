@@ -1,0 +1,37 @@
+
+There are 2 interfaces on the system: 
+
+    Name                   : Беспроводная сеть
+    Description            : Intel(R) Wi-Fi 6 AX201 160MHz
+    GUID                   : cac4bee5-5e6d-4f93-bad7-4a53b7b8560a
+    Physical address       : 8c:f8:c5:e9:83:33
+    Interface type         : Primary
+    State                  : connected
+    SSID                   : IKBFU-WiFi
+    AP BSSID               : a0:ec:f9:9f:4f:22
+    Band                   : 2.4 GHz
+    Channel                : 1
+    Network type           : Infrastructure
+    Radio type             : 802.11n
+    Authentication         : WPA2-Enterprise
+    Cipher                 : CCMP
+    Connection mode        : Auto Connect
+    Receive rate (Mbps)    : 14.4
+    Transmit rate (Mbps)   : 28.9
+    Signal                 : 46% 
+    Profile                : IKBFU-WiFi 
+    QoS MSCS Configured         : 0
+    QoS Map Configured          : 0
+    QoS Map Allowed by Policy   : 0
+
+    Name                   : Беспроводная сеть 2
+    Description            : USB 802.11AX Wireless Adapter
+    GUID                   : 28de1034-4fcc-4d07-ba1b-7c5690d5e17a
+    Physical address       : 90:de:80:5e:05:e6
+    Interface type         : Primary
+    State                  : disconnected
+    Radio status           : Hardware On
+                             Software On
+
+    Hosted network status  : Not available
+

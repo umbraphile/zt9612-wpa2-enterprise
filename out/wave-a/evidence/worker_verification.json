@@ -1,0 +1,907 @@
+{
+ "worker": "Wave A worker (level 1)",
+ "source_sha256": "b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4",
+ "byte_reread_arrays": [
+  {
+   "tlv": "WDI_TLV_UNICAST_ALGORITHM_LIST",
+   "rva": "0xfc090",
+   "file_offset": "0xfa690",
+   "count": 22,
+   "element_size": 8,
+   "raw_sha256": "afa8abaa0b0fcc37b2f04b3f8d62f70e9ac341d2f492f612eee9e2e95435d41e",
+   "pairs": [
+    [
+     1,
+     0
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     257
+    ],
+    [
+     2,
+     257
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     2147483649,
+     1
+    ],
+    [
+     2147483649,
+     5
+    ],
+    [
+     2147483649,
+     2
+    ],
+    [
+     2147483649,
+     4
+    ],
+    [
+     2147483664,
+     2147483664
+    ],
+    [
+     2147483665,
+     2147483664
+    ],
+    [
+     9,
+     4
+    ]
+   ]
+  },
+  {
+   "tlv": "WDI_TLV_MULTICAST_DATA_ALGORITHM_LIST",
+   "rva": "0xfc140",
+   "file_offset": "0xfa740",
+   "count": 22,
+   "element_size": 8,
+   "raw_sha256": "afa8abaa0b0fcc37b2f04b3f8d62f70e9ac341d2f492f612eee9e2e95435d41e",
+   "pairs": [
+    [
+     1,
+     0
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     1,
+     257
+    ],
+    [
+     2,
+     257
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     2147483649,
+     1
+    ],
+    [
+     2147483649,
+     5
+    ],
+    [
+     2147483649,
+     2
+    ],
+    [
+     2147483649,
+     4
+    ],
+    [
+     2147483664,
+     2147483664
+    ],
+    [
+     2147483665,
+     2147483664
+    ],
+    [
+     9,
+     4
+    ]
+   ]
+  },
+  {
+   "tlv": "WDI_TLV_MULTICAST_MGMT_ALGORITHM_LIST",
+   "rva": "0xfc1f0",
+   "file_offset": "0xfa7f0",
+   "count": 3,
+   "element_size": 8,
+   "raw_sha256": "f115f86f8937bb48843cf5d36f06d027e6649820581ba1075bb99dc339cc37e6",
+   "pairs": [
+    [
+     7,
+     6
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     9,
+     6
+    ]
+   ]
+  }
+ ],
+ "code_byte_checks": [
+  {
+   "rva": "0x8d714",
+   "file_offset": "0x8cb14",
+   "bytes": "41bc01000000",
+   "expected": "41bc01000000",
+   "ok": true,
+   "note": "mov r12d,1"
+  },
+  {
+   "rva": "0x8d75a",
+   "file_offset": "0x8cb5a",
+   "bytes": "458d442415",
+   "expected": "458d442415",
+   "ok": true,
+   "note": "lea r8d,[r12+0x15] -> 0x16 = 22"
+  },
+  {
+   "rva": "0x8d789",
+   "file_offset": "0x8cb89",
+   "bytes": "458d5c2402",
+   "expected": "458d5c2402",
+   "ok": true,
+   "note": "lea r11d,[r12+2] -> 3"
+  },
+  {
+   "rva": "0x8d766",
+   "file_offset": "0x8cb66",
+   "bytes": "488d0d23e90600",
+   "expected": "488d0d23e90600",
+   "ok": true,
+   "note": "lea rcx,[rip+..] -> 0x1400fc090"
+  },
+  {
+   "rva": "0x8d772",
+   "file_offset": "0x8cb72",
+   "bytes": "488d15c7e90600",
+   "expected": "488d15c7e90600",
+   "ok": true,
+   "note": "lea rdx,[rip+..] -> 0x1400fc140"
+  },
+  {
+   "rva": "0x8d7ad",
+   "file_offset": "0x8cbad",
+   "bytes": "488d053cea0600",
+   "expected": "488d053cea0600",
+   "ok": true,
+   "note": "lea rax,[rip+..] -> 0x1400fc1f0"
+  },
+  {
+   "rva": "0x8d832",
+   "file_offset": "0x8cc32",
+   "bytes": "448983c0000000",
+   "expected": "448983c0000000",
+   "ok": true,
+   "note": "mov [rbx+0xc0],r8d (count unicast=22)"
+  },
+  {
+   "rva": "0x8d840",
+   "file_offset": "0x8cc40",
+   "bytes": "448983d8000000",
+   "expected": "448983d8000000",
+   "ok": true,
+   "note": "mov [rbx+0xd8],r8d (count multicast=22)"
+  },
+  {
+   "rva": "0x8d847",
+   "file_offset": "0x8cc47",
+   "bytes": "44899bf0000000",
+   "expected": "44899bf0000000",
+   "ok": true,
+   "note": "mov [rbx+0xf0],r11d (count mgmt=3)"
+  },
+  {
+   "rva": "0x8d779",
+   "file_offset": "0x8cb79",
+   "bytes": "4488634a45",
+   "expected": "4488634a45",
+   "ok": true,
+   "note": "mov byte [rbx+0x4a],r12b -> SAEAuthenticationSupported=1"
+  },
+  {
+   "rva": "0x8d7bd",
+   "file_offset": "0x8cbbd",
+   "bytes": "4488734783",
+   "expected": "4488734783",
+   "ok": true,
+   "note": "mov byte [rbx+0x47],r14b(=0) -> Miracast-sink field"
+  },
+  {
+   "rva": "0x75b8f",
+   "file_offset": "0x74f8f",
+   "bytes": "8b4338",
+   "expected": "8b4338",
+   "ok": true,
+   "note": "mov eax,[rbx+0x38] (internal auth)"
+  },
+  {
+   "rva": "0x75b92",
+   "file_offset": "0x74f92",
+   "bytes": "a9f3ffffff",
+   "expected": "a9f3ffffff",
+   "ok": true,
+   "note": "test eax,0xfffffff3 -> allows only 0,4,8"
+  },
+  {
+   "rva": "0x75b97",
+   "file_offset": "0x74f97",
+   "bytes": "0f853e010000",
+   "expected": "0f853e010000",
+   "ok": true,
+   "note": "jne 0x75cdb (reject branch)"
+  },
+  {
+   "rva": "0x75ba0",
+   "file_offset": "0x74fa0",
+   "bytes": "0f8435010000",
+   "expected": "0f8435010000",
+   "ok": true,
+   "note": "je 0x75cdb (auth==0xc rejected)"
+  },
+  {
+   "rva": "0x77044",
+   "file_offset": "0x76444",
+   "bytes": "83ea01743f",
+   "expected": "83ea01743f",
+   "ok": true,
+   "note": "sub edx,1; je +0x3f (auth mapping chain)"
+  }
+ ],
+ "code_byte_checks_all_ok": true,
+ "wdi_dispatch_table": {
+  "task_records": 16,
+  "task_stride": "0xa8",
+  "task_base_rva": "0xfc4b0",
+  "oid_records": 27,
+  "oid_stride": "0x80",
+  "oid_base_rva": "0xfcf30",
+  "handler_ptr_offsets": {
+   "TASK": "+0x80",
+   "OID": "+0x78"
+  },
+  "records": [
+   {
+    "kind": "TASK",
+    "slot": 0,
+    "rec_rva": "0xfc4b0",
+    "rec_file_offset": "0xfaab0",
+    "class": 1,
+    "message_id": "0xe4400001",
+    "name": "OID_WDI_TASK_OPEN",
+    "name_file_offset": "0xfaab8",
+    "handler": "0x140092150"
+   },
+   {
+    "kind": "TASK",
+    "slot": 1,
+    "rec_rva": "0xfc558",
+    "rec_file_offset": "0xfab58",
+    "class": 1,
+    "message_id": "0xe4400002",
+    "name": "OID_WDI_TASK_CLOSE",
+    "name_file_offset": "0xfab60",
+    "handler": "0x140091470"
+   },
+   {
+    "kind": "TASK",
+    "slot": 2,
+    "rec_rva": "0xfc600",
+    "rec_file_offset": "0xfac00",
+    "class": 1,
+    "message_id": "0xe4400004",
+    "name": "OID_WDI_TASK_SCAN",
+    "name_file_offset": "0xfac08",
+    "handler": "0x1400921f0"
+   },
+   {
+    "kind": "TASK",
+    "slot": 3,
+    "rec_rva": "0xfc6a8",
+    "rec_file_offset": "0xfaca8",
+    "class": 1,
+    "message_id": "0xe4400006",
+    "name": "OID_WDI_TASK_CONNECT",
+    "name_file_offset": "0xfacb0",
+    "handler": "0x1400914a0"
+   },
+   {
+    "kind": "TASK",
+    "slot": 4,
+    "rec_rva": "0xfc750",
+    "rec_file_offset": "0xfad50",
+    "class": 1,
+    "message_id": "0xe4400007",
+    "name": "OID_WDI_TASK_DOT11_RESET",
+    "name_file_offset": "0xfad58",
+    "handler": "0x140091fe0"
+   },
+   {
+    "kind": "TASK",
+    "slot": 5,
+    "rec_rva": "0xfc7f8",
+    "rec_file_offset": "0xfadf8",
+    "class": 1,
+    "message_id": "0xe4400008",
+    "name": "OID_WDI_TASK_DISCONNECT",
+    "name_file_offset": "0xfae00",
+    "handler": "0x140091eb0"
+   },
+   {
+    "kind": "TASK",
+    "slot": 6,
+    "rec_rva": "0xfc8a0",
+    "rec_file_offset": "0xfaea0",
+    "class": 1,
+    "message_id": "0xe440000b",
+    "name": "OID_WDI_TASK_SET_RADIO_STATE",
+    "name_file_offset": "0xfaea8",
+    "handler": "0x140092a10"
+   },
+   {
+    "kind": "TASK",
+    "slot": 7,
+    "rec_rva": "0xfc948",
+    "rec_file_offset": "0xfaf48",
+    "class": 1,
+    "message_id": "0xe440000c",
+    "name": "OID_WDI_TASK_CREATE_PORT",
+    "name_file_offset": "0xfaf50",
+    "handler": "0x140091af0"
+   },
+   {
+    "kind": "TASK",
+    "slot": 8,
+    "rec_rva": "0xfc9f0",
+    "rec_file_offset": "0xfaff0",
+    "class": 1,
+    "message_id": "0xe440000d",
+    "name": "OID_WDI_TASK_DELETE_PORT",
+    "name_file_offset": "0xfaff8",
+    "handler": "0x140091d10"
+   },
+   {
+    "kind": "TASK",
+    "slot": 9,
+    "rec_rva": "0xfca98",
+    "rec_file_offset": "0xfb098",
+    "class": 1,
+    "message_id": "0xe440000e",
+    "name": "OID_WDI_TASK_START_AP",
+    "name_file_offset": "0xfb0a0",
+    "handler": "0x140092ad0"
+   },
+   {
+    "kind": "TASK",
+    "slot": 10,
+    "rec_rva": "0xfcb40",
+    "rec_file_offset": "0xfb140",
+    "class": 1,
+    "message_id": "0xe440000f",
+    "name": "OID_WDI_TASK_STOP_AP",
+    "name_file_offset": "0xfb148",
+    "handler": "0x140092bb0"
+   },
+   {
+    "kind": "TASK",
+    "slot": 11,
+    "rec_rva": "0xfcbe8",
+    "rec_file_offset": "0xfb1e8",
+    "class": 1,
+    "message_id": "0xe4400011",
+    "name": "OID_WDI_TASK_SEND_AP_ASSOCIATION_RESPONSE",
+    "name_file_offset": "0xfb1f0",
+    "handler": "0x1400927c0"
+   },
+   {
+    "kind": "TASK",
+    "slot": 12,
+    "rec_rva": "0xfcc90",
+    "rec_file_offset": "0xfb290",
+    "class": 1,
+    "message_id": "0xe440005a",
+    "name": "OID_WDI_TASK_CHANGE_OPERATION_MODE",
+    "name_file_offset": "0xfb298",
+    "handler": "0x140091290"
+   },
+   {
+    "kind": "TASK",
+    "slot": 13,
+    "rec_rva": "0xfcd38",
+    "rec_file_offset": "0xfb338",
+    "class": 1,
+    "message_id": "0xe4400064",
+    "name": "OID_WDI_TASK_ROAM",
+    "name_file_offset": "0xfb340",
+    "handler": "0x140092180"
+   },
+   {
+    "kind": "TASK",
+    "slot": 14,
+    "rec_rva": "0xfcde0",
+    "rec_file_offset": "0xfb3e0",
+    "class": 1,
+    "message_id": "0xe4400066",
+    "name": "OID_WDI_TASK_SEND_REQUEST_ACTION_FRAME",
+    "name_file_offset": "0xfb3e8",
+    "handler": "0x1400928a0"
+   },
+   {
+    "kind": "TASK",
+    "slot": 15,
+    "rec_rva": "0xfce88",
+    "rec_file_offset": "0xfb488",
+    "class": 1,
+    "message_id": "0xe4400069",
+    "name": "OID_WDI_TASK_SEND_RESPONSE_ACTION_FRAME",
+    "name_file_offset": "0xfb490",
+    "handler": "0x140092990"
+   },
+   {
+    "kind": "OID",
+    "slot": 0,
+    "rec_rva": "0xfcf30",
+    "rec_file_offset": "0xfb530",
+    "class": 2,
+    "message_id": "0xe440001d",
+    "name": "OID_WDI_SET_ADD_CIPHER_KEYS",
+    "name_file_offset": "0xfb538",
+    "handler": "0x14008eb30"
+   },
+   {
+    "kind": "OID",
+    "slot": 1,
+    "rec_rva": "0xfcfb0",
+    "rec_file_offset": "0xfb5b0",
+    "class": 2,
+    "message_id": "0xe440001e",
+    "name": "OID_WDI_SET_DELETE_CIPHER_KEYS",
+    "name_file_offset": "0xfb5b8",
+    "handler": "0x1400901d0"
+   },
+   {
+    "kind": "OID",
+    "slot": 2,
+    "rec_rva": "0xfd030",
+    "rec_file_offset": "0xfb630",
+    "class": 2,
+    "message_id": "0xe440001f",
+    "name": "OID_WDI_SET_DEFAULT_KEY_ID",
+    "name_file_offset": "0xfb638",
+    "handler": "0x140090160"
+   },
+   {
+    "kind": "OID",
+    "slot": 3,
+    "rec_rva": "0xfd0b0",
+    "rec_file_offset": "0xfb6b0",
+    "class": 2,
+    "message_id": "0xe4400020",
+    "name": "OID_WDI_SET_CONNECTION_QUALITY",
+    "name_file_offset": "0xfb6b8",
+    "handler": "0x140090040"
+   },
+   {
+    "kind": "OID",
+    "slot": 4,
+    "rec_rva": "0xfd130",
+    "rec_file_offset": "0xfb730",
+    "class": 2,
+    "message_id": "0xe440004e",
+    "name": "OID_WDI_GET_AUTO_POWER_SAVE",
+    "name_file_offset": "0xfb738",
+    "handler": "0x14008e2c0"
+   },
+   {
+    "kind": "OID",
+    "slot": 5,
+    "rec_rva": "0xfd1b0",
+    "rec_file_offset": "0xfb7b0",
+    "class": 2,
+    "message_id": "0xe4400022",
+    "name": "OID_WDI_GET_STATISTICS",
+    "name_file_offset": "0xfb7b8",
+    "handler": "0x14008e590"
+   },
+   {
+    "kind": "OID",
+    "slot": 6,
+    "rec_rva": "0xfd230",
+    "rec_file_offset": "0xfb830",
+    "class": 2,
+    "message_id": "0xe4400024",
+    "name": "OID_WDI_SET_RECEIVE_PACKET_FILTER",
+    "name_file_offset": "0xfb838",
+    "handler": "0x140090950"
+   },
+   {
+    "kind": "OID",
+    "slot": 7,
+    "rec_rva": "0xfd2b0",
+    "rec_file_offset": "0xfb8b0",
+    "class": 2,
+    "message_id": "0xe4400025",
+    "name": "OID_WDI_GET_ADAPTER_CAPABILITIES",
+    "name_file_offset": "0xfb8b8",
+    "handler": "0x14008e100"
+   },
+   {
+    "kind": "OID",
+    "slot": 8,
+    "rec_rva": "0xfd330",
+    "rec_file_offset": "0xfb930",
+    "class": 2,
+    "message_id": "0xe4400029",
+    "name": "OID_WDI_SET_NETWORK_LIST_OFFLOAD",
+    "name_file_offset": "0xfb938",
+    "handler": "0x140090420"
+   },
+   {
+    "kind": "OID",
+    "slot": 9,
+    "rec_rva": "0xfd3b0",
+    "rec_file_offset": "0xfb9b0",
+    "class": 2,
+    "message_id": "0xe440002e",
+    "name": "OID_WDI_SET_RECEIVE_COALESCING",
+    "name_file_offset": "0xfb9b8",
+    "handler": "0x1400908e0"
+   },
+   {
+    "kind": "OID",
+    "slot": 10,
+    "rec_rva": "0xfd430",
+    "rec_file_offset": "0xfba30",
+    "class": 2,
+    "message_id": "0xe440001c",
+    "name": "OID_WDI_SET_PRIVACY_EXEMPTION_LIST",
+    "name_file_offset": "0xfba38",
+    "handler": "0x140090560"
+   },
+   {
+    "kind": "OID",
+    "slot": 11,
+    "rec_rva": "0xfd4b0",
+    "rec_file_offset": "0xfbab0",
+    "class": 2,
+    "message_id": "0xe4400013",
+    "name": "OID_WDI_SET_POWER_STATE",
+    "name_file_offset": "0xfbab8",
+    "handler": "0x140090490"
+   },
+   {
+    "kind": "OID",
+    "slot": 12,
+    "rec_rva": "0xfd530",
+    "rec_file_offset": "0xfbb30",
+    "class": 2,
+    "message_id": "0xe440004b",
+    "name": "OID_WDI_ABORT_TASK",
+    "name_file_offset": "0xfbb38",
+    "handler": "0x14008df50"
+   },
+   {
+    "kind": "OID",
+    "slot": 13,
+    "rec_rva": "0xfd5b0",
+    "rec_file_offset": "0xfbbb0",
+    "class": 2,
+    "message_id": "0xe440004f",
+    "name": "OID_WDI_SET_ADD_WOL_PATTERN",
+    "name_file_offset": "0xfbbb8",
+    "handler": "0x14008f8e0"
+   },
+   {
+    "kind": "OID",
+    "slot": 14,
+    "rec_rva": "0xfd630",
+    "rec_file_offset": "0xfbc30",
+    "class": 2,
+    "message_id": "0xe4400050",
+    "name": "OID_WDI_SET_REMOVE_WOL_PATTERN",
+    "name_file_offset": "0xfbc38",
+    "handler": "0x140090e10"
+   },
+   {
+    "kind": "OID",
+    "slot": 15,
+    "rec_rva": "0xfd6b0",
+    "rec_file_offset": "0xfbcb0",
+    "class": 2,
+    "message_id": "0xe4400051",
+    "name": "OID_WDI_SET_MULTICAST_LIST",
+    "name_file_offset": "0xfbcb8",
+    "handler": "0x1400902b0"
+   },
+   {
+    "kind": "OID",
+    "slot": 16,
+    "rec_rva": "0xfd730",
+    "rec_file_offset": "0xfbd30",
+    "class": 2,
+    "message_id": "0xe4400052",
+    "name": "OID_WDI_SET_ADD_PM_PROTOCOL_OFFLOAD",
+    "name_file_offset": "0xfbd38",
+    "handler": "0x140092c70"
+   },
+   {
+    "kind": "OID",
+    "slot": 17,
+    "rec_rva": "0xfd7b0",
+    "rec_file_offset": "0xfbdb0",
+    "class": 2,
+    "message_id": "0xe4400053",
+    "name": "OID_WDI_SET_REMOVE_PM_PROTOCOL_OFFLOAD",
+    "name_file_offset": "0xfbdb8",
+    "handler": "0x140092ce0"
+   },
+   {
+    "kind": "OID",
+    "slot": 18,
+    "rec_rva": "0xfd830",
+    "rec_file_offset": "0xfbe30",
+    "class": 2,
+    "message_id": "0xe4400055",
+    "name": "OID_WDI_SET_ADAPTER_CONFIGURATION",
+    "name_file_offset": "0xfbe38",
+    "handler": "0x14008ea80"
+   },
+   {
+    "kind": "OID",
+    "slot": 19,
+    "rec_rva": "0xfd8b0",
+    "rec_file_offset": "0xfbeb0",
+    "class": 2,
+    "message_id": "0xe4400056",
+    "name": "OID_WDI_GET_RECEIVE_COALESCING_MATCH_COUNT",
+    "name_file_offset": "0xfbeb8",
+    "handler": "0x14008e520"
+   },
+   {
+    "kind": "OID",
+    "slot": 20,
+    "rec_rva": "0xfd930",
+    "rec_file_offset": "0xfbf30",
+    "class": 2,
+    "message_id": "0xe4400059",
+    "name": "OID_WDI_SET_ADVERTISEMENT_INFORMATION",
+    "name_file_offset": "0xfbf38",
+    "handler": "0x14008f950"
+   },
+   {
+    "kind": "OID",
+    "slot": 21,
+    "rec_rva": "0xfd9b0",
+    "rec_file_offset": "0xfbfb0",
+    "class": 2,
+    "message_id": "0xe440005d",
+    "name": "OID_WDI_IHV_REQUEST",
+    "name_file_offset": "0xfbfb8",
+    "handler": "0x14008ea10"
+   },
+   {
+    "kind": "OID",
+    "slot": 22,
+    "rec_rva": "0xfda30",
+    "rec_file_offset": "0xfc030",
+    "class": 2,
+    "message_id": "0xe440006c",
+    "name": "OID_WDI_GET_NEXT_ACTION_FRAME_DIALOG_TOKEN",
+    "name_file_offset": "0xfc038",
+    "handler": "0x14008e3a0"
+   },
+   {
+    "kind": "OID",
+    "slot": 23,
+    "rec_rva": "0xfdab0",
+    "rec_file_offset": "0xfc0b0",
+    "class": 2,
+    "message_id": "0xe440002f",
+    "name": "OID_WDI_GET_BSS_ENTRY_LIST",
+    "name_file_offset": "0xfc0b8",
+    "handler": "0x14008e330"
+   },
+   {
+    "kind": "OID",
+    "slot": 24,
+    "rec_rva": "0xfdb30",
+    "rec_file_offset": "0xfc130",
+    "class": 2,
+    "message_id": "0xe440007f",
+    "name": "OID_WDI_SET_FAST_BSS_TRANSITION_PARAMETERS",
+    "name_file_offset": "0xfc138",
+    "handler": "0x140090240"
+   },
+   {
+    "kind": "OID",
+    "slot": 25,
+    "rec_rva": "0xfdbb0",
+    "rec_file_offset": "0xfc1b0",
+    "class": 2,
+    "message_id": "0xe4400087",
+    "name": "OID_WDI_SET_SAE_AUTH_PARAMS",
+    "name_file_offset": "0xfc1b8",
+    "handler": "0x140090e80"
+   },
+   {
+    "kind": "OID",
+    "slot": 26,
+    "rec_rva": "0xfdc30",
+    "rec_file_offset": "0xfc230",
+    "class": 2,
+    "message_id": "0xe4400083",
+    "name": "OID_WDI_DEVICE_SERVICE_COMMAND",
+    "name_file_offset": "0xfc238",
+    "handler": "0x14008e080"
+   }
+  ]
+ },
+ "wdi_string_count_regex": 489,
+ "wdi_raw_token_count": 492,
+ "gate_75b92": {
+  "rva": "0x75b92",
+  "file_offset": "0x74f92",
+  "bytes": "a9f3ffffff",
+  "meaning": "test eax,0xfffffff3; jne 0x75cdb -> CCMP branch accepts internal auth {0,4,8} only; internal auth 3 (EAP, from WDI RSNA=6 / WPA=3) -> reject 0x75cdb"
+ },
+ "patch_test": {
+  "orig_sha256": "b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4",
+  "patched_sha256": "e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d",
+  "patched_test_file": "out/wave-a/evidence/patched_TEST_ONLY.sys",
+  "T1": {
+   "rva": "0x75b97",
+   "file_offset": "0x74f97",
+   "orig": "0f853e010000",
+   "new": "0f85e9240300",
+   "new_target_rva": "0xa8086"
+  },
+  "T2": {
+   "rva": "0xa8086",
+   "file_offset": "0xa7486",
+   "orig": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+   "new_hex_42b": "83f8030f854cdcfcff8a442451f6d819c983e102894dbcc745e401ac0f00c745e001000000e902dbfcff",
+   "cave_len": 58,
+   "used": 42,
+   "decoded": [
+    "cmp eax,3",
+    "jne 0x75cdb",
+    "mov al,[rsp+0x51]",
+    "neg al",
+    "sbb ecx,ecx",
+    "and ecx,2",
+    "mov [rbp-0x44],ecx",
+    "mov dword [rbp-0x1c],0xfac01",
+    "mov dword [rbp-0x20],1",
+    "jmp 0x75bb2"
+   ]
+  },
+  "verified_by": "out/wave-a/evidence/worker_verify_patch.py + llvm-objdump of patched_TEST_ONLY.sys"
+ },
+ "o4_crosscheck": {
+  "subagent": "S5",
+  "method": "independent data-driven pair scan + RIP-relative xref",
+  "result": "agreement on all three arrays (rva, count 22/22/3, raw_hex, pairs) and all boolean answers",
+  "files": [
+   "out/wave-a/S5/crosscheck.json",
+   "out/wave-a/S5/comparison.json"
+  ]
+ },
+ "dynamic_confirmation": {
+  "source": "out/wave-b/DYNAMIC-FACTS.md",
+  "installed_driver_sha256_matches": true,
+  "netsh_list_matches_22_pair_arrays": true,
+  "mapping": {
+   "named_lines": "(1,0) Open None; (1,1)/(2,1) Open WEP-40; (1,5)/(2,5) Open WEP-104; (1,0x101)/(2,0x101) Open WEP; (3,2)/(4,2)/(6,2)/(7,2) WPA/WPA2-Ent/Pers TKIP; (3,4)/(4,4)/(6,4)/(7,4) WPA/WPA2-Ent/Pers CCMP; (9,4) WPA3-Personal CCMP",
+   "vendor_defined_lines": "(0x80000001,1) WEP-40bit; (0x80000001,5) WEP-104bit; (0x80000001,2) TKIP; (0x80000001,4) CCMP; (0x80000010,0x80000010) Vendor defined; (0x80000011,0x80000010) Vendor defined"
+  },
+  "failure_signature": "8000 -> 11000 -> ~4 s -> 8002 'driver disconnected during network negotiation', no 11001/11010/12011 -> matches reject branch at 0x75cdb (empty crypto -> async failure)"
+ },
+ "corrections_to_subagent_reports": [
+  "S3 rev.1 claimed capability counts 6/6/3 and a static-vs-netsh discrepancy; worker byte re-read + S3 rev.2 confirm 22/22/3 and full agreement with netsh.",
+  "S3 rev.1 claimed SAEAuthenticationSupported=0 at 0x8d7bd; correct is [rbx+0x4a]=1 (0x8d779), 0x8d7bd is the Miracast-sink field.",
+  "Worker's own first reading of the 0x77044 chain (10 -> 4) was wrong; re-derived 10 -> 8 (AUTOMATIC), matches S3 rev.2."
+ ]
+}

@@ -1,0 +1,101 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+14007e754:     	mov	qword ptr [rsp + 0x18], rbx
+14007e759:     	mov	qword ptr [rsp + 0x10], rdx
+14007e75e:     	mov	qword ptr [rsp + 0x8], rcx
+14007e763:     	push	rbp
+14007e764:     	push	rsi
+14007e765:     	push	rdi
+14007e766:     	push	r12
+14007e768:     	push	r13
+14007e76a:     	push	r14
+14007e76c:     	push	r15
+14007e76e:     	mov	rbp, rsp
+14007e771:     	sub	rsp, 0x80
+14007e778:     	mov	rax, qword ptr [rbp + 0x78]
+14007e77c:     	mov	r14d, r9d
+14007e77f:     	mov	r10, qword ptr [rbp + 0x88]
+14007e786:     	xor	r12d, r12d
+14007e789:     	mov	r9, qword ptr [rdx + 0x230]
+14007e790:     	mov	r11, rcx
+14007e793:     	mov	ecx, dword ptr [rbp + 0x98]
+14007e799:     	mov	r15, r8
+14007e79c:     	mov	r8d, dword ptr [rbp + 0x90]
+14007e7a3:     	mov	esi, r12d
+14007e7a6:     	mov	qword ptr [rbp - 0x38], rax
+14007e7aa:     	movsxd	rax, dword ptr [rbp + 0x80]
+14007e7b1:     	mov	rdi, qword ptr [r11 + 0x18]
+14007e7b5:     	mov	qword ptr [rbp - 0x30], rax
+14007e7b9:     	mov	rax, qword ptr [rbp + 0xa0]
+14007e7c0:     	mov	qword ptr [rbp - 0x10], rax
+14007e7c4:     	movsxd	rax, dword ptr [rbp + 0xa8]
+14007e7cb:     	mov	qword ptr [rbp - 0x8], rax
+14007e7cf:     	mov	qword ptr [rbp - 0x40], r12
+14007e7d3:     	mov	dword ptr [rbp - 0x28], r14d
+14007e7d7:     	mov	qword ptr [rbp - 0x20], r10
+14007e7db:     	mov	byte ptr [rbp - 0x18], r8b
+14007e7df:     	mov	byte ptr [rbp - 0x17], cl
+14007e7e2:     	mov	rbx, qword ptr [rdi + 0x4a498]
+14007e7e9:     	cmp	r14d, 0x1
+14007e7ed:     	jne	0x14007e808 <.text+0x7d808>
+14007e7ef:     	test	r10, r10
+14007e7f2:     	je	0x14007e7fe <.text+0x7d7fe>
+14007e7f4:     	test	r8d, r8d
+14007e7f7:     	je	0x14007e7fe <.text+0x7d7fe>
+14007e7f9:     	cmp	ecx, 0x3
+14007e7fc:     	jbe	0x14007e808 <.text+0x7d808>
+14007e7fe:     	mov	eax, 0xffffffea
+14007e803:     	jmp	0x14007ea12 <.text+0x7da12>
+14007e808:     	mov	r8, qword ptr [r9 + 0x120]
+14007e80f:     	mov	r10, qword ptr [rbp + 0x60]
+14007e813:     	test	r8, r8
+14007e816:     	je	0x14007e850 <.text+0x7d850>
+14007e818:     	movzx	edx, word ptr [r8 + 0xac]
+14007e820:     	xor	dx, word ptr [r10 + 0x4]
+14007e825:     	movzx	ecx, word ptr [r8 + 0xaa]
+14007e82d:     	xor	cx, word ptr [r10 + 0x2]
+14007e832:     	or	dx, cx
+14007e835:     	movzx	ecx, word ptr [r10]
+14007e839:     	xor	cx, word ptr [r8 + 0xa8]
+14007e841:     	or	dx, cx
+14007e844:     	jne	0x14007e850 <.text+0x7d850>
+14007e846:     	mov	eax, 0xffffff99
+14007e84b:     	jmp	0x14007ea12 <.text+0x7da12>
+14007e850:     	movsxd	rax, dword ptr [rbp + 0x70]
+14007e854:     	lea	r13, [r11 + 0x260]
+14007e85b:     	mov	r9, qword ptr [rbp + 0x68]
+14007e85f:     	mov	ecx, 0x2
+14007e864:     	mov	dword ptr [rsp + 0x30], ecx
+14007e868:     	mov	r8, r10
+14007e86b:     	mov	dword ptr [rsp + 0x28], r12d
+14007e870:     	mov	rcx, r13
+14007e873:     	mov	rdx, r15
+14007e876:     	mov	qword ptr [rsp + 0x20], rax
+14007e87b:     	call	0x1400811e4 <.text+0x801e4>
+14007e880:     	mov	qword ptr [rbp - 0x40], rax
+14007e884:     	mov	r8, rax
+14007e887:     	movzx	ecx, word ptr [rbx + 0x534]
+14007e88e:     	or	cx, word ptr [rbx + 0x532]
+14007e895:     	or	cx, word ptr [rbx + 0x530]
+14007e89c:     	jne	0x14007e8c7 <.text+0x7d8c7>
+14007e89e:     	mov	eax, dword ptr [rax + 0x58]
+14007e8a1:     	mov	dword ptr [rbx + 0x530], eax
+14007e8a7:     	movzx	eax, word ptr [r8 + 0x5c]
+14007e8ac:     	mov	word ptr [rbx + 0x534], ax
+14007e8b3:     	mov	rax, qword ptr [rbp - 0x40]
+14007e8b7:     	mov	rcx, qword ptr [rax]
+14007e8ba:     	mov	eax, dword ptr [rcx + 0x4]
+14007e8bd:     	mov	dword ptr [rbx + 0x538], eax
+14007e8c3:     	mov	r8, qword ptr [rbp - 0x40]
+14007e8c7:     	test	r8, r8
+14007e8ca:     	jne	0x14007e8d5 <.text+0x7d8d5>
+14007e8cc:     	lea	eax, [r8 - 0x2]
+14007e8d0:     	jmp	0x14007ea12 <.text+0x7da12>
+14007e8d5:     	cmp	r14d, 0x4
+14007e8d9:     	jne	0x14007e9b7 <.text+0x7d9b7>
+14007e8df:     	mov	eax, dword ptr [rdi + 0x7d6974]
+14007e8e5:     	movzx	r14d, r12w

@@ -1,0 +1,15 @@
+apply_patch.py --self-test
+expected input  sha256: b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4
+expected output sha256: e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+clean input: C:\Users\osakadrift\wifi6-re\cabs\cab1\usbwifi_ndis650.sys
+------------------------------------------------------------------------
+[PASS] case a: clean input -> patched, sha256 e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d, 2 runs identical
+       run1 out: out: C:/Users/OSAKAD~1/AppData/Local/Temp/apply_patch_selftest_8xa8mb48/a1.sys
+       run1 sha: sha256 e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+       run2 sha: sha256 e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[PASS] case b: wrong-hash input (byte 0x8000 flipped) -> refused, exit 2, no output written
+       message: REFUSED: input sha256 mismatch: got 985896fc60700c318926dbadf6d7c2140d5ffd5d3d300297336488b0551f4030, expected vendor build b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4; refusing to patch
+[PASS] case c: already-patched input -> refused, exit 2, no output written
+       message: REFUSED: input is ALREADY PATCHED (sha256 e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d); refusing
+------------------------------------------------------------------------
+SELF-TEST: ALL PASS (3/3)

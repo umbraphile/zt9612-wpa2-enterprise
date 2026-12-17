@@ -1,0 +1,68 @@
+# TLV name lookup code: 0xa54a0.. (switch by TLV type id in ecx -> string ptr) and leaf getters 0xa6300..0xa67b0
+# checks: any branch target / imm / rip-relative ref to 0xa6539 (OWE_DH_IE), 0xa6578 (GCMP_256_KEY), 0xa5db3 (PMKID case block):
+#   branch targets into 0xa6300..0xa67b0: none
+#   imm/rip refs to 0xa6300..0xa67b0: none
+#   qword in any section == 0x1400a54a0 / 0x1400a6539 / 0x1400a6578: none
+#   lea to 0x1400de740 (WDI_TLV_PMKID): only 0xa5db3
+#   lea to 0x1400de728 (OWE_DH_IE): only 0xa6539
+#   lea to 0x1400de9b8 (GCMP_256_KEY): only 0xa6578
+# PMKID case decode (0xa5d36 block): ecx==0xa8 ->0xa5dce; ecx-0x9d: 0x9d->0xa5dc5, 0x9e->0xa5dbc, 0x9f->0xa5db3 (WDI_TLV_PMKID)
+---- excerpt 0xa5d36..0xa5dc0
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+1400a5d36:     	mov	eax, 0xa8
+1400a5d3b:     	cmp	ecx, eax
+1400a5d3d:     	ja	0x1400a5dd7 <.text+0xa4dd7>
+1400a5d43:     	je	0x1400a5dce <.text+0xa4dce>
+1400a5d49:     	sub	ecx, 0x9d
+1400a5d4f:     	je	0x1400a5dc5 <.text+0xa4dc5>
+1400a5d51:     	sub	ecx, 0x1
+1400a5d54:     	je	0x1400a5dbc <.text+0xa4dbc>
+1400a5d56:     	sub	ecx, 0x1
+1400a5d59:     	je	0x1400a5db3 <.text+0xa4db3>
+1400a5d5b:     	sub	ecx, 0x1
+1400a5d5e:     	je	0x1400a5daa <.text+0xa4daa>
+1400a5d60:     	sub	ecx, 0x1
+1400a5d63:     	je	0x1400a5da1 <.text+0xa4da1>
+1400a5d65:     	sub	ecx, 0x1
+1400a5d68:     	je	0x1400a5d98 <.text+0xa4d98>
+1400a5d6a:     	sub	ecx, 0x1
+1400a5d6d:     	je	0x1400a5d8f <.text+0xa4d8f>
+1400a5d6f:     	sub	ecx, 0x3
+1400a5d72:     	je	0x1400a5d86 <.text+0xa4d86>
+1400a5d74:     	cmp	ecx, 0x1
+1400a5d77:     	jne	0x1400a6781 <.text+0xa5781>
+1400a5d7d:     	lea	rax, [rip + 0x36c2c]    # 0x1400dc9b0
+1400a5d84:     	ret
+1400a5d85:     	int3
+1400a5d86:     	lea	rax, [rip + 0x36c0b]    # 0x1400dc998
+1400a5d8d:     	ret
+1400a5d8e:     	int3
+1400a5d8f:     	lea	rax, [rip + 0x36ba2]    # 0x1400dc938
+1400a5d96:     	ret
+1400a5d97:     	int3
+1400a5d98:     	lea	rax, [rip + 0x36661]    # 0x1400dc400
+1400a5d9f:     	ret
+1400a5da0:     	int3
+1400a5da1:     	lea	rax, [rip + 0x37018]    # 0x1400dcdc0
+1400a5da8:     	ret
+1400a5da9:     	int3
+1400a5daa:     	lea	rax, [rip + 0x3688f]    # 0x1400dc640
+1400a5db1:     	ret
+1400a5db2:     	int3
+1400a5db3:     	lea	rax, [rip + 0x38986]    # 0x1400de740
+1400a5dba:     	ret
+1400a5dbb:     	int3
+1400a5dbc:     	lea	rax, [rip + 0x38d8d]    # 0x1400deb50
+1400a5dc3:     	ret
+1400a5dc4:     	int3
+1400a5dc5:     	lea	rax, [rip + 0x36f5c]    # 0x1400dcd28
+1400a5dcc:     	ret
+1400a5dcd:     	int3
+1400a5dce:     	lea	rax, [rip + 0x37483]    # 0x1400dd258
+1400a5dd5:     	ret
+1400a5dd6:     	int3

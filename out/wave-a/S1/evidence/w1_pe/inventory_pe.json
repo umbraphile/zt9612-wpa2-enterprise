@@ -1,0 +1,1744 @@
+{
+  "tool": {
+    "script": "C:/Users/osakadrift/wifi6-re/out/wave-a/S1/evidence/w1_pe/make_inventory_pe.py",
+    "command": "python make_inventory_pe.py",
+    "python_version": "3.12.13",
+    "pefile_version": "2024.8.26",
+    "capstone_version": "5.0.7",
+    "generated_at_utc": "2026-12-17T13:46:37Z",
+    "README": "All offsets are hex file offsets unless named *rva*; values taken from target bytes only."
+  },
+  "target": {
+    "path": "C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys",
+    "file_sha256": "b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4",
+    "file_size": 1091048,
+    "file_size_hex": "0x10a5e8"
+  },
+  "pe_headers": {
+    "machine": {
+      "value": "0x8664",
+      "name": "IMAGE_FILE_MACHINE_AMD64"
+    },
+    "timestamp": {
+      "raw_hex": "0x6a2acc01",
+      "raw_int": 1781189633,
+      "iso_utc": "2026-06-11T14:53:53Z",
+      "note": "COFF TimeDateStamp = link/build time of the image"
+    },
+    "number_of_sections": 7,
+    "characteristics": {
+      "value": "0x22",
+      "flags": [
+        "IMAGE_FILE_EXECUTABLE_IMAGE",
+        "IMAGE_FILE_LARGE_ADDRESS_AWARE"
+      ]
+    },
+    "optional_header_magic_hex": "0x20b",
+    "linker_version": "14.29",
+    "image_base": {
+      "hex": "0x140000000",
+      "int": 5368709120
+    },
+    "size_of_image": {
+      "hex": "0x219000",
+      "int": 2199552
+    },
+    "size_of_headers": {
+      "hex": "0x400",
+      "int": 1024
+    },
+    "entry_rva": {
+      "hex": "0xa7b00",
+      "rva": 686848
+    },
+    "checksum": {
+      "hex": "0x110612",
+      "int": 1115666
+    },
+    "computed_checksum_hex": "0x110612",
+    "subsystem": {
+      "value": 1,
+      "name": "IMAGE_SUBSYSTEM_NATIVE"
+    },
+    "dll_characteristics": {
+      "value": "0x4160",
+      "flags": [
+        "IMAGE_DLLCHARACTERISTICS_HIGH_ENTROPY_VA",
+        "IMAGE_DLLCHARACTERISTICS_DYNAMIC_BASE",
+        "IMAGE_DLLCHARACTERISTICS_NX_COMPAT",
+        "IMAGE_DLLCHARACTERISTICS_GUARD_CF"
+      ]
+    },
+    "os_version": "10.0",
+    "image_version": "10.0",
+    "subsystem_version": "10.0",
+    "number_of_rva_and_sizes": 16,
+    "section_alignment": "0x1000",
+    "file_alignment": "0x200",
+    "size_of_code": {
+      "hex": "0xd3000",
+      "int": 864256
+    },
+    "size_of_initialized_data": {
+      "hex": "0x142800",
+      "int": 1320960
+    },
+    "size_of_uninitialized_data": {
+      "hex": "0x0",
+      "int": 0
+    },
+    "base_of_code": "0x1000",
+    "checksum_file_off": "0x118",
+    "pe_header_off": "0x104"
+  },
+  "data_directories": [
+    {
+      "index": 0,
+      "name": "EXPORT",
+      "rva_or_file_off_hex": "0x0",
+      "size_hex": "0x0",
+      "present": false
+    },
+    {
+      "index": 1,
+      "name": "IMPORT",
+      "rva_or_file_off_hex": "0x216130",
+      "size_hex": "0x78",
+      "present": true
+    },
+    {
+      "index": 2,
+      "name": "RESOURCE",
+      "rva_or_file_off_hex": "0x0",
+      "size_hex": "0x0",
+      "present": false
+    },
+    {
+      "index": 3,
+      "name": "EXCEPTION",
+      "rva_or_file_off_hex": "0x20e000",
+      "size_hex": "0x6810",
+      "present": true
+    },
+    {
+      "index": 4,
+      "name": "SECURITY",
+      "rva_or_file_off_hex": "0x106000",
+      "size_hex": "0x45e8",
+      "present": true
+    },
+    {
+      "index": 5,
+      "name": "BASERELOC",
+      "rva_or_file_off_hex": "0x217000",
+      "size_hex": "0x1034",
+      "present": true
+    },
+    {
+      "index": 6,
+      "name": "DEBUG",
+      "rva_or_file_off_hex": "0xdf1a0",
+      "size_hex": "0x38",
+      "present": true
+    },
+    {
+      "index": 7,
+      "name": "ARCHITECTURE",
+      "rva_or_file_off_hex": "0x0",
+      "size_hex": "0x0",
+      "present": false
+    },
+    {
+      "index": 8,
+      "name": "GLOBALPTR",
+      "rva_or_file_off_hex": "0x0",
+      "size_hex": "0x0",
+      "present": false
+    },
+    {
+      "index": 9,
+      "name": "TLS",
+      "rva_or_file_off_hex": "0x0",
+      "size_hex": "0x0",
+      "present": false
+    },
+    {
+      "index": 10,
+      "name": "LOAD_CONFIG",
+      "rva_or_file_off_hex": "0xdf1e0",
+      "size_hex": "0x118",
+      "present": true
+    },
+    {
+      "index": 11,
+      "name": "BOUND_IMPORT",
+      "rva_or_file_off_hex": "0x0",
+      "size_hex": "0x0",
+      "present": false
+    },
+    {
+      "index": 12,
+      "name": "IAT",
+      "rva_or_file_off_hex": "0xd3000",
+      "size_hex": "0x330",
+      "present": true
+    },
+    {
+      "index": 13,
+      "name": "DELAY_IMPORT",
+      "rva_or_file_off_hex": "0x0",
+      "size_hex": "0x0",
+      "present": false
+    },
+    {
+      "index": 14,
+      "name": "CLR_RUNTIME",
+      "rva_or_file_off_hex": "0x0",
+      "size_hex": "0x0",
+      "present": false
+    },
+    {
+      "index": 15,
+      "name": "RESERVED",
+      "rva_or_file_off_hex": "0x0",
+      "size_hex": "0x0",
+      "present": false
+    }
+  ],
+  "sections": [
+    {
+      "name": ".text",
+      "name_raw_hex": "2e74657874000000",
+      "header_file_off": "0x208",
+      "rva": {
+        "hex": "0x1000",
+        "int": 4096
+      },
+      "vsize": {
+        "hex": "0xd11d1",
+        "int": 856529
+      },
+      "raw_off": {
+        "hex": "0x400",
+        "int": 1024
+      },
+      "raw_size": {
+        "hex": "0xd1200",
+        "int": 856576
+      },
+      "chars": {
+        "value": "0x68000020",
+        "flags": [
+          "IMAGE_SCN_CNT_CODE",
+          "IMAGE_SCN_MEM_NOT_PAGED",
+          "IMAGE_SCN_MEM_EXECUTE",
+          "IMAGE_SCN_MEM_READ"
+        ]
+      },
+      "entropy": 6.6865,
+      "raw_sha256": "3748d7a4df4271d5c0aa25aed25d047bd61fd0bf777faf7cfbf5cc2d8845cd9a",
+      "raw_off_end_hex": "0xd1600"
+    },
+    {
+      "name": ".rdata",
+      "name_raw_hex": "2e72646174610000",
+      "header_file_off": "0x230",
+      "rva": {
+        "hex": "0xd3000",
+        "int": 864256
+      },
+      "vsize": {
+        "hex": "0x10fec",
+        "int": 69612
+      },
+      "raw_off": {
+        "hex": "0xd1600",
+        "int": 857600
+      },
+      "raw_size": {
+        "hex": "0x11000",
+        "int": 69632
+      },
+      "chars": {
+        "value": "0x48000040",
+        "flags": [
+          "IMAGE_SCN_CNT_INITIALIZED_DATA",
+          "IMAGE_SCN_MEM_NOT_PAGED",
+          "IMAGE_SCN_MEM_READ"
+        ]
+      },
+      "entropy": 5.3767,
+      "raw_sha256": "e85a5084a4d24aad0afa05ee18e1e42dc5e94d1b359e4c30a13bc8984c8a67b9",
+      "raw_off_end_hex": "0xe2600"
+    },
+    {
+      "name": ".data",
+      "name_raw_hex": "2e64617461000000",
+      "header_file_off": "0x258",
+      "rva": {
+        "hex": "0xe4000",
+        "int": 933888
+      },
+      "vsize": {
+        "hex": "0x129bb4",
+        "int": 1219508
+      },
+      "raw_off": {
+        "hex": "0xe2600",
+        "int": 927232
+      },
+      "raw_size": {
+        "hex": "0x1a000",
+        "int": 106496
+      },
+      "chars": {
+        "value": "0xc8000040",
+        "flags": [
+          "IMAGE_SCN_CNT_INITIALIZED_DATA",
+          "IMAGE_SCN_MEM_NOT_PAGED",
+          "IMAGE_SCN_MEM_READ",
+          "IMAGE_SCN_MEM_WRITE"
+        ]
+      },
+      "entropy": 1.6196,
+      "raw_sha256": "122a601435a2cf1622f7d136f61b86580e60880ae946b5ea067b578134123e34",
+      "raw_off_end_hex": "0xfc600"
+    },
+    {
+      "name": ".pdata",
+      "name_raw_hex": "2e70646174610000",
+      "header_file_off": "0x280",
+      "rva": {
+        "hex": "0x20e000",
+        "int": 2154496
+      },
+      "vsize": {
+        "hex": "0x6810",
+        "int": 26640
+      },
+      "raw_off": {
+        "hex": "0xfc600",
+        "int": 1033728
+      },
+      "raw_size": {
+        "hex": "0x6a00",
+        "int": 27136
+      },
+      "chars": {
+        "value": "0x48000040",
+        "flags": [
+          "IMAGE_SCN_CNT_INITIALIZED_DATA",
+          "IMAGE_SCN_MEM_NOT_PAGED",
+          "IMAGE_SCN_MEM_READ"
+        ]
+      },
+      "entropy": 5.8366,
+      "raw_sha256": "7c023a5cb52cff1b88409e0442a8043eb7d112c3335bbfb5a48cdaf801003183",
+      "raw_off_end_hex": "0x103000"
+    },
+    {
+      "name": "PAGE",
+      "name_raw_hex": "5041474500000000",
+      "header_file_off": "0x2a8",
+      "rva": {
+        "hex": "0x215000",
+        "int": 2183168
+      },
+      "vsize": {
+        "hex": "0xec0",
+        "int": 3776
+      },
+      "raw_off": {
+        "hex": "0x103000",
+        "int": 1060864
+      },
+      "raw_size": {
+        "hex": "0x1000",
+        "int": 4096
+      },
+      "chars": {
+        "value": "0x60000020",
+        "flags": [
+          "IMAGE_SCN_CNT_CODE",
+          "IMAGE_SCN_MEM_EXECUTE",
+          "IMAGE_SCN_MEM_READ"
+        ]
+      },
+      "entropy": 6.158,
+      "raw_sha256": "6d9e70c27ec730a143c82105c9896b3d7429264e3f1ee988461fe1cc94672644",
+      "raw_off_end_hex": "0x104000"
+    },
+    {
+      "name": "INIT",
+      "name_raw_hex": "494e495400000000",
+      "header_file_off": "0x2d0",
+      "rva": {
+        "hex": "0x216000",
+        "int": 2187264
+      },
+      "vsize": {
+        "hex": "0xd5a",
+        "int": 3418
+      },
+      "raw_off": {
+        "hex": "0x104000",
+        "int": 1064960
+      },
+      "raw_size": {
+        "hex": "0xe00",
+        "int": 3584
+      },
+      "chars": {
+        "value": "0x62000020",
+        "flags": [
+          "IMAGE_SCN_CNT_CODE",
+          "IMAGE_SCN_MEM_DISCARDABLE",
+          "IMAGE_SCN_MEM_EXECUTE",
+          "IMAGE_SCN_MEM_READ"
+        ]
+      },
+      "entropy": 5.1862,
+      "raw_sha256": "ede102ded0c936547f6f1078672881690b46ad14d8753bcd0e8be174b4ade5b5",
+      "raw_off_end_hex": "0x104e00"
+    },
+    {
+      "name": ".reloc",
+      "name_raw_hex": "2e72656c6f630000",
+      "header_file_off": "0x2f8",
+      "rva": {
+        "hex": "0x217000",
+        "int": 2191360
+      },
+      "vsize": {
+        "hex": "0x1034",
+        "int": 4148
+      },
+      "raw_off": {
+        "hex": "0x104e00",
+        "int": 1068544
+      },
+      "raw_size": {
+        "hex": "0x1200",
+        "int": 4608
+      },
+      "chars": {
+        "value": "0x42000040",
+        "flags": [
+          "IMAGE_SCN_CNT_INITIALIZED_DATA",
+          "IMAGE_SCN_MEM_DISCARDABLE",
+          "IMAGE_SCN_MEM_READ"
+        ]
+      },
+      "entropy": 5.336,
+      "raw_sha256": "2562663349421fc7d24406556663d7652c7c2d6b34ca959a043c1751fc6ce2bf",
+      "raw_off_end_hex": "0x106000"
+    }
+  ],
+  "imports": [
+    {
+      "dll": "NDIS.SYS",
+      "descriptor_file_off": "0x104130",
+      "funcs": [
+        "NdisSetEvent",
+        "NdisResetEvent",
+        "NdisWaitEvent",
+        "NdisReadConfiguration",
+        "NdisCloseConfiguration",
+        "NdisOpenConfigurationEx",
+        "NdisFreeNetBufferList",
+        "NdisAllocateNetBufferAndNetBufferList",
+        "NdisAllocateMdl",
+        "NdisFreeMdl",
+        "NdisWriteConfiguration",
+        "NdisMIndicateStatusEx",
+        "NdisGetVersion",
+        "NdisMDeregisterWdiMiniportDriver",
+        "NdisFreeMemory",
+        "NdisInitializeEvent",
+        "NdisAllocateTimerObject",
+        "NdisSetTimerObject",
+        "NdisCancelTimerObject",
+        "NdisFreeTimerObject",
+        "NdisMSleep",
+        "NdisAllocateIoWorkItem",
+        "NdisQueueIoWorkItem",
+        "NdisFreeIoWorkItem",
+        "NdisMOidRequestComplete",
+        "NdisMRegisterWdiMiniportDriver",
+        "NdisAllocateNetBufferListPool",
+        "NdisFreeNetBufferListPool",
+        "NdisMIndicateReceiveNetBufferLists",
+        "NdisAllocateMemoryWithTag",
+        "NdisAllocateMemoryWithTagPriority",
+        "NdisMGetDeviceProperty"
+      ],
+      "funcs_detail": [
+        {
+          "name": "NdisSetEvent",
+          "ordinal": null,
+          "hint_name_rva": "0xd3010",
+          "iat_va": "0x1400d3010"
+        },
+        {
+          "name": "NdisResetEvent",
+          "ordinal": null,
+          "hint_name_rva": "0xd3018",
+          "iat_va": "0x1400d3018"
+        },
+        {
+          "name": "NdisWaitEvent",
+          "ordinal": null,
+          "hint_name_rva": "0xd3020",
+          "iat_va": "0x1400d3020"
+        },
+        {
+          "name": "NdisReadConfiguration",
+          "ordinal": null,
+          "hint_name_rva": "0xd3028",
+          "iat_va": "0x1400d3028"
+        },
+        {
+          "name": "NdisCloseConfiguration",
+          "ordinal": null,
+          "hint_name_rva": "0xd3030",
+          "iat_va": "0x1400d3030"
+        },
+        {
+          "name": "NdisOpenConfigurationEx",
+          "ordinal": null,
+          "hint_name_rva": "0xd3038",
+          "iat_va": "0x1400d3038"
+        },
+        {
+          "name": "NdisFreeNetBufferList",
+          "ordinal": null,
+          "hint_name_rva": "0xd3040",
+          "iat_va": "0x1400d3040"
+        },
+        {
+          "name": "NdisAllocateNetBufferAndNetBufferList",
+          "ordinal": null,
+          "hint_name_rva": "0xd3048",
+          "iat_va": "0x1400d3048"
+        },
+        {
+          "name": "NdisAllocateMdl",
+          "ordinal": null,
+          "hint_name_rva": "0xd3050",
+          "iat_va": "0x1400d3050"
+        },
+        {
+          "name": "NdisFreeMdl",
+          "ordinal": null,
+          "hint_name_rva": "0xd3058",
+          "iat_va": "0x1400d3058"
+        },
+        {
+          "name": "NdisWriteConfiguration",
+          "ordinal": null,
+          "hint_name_rva": "0xd3060",
+          "iat_va": "0x1400d3060"
+        },
+        {
+          "name": "NdisMIndicateStatusEx",
+          "ordinal": null,
+          "hint_name_rva": "0xd3068",
+          "iat_va": "0x1400d3068"
+        },
+        {
+          "name": "NdisGetVersion",
+          "ordinal": null,
+          "hint_name_rva": "0xd3070",
+          "iat_va": "0x1400d3070"
+        },
+        {
+          "name": "NdisMDeregisterWdiMiniportDriver",
+          "ordinal": null,
+          "hint_name_rva": "0xd3078",
+          "iat_va": "0x1400d3078"
+        },
+        {
+          "name": "NdisFreeMemory",
+          "ordinal": null,
+          "hint_name_rva": "0xd3080",
+          "iat_va": "0x1400d3080"
+        },
+        {
+          "name": "NdisInitializeEvent",
+          "ordinal": null,
+          "hint_name_rva": "0xd3088",
+          "iat_va": "0x1400d3088"
+        },
+        {
+          "name": "NdisAllocateTimerObject",
+          "ordinal": null,
+          "hint_name_rva": "0xd3090",
+          "iat_va": "0x1400d3090"
+        },
+        {
+          "name": "NdisSetTimerObject",
+          "ordinal": null,
+          "hint_name_rva": "0xd3098",
+          "iat_va": "0x1400d3098"
+        },
+        {
+          "name": "NdisCancelTimerObject",
+          "ordinal": null,
+          "hint_name_rva": "0xd30a0",
+          "iat_va": "0x1400d30a0"
+        },
+        {
+          "name": "NdisFreeTimerObject",
+          "ordinal": null,
+          "hint_name_rva": "0xd30a8",
+          "iat_va": "0x1400d30a8"
+        },
+        {
+          "name": "NdisMSleep",
+          "ordinal": null,
+          "hint_name_rva": "0xd30b0",
+          "iat_va": "0x1400d30b0"
+        },
+        {
+          "name": "NdisAllocateIoWorkItem",
+          "ordinal": null,
+          "hint_name_rva": "0xd30b8",
+          "iat_va": "0x1400d30b8"
+        },
+        {
+          "name": "NdisQueueIoWorkItem",
+          "ordinal": null,
+          "hint_name_rva": "0xd30c0",
+          "iat_va": "0x1400d30c0"
+        },
+        {
+          "name": "NdisFreeIoWorkItem",
+          "ordinal": null,
+          "hint_name_rva": "0xd30c8",
+          "iat_va": "0x1400d30c8"
+        },
+        {
+          "name": "NdisMOidRequestComplete",
+          "ordinal": null,
+          "hint_name_rva": "0xd30d0",
+          "iat_va": "0x1400d30d0"
+        },
+        {
+          "name": "NdisMRegisterWdiMiniportDriver",
+          "ordinal": null,
+          "hint_name_rva": "0xd30d8",
+          "iat_va": "0x1400d30d8"
+        },
+        {
+          "name": "NdisAllocateNetBufferListPool",
+          "ordinal": null,
+          "hint_name_rva": "0xd30e0",
+          "iat_va": "0x1400d30e0"
+        },
+        {
+          "name": "NdisFreeNetBufferListPool",
+          "ordinal": null,
+          "hint_name_rva": "0xd30e8",
+          "iat_va": "0x1400d30e8"
+        },
+        {
+          "name": "NdisMIndicateReceiveNetBufferLists",
+          "ordinal": null,
+          "hint_name_rva": "0xd30f0",
+          "iat_va": "0x1400d30f0"
+        },
+        {
+          "name": "NdisAllocateMemoryWithTag",
+          "ordinal": null,
+          "hint_name_rva": "0xd30f8",
+          "iat_va": "0x1400d30f8"
+        },
+        {
+          "name": "NdisAllocateMemoryWithTagPriority",
+          "ordinal": null,
+          "hint_name_rva": "0xd3100",
+          "iat_va": "0x1400d3100"
+        },
+        {
+          "name": "NdisMGetDeviceProperty",
+          "ordinal": null,
+          "hint_name_rva": "0xd3108",
+          "iat_va": "0x1400d3108"
+        }
+      ],
+      "count": 32
+    },
+    {
+      "dll": "ntoskrnl.exe",
+      "descriptor_file_off": "0x104144",
+      "funcs": [
+        "ExFreePool",
+        "MmMapLockedPagesSpecifyCache",
+        "RtlTimeToTimeFields",
+        "KeQueryTimeIncrement",
+        "ExSystemTimeToLocalTime",
+        "RtlRandomEx",
+        "RtlInitAnsiString",
+        "RtlInitUnicodeString",
+        "IoGetDeviceProperty",
+        "RtlFreeUnicodeString",
+        "ZwCreateFile",
+        "ZwOpenFile",
+        "ZwQueryInformationFile",
+        "ZwReadFile",
+        "ZwWriteFile",
+        "ZwClose",
+        "KeDelayExecutionThread",
+        "KeInitializeEvent",
+        "KeSetEvent",
+        "ExAllocatePoolWithTag",
+        "ExFreePoolWithTag",
+        "ExpInterlockedPushEntrySList",
+        "MmBuildMdlForNonPagedPool",
+        "PsCreateSystemThread",
+        "PsTerminateSystemThread",
+        "IoAllocateIrp",
+        "IoAllocateMdl",
+        "IoFreeIrp",
+        "IoFreeMdl",
+        "IoReuseIrp",
+        "ObReferenceObjectByHandle",
+        "ObfDereferenceObject",
+        "KeInitializeDpc",
+        "KeInitializeTimer",
+        "KeCancelTimer",
+        "KeReadStateTimer",
+        "KeSetTimer",
+        "KeFlushQueuedDpcs",
+        "KeClearEvent",
+        "KeInitializeSemaphore",
+        "KeReleaseSemaphore",
+        "KeSetPriorityThread",
+        "KeLowerIrql",
+        "KfRaiseIrql",
+        "RtlCopyUnicodeString",
+        "DbgPrintEx",
+        "RtlUnicodeToMultiByteN",
+        "RtlAnsiCharToUnicodeChar",
+        "MmBadPointer",
+        "RtlAssert",
+        "KeReleaseSpinLock",
+        "KeAcquireSpinLockRaiseToDpc",
+        "KeInitializeSpinLock",
+        "KeWaitForSingleObject",
+        "KeReleaseMutex",
+        "KeInitializeMutex",
+        "DbgPrint",
+        "RtlAnsiStringToUnicodeString"
+      ],
+      "funcs_detail": [
+        {
+          "name": "ExFreePool",
+          "ordinal": null,
+          "hint_name_rva": "0xd3158",
+          "iat_va": "0x1400d3158"
+        },
+        {
+          "name": "MmMapLockedPagesSpecifyCache",
+          "ordinal": null,
+          "hint_name_rva": "0xd3160",
+          "iat_va": "0x1400d3160"
+        },
+        {
+          "name": "RtlTimeToTimeFields",
+          "ordinal": null,
+          "hint_name_rva": "0xd3168",
+          "iat_va": "0x1400d3168"
+        },
+        {
+          "name": "KeQueryTimeIncrement",
+          "ordinal": null,
+          "hint_name_rva": "0xd3170",
+          "iat_va": "0x1400d3170"
+        },
+        {
+          "name": "ExSystemTimeToLocalTime",
+          "ordinal": null,
+          "hint_name_rva": "0xd3178",
+          "iat_va": "0x1400d3178"
+        },
+        {
+          "name": "RtlRandomEx",
+          "ordinal": null,
+          "hint_name_rva": "0xd3180",
+          "iat_va": "0x1400d3180"
+        },
+        {
+          "name": "RtlInitAnsiString",
+          "ordinal": null,
+          "hint_name_rva": "0xd3188",
+          "iat_va": "0x1400d3188"
+        },
+        {
+          "name": "RtlInitUnicodeString",
+          "ordinal": null,
+          "hint_name_rva": "0xd3190",
+          "iat_va": "0x1400d3190"
+        },
+        {
+          "name": "IoGetDeviceProperty",
+          "ordinal": null,
+          "hint_name_rva": "0xd3198",
+          "iat_va": "0x1400d3198"
+        },
+        {
+          "name": "RtlFreeUnicodeString",
+          "ordinal": null,
+          "hint_name_rva": "0xd31a0",
+          "iat_va": "0x1400d31a0"
+        },
+        {
+          "name": "ZwCreateFile",
+          "ordinal": null,
+          "hint_name_rva": "0xd31a8",
+          "iat_va": "0x1400d31a8"
+        },
+        {
+          "name": "ZwOpenFile",
+          "ordinal": null,
+          "hint_name_rva": "0xd31b0",
+          "iat_va": "0x1400d31b0"
+        },
+        {
+          "name": "ZwQueryInformationFile",
+          "ordinal": null,
+          "hint_name_rva": "0xd31b8",
+          "iat_va": "0x1400d31b8"
+        },
+        {
+          "name": "ZwReadFile",
+          "ordinal": null,
+          "hint_name_rva": "0xd31c0",
+          "iat_va": "0x1400d31c0"
+        },
+        {
+          "name": "ZwWriteFile",
+          "ordinal": null,
+          "hint_name_rva": "0xd31c8",
+          "iat_va": "0x1400d31c8"
+        },
+        {
+          "name": "ZwClose",
+          "ordinal": null,
+          "hint_name_rva": "0xd31d0",
+          "iat_va": "0x1400d31d0"
+        },
+        {
+          "name": "KeDelayExecutionThread",
+          "ordinal": null,
+          "hint_name_rva": "0xd31d8",
+          "iat_va": "0x1400d31d8"
+        },
+        {
+          "name": "KeInitializeEvent",
+          "ordinal": null,
+          "hint_name_rva": "0xd31e0",
+          "iat_va": "0x1400d31e0"
+        },
+        {
+          "name": "KeSetEvent",
+          "ordinal": null,
+          "hint_name_rva": "0xd31e8",
+          "iat_va": "0x1400d31e8"
+        },
+        {
+          "name": "ExAllocatePoolWithTag",
+          "ordinal": null,
+          "hint_name_rva": "0xd31f0",
+          "iat_va": "0x1400d31f0"
+        },
+        {
+          "name": "ExFreePoolWithTag",
+          "ordinal": null,
+          "hint_name_rva": "0xd31f8",
+          "iat_va": "0x1400d31f8"
+        },
+        {
+          "name": "ExpInterlockedPushEntrySList",
+          "ordinal": null,
+          "hint_name_rva": "0xd3200",
+          "iat_va": "0x1400d3200"
+        },
+        {
+          "name": "MmBuildMdlForNonPagedPool",
+          "ordinal": null,
+          "hint_name_rva": "0xd3208",
+          "iat_va": "0x1400d3208"
+        },
+        {
+          "name": "PsCreateSystemThread",
+          "ordinal": null,
+          "hint_name_rva": "0xd3210",
+          "iat_va": "0x1400d3210"
+        },
+        {
+          "name": "PsTerminateSystemThread",
+          "ordinal": null,
+          "hint_name_rva": "0xd3218",
+          "iat_va": "0x1400d3218"
+        },
+        {
+          "name": "IoAllocateIrp",
+          "ordinal": null,
+          "hint_name_rva": "0xd3220",
+          "iat_va": "0x1400d3220"
+        },
+        {
+          "name": "IoAllocateMdl",
+          "ordinal": null,
+          "hint_name_rva": "0xd3228",
+          "iat_va": "0x1400d3228"
+        },
+        {
+          "name": "IoFreeIrp",
+          "ordinal": null,
+          "hint_name_rva": "0xd3230",
+          "iat_va": "0x1400d3230"
+        },
+        {
+          "name": "IoFreeMdl",
+          "ordinal": null,
+          "hint_name_rva": "0xd3238",
+          "iat_va": "0x1400d3238"
+        },
+        {
+          "name": "IoReuseIrp",
+          "ordinal": null,
+          "hint_name_rva": "0xd3240",
+          "iat_va": "0x1400d3240"
+        },
+        {
+          "name": "ObReferenceObjectByHandle",
+          "ordinal": null,
+          "hint_name_rva": "0xd3248",
+          "iat_va": "0x1400d3248"
+        },
+        {
+          "name": "ObfDereferenceObject",
+          "ordinal": null,
+          "hint_name_rva": "0xd3250",
+          "iat_va": "0x1400d3250"
+        },
+        {
+          "name": "KeInitializeDpc",
+          "ordinal": null,
+          "hint_name_rva": "0xd3258",
+          "iat_va": "0x1400d3258"
+        },
+        {
+          "name": "KeInitializeTimer",
+          "ordinal": null,
+          "hint_name_rva": "0xd3260",
+          "iat_va": "0x1400d3260"
+        },
+        {
+          "name": "KeCancelTimer",
+          "ordinal": null,
+          "hint_name_rva": "0xd3268",
+          "iat_va": "0x1400d3268"
+        },
+        {
+          "name": "KeReadStateTimer",
+          "ordinal": null,
+          "hint_name_rva": "0xd3270",
+          "iat_va": "0x1400d3270"
+        },
+        {
+          "name": "KeSetTimer",
+          "ordinal": null,
+          "hint_name_rva": "0xd3278",
+          "iat_va": "0x1400d3278"
+        },
+        {
+          "name": "KeFlushQueuedDpcs",
+          "ordinal": null,
+          "hint_name_rva": "0xd3280",
+          "iat_va": "0x1400d3280"
+        },
+        {
+          "name": "KeClearEvent",
+          "ordinal": null,
+          "hint_name_rva": "0xd3288",
+          "iat_va": "0x1400d3288"
+        },
+        {
+          "name": "KeInitializeSemaphore",
+          "ordinal": null,
+          "hint_name_rva": "0xd3290",
+          "iat_va": "0x1400d3290"
+        },
+        {
+          "name": "KeReleaseSemaphore",
+          "ordinal": null,
+          "hint_name_rva": "0xd3298",
+          "iat_va": "0x1400d3298"
+        },
+        {
+          "name": "KeSetPriorityThread",
+          "ordinal": null,
+          "hint_name_rva": "0xd32a0",
+          "iat_va": "0x1400d32a0"
+        },
+        {
+          "name": "KeLowerIrql",
+          "ordinal": null,
+          "hint_name_rva": "0xd32a8",
+          "iat_va": "0x1400d32a8"
+        },
+        {
+          "name": "KfRaiseIrql",
+          "ordinal": null,
+          "hint_name_rva": "0xd32b0",
+          "iat_va": "0x1400d32b0"
+        },
+        {
+          "name": "RtlCopyUnicodeString",
+          "ordinal": null,
+          "hint_name_rva": "0xd32b8",
+          "iat_va": "0x1400d32b8"
+        },
+        {
+          "name": "DbgPrintEx",
+          "ordinal": null,
+          "hint_name_rva": "0xd32c0",
+          "iat_va": "0x1400d32c0"
+        },
+        {
+          "name": "RtlUnicodeToMultiByteN",
+          "ordinal": null,
+          "hint_name_rva": "0xd32c8",
+          "iat_va": "0x1400d32c8"
+        },
+        {
+          "name": "RtlAnsiCharToUnicodeChar",
+          "ordinal": null,
+          "hint_name_rva": "0xd32d0",
+          "iat_va": "0x1400d32d0"
+        },
+        {
+          "name": "MmBadPointer",
+          "ordinal": null,
+          "hint_name_rva": "0xd32d8",
+          "iat_va": "0x1400d32d8"
+        },
+        {
+          "name": "RtlAssert",
+          "ordinal": null,
+          "hint_name_rva": "0xd32e0",
+          "iat_va": "0x1400d32e0"
+        },
+        {
+          "name": "KeReleaseSpinLock",
+          "ordinal": null,
+          "hint_name_rva": "0xd32e8",
+          "iat_va": "0x1400d32e8"
+        },
+        {
+          "name": "KeAcquireSpinLockRaiseToDpc",
+          "ordinal": null,
+          "hint_name_rva": "0xd32f0",
+          "iat_va": "0x1400d32f0"
+        },
+        {
+          "name": "KeInitializeSpinLock",
+          "ordinal": null,
+          "hint_name_rva": "0xd32f8",
+          "iat_va": "0x1400d32f8"
+        },
+        {
+          "name": "KeWaitForSingleObject",
+          "ordinal": null,
+          "hint_name_rva": "0xd3300",
+          "iat_va": "0x1400d3300"
+        },
+        {
+          "name": "KeReleaseMutex",
+          "ordinal": null,
+          "hint_name_rva": "0xd3308",
+          "iat_va": "0x1400d3308"
+        },
+        {
+          "name": "KeInitializeMutex",
+          "ordinal": null,
+          "hint_name_rva": "0xd3310",
+          "iat_va": "0x1400d3310"
+        },
+        {
+          "name": "DbgPrint",
+          "ordinal": null,
+          "hint_name_rva": "0xd3318",
+          "iat_va": "0x1400d3318"
+        },
+        {
+          "name": "RtlAnsiStringToUnicodeString",
+          "ordinal": null,
+          "hint_name_rva": "0xd3320",
+          "iat_va": "0x1400d3320"
+        }
+      ],
+      "count": 58
+    },
+    {
+      "dll": "NETIO.SYS",
+      "descriptor_file_off": "0x104158",
+      "funcs": [
+        "WskReleaseProviderNPI",
+        "WskCaptureProviderNPI"
+      ],
+      "funcs_detail": [
+        {
+          "name": "WskReleaseProviderNPI",
+          "ordinal": null,
+          "hint_name_rva": "0xd3118",
+          "iat_va": "0x1400d3118"
+        },
+        {
+          "name": "WskCaptureProviderNPI",
+          "ordinal": null,
+          "hint_name_rva": "0xd3120",
+          "iat_va": "0x1400d3120"
+        }
+      ],
+      "count": 2
+    },
+    {
+      "dll": "HAL.dll",
+      "descriptor_file_off": "0x10416c",
+      "funcs": [
+        "KeStallExecutionProcessor"
+      ],
+      "funcs_detail": [
+        {
+          "name": "KeStallExecutionProcessor",
+          "ordinal": null,
+          "hint_name_rva": "0xd3000",
+          "iat_va": "0x1400d3000"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "dll": "WDFLDR.SYS",
+      "descriptor_file_off": "0x104180",
+      "funcs": [
+        "WdfVersionUnbindClass",
+        "WdfVersionBind",
+        "WdfVersionUnbind",
+        "WdfVersionBindClass"
+      ],
+      "funcs_detail": [
+        {
+          "name": "WdfVersionUnbindClass",
+          "ordinal": null,
+          "hint_name_rva": "0xd3130",
+          "iat_va": "0x1400d3130"
+        },
+        {
+          "name": "WdfVersionBind",
+          "ordinal": null,
+          "hint_name_rva": "0xd3138",
+          "iat_va": "0x1400d3138"
+        },
+        {
+          "name": "WdfVersionUnbind",
+          "ordinal": null,
+          "hint_name_rva": "0xd3140",
+          "iat_va": "0x1400d3140"
+        },
+        {
+          "name": "WdfVersionBindClass",
+          "ordinal": null,
+          "hint_name_rva": "0xd3148",
+          "iat_va": "0x1400d3148"
+        }
+      ],
+      "count": 4
+    }
+  ],
+  "exports": [],
+  "resources": {
+    "present": false,
+    "resource_directory": {
+      "index": 2,
+      "name": "RESOURCE",
+      "rva_or_file_off_hex": "0x0",
+      "size_hex": "0x0",
+      "present": false
+    },
+    "resource_types": [],
+    "directories_parsed": 0,
+    "vs_versioninfo": null,
+    "vs_versioninfo_present": false,
+    "vs_versioninfo_parser_selftest_on_synthetic_blob": {
+      "passed": true,
+      "synthetic_blob_size": 320
+    },
+    "string_probe_for_version_info_keys": {
+      "VS_VERSION_INFO": {
+        "ascii_count": 0,
+        "utf16le_count": 0,
+        "ascii_hits": [],
+        "utf16le_hits": []
+      },
+      "StringFileInfo": {
+        "ascii_count": 0,
+        "utf16le_count": 0,
+        "ascii_hits": [],
+        "utf16le_hits": []
+      },
+      "VarFileInfo": {
+        "ascii_count": 0,
+        "utf16le_count": 0,
+        "ascii_hits": [],
+        "utf16le_hits": []
+      },
+      "FileVersion": {
+        "ascii_count": 0,
+        "utf16le_count": 0,
+        "ascii_hits": [],
+        "utf16le_hits": []
+      },
+      "ProductVersion": {
+        "ascii_count": 0,
+        "utf16le_count": 0,
+        "ascii_hits": [],
+        "utf16le_hits": []
+      },
+      "CompanyName": {
+        "ascii_count": 0,
+        "utf16le_count": 0,
+        "ascii_hits": [],
+        "utf16le_hits": []
+      },
+      "OriginalFilename": {
+        "ascii_count": 0,
+        "utf16le_count": 0,
+        "ascii_hits": [],
+        "utf16le_hits": []
+      },
+      "FileDescription": {
+        "ascii_count": 0,
+        "utf16le_count": 0,
+        "ascii_hits": [],
+        "utf16le_hits": []
+      },
+      "InternalName": {
+        "ascii_count": 0,
+        "utf16le_count": 0,
+        "ascii_hits": [],
+        "utf16le_hits": []
+      },
+      "LegalCopyright": {
+        "ascii_count": 0,
+        "utf16le_count": 0,
+        "ascii_hits": [],
+        "utf16le_hits": []
+      },
+      "ProductName": {
+        "ascii_count": 0,
+        "utf16le_count": 0,
+        "ascii_hits": [],
+        "utf16le_hits": []
+      },
+      "Translation": {
+        "ascii_count": 0,
+        "utf16le_count": 0,
+        "ascii_hits": [],
+        "utf16le_hits": []
+      }
+    },
+    "note": "DataDirectory[RESOURCE] is RVA=0,size=0 and PE has no .rsrc section; the raw-byte probe below is the negative evidence that no VS_VERSIONINFO StringFileInfo exists anywhere in the file."
+  },
+  "debug_dir": {
+    "directory_rva_hex": "0xdf1a0",
+    "directory_size_hex": "0x38",
+    "directory_file_off_hex": "0xdd7a0",
+    "entry_size_hex": "0x1c",
+    "entries": [
+      {
+        "index": 0,
+        "characteristics_hex": "0x0",
+        "timestamp": {
+          "raw_hex": "0x6a2acc01",
+          "raw_int": 1781189633,
+          "iso_utc": "2026-06-11T14:53:53Z"
+        },
+        "major_version": 0,
+        "minor_version": 0,
+        "type": {
+          "value": 2,
+          "name": "CODEVIEW"
+        },
+        "size_of_data": {
+          "hex": "0x9d",
+          "int": 157
+        },
+        "address_of_raw_data": {
+          "rva_hex": "0xdf474",
+          "rva": 914548
+        },
+        "pointer_to_raw_data": {
+          "hex": "0xdda74",
+          "int": 907892
+        },
+        "raw_sha256": "98350bc621d9a6b4e4217b815d1cb7e1153d68c507f4f835e663bb24e0f5fece",
+        "cv_signature_hex": "52534453",
+        "codeview": {
+          "signature": "RSDS",
+          "signature_ascii": "RSDS",
+          "signature_offset": "0xdda74",
+          "guid": "f3bb434fb715274ba1bdf381bd61fcd0",
+          "guid_braced": "{4F43BBF3-15B7-4B27-A1BD-F381BD61FCD0}",
+          "age": 1,
+          "pdb_path": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\usbwifi_ndis650\\x64\\Release\\usbwifi_ndis650.pdb",
+          "pdb_path_encoding": "ansi-null-terminated",
+          "pdb_path_offset": "0xdda8c",
+          "pdb_path_len_bytes": 132,
+          "pdb_path_nul_offset": "0xddb10",
+          "cv_blob_size": 157,
+          "cv_blob_consistency": "24 + path_bytes + 1 == SizeOfData"
+        }
+      },
+      {
+        "index": 1,
+        "characteristics_hex": "0x0",
+        "timestamp": {
+          "raw_hex": "0x6a2acc01",
+          "raw_int": 1781189633,
+          "iso_utc": "2026-06-11T14:53:53Z"
+        },
+        "major_version": 0,
+        "minor_version": 0,
+        "type": {
+          "value": 13,
+          "name": "POGO"
+        },
+        "size_of_data": {
+          "hex": "0x218",
+          "int": 536
+        },
+        "address_of_raw_data": {
+          "rva_hex": "0xdf514",
+          "rva": 914708
+        },
+        "pointer_to_raw_data": {
+          "hex": "0xddb14",
+          "int": 908052
+        },
+        "raw_sha256": "718f0ee46200f69b302b054ccaf75fcb8bfffec47cf548a28a3ce34bed58fb3b",
+        "cv_signature_hex": "00000000",
+        "pogo": {
+          "preamble_dword": 0,
+          "entry_count": 27,
+          "entries": [
+            {
+              "rva": "0x1000",
+              "size": "0xa6ff0",
+              "name": ".text$mn",
+              "record_offset": "0x4",
+              "name_offset": "0xc"
+            },
+            {
+              "rva": "0xa7ff0",
+              "size": "0xd0",
+              "name": ".text$mn$00",
+              "record_offset": "0x18",
+              "name_offset": "0x20"
+            },
+            {
+              "rva": "0xa80c0",
+              "size": "0x3b0",
+              "name": ".text$mn$21",
+              "record_offset": "0x2c",
+              "name_offset": "0x34"
+            },
+            {
+              "rva": "0xa8470",
+              "size": "0x29d61",
+              "name": ".text$s",
+              "record_offset": "0x40",
+              "name_offset": "0x48"
+            },
+            {
+              "rva": "0xd3000",
+              "size": "0x330",
+              "name": ".idata$5",
+              "record_offset": "0x50",
+              "name_offset": "0x58"
+            },
+            {
+              "rva": "0xd3330",
+              "size": "0x10",
+              "name": ".00cfg",
+              "record_offset": "0x64",
+              "name_offset": "0x6c"
+            },
+            {
+              "rva": "0xd3340",
+              "size": "0xb10",
+              "name": ".gfids",
+              "record_offset": "0x74",
+              "name_offset": "0x7c"
+            },
+            {
+              "rva": "0xd3e50",
+              "size": "0xb4a8",
+              "name": ".rdata",
+              "record_offset": "0x84",
+              "name_offset": "0x8c"
+            },
+            {
+              "rva": "0xdf2f8",
+              "size": "0x17c",
+              "name": ".rdata$.text",
+              "record_offset": "0x94",
+              "name_offset": "0x9c"
+            },
+            {
+              "rva": "0xdf474",
+              "size": "0x2bc",
+              "name": ".rdata$zzzdbg",
+              "record_offset": "0xac",
+              "name_offset": "0xb4"
+            },
+            {
+              "rva": "0xdf730",
+              "size": "0x48bc",
+              "name": ".xdata",
+              "record_offset": "0xc4",
+              "name_offset": "0xcc"
+            },
+            {
+              "rva": "0xe4000",
+              "size": "0x19f10",
+              "name": ".data",
+              "record_offset": "0xd4",
+              "name_offset": "0xdc"
+            },
+            {
+              "rva": "0xfdf10",
+              "size": "0x10",
+              "name": ".kmdfclassbind$a",
+              "record_offset": "0xe4",
+              "name_offset": "0xec"
+            },
+            {
+              "rva": "0xfdf20",
+              "size": "0x8",
+              "name": ".kmdfclassbind$c",
+              "record_offset": "0x100",
+              "name_offset": "0x108"
+            },
+            {
+              "rva": "0xfdf28",
+              "size": "0x8",
+              "name": ".kmdfclassbind$d",
+              "record_offset": "0x11c",
+              "name_offset": "0x124"
+            },
+            {
+              "rva": "0xfdf30",
+              "size": "0x10",
+              "name": ".kmdftypeinit$a",
+              "record_offset": "0x138",
+              "name_offset": "0x140"
+            },
+            {
+              "rva": "0xfdf40",
+              "size": "0x20",
+              "name": ".kmdftypeinit$c",
+              "record_offset": "0x150",
+              "name_offset": "0x158"
+            },
+            {
+              "rva": "0xfdf60",
+              "size": "0x10fc54",
+              "name": ".bss",
+              "record_offset": "0x168",
+              "name_offset": "0x170"
+            },
+            {
+              "rva": "0x20e000",
+              "size": "0x6810",
+              "name": ".pdata",
+              "record_offset": "0x178",
+              "name_offset": "0x180"
+            },
+            {
+              "rva": "0x215000",
+              "size": "0xa60",
+              "name": "PAGE",
+              "record_offset": "0x188",
+              "name_offset": "0x190"
+            },
+            {
+              "rva": "0x215a60",
+              "size": "0x460",
+              "name": "PAGE$s",
+              "record_offset": "0x198",
+              "name_offset": "0x1a0"
+            },
+            {
+              "rva": "0x216000",
+              "size": "0x100",
+              "name": "INIT",
+              "record_offset": "0x1a8",
+              "name_offset": "0x1b0"
+            },
+            {
+              "rva": "0x216100",
+              "size": "0x30",
+              "name": "INIT$s",
+              "record_offset": "0x1b8",
+              "name_offset": "0x1c0"
+            },
+            {
+              "rva": "0x216130",
+              "size": "0x64",
+              "name": ".idata$2",
+              "record_offset": "0x1c8",
+              "name_offset": "0x1d0"
+            },
+            {
+              "rva": "0x216194",
+              "size": "0x14",
+              "name": ".idata$3",
+              "record_offset": "0x1dc",
+              "name_offset": "0x1e4"
+            },
+            {
+              "rva": "0x2161a8",
+              "size": "0x330",
+              "name": ".idata$4",
+              "record_offset": "0x1f0",
+              "name_offset": "0x1f8"
+            },
+            {
+              "rva": "0x2164d8",
+              "size": "0x882",
+              "name": ".idata$6",
+              "record_offset": "0x204",
+              "name_offset": "0x20c"
+            }
+          ],
+          "parse_consumed_bytes": "0x218",
+          "blob_size": "0x218",
+          "fully_consumed": true,
+          "parse_error": null,
+          "chain_gaps": [
+            {
+              "from": ".text$mn",
+              "to": ".text$mn$00",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".text$mn$00",
+              "to": ".text$mn$21",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".text$mn$21",
+              "to": ".text$s",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".text$s",
+              "to": ".idata$5",
+              "gap_hex": "0xe2f"
+            },
+            {
+              "from": ".idata$5",
+              "to": ".00cfg",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".00cfg",
+              "to": ".gfids",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".gfids",
+              "to": ".rdata",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".rdata",
+              "to": ".rdata$.text",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".rdata$.text",
+              "to": ".rdata$zzzdbg",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".rdata$zzzdbg",
+              "to": ".xdata",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".xdata",
+              "to": ".data",
+              "gap_hex": "0x14"
+            },
+            {
+              "from": ".data",
+              "to": ".kmdfclassbind$a",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".kmdfclassbind$a",
+              "to": ".kmdfclassbind$c",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".kmdfclassbind$c",
+              "to": ".kmdfclassbind$d",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".kmdfclassbind$d",
+              "to": ".kmdftypeinit$a",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".kmdftypeinit$a",
+              "to": ".kmdftypeinit$c",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".kmdftypeinit$c",
+              "to": ".bss",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".bss",
+              "to": ".pdata",
+              "gap_hex": "0x44c"
+            },
+            {
+              "from": ".pdata",
+              "to": "PAGE",
+              "gap_hex": "0x7f0"
+            },
+            {
+              "from": "PAGE",
+              "to": "PAGE$s",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": "PAGE$s",
+              "to": "INIT",
+              "gap_hex": "0x140"
+            },
+            {
+              "from": "INIT",
+              "to": "INIT$s",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": "INIT$s",
+              "to": ".idata$2",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".idata$2",
+              "to": ".idata$3",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".idata$3",
+              "to": ".idata$4",
+              "gap_hex": "0x0"
+            },
+            {
+              "from": ".idata$4",
+              "to": ".idata$6",
+              "gap_hex": "0x0"
+            }
+          ],
+          "chain_all_gaps_within_section_alignment": true
+        }
+      }
+    ],
+    "pdb_info": [
+      {
+        "signature": "RSDS",
+        "signature_ascii": "RSDS",
+        "signature_offset": "0xdda74",
+        "guid": "f3bb434fb715274ba1bdf381bd61fcd0",
+        "guid_braced": "{4F43BBF3-15B7-4B27-A1BD-F381BD61FCD0}",
+        "age": 1,
+        "pdb_path": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\usbwifi_ndis650\\x64\\Release\\usbwifi_ndis650.pdb",
+        "pdb_path_encoding": "ansi-null-terminated",
+        "pdb_path_offset": "0xdda8c",
+        "pdb_path_len_bytes": 132,
+        "pdb_path_nul_offset": "0xddb10",
+        "cv_blob_size": 157,
+        "cv_blob_consistency": "24 + path_bytes + 1 == SizeOfData"
+      }
+    ]
+  },
+  "pdb_strings_in_file": [
+    {
+      "file_off": "0xdda8c",
+      "file_off_int": 907916,
+      "matched_at": "0xddb0c",
+      "string": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\os\\windows\\ndis\\ndis650\\usbwifi_ndis650\\x64\\Release\\usbwifi_ndis650.pdb",
+      "encoding": "ascii"
+    }
+  ],
+  "checks": {
+    "sha256_matches_expected": true,
+    "sha256": "b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4",
+    "expected_sha256": "b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4",
+    "entry_rva_in_section": ".text",
+    "entry_rva_file_off": "0xa6f00",
+    "entry_disasm_first_12": [
+      "mov qword ptr [rsp + 8], rbx",
+      "push rdi",
+      "sub rsp, 0x20",
+      "mov rbx, rdx",
+      "mov rdi, rcx",
+      "call 0x1402160d0",
+      "mov rdx, rbx",
+      "mov rcx, rdi",
+      "call 0x1400a7b2c",
+      "mov rbx, qword ptr [rsp + 0x30]",
+      "add rsp, 0x20",
+      "pop rdi"
+    ],
+    "sections_raw_layout_contiguous": true,
+    "debug_dir_raw_ptr_starts_with_RSDS": {
+      "offset": "0xdda74",
+      "bytes4_hex": "52534453",
+      "bytes4_ascii": "RSDS"
+    },
+    "rsds_blob_inside_rdata": [
+      "0xdda74",
+      "0xddb11"
+    ],
+    "certificate_table": {
+      "dir_offset_hex": "0x106000",
+      "dir_size_hex": "0x45e8",
+      "win_cert_dwLength": 17896,
+      "wRevision_hex": "0x200",
+      "wCertificateType_hex": "0x2",
+      "pkcs7_oid_der_hex": "308245d606092a864886f70d010702a0",
+      "file_size_after_cert": "0x10a5e8",
+      "sha256_of_cert_blob": "f2eb1665371af404f90ab6036941a9554379d122bba685c68bea8a4e8036a2bf"
+    },
+    "overlay": {
+      "last_section_raw_end_hex": "0x106000",
+      "file_size": 1091048,
+      "bytes_after_last_section": 17896
+    },
+    "capstone_version": "5.0.7",
+    "pefile_version": "2024.8.26"
+  }
+}

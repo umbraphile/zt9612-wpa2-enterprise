@@ -1,0 +1,27 @@
+
+cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+14008d745: 45 8d 44 24 05              	lea	r8d, [r12 + 0x5]
+14008d74a: 66 89 43 1c                 	mov	word ptr [rbx + 0x1c], ax
+14008d74e: e8 e9 c9 ff ff              	call	0x14008a13c <.text+0x8913c>
+14008d753: c7 43 2c 01 01 01 01        	mov	dword ptr [rbx + 0x2c], 0x1010101
+14008d75a: 45 8d 44 24 15              	lea	r8d, [r12 + 0x15]
+14008d75f: c7 43 30 01 01 01 01        	mov	dword ptr [rbx + 0x30], 0x1010101
+
+cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+14008d82c: 89 b3 b0 00 00 00           	mov	dword ptr [rbx + 0xb0], esi
+14008d832: 44 89 83 c0 00 00 00        	mov	dword ptr [rbx + 0xc0], r8d
+14008d839: 48 89 8b c8 00 00 00        	mov	qword ptr [rbx + 0xc8], rcx
+14008d840: 44 89 83 d8 00 00 00        	mov	dword ptr [rbx + 0xd8], r8d
+14008d847: 44 89 9b f0 00 00 00        	mov	dword ptr [rbx + 0xf0], r11d
+14008d84e: 83 0b 02                    	or	dword ptr [rbx], 0x2
+14008d851: 48 89 93 48 01 00 00        	mov	qword ptr [rbx + 0x148], rdx
+14008d858: 48 8d 97 6e 88 04 00        	lea	rdx, [rdi + 0x4886e]
+14008d85f: 44 89 bb 08 01 00 00        	mov	dword ptr [rbx + 0x108], r15d

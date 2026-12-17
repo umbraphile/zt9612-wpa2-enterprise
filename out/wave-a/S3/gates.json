@@ -1,0 +1,179 @@
+[
+ {
+  "where": "rva 0x8d766 (func 0x8d6a8 +0xbe), file 0x8cb66; data rva 0xfc090 (file 0xfa690), 22 записи x 8 байт",
+  "instr": "14008d766: lea rcx,[rip+0x6e923] # 0x1400fc090 ; 14008d75a: lea r8d,[r12+0x15] (r12d=1 @0x8d714 -> r8d=0x16=22) ; 14008d832: mov dword ptr [rbx+0xc0], r8d ; 14008d839: mov qword ptr [rbx+0xc8], rcx",
+  "condition": "WDI_TLV_UNICAST_ALGORITHM_LIST (вложен в WDI_TLV_STATION_ATTRIBUTES) = 22 пары {u32 auth,u32 cipher}: (1,0),(7,4),(1,1),(2,1),(1,5),(2,5),(1,0x101),(2,0x101),(3,2),(4,2),(6,2),(7,2),(3,4),(4,4),(6,4),(0x80000001,1),(0x80000001,5),(0x80000001,2),(0x80000001,4),(0x80000010,0x80000010),(0x80000011,0x80000010),(9,4). WPA/WPA2-Enterprise (3,2),(6,2),(3,4),(6,4) и WPA3-Personal (9,4) ЕСТЬ; отсутствуют WPA3_ENT_192(8), WPA3_ENT(11), OWE(10) и любые пары с GCMP(8)/GCMP_256(9)/CCMP_256(0xA)/BIP_GMAC_*/BIP_CMAC_256(0xD).",
+  "blocks": [
+   "wpa3_ent"
+  ],
+  "explanation": "Список unicast data-алгоритмов покрывает WPA2-Enterprise (RSNA+CCMP/TKIP), WPA/WPA2-Personal и WPA3-Personal CCMP, но не содержит WPA3-Enterprise (ни 8, ни 11), OWE и 256-битных шифров. Внимание: прежняя версия S3 ошибочно указывала count=6 и отсутствие (6,4) — исправлено (22/22/3).",
+  "dynamic_confirmation": "ПОДТВЕРЖДЕНО wave-b: netsh показывает WPA2-Enterprise TKIP/CCMP, WPA3-Personal CCMP и 6 'Vendor defined' (=пары IHV 0x80000001 и 0x80000010/0x80000011), НЕ показывает WPA3-Enterprise 192-bit, OWE, CCMP-256, GCMP-256, BIP-GMAC-256.",
+  "patch_bytes": null
+ },
+ {
+  "where": "rva 0x8d772 (func 0x8d6a8 +0xca), file 0x8cb72; data rva 0xfc140 (file 0xfa740), 22 записи x 8 байт",
+  "instr": "14008d772: lea rdx,[rip+0x6e9c7] # 0x1400fc140 ; 14008d840: mov dword ptr [rbx+0xd8], r8d (22) ; 14008d7c8: mov qword ptr [rbx+0xe0], rdx",
+  "condition": "WDI_TLV_MULTICAST_DATA_ALGORITHM_LIST = те же 22 пары, что unicast (побайтово идентично 0xfc090)",
+  "blocks": [
+   "wpa3_ent"
+  ],
+  "explanation": "Совпадает с unicast: WPA2-Enterprise есть, WPA3-Enterprise/OWE/256-bit ciphers отсутствуют.",
+  "dynamic_confirmation": "Подтверждено netsh (см. предыдущий gate).",
+  "patch_bytes": null
+ },
+ {
+  "where": "rva 0x8d7ad (func 0x8d6a8 +0x105), file 0x8cbad; data rva 0xfc1f0 (file 0xfa7f0), 3 записи x 8 байт",
+  "instr": "14008d7ad: lea rax,[rip+0x6ea3c] # 0x1400fc1f0 ; 14008d789: lea r11d,[r12+2] (3) ; 14008d847: mov dword ptr [rbx+0xf0], r11d ; 14008d7cf: mov qword ptr [rbx+0xf8], rax",
+  "condition": "WDI_TLV_MULTICAST_MGMT_ALGORITHM_LIST = 3 пары: (7,6) RSNA_PSK+BIP, (6,6) RSNA+BIP, (9,6) WPA3_SAE+BIP",
+  "blocks": [
+   "wpa3_ent"
+  ],
+  "explanation": "RSNA/RSNA_PSK/WPA3_SAE есть только в mgmt-списке с BIP; WPA3_ENT_192(8)/WPA3_ENT(11)/BIP_GMAC_256(0xC) отсутствуют.",
+  "dynamic_confirmation": "netsh не показывает WPA3-Enterprise 192-bit GCMP-256/BIP-GMAC-256 — согласуется.",
+  "patch_bytes": null
+ },
+ {
+  "where": "rva 0x75b97 (func 0x75968 +0x2f), file 0x74f97",
+  "instr": "140075b8f: mov eax,[rbx+0x38] ; 140075b92: test eax,0xfffffff3 ; 140075b97: jne 0x140075cdb ; 140075b9d: cmp eax,0xc ; 140075ba0: je 0x140075cdb",
+  "condition": "В CCMP-ветке (0x75b80 cmp edx,0xfac04) внутренний auth допускается только если (auth & ~0xC)==0 и auth!=0xC, т.е. {0,4,8}; auth=3 (NETWORK_EAP из WDI 6 RSNA / 3 WPA) уходит в reject 0x75cdb.",
+  "blocks": [
+   "wpa2_ent"
+  ],
+  "explanation": "Главный гейт WPA2-Enterprise: 0x75cdb логирует '===> Unknown UnicastAlgorithm = %d' (0xc5da0), обнуляет n_pairwise(S+0x58), n_akm(S+0x70), IE ptr/len(S+0x38/0x40), privacy(S+0x48), затем всё равно вызывает 0x843e8. Патч T1/T2 (см. patch_bytes/patch_targets.json) перенаправляет auth=3 в cave 0xa8086 -> ставит AKM 0xfac01, n_akm=1 -> jump 0x75bb2.",
+  "dynamic_confirmation": "ПОДТВЕРЖДЕНО wave-b: WPA2-Enterprise заявлен (пары (6,2),(6,4)), но живой connect: 8000->11000->~4 c->8002 'Драйвер отключен при согласовании параметров сети', события 11001/11010/12011 не наступают — согласуется с отказом крипто-части до 802.1X.",
+  "patch_bytes": [
+   {
+    "file_off": "0x74f97",
+    "rva": "0x75b97",
+    "orig_hex": "0f853e010000",
+    "new_hex": "0f85e9240300",
+    "len": 6
+   },
+   {
+    "file_off": "0xa7486",
+    "rva": "0xa8086",
+    "orig_hex": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "new_hex": "83f8030f854cdcfcff8a442451f6d819c983e102894dbcc745e401ac0f00c745e001000000e902dbfcff",
+    "len": 42
+   }
+  ]
+ },
+ {
+  "where": "rva 0x75bea/0x75bf7 (func 0x75968), file 0x74fea/0x74ff7 (плюс отсутствие 0xfac01 в 0x756ec/0x75968)",
+  "instr": "140075bea: mov dword ptr [rbp-0x1c],0xfac08 (AKM SAE для auth==4) ; 140075bf7: mov edi,0xfac02 ; 140075c00: mov dword ptr [rbp-0x1c],edi (AKM PSK для auth 0/8) — записи AKM 0xfac01 (802.1X) в 0x75968 НЕТ. Поиск imm 0xfac01 по .text: 13 вхождений, но все вне crypto-setup: 0x77160 и 0x77fe5 (WEP-путь 0x7708c/0x77f58), 0x38492 (инициализация cipher_schemes mac80211), остальные — sub/cmp в разборе cipher suite.",
+  "condition": "AKM-селектор в S+0x74 ([rbp-0x1c]) принимает только 0xfac02 (PSK) или 0xfac08 (SAE); значение 0xfac01 (IEEE80211_AKM_8021X, 00-0f-ac-01) в драйвере нигде не пишется в структуру connect. RSN IE с AKM1 строится в 0x756ec (по байтам, не как selector).",
+  "blocks": [
+   "wpa2_ent"
+  ],
+  "explanation": "Ключевой пробел crypto-setup: даже при прохождении фильтра auth=3 не получит AKM 0x00-0f-ac-01; нужна новая ветка (патч T2 задаёт 0xfac01). Константа 0xfac01 в бинаре есть только как cipher-селектор WEP40/WEP, не как AKM.",
+  "dynamic_confirmation": "Косвенно: WPA2-Enterprise в сетевом списке Windows есть, но connect не доходит до 802.1X (11001/12011 отсутствуют).",
+  "patch_bytes": [
+   {
+    "file_off": "0xa7486",
+    "rva": "0xa8086",
+    "orig_hex": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "new_hex": "83f8030f854cdcfcff8a442451f6d819c983e102894dbcc745e401ac0f00c745e001000000e902dbfcff",
+    "len": 42
+   }
+  ]
+ },
+ {
+  "where": "rva 0x75c7a..0x75cd4 (func 0x75968, TKIP branch), file 0x7507a..0x750d4",
+  "instr": "140075c7a: mov edi,0xfac02 ; 140075c7f: cmp edx,edi ; 140075c81: jne 0x75cd9 ; 140075c8f: and dword ptr [rbp-0x60],0 ; 140075ca7/0x75caa/0x75cad: mov [rbp-0x3c/-0x34/-0x1c],edi (0xfac02 PSK) ; 140075cc1: IE 0xd74e8 (WPA vendor PSK)",
+  "condition": "Для unicast TKIP (0xfac02) проверки auth нет: internal auth=3 (Enterprise) получает AKM 0xfac02 (PSK), auth_type=0 и WPA IE PSK.",
+  "blocks": [
+   "wpa2_ent"
+  ],
+  "explanation": "Enterprise с TKIP молча деградирует до WPA-Personal PSK (802.1X не запустится). Патч T1/T2 этот путь не исправляет (он только для CCMP); для TKIP-Enterprise потребовался бы отдельный патч (AKM 0xfac01 + auth_type=3 + IE AKM1).",
+  "dynamic_confirmation": "wave-b: профиль IKBFU-WiFi = WPA2-Enterprise CCMP (не TKIP); Enterprise-TKIP отдельно не тестировался.",
+  "patch_bytes": null
+ },
+ {
+  "where": "rva 0x75b80 / 0x75c7f / 0x75cd9 (func 0x75968), file 0x74f80 / 0x7507f / 0x750d9",
+  "instr": "140075b80: mov r15d,0xfac04 ; cmp edx,r15d ; jne 0x75c7a ; ... 140075c7f: cmp edx,0xfac02 ; jne 0x75cd9 ; 140075cd9: xor edi,edi -> 0x75cdb reject",
+  "condition": "Обрабатываются только unicast cipher 0xfac04 (CCMP) и 0xfac02 (TKIP); 0xfac08 GCMP, 0xfac09 GCMP_256, 0xfac0a CCMP_256, 0xfac0b..0xfac0d сюда не попадают -> reject 0x75cdb.",
+  "blocks": [
+   "wpa3_ent"
+  ],
+  "explanation": "GCMP/GCMP-256/CCMP-256 (WPA3-Enterprise, WPA3-Enterprise 192-bit) не имеют ветки в connect-трансляции. WPA3-Personal CCMP (0xfac04) этой логикой не блокируется.",
+  "dynamic_confirmation": "netsh: WPA3-Enterprise 192-bit/GCMP-256/CCMP-256 нет — согласуется.",
+  "patch_bytes": null
+ },
+ {
+  "where": "rva 0x77044..0x77072 (функция 0x77044), file 0x76444..0x76472",
+  "instr": "sub edx,1 je 0x77088 (1->0); sub 1 je 0x77081 (2->1); sub 1 je 0x7707a (3->3); sub 1 je 0x77088 (4->0); sub 2 je 0x7707a (6->3); sub 1 je 0x77088 (7->0); sub 1 je 0x77073 (8->4); cmp edx,1 je 0x77073 (9->4); иначе 0x7706c mov [rcx],8 (0,5,10,11,>11 -> 8)",
+  "condition": "Проверено по байтам (83 ea 01 / 83 ea 02 / 83 fa 01 74 07): 1->0, 2->1, 3->3, 4->0, 6->3, 7->0, 8->4, 9->4; 10 (OWE) и 11 (WPA3_ENT) -> 8 (AUTOMATIC), а НЕ 4. Кумулятивная сумма вычитаний = 8; для 10 edx=2 != 1 -> mov 8.",
+  "blocks": [
+   "wpa3_ent"
+  ],
+  "explanation": "WPA3_ENT_192(8) ошибочно трактуется как SAE (4); WPA3_ENT(11) и OWE(10) -> AUTOMATIC(8) и далее в 0x75968 идут PSK-путём (AKM 0xfac02, RSN PSK IE). Исправление ранее заявленного '10->4' — неверно: 10->8.",
+  "dynamic_confirmation": "WPA3-Enterprise/OWE не заявлены в netsh — согласуется.",
+  "patch_bytes": null
+ },
+ {
+  "where": "rva 0x75774..0x757a7 (func 0x756ec), file 0x74b74..0x74ba7; AKM-байт 0x75860..0x75885",
+  "instr": "0x75770 mov r8d,[rbx+0x48]; switch 3->WPA IE AKM1, 4->WPA IE AKM2, 6->RSN IE AKM1, 7->RSN IE AKM2, 8/9->RSN IE AKM2/AKM8; 0x75866 cmp [rbx+0x38],4 -> 8 (SAE); 0x75870 cmp [rbx+0x15c],1 -> cmove AKM=6; иначе 0x757a7 log 0xc5c00 'the auth algo no need fill ie' + 0x757be memset + 0x757c3 jmp 0x758c6 (early exit)",
+  "condition": "Для сырых WDI auth 0,1,2,5,10(OWE),11(WPA3_ENT) IE не строится; поддержаны 3,4,6,7,8,9. Для raw 3/6 AKM=1 (или 6 при MFP=1) — 802.1X IE есть.",
+  "blocks": [
+   "wpa3_ent"
+  ],
+  "explanation": "Enterprise IE-логика присутствует (raw 3/6), но WPA3_ENT(11)/OWE(10) IE не получают, а 8/9 дают AKM 8 (SAE), не 192-bit AKM.",
+  "dynamic_confirmation": "WPA3-Enterprise/OWE не в netsh.",
+  "patch_bytes": null
+ },
+ {
+  "where": "rva 0x77198..0x771bf (func 0x77168, вызывается из 0x8eb30 @0x8f6d2), file 0x76598..0x765bf",
+  "instr": "sub r10d,1 je 0x771c1 (1 WEP40); sub 1 je 0x77268 (2 TKIP); sub 2 je 0x77243 (4 CCMP); sub 1 je 0x771c1 (5 WEP104); cmp r10d,0xfc jne 0x771e1 (0x101 WEP); иначе 0x771e1 xor eax,eax",
+  "condition": "В switch по cipherAlgo только 1,2,4,5,0x101; значения 6(BIP),8(GCMP),9(GCMP_256),0xA(CCMP_256),0xB(BIP_GMAC_128),0xC(BIP_GMAC_256),0xD(BIP_CMAC_256) пропускаются без установки ключа, возврат 0.",
+  "blocks": [
+   "wpa3_ent"
+  ],
+  "explanation": "WPA3-шифры не устанавливаются (молча). Для WPA3-Enterprise 192-bit нужны GCMP-256(9) и BIP-GMAC-256(0xC). WPA2-Ent/SAE CCMP (algo 4 -> 0x77e40, лог 0xc6530) — рабочий путь.",
+  "dynamic_confirmation": "netsh: 256-bit ciphers отсутствуют.",
+  "patch_bytes": null
+ },
+ {
+  "where": "rva 0x8eb30..0x8f8da (handler OID_WDI_SET_ADD_CIPHER_KEYS), file 0x8df30..",
+  "instr": "0x8eb60 mov r15,[rdx+0x190]; 0x8f6d2 call 0x77168; маска ключевых TLV тестирует биты 0,1,2,3,5,6,7; BIP-key длина!=0x10 -> 0xc0010015; GCMP-key TLV не различается",
+  "condition": "Хендлер не сигнализирует ошибку для неподдерживаемых cipherAlgo (GCMP/GCMP_256/CCMP_256); при [rdx+0x190]==0 — лог 'ParseWdiAddCipherkey FAIL!!' 0xcdac0 и возврат 0.",
+  "blocks": [
+   "wpa3_ent"
+  ],
+  "explanation": "Подтверждает молчаливую потерю WPA3-ключей; WPA2-Ent/SAE CCMP-ключи обрабатываются.",
+  "dynamic_confirmation": "n/a (статический путь).",
+  "patch_bytes": null
+ },
+ {
+  "where": "rva 0x90f05..0x90f25 (func 0x90e80, handler OID_WDI_SET_SAE_AUTH_PARAMS), file 0x90305..0x90325",
+  "instr": "mov ecx,[rdi+0xc]; test ecx; je 0x91112 (0 COMMIT); sub 1 je 0x9108a (1 CONFIRM); sub 1 je 0x9103b (2 -> лог 0xceac0 + 0xc0000001); cmp ecx,1 je 0x90fe9 (3 SUCCESS -> лог 0xceb00, статус 0); иначе (>3, вкл. 4=H2E) -> лог 0xceb30 + 0xc000000d",
+  "condition": "Принимаются только SAERequestType 0 (commit) и 1 (confirm); H2E (4) отвергается; группы только 19/20/21 (0x9114c..: sub ecx,0x13 / 1 / 1).",
+  "blocks": [
+   "sae"
+  ],
+  "explanation": "Базовый SAE (group 19, commit/confirm, CCMP) реализован; H2E-only AP и группы 25+ не подключатся. Проверки auth==WPA3_SAE в handler нет; auth-gate отсутствует.",
+  "dynamic_confirmation": "wave-b НЕ тестировал WPA3-сеть; netsh показывает 'WPA3-Personal CCMP' и SAE flag=1.",
+  "patch_bytes": null
+ },
+ {
+  "where": "rva 0x901d0..0x90233 (handler OID_WDI_SET_DELETE_CIPHER_KEYS), file 0x8f5d0..0x8f633",
+  "instr": "0x901d0 sub rsp,0x28; два лог-блока 0xcdaf0/0xc48e0; 0x9022c xor eax,eax; ret — обращений к TLV/вызовов нет",
+  "condition": "Удаление ключей не реализовано (всегда STATUS_SUCCESS).",
+  "blocks": [
+   "wpa2_ent",
+   "wpa3_ent",
+   "sae"
+  ],
+  "explanation": "Не прямой гейт connect, но ломает rekey/roam/переподключение (старые ключи остаются).",
+  "dynamic_confirmation": "Не проверялось.",
+  "patch_bytes": null
+ },
+ {
+  "where": "rva 0x8d7bd / 0x8d779 (func 0x8d6a8), file 0x8cbbd / 0x8cb79; struct caps+0x47 / caps+0x4a",
+  "instr": "14008d7bd: mov byte ptr [rbx+0x47], r14b (=0) ; 14008d779: mov byte ptr [rbx+0x4a], r12b (=1) ; 14008d7b9: mov dword ptr [rbx+0x40], r14d (=0)",
+  "condition": "При естественной раскладке (caps+0x14 = payload WDI_TLV_INTERFACE_CAPABILITIES, поля по MS docs с выравниванием): caps+0x40 = BT_COEXISTENCE (0), caps+0x47 = 'cannot support Miracast Sink' (0=поддерживается), caps+0x4a = SAEAuthenticationSupported = 1. Упакованная (packed) раскладка дала бы BT coexist на 0x3d и SAE на 0x47=0, но тогда запись dword [rbx+0x40] и byte [rbx+0x4a]=1 не соответствуют ни одному полю TLV. Вывод: SAE flag = 1 (поддерживается), единственное поле SAE — в WDI_TLV_INTERFACE_CAPABILITIES; в WDI_TLV_STATION_CAPABILITIES поля SAE нет (MFP capable=1: [rbx+0xa6]=1).",
+  "blocks": [],
+  "explanation": "ИСПРАВЛЕНИЕ прежнего ошибочного вывода: SAEAuthenticationSupported НЕ 0, а 1; gating по SAE отсутствует на уровне capability flag. Уточнить по сериализатору TLV 0x0f при возможности (см. open questions).",
+  "dynamic_confirmation": "Подтверждено netsh: 'WPA3-Personal CCMP' присутствует.",
+  "patch_bytes": null
+ }
+]

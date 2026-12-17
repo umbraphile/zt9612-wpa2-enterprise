@@ -1,0 +1,320 @@
+cab1 semantic uniq strings: 3967
+cab2 semantic uniq strings: 3598
+cab3 semantic uniq strings: 3190
+cab4 semantic uniq strings: 3150
+cab1/cab2: inter=3580 only_cab1=387 only_cab2=18
+cab3/cab4: inter=3138 only_cab3=52 only_cab4=12
+cab1/cab3: inter=2944 only_cab1=1023 only_cab3=246
+cab2/cab4: inter=2904 only_cab2=694 only_cab4=246
+
+### only cab3 vs cab4 52
+    -fffffff
+    .fffffff
+    @SUVWATAUAVAWH
+    @SUWATAUAVAWH
+    @USVWATAUAVAWH
+    ExpInterlockedPushEntrySList
+    H SUVWAWH
+    H UATAUAVAWH
+    H WATAUAVAWH
+    H WATAUAVAWL
+    KeAcquireSpinLockRaiseToDpc
+    KeReleaseSpinLock
+    L$ UVWATAUAVAWH
+    SUVATAVAWH
+    SUVWATAUAVAWH
+    SUVWAUAVAWH
+    SVWATAUAVAWH
+    UATAUAVAWH
+    USVWATAUAVAWH
+    UVWATAUAVAWH
+    UVWAVAWH
+    UWATAUAWH
+    UWATAVAWH
+    UWAUAVAWH
+    VWATAVAWH
+    WATAUAVAW3
+    WATAUAVAWH
+    [%s]HelperPortHandleMiniportPause failed 0x%x
+    [%s]HelperPortHandleMiniportRestart failed 0x%x
+    [%s][ERROR] NP_CreateMac(), NP_HandleMiniportPause() FAIL!!!
+    [%s][ERROR] NP_CreateMac(), NP_HelperHandleMiniportRestart() FAIL!!!
+    h UAVAWH
+    k VATAUAVAWH
+    k WATAUAVAWH
+    l$ VATAUAVAWH
+    nShield TSS ESN:6F1A-05E0-D9471%0#
+    p WATAUAVAWH
+    p WAVAWH
+    s WATAUAVAWH
+    s WAVAWH
+    t$ WATAUAVAWH
+    x ATAUAVAW3
+    x ATAUAVAWD
+    x ATAUAVAWL
+    x ATAUAVAWfD
+    x ATAVAWH
+    x ATAVAWL
+    x AUAVAWH
+    x AVAWE2
+    x UATAUAVAWH
+    x UAVAWH
+    ztop_rx_twt_s1g_setup
+
+### only cab4 vs cab3 12
+    .rdata$voltmd
+    FlGf3Clf
+    InterlockedPushEntrySList
+    KeGetCurrentIrql
+    KeInitializeSpinLock
+    KeQuerySystemTime
+    KeTickCount
+    KfAcquireSpinLock
+    KfReleaseSpinLock
+    SVWhzwskjLj
+    nShield TSS ESN:651A-05E0-D9471%0#
+    s1SVWQhr
+
+### only cab2 vs cab1 (excluding WDI_TLV/wide) 18
+    .rdata$sxdata
+    .rdata$voltmd
+    EWLakkd6
+    FlGf3Clf
+    InterlockedPushEntrySList
+    KeGetCurrentIrql
+    KeQuerySystemTime
+    KeTickCount
+    KfAcquireSpinLock
+    KfLowerIrql
+    KfReleaseSpinLock
+    RtlUnwind
+    SVWhzwskjLj
+    UQPXY]Y[
+    Wj,QPVh(yL
+    nShield TSS ESN:3605-05E0-D9471%0#
+    r/jHhBfJ
+    r2jHhBfJ
+
+### only cab1 vs cab2 (excluding WDI_TLV) 58
+    -fffffff
+    .fffffff
+    @SUVWATAUAVAWH
+    @SUWATAUAVAWH
+    @USVWATAUAVAWH
+    ExpInterlockedPushEntrySList
+    H SUVWAVH
+    H UATAUAVAWH
+    H WATAUAVAWH
+    H WATAUAVAWL
+    KeAcquireSpinLockRaiseToDpc
+    KeLowerIrql
+    KeReleaseSpinLock
+    L$ UVWATAUAVAWH
+    SUVATAVAWH
+    SUVWATAUAVAWH
+    SUVWATAUAVH
+    SUVWAUAVAWH
+    SVWATAUAVAWH
+    UATAUAVAWH
+    UNKNOWN_TLV
+    USVWATAUAVAWH
+    UVWATAUAVAWH
+    UVWAVAWH
+    UWATAUAWH
+    UWATAVAWH
+    UWAUAVAWH
+    VWATAVAWH
+    VWAUAVAWH
+    WATAUAVAWH
+    [%s]HelperPortHandleMiniportPause failed 0x%x
+    [%s]HelperPortHandleMiniportRestart failed 0x%x
+    [%s][ERROR] NP_CreateMac(), NP_HandleMiniportPause() FAIL!!!
+    [%s][ERROR] NP_CreateMac(), NP_HelperHandleMiniportRestart() FAIL!!!
+    [%s][ERROR]Allocate Ndis Port fail
+    gfffffffH
+    h UAVAWH
+    k VATAUAVAWH
+    k WATAUAVAWH
+    l$ VATAUAVAWH
+    nShield TSS ESN:6B05-05E0-D9471%0#
+    p WATAUAVAWH
+    p WAVAWH
+    s WATAUAVAWH
+    s WAVAWH
+    t$ WATAUAVAWH
+    x ATAUAVAW3
+    x ATAUAVAWD
+    x ATAUAVAWL
+    x ATAUAVAWfD
+    x ATAUAVH
+    x ATAVAWH
+    x ATAVAWL
+    x AUAVAWH
+    x AVAWE2
+    x UATAUAVAWH
+    x UAVAWH
+    ztop_rx_twt_s1g_setup
+
+### only cab3 vs cab1 246
+     Microsoft Code Verification Root0
+    !http://ocsp.globalsign.com/rootr103
+    "http://crl.globalsign.com/root.crl0Y
+    &https://www.globalsign.com/repository/0
+    (http://ocsp2.globalsign.com/gscodesigng30V
+    -http://crl.globalsign.com/gs/gscodesigng3.crl0
+    4Shenzhen United Anxin Software Development Co., Ltd.0
+    4Shenzhen United Anxin Software Development Co., Ltd.1=0;
+    8http://secure.globalsign.com/cacert/gscodesigng3ocsp.crt04
+    Dhttp://crl.microsoft.com/pki/crl/products/MicrosoftCodeVerifRoot.crl0
+    GlobalSign CodeSigning CA - G3
+    GlobalSign CodeSigning CA - G30
+    GlobalSign Root CA0
+    GlobalSign nv-sa1
+    GlobalSign nv-sa1'0%
+    Guangdong1
+    H SUVWAWH
+    IHV_Indicate_Association_Result
+    IHV_Indicate_LinkStateChanged
+    IHV_Indicate_Sae_Auth_Params_Needed
+    KeBugCheckEx
+    Microsoft Corporation1)0'
+    N6C_AllocateAdapter
+    N6_CancelSend
+    N6_Fill80211ExtAPAttributes
+    N6_Fill80211ExtStaAttributes
+    N6_Fill80211PhyAttributes
+    N6_Fill80211VWiFiAttributes
+    N6_Fill80211WFDAttributes
+    N6_Fill80211WFDAttributes(): 
+    N6_Initialize
+    N6_Pause
+    N6_PnPEventNotify
+    N6_Restart
+    N6_ReturnPacket
+    N6_Shutdown
+    NATIVE_OID_METHOD_OPERATIONAL_RATE_SET
+    NATIVE_OID_METHOD_RESET_REQUEST
+    NATIVE_OID_QUERY_ATIM_WINDOW
+    NATIVE_OID_QUERY_BEACON_PERIOD
+    NATIVE_OID_QUERY_CF_POLLABLE
+    NATIVE_OID_QUERY_CURRENT_OPERATION_MODE
+    NATIVE_OID_QUERY_CURRENT_OPTIONAL_CAPABILITY
+    NATIVE_OID_QUERY_DESIRED_BSS_TYPE
+    NATIVE_OID_QUERY_ENABLED_AUTHENTICATION_ALGORITHM
+    NATIVE_OID_QUERY_ENABLED_MULTICAST_CIPHER_ALGORITHM
+    NATIVE_OID_QUERY_ENABLED_UNICAST_CIPHER_ALGORITHM
+    NATIVE_OID_QUERY_FRAGMENTATION_THRESHOLD
+    NATIVE_OID_QUERY_GEN_CURRENT_PACKET_FILTER
+    NATIVE_OID_QUERY_GEN_STATISTICS
+    NATIVE_OID_QUERY_HARDWARE_PHY_STATE
+    NATIVE_OID_QUERY_LONG_RETRY_LIMIT
+    NATIVE_OID_QUERY_MAX_TRANSMIT_MSDU_LIFETIME
+    NATIVE_OID_QUERY_MEDIA_STREAMING_ENABLED
+    NATIVE_OID_QUERY_MPDU_MAX_LENGTH
+    NATIVE_OID_QUERY_NIC_POWER_STATE
+    NATIVE_OID_QUERY_OPERATION_MODE_CAPABILITY
+    NATIVE_OID_QUERY_OPTIONAL_CAPABILITY
+    NATIVE_OID_QUERY_RTS_THRESHOLD
+    NATIVE_OID_QUERY_SHORT_RETRY_LIMIT
+    NATIVE_OID_QUERY_STATISTICS
+    NATIVE_OID_QUERY_SUPPORTED_MULTICAST_ALGORITHM_PAIR
+    NATIVE_OID_QUERY_SUPPORTED_UNICAST_ALGORITHM_PAIR
+    NATIVE_OID_SET_802_3_MULTICAST_LIST
+    NATIVE_OID_SET_ASSOCIATION_PARAMS
+    NATIVE_OID_SET_CONNECT_REQUEST
+    NATIVE_OID_SET_DESIRED_BSSID_LIST
+    NATIVE_OID_SET_DESIRED_BSS_TYPE
+    NATIVE_OID_SET_DESIRED_PHY_LIST
+    NATIVE_OID_SET_DESIRED_SSID_LIST
+    NATIVE_OID_SET_DISCONNECT_REQUEST
+    NATIVE_OID_SET_ENABLED_AUTHENTICATION_ALGORITHM
+    NATIVE_OID_SET_ENABLED_MULTICAST_CIPHER_ALGORITHM
+    NATIVE_OID_SET_ENABLED_UNICAST_CIPHER_ALGORITHM
+    NATIVE_OID_SET_EXCLUDE_UNENCRYPTED
+    NATIVE_OID_SET_IBSS_PARAMS
+    NATIVE_OID_SET_MEDIA_STREAMING_ENABLED
+    NATIVE_OID_SET_OPERATIONAL_RATE_SET
+    NATIVE_OID_SET_PRIVACY_EXEMPTION_LIST
+    NATIVE_OID_SET_SUPPORTED_MULTICAST_ALGORITHM_PAIR
+
+### only cab4 vs cab1 254
+     Microsoft Code Verification Root0
+    !http://ocsp.globalsign.com/rootr103
+    "http://crl.globalsign.com/root.crl0Y
+    &https://www.globalsign.com/repository/0
+    (http://ocsp2.globalsign.com/gscodesigng30V
+    -http://crl.globalsign.com/gs/gscodesigng3.crl0
+    .rdata$voltmd
+    4Shenzhen United Anxin Software Development Co., Ltd.0
+    4Shenzhen United Anxin Software Development Co., Ltd.1=0;
+    8http://secure.globalsign.com/cacert/gscodesigng3ocsp.crt04
+    Dhttp://crl.microsoft.com/pki/crl/products/MicrosoftCodeVerifRoot.crl0
+    FlGf3Clf
+    GlobalSign CodeSigning CA - G3
+    GlobalSign CodeSigning CA - G30
+    GlobalSign Root CA0
+    GlobalSign nv-sa1
+    GlobalSign nv-sa1'0%
+    Guangdong1
+    IHV_Indicate_Association_Result
+    IHV_Indicate_LinkStateChanged
+    IHV_Indicate_Sae_Auth_Params_Needed
+    InterlockedPushEntrySList
+    KeBugCheckEx
+    KeGetCurrentIrql
+    KeQuerySystemTime
+    KeTickCount
+    KfAcquireSpinLock
+    KfReleaseSpinLock
+    Microsoft Corporation1)0'
+    N6C_AllocateAdapter
+    N6_CancelSend
+    N6_Fill80211ExtAPAttributes
+    N6_Fill80211ExtStaAttributes
+    N6_Fill80211PhyAttributes
+    N6_Fill80211VWiFiAttributes
+    N6_Fill80211WFDAttributes
+    N6_Fill80211WFDAttributes(): 
+    N6_Initialize
+    N6_Pause
+    N6_PnPEventNotify
+    N6_Restart
+    N6_ReturnPacket
+    N6_Shutdown
+    NATIVE_OID_METHOD_OPERATIONAL_RATE_SET
+    NATIVE_OID_METHOD_RESET_REQUEST
+    NATIVE_OID_QUERY_ATIM_WINDOW
+    NATIVE_OID_QUERY_BEACON_PERIOD
+    NATIVE_OID_QUERY_CF_POLLABLE
+    NATIVE_OID_QUERY_CURRENT_OPERATION_MODE
+    NATIVE_OID_QUERY_CURRENT_OPTIONAL_CAPABILITY
+    NATIVE_OID_QUERY_DESIRED_BSS_TYPE
+    NATIVE_OID_QUERY_ENABLED_AUTHENTICATION_ALGORITHM
+    NATIVE_OID_QUERY_ENABLED_MULTICAST_CIPHER_ALGORITHM
+    NATIVE_OID_QUERY_ENABLED_UNICAST_CIPHER_ALGORITHM
+    NATIVE_OID_QUERY_FRAGMENTATION_THRESHOLD
+    NATIVE_OID_QUERY_GEN_CURRENT_PACKET_FILTER
+    NATIVE_OID_QUERY_GEN_STATISTICS
+    NATIVE_OID_QUERY_HARDWARE_PHY_STATE
+    NATIVE_OID_QUERY_LONG_RETRY_LIMIT
+    NATIVE_OID_QUERY_MAX_TRANSMIT_MSDU_LIFETIME
+    NATIVE_OID_QUERY_MEDIA_STREAMING_ENABLED
+    NATIVE_OID_QUERY_MPDU_MAX_LENGTH
+    NATIVE_OID_QUERY_NIC_POWER_STATE
+    NATIVE_OID_QUERY_OPERATION_MODE_CAPABILITY
+    NATIVE_OID_QUERY_OPTIONAL_CAPABILITY
+    NATIVE_OID_QUERY_RTS_THRESHOLD
+    NATIVE_OID_QUERY_SHORT_RETRY_LIMIT
+    NATIVE_OID_QUERY_STATISTICS
+    NATIVE_OID_QUERY_SUPPORTED_MULTICAST_ALGORITHM_PAIR
+    NATIVE_OID_QUERY_SUPPORTED_UNICAST_ALGORITHM_PAIR
+    NATIVE_OID_SET_802_3_MULTICAST_LIST
+    NATIVE_OID_SET_ASSOCIATION_PARAMS
+    NATIVE_OID_SET_CONNECT_REQUEST
+    NATIVE_OID_SET_DESIRED_BSSID_LIST
+    NATIVE_OID_SET_DESIRED_BSS_TYPE
+    NATIVE_OID_SET_DESIRED_PHY_LIST
+    NATIVE_OID_SET_DESIRED_SSID_LIST
+    NATIVE_OID_SET_DISCONNECT_REQUEST
+    NATIVE_OID_SET_ENABLED_AUTHENTICATION_ALGORITHM
+    NATIVE_OID_SET_ENABLED_MULTICAST_CIPHER_ALGORITHM

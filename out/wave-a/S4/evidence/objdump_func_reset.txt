@@ -1,0 +1,41 @@
+
+cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+140005bd0: 40 53                       	pushq	%rbx
+140005bd2: 48 83 ec 30                 	subq	$0x30, %rsp
+140005bd6: 80 3d 60 e8 0d 00 00        	cmpb	$0x0, 0xde860(%rip)     # 0x1400e443d
+140005bdd: 48 8b d9                    	movq	%rcx, %rbx
+140005be0: 74 1a                       	je	0x140005bfc <.text+0x4bfc>
+140005be2: 4c 8d 05 67 2e 0a 00        	leaq	0xa2e67(%rip), %r8      # 0x1400a8a50 <.text+0xa7a50>
+140005be9: 48 8d 15 d0 36 0a 00        	leaq	0xa36d0(%rip), %rdx     # 0x1400a92c0 <.text+0xa82c0>
+140005bf0: 48 8d 0d 89 28 0a 00        	leaq	0xa2889(%rip), %rcx     # 0x1400a8480 <.text+0xa7480>
+140005bf7: e8 75 1e 0a 00              	callq	0x1400a7a71 <.text+0xa6a71>
+140005bfc: 48 8b 8b 88 11 00 00        	movq	0x1188(%rbx), %rcx
+140005c03: 48 8b 41 08                 	movq	0x8(%rcx), %rax
+140005c07: 48 8b 50 10                 	movq	0x10(%rax), %rdx
+140005c0b: f6 42 01 10                 	testb	$0x10, 0x1(%rdx)
+140005c0f: 74 0a                       	je	0x140005c1b <.text+0x4c1b>
+140005c11: 48 83 c4 30                 	addq	$0x30, %rsp
+140005c15: 5b                          	popq	%rbx
+140005c16: e9 e5 a9 01 00              	jmp	0x140020600 <.text+0x1f600>
+140005c1b: 45 33 c9                    	xorl	%r9d, %r9d
+140005c1e: 33 d2                       	xorl	%edx, %edx
+140005c20: 33 c9                       	xorl	%ecx, %ecx
+140005c22: 45 8d 41 64                 	leal	0x64(%r9), %r8d
+140005c26: e8 7d 85 01 00              	callq	0x14001e1a8 <.text+0x1d1a8>
+140005c2b: 48 85 c0                    	testq	%rax, %rax
+140005c2e: 75 07                       	jne	0x140005c37 <.text+0x4c37>
+140005c30: b8 f4 ff ff ff              	movl	$0xfffffff4, %eax       # imm = 0xFFFFFFF4
+140005c35: eb 1a                       	jmp	0x140005c51 <.text+0x4c51>
+140005c37: 48 83 64 24 20 00           	andq	$0x0, 0x20(%rsp)
+140005c3d: 41 b8 01 00 00 00           	movl	$0x1, %r8d
+140005c43: 45 8b c8                    	movl	%r8d, %r9d
+140005c46: 48 8b d0                    	movq	%rax, %rdx
+140005c49: 48 8b cb                    	movq	%rbx, %rcx
+140005c4c: e8 a3 fd ff ff              	callq	0x1400059f4 <.text+0x49f4>
+140005c51: 48 83 c4 30                 	addq	$0x30, %rsp
+140005c55: 5b                          	popq	%rbx
+140005c56: c3                          	retq

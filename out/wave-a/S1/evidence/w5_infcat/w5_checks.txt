@@ -1,0 +1,61 @@
+# W5 checks log (каталог out/wave-a/S1/evidence/w5_infcat; все команды запускались из C:/Users/osakadrift/wifi6-re)
+
+## 1. Хэши исходных файлов
+$ sha256sum cabs/cab1/usbwifi_ndis650.inf cabs/cab1/usbwifi_ndis650.cat
+44b7d676b61d47c63a6b255ff634f61224d62d779e5c3b00e104b89ce56a46ea *cabs/cab1/usbwifi_ndis650.inf
+0c0ccd2d7604a2443e508ae800f364828ad9f31349456ef704a512a0245e5aa4 *cabs/cab1/usbwifi_ndis650.cat
+$ sha256sum cabs/cab1/usbwifi_ndis650.sys
+b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4 *cabs/cab1/usbwifi_ndis650.sys
+$ sha1sum cabs/cab1/usbwifi_ndis650.inf cabs/cab1/usbwifi_ndis650.sys
+a15a4b22f2bfa841e5a2b9517755ad38b8d2c9ab *cabs/cab1/usbwifi_ndis650.inf
+70dedeea24c21a126eee3e08c1bd28a044f2612f *cabs/cab1/usbwifi_ndis650.sys
+$ sha256sum cabs/cab2/usbwifi_ndis650.inf  -> d8b97d0d36d6113bce36ef07863691bae2a6ed29111885c8cafbf17f71f7111d
+$ sha256sum cabs/cab3/usbwifi_ndis620.inf  -> 73ea06c80522205a724f5280be2a2f4c30b70cd409f6196d6c879b7abca84773
+$ sha256sum cabs/cab4/usbwifi_ndis620.inf  -> 2d8680e382c8753b6ad0475b1dcf1646d585bd42e6668d1b82c94a59fc5b1bee
+
+## 2. INF offsets / line numbers
+$ .venv/Scripts/python.exe out/wave-a/S1/evidence/w5_infcat/inf_offsets.py > inf_offsets.json
+CRLF во всех 4 INF (cab1/cab2: 201 строк, 201 CRLF; cab3/cab4: 194 строки, 194 CRLF), BOM нет.
+
+## 3. CAT: openssl (статика, без сети/установки сертификатов)
+$ openssl asn1parse -inform DER -in cabs/cab1/usbwifi_ndis650.cat -i            -> cat1_asn1parse.txt
+$ openssl pkcs7 -inform DER -in cabs/cab1/usbwifi_ndis650.cat -print -noout     -> cat1_pkcs7_print.txt
+$ openssl pkcs7 -inform DER -in cabs/cab1/usbwifi_ndis650.cat -print_certs -noout -> cat1_certs.txt
+$ openssl pkcs7 -inform DER -in cabs/cab1/usbwifi_ndis650.cat -print_certs       -> cat1_certs.pem (2 сертификата)
+$ openssl x509 -in certpart01 -noout -text                                      -> signer_cert.txt
+$ openssl x509 -in certpart02 -noout -text                                      -> ca_cert.txt
+$ .venv/Scripts/python.exe der_walk.py cabs/cab1/usbwifi_ndis650.cat            -> cat1_der_walk.txt (собственный DER-walker с offset'ами)
+$ .venv/Scripts/python.exe der_walk.py cabs/cab3/usbwifi_ndis620.cat            -> cat3_der_walk.txt
+
+## 4. Проверка подписи (RSA PKCS#1 v1.5 по signedAttrs)
+signedAttrs = raw[0x1409:0x1409+272] (пере-тегировано 0xA0 -> 0x31, DER одинаков) -> signedattrs.der
+signature   = raw[0x152c:0x152c+256] -> sig.bin
+$ openssl x509 -in certpart01 -pubkey -noout > signer_pub.pem
+$ openssl dgst -sha256 -verify signer_pub.pem -signature sig.bin signedattrs.der
+Verified OK
+
+messageDigest в signedAttrs = 32837e3b8ae15b249ae45ccbbb3c786fdd7d723e3dd2fb842d7a6fe687b3e7f9
+ = sha256(raw[0x42:0x7d6]) (перебором границ: единственное совпадение), т.е. SHA-256 значения SEQUENCE CTL.
+
+## 5. Сверка хэшей файлов с членами каталога (PE hash = Authenticode, исключает CheckSum, SecurityDirectory и данные за ним)
+cab1 usbwifi_ndis650.sys : sha256 PE-hash = 0d4fd355670f7be87a8227b5162bca012b43e8078acb1322043f7b3ef23ebf8c == член каталога (member 1, sha256)
+cab1 usbwifi_ndis650.inf : sha256          = 44b7d676b61d47c63a6b255ff634f61224d62d779e5c3b00e104b89ce56a46ea == член каталога (member 2, sha256)
+cab1 usbwifi_ndis650.inf : sha1            = a15a4b22f2bfa841e5a2b9517755ad38b8d2c9ab == член каталога (member 3, sha1)
+cab1 usbwifi_ndis650.sys : sha1 PE-hash    = cbd1bc3b4f9feb927a7186dde5502d7f623e51c3 == член каталога (member 4, sha1)
+cab2: sys sha256 PE-hash b2c7ec385db6be6096a6d76fc47bf35b4f0d036565c3694742d5d11a30c940f4 == член; inf sha256 d8b97d0d... == член
+cab3: sys sha1 PE-hash 743db2b460bc6268e37754f26de15c659a3dfc5c == член; inf sha1 dabe16aa32f7a7ffadbf9e8236ec39e0c515f710 == член
+cab4: sys sha1 PE-hash 17619c73bd63f47f1e8bcc1707936770b774cc02 == член; inf sha1 a9f331a94eadc61abf4e956ea4c1b3b991807ba2 == член
+ВЫВОД: все 4 катало(га) полностью покрывают свои .inf/.sys; сырой sha256 .sys не равен члену каталога, т.к. для PE берётся Authenticode-хэш (без CheckSum/сертификата).
+
+## 6. Timestamp (RFC3161, unsigned attr 1.3.6.1.4.1.311.3.3.1)
+token DER = raw[0x1644:0x1644+6041] -> ts_token.der ; walker -> ts_token_walk.txt
+TSTInfo genTime = 2026-06-25 11:42:19.904Z; policy 1.3.6.1.4.1.601.10.3.1; hashAlg sha256;
+messageImprint hashedMessage = 617bcba0680f54ec595f680f1206fe371f2d2ec7484a774e2fb492a2967d8df2 == sha256(signature bytes raw[0x152c:0x152c+256])
+TSA cert: CN=Microsoft Time-Stamp Service, OU=nShield TSS ESN:401A-05E0-D947, O=Microsoft Ireland Operations Limited; issuer CN=Microsoft Time-Stamp PCA 2010; serial 0x33000002195EB2D85475F4B18D000100000219; valid 2025-08-14..2026-11-13; подпись sha256WithRSAEncryption.
+Промежуточный: CN=Microsoft Time-Stamp PCA 2010 (issuer Root CA 2010), serial 0x3300000015C5E76B9E029B4999000000000015, valid 2021-09-30..2030-09-30.
+
+## 7. Диффы INF
+diff -u cabs/cab1/usbwifi_ndis650.inf cabs/cab2/usbwifi_ndis650.inf -> inf_cab1_vs_cab2.diff (11 строк, только DriverVer)
+diff -u cabs/cab1/usbwifi_ndis650.inf cabs/cab3/usbwifi_ndis620.inf -> inf_cab1_vs_cab3.diff (110 строк)
+diff -u cabs/cab3/usbwifi_ndis620.inf cabs/cab4/usbwifi_ndis620.inf -> inf_cab3_vs_cab4.diff (11 строк, только DriverVer)
+diff -u cabs/cab1/usbwifi_ndis650.inf cabs/cab4/usbwifi_ndis620.inf -> inf_cab1_vs_cab4.diff (110 строк)

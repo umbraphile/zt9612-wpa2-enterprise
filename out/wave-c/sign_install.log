@@ -1,0 +1,269 @@
+[2026-12-17 18:32:20] INFO  ==============================================================================
+[2026-12-17 18:32:20] INFO  sign_install.ps1  Rollback=False WhatIf=False
+[2026-12-17 18:32:20] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 7.5.0 (Core)
+[2026-12-17 18:32:21] INFO  Корень репозитория: C:\Users\osakadrift\wifi6-re
+[2026-12-17 18:32:21] INFO  Журнал: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_install.log
+[2026-12-17 18:32:21] INFO  Проверка: администратор=НЕТ; Secure Boot=UEFISecureBootEnabled=0; testsigning активен=False (источник CodeIntegrity); sys есть=True; inf есть=True; cat есть=True
+[2026-12-17 18:32:21] INFO  Проверка: dist\sys sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:32:21] INFO  Проверка: dist\sys подписан нашим сертификатом=False; INF DriverVer=12/17/2026,22.52.6.816->True; INF CatalogFile=usbwifi_ndis650_patched.cat->True
+[2026-12-17 18:32:21] ERROR ОШИБКА: требуются права администратора. Запустите PowerShell «от имени администратора» и повторите.
+[2026-12-17 18:32:21] INFO  Код выхода: 2
+[2026-12-17 18:37:04] INFO  ==============================================================================
+[2026-12-17 18:37:04] INFO  sign_install.ps1  Rollback=False WhatIf=False
+[2026-12-17 18:37:04] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 7.5.0 (Core)
+[2026-12-17 18:37:04] INFO  Корень репозитория: C:\Users\osakadrift\wifi6-re
+[2026-12-17 18:37:04] INFO  Журнал: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_install.log
+[2026-12-17 18:37:04] INFO  Проверка: администратор=НЕТ; Secure Boot=UEFISecureBootEnabled=0; testsigning активен=False (источник CodeIntegrity); sys есть=True; inf есть=True; cat есть=True
+[2026-12-17 18:37:04] INFO  Проверка: dist\sys sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:37:04] INFO  Проверка: dist\sys подписан нашим сертификатом=False; INF DriverVer=12/17/2026,22.52.6.816->True; INF CatalogFile=usbwifi_ndis650_patched.cat->True
+[2026-12-17 18:37:04] ERROR ОШИБКА: требуются права администратора. Запустите PowerShell «от имени администратора» и повторите.
+[2026-12-17 18:37:04] INFO  Код выхода: 2
+[2026-12-17 18:37:34] INFO  ==============================================================================
+[2026-12-17 18:37:34] INFO  sign_install.ps1  Rollback=False WhatIf=False
+[2026-12-17 18:37:34] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 7.5.0 (Core)
+[2026-12-17 18:37:34] INFO  Корень репозитория: C:\Users\osakadrift\wifi6-re
+[2026-12-17 18:37:34] INFO  Журнал: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_install.log
+[2026-12-17 18:37:34] INFO  Проверка: администратор=НЕТ; Secure Boot=UEFISecureBootEnabled=0; testsigning активен=False (источник CodeIntegrity); sys есть=True; inf есть=True; cat есть=True
+[2026-12-17 18:37:34] INFO  Проверка: dist\sys sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:37:34] INFO  Проверка: dist\sys подписан нашим сертификатом=False; INF DriverVer=12/17/2026,22.52.6.816->True; INF CatalogFile=usbwifi_ndis650_patched.cat->True
+[2026-12-17 18:37:34] ERROR ОШИБКА: требуются права администратора. Запустите PowerShell «от имени администратора» и повторите.
+[2026-12-17 18:37:34] INFO  Код выхода: 2
+[2026-12-17 18:45:18] INFO  ==============================================================================
+[2026-12-17 18:45:18] INFO  sign_install.ps1  Rollback=False WhatIf=False
+[2026-12-17 18:45:18] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 7.5.0 (Core)
+[2026-12-17 18:45:18] INFO  Корень репозитория: C:\Users\osakadrift\wifi6-re
+[2026-12-17 18:45:18] INFO  Журнал: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_install.log
+[2026-12-17 18:45:18] INFO  Проверка: администратор=НЕТ; Secure Boot=UEFISecureBootEnabled=0; testsigning активен=False (источник CodeIntegrity); sys есть=True; inf есть=True; cat есть=True
+[2026-12-17 18:45:18] INFO  Проверка: dist\sys sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:45:18] INFO  Проверка: dist\sys подписан нашим сертификатом=False; INF DriverVer=12/17/2026,22.52.6.816->True; INF CatalogFile=usbwifi_ndis650_patched.cat->True
+[2026-12-17 18:45:18] ERROR ОШИБКА: требуются права администратора. Запустите PowerShell «от имени администратора» и повторите.
+[2026-12-17 18:45:18] INFO  Код выхода: 2
+[2026-12-17 18:47:35] INFO  ==============================================================================
+[2026-12-17 18:47:35] INFO  sign_install.ps1  Rollback=False WhatIf=False
+[2026-12-17 18:47:35] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 7.5.0 (Core)
+[2026-12-17 18:47:35] INFO  Корень репозитория: C:\Users\osakadrift\wifi6-re
+[2026-12-17 18:47:35] INFO  Журнал: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_install.log
+[2026-12-17 18:47:35] INFO  Проверка: администратор=НЕТ; Secure Boot=UEFISecureBootEnabled=0; testsigning активен=False (источник CodeIntegrity); sys есть=True; inf есть=True; cat есть=True
+[2026-12-17 18:47:35] INFO  Проверка: dist\sys sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:47:35] INFO  Проверка: dist\sys подписан нашим сертификатом=False; INF DriverVer=12/17/2026,22.52.6.816->True; INF CatalogFile=usbwifi_ndis650_patched.cat->True
+[2026-12-17 18:47:35] ERROR ОШИБКА: требуются права администратора. Запустите PowerShell «от имени администратора» и повторите.
+[2026-12-17 18:47:35] INFO  Код выхода: 2
+[2026-12-17 18:51:03] INFO  ==============================================================================
+[2026-12-17 18:51:03] INFO  sign_install.ps1  Rollback=False WhatIf=False
+[2026-12-17 18:51:03] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 5.1.26100.2161 (Desktop)
+[2026-12-17 18:51:03] INFO  Корень репозитория: C:\Users\osakadrift\wifi6-re
+[2026-12-17 18:51:03] INFO  Журнал: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_install.log
+[2026-12-17 18:51:03] INFO  Проверка: администратор=НЕТ; Secure Boot=UEFISecureBootEnabled=0; testsigning активен=False (источник CodeIntegrity); sys есть=True; inf есть=True; cat есть=True
+[2026-12-17 18:51:03] INFO  Проверка: dist\sys sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:51:03] INFO  Проверка: dist\sys подписан нашим сертификатом=False; INF DriverVer=12/17/2026,22.52.6.816->True; INF CatalogFile=usbwifi_ndis650_patched.cat->True
+[2026-12-17 18:51:03] ERROR ОШИБКА: требуются права администратора. Запустите PowerShell «от имени администратора» и повторите.
+[2026-12-17 18:51:03] INFO  Код выхода: 2
+[2026-12-17 18:51:28] INFO  ==============================================================================
+[2026-12-17 18:51:28] INFO  sign_install.ps1  Rollback=False WhatIf=False
+[2026-12-17 18:51:28] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 5.1.26100.2161 (Desktop)
+[2026-12-17 18:51:28] INFO  Корень репозитория: C:\Users\osakadrift\wifi6-re
+[2026-12-17 18:51:28] INFO  Журнал: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_install.log
+[2026-12-17 18:51:28] INFO  Проверка: администратор=да; Secure Boot=UEFISecureBootEnabled=0; testsigning активен=False (источник CodeIntegrity); sys есть=True; inf есть=True; cat есть=True
+[2026-12-17 18:51:28] INFO  Проверка: dist\sys sha256=e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 18:51:28] INFO  Проверка: dist\sys подписан нашим сертификатом=False; INF DriverVer=12/17/2026,22.52.6.816->True; INF CatalogFile=usbwifi_ndis650_patched.cat->True
+[2026-12-17 18:51:28] INFO  --- [1/5] Сертификат тестовой подписи ---
+[2026-12-17 18:51:28] INFO  Создаю самоподписанный сертификат кода подписи: Subject='CN=ZT9612 Test Patch', FriendlyName='ZT9612-Test-Patch', KeyUsage=DigitalSignature, Cert:\CurrentUser\My ...
+[2026-12-17 18:51:29] INFO  Отпечаток (thumbprint) сертификата: B8F5E92A157B806DE6442F1C5FCA3A0CBED80E0F
+[2026-12-17 18:51:29] INFO  Открытая часть сертификата сохранена: C:\Users\osakadrift\wifi6-re\dist\ZT9612-Test-Patch.cer
+[2026-12-17 18:51:29] INFO  --- [2/5] Доверие к сертификату (LocalMachine\Root, LocalMachine\TrustedPublisher) ---
+[2026-12-17 18:51:29] INFO  Сертификат добавлен в Cert:\LocalMachine\Root
+[2026-12-17 18:51:29] INFO  Сертификат добавлен в Cert:\LocalMachine\TrustedPublisher
+[2026-12-17 18:51:29] INFO  --- [3/5] Подпись файлов (signtool sign /fd sha256, без метки времени) ---
+[2026-12-17 18:51:29] INFO  signtool: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+[2026-12-17 18:51:29] INFO  Временный PFX со случайным паролем создан: C:\Users\osakadrift\AppData\Local\Temp\zt9612_2138044a1e4d4addab289fc6d1ffaf1b.pfx (будет удалён)
+[2026-12-17 18:51:29] INFO  Подписываю usbwifi_ndis650.sys ...
+[2026-12-17 18:51:29] INFO    signtool: Done Adding Additional Store
+[2026-12-17 18:51:29] INFO    signtool: Successfully signed: C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650.sys
+[2026-12-17 18:51:29] INFO    signtool: 
+[2026-12-17 18:51:29] INFO  Подписываю usbwifi_ndis650_patched.cat ...
+[2026-12-17 18:51:29] INFO    signtool: Done Adding Additional Store
+[2026-12-17 18:51:29] INFO    signtool: Successfully signed: C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650_patched.cat
+[2026-12-17 18:51:29] INFO    signtool: 
+[2026-12-17 18:51:29] INFO  Проверка подписей: signtool verify /pa /v
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: Verifying: C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650_patched.cat
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: Signature Index: 0 (Primary Signature)
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: Hash of file (sha256): 9257A6464E2C9975BA88CB83E9C5F17A4EF3782E866A9BABDF462D3A8FC6BCE1
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: Signing Certificate Chain:
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]:     Issued to: ZT9612 Test Patch
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]:     Issued by: ZT9612 Test Patch
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]:     Expires:   Sun Dec 17 18:51:29 2028
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]:     SHA1 hash: B8F5E92A157B806DE6442F1C5FCA3A0CBED80E0F
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: File is not timestamped.
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: Successfully verified: C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650_patched.cat
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: Number of files successfully Verified: 1
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: Number of warnings: 0
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: Number of errors: 0
+[2026-12-17 18:51:29] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:51:29] INFO  Проверка подписи usbwifi_ndis650_patched.cat (verify /pa): OK
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: Verifying: C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650.sys
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: Signature Index: 0 (Primary Signature)
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: Hash of file (sha256): 9DB92F7BBD9D79D6DD4E3066731A3AE06BCEDE4468619E7EE24B1FDCCA15C2DC
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: Signing Certificate Chain:
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]:     Issued to: ZT9612 Test Patch
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]:     Issued by: ZT9612 Test Patch
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]:     Expires:   Sun Dec 17 18:51:29 2028
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]:     SHA1 hash: B8F5E92A157B806DE6442F1C5FCA3A0CBED80E0F
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: File is not timestamped.
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: Successfully verified: C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650.sys
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: Number of files successfully Verified: 1
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: Number of warnings: 0
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: Number of errors: 0
+[2026-12-17 18:51:30] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:51:30] INFO  Проверка подписи usbwifi_ndis650.sys (verify /pa): OK
+[2026-12-17 18:51:30] INFO  Временный PFX удалён.
+[2026-12-17 18:51:30] INFO  --- [4/5] Тестовый режим подписи (bcdedit testsigning) ---
+[2026-12-17 18:51:30] INFO  Состояние ДО установки сохранено: C:\Users\osakadrift\wifi6-re\out\wave-c\prior_state.json (testsigning сохранённое=False, активно в загрузке=False)
+[2026-12-17 18:51:30] INFO    bcdedit: Операция успешно завершена.
+[2026-12-17 18:51:30] INFO  testsigning активен в текущей загрузке: False (источник CodeIntegrity, CodeIntegrityOptions=0x2001)
+[2026-12-17 18:51:30] INFO  ЭТАП 1/2 ЗАВЕРШЁН: сертификат создан и добавлен в доверенные, файлы подписаны, testsigning включён в конфигурацию загрузки.
+[2026-12-17 18:51:30] INFO  ТРЕБУЕТСЯ ПЕРЕЗАГРУЗКА: тестовый режим подписи ещё не активен в текущей загрузке.
+[2026-12-17 18:51:30] INFO  После перезагрузки запустите этот скрипт ещё раз — он выполнит установку драйвера (этап 2/2) и соберёт отчёты.
+[2026-12-17 18:51:30] INFO  Код выхода: 10 (требуется перезагрузка)
+[2026-12-17 18:52:42] INFO  ==============================================================================
+[2026-12-17 18:52:42] INFO  sign_install.ps1  Rollback=False WhatIf=False
+[2026-12-17 18:52:42] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 5.1.26100.2161 (Desktop)
+[2026-12-17 18:52:42] INFO  Корень репозитория: C:\Users\osakadrift\wifi6-re
+[2026-12-17 18:52:42] INFO  Журнал: C:\Users\osakadrift\wifi6-re\out\wave-c\sign_install.log
+[2026-12-17 18:52:42] INFO  Проверка: администратор=да; Secure Boot=UEFISecureBootEnabled=0; testsigning активен=True (источник CodeIntegrity); sys есть=True; inf есть=True; cat есть=True
+[2026-12-17 18:52:42] INFO  Проверка: dist\sys sha256=8e9e7393afa1c8f4a9a3d39d77d326a630d719e9f988ba9a2b7a8fe0676b254e
+[2026-12-17 18:52:42] INFO  Проверка: dist\sys подписан нашим сертификатом=True; INF DriverVer=12/17/2026,22.52.6.816->True; INF CatalogFile=usbwifi_ndis650_patched.cat->True
+[2026-12-17 18:52:42] INFO  --- [1/5] Сертификат тестовой подписи ---
+[2026-12-17 18:52:42] INFO  Переиспользую существующий сертификат: Subject='CN=ZT9612 Test Patch', thumbprint=B8F5E92A157B806DE6442F1C5FCA3A0CBED80E0F, notAfter=17.12.2028 18:51:29
+[2026-12-17 18:52:42] INFO  Отпечаток (thumbprint) сертификата: B8F5E92A157B806DE6442F1C5FCA3A0CBED80E0F
+[2026-12-17 18:52:42] INFO  Открытая часть сертификата сохранена: C:\Users\osakadrift\wifi6-re\dist\ZT9612-Test-Patch.cer
+[2026-12-17 18:52:42] INFO  --- [2/5] Доверие к сертификату (LocalMachine\Root, LocalMachine\TrustedPublisher) ---
+[2026-12-17 18:52:42] INFO  Сертификат уже присутствует в Cert:\LocalMachine\Root
+[2026-12-17 18:52:42] INFO  Сертификат уже присутствует в Cert:\LocalMachine\TrustedPublisher
+[2026-12-17 18:52:42] INFO  --- [3/5] Подпись файлов (signtool sign /fd sha256, без метки времени) ---
+[2026-12-17 18:52:42] INFO  signtool: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+[2026-12-17 18:52:42] INFO  Временный PFX со случайным паролем создан: C:\Users\osakadrift\AppData\Local\Temp\zt9612_4e48dbcf08184e57888a0210b2750205.pfx (будет удалён)
+[2026-12-17 18:52:42] INFO  usbwifi_ndis650.sys: уже подписан нашим сертификатом — повторная подпись не требуется.
+[2026-12-17 18:52:42] INFO  usbwifi_ndis650_patched.cat: уже подписан нашим сертификатом — повторная подпись не требуется.
+[2026-12-17 18:52:42] INFO  Проверка подписей: signtool verify /pa /v
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: Verifying: C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650_patched.cat
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: Signature Index: 0 (Primary Signature)
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: Hash of file (sha256): 9257A6464E2C9975BA88CB83E9C5F17A4EF3782E866A9BABDF462D3A8FC6BCE1
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: Signing Certificate Chain:
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]:     Issued to: ZT9612 Test Patch
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]:     Issued by: ZT9612 Test Patch
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]:     Expires:   Sun Dec 17 18:51:29 2028
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]:     SHA1 hash: B8F5E92A157B806DE6442F1C5FCA3A0CBED80E0F
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: File is not timestamped.
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: Successfully verified: C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650_patched.cat
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: Number of files successfully Verified: 1
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: Number of warnings: 0
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: Number of errors: 0
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650_patched.cat]: 
+[2026-12-17 18:52:42] INFO  Проверка подписи usbwifi_ndis650_patched.cat (verify /pa): OK
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650.sys]: Verifying: C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650.sys
+[2026-12-17 18:52:42] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: Signature Index: 0 (Primary Signature)
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: Hash of file (sha256): 9DB92F7BBD9D79D6DD4E3066731A3AE06BCEDE4468619E7EE24B1FDCCA15C2DC
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: Signing Certificate Chain:
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]:     Issued to: ZT9612 Test Patch
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]:     Issued by: ZT9612 Test Patch
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]:     Expires:   Sun Dec 17 18:51:29 2028
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]:     SHA1 hash: B8F5E92A157B806DE6442F1C5FCA3A0CBED80E0F
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: File is not timestamped.
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: Successfully verified: C:\Users\osakadrift\wifi6-re\dist\usbwifi_ndis650.sys
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: Number of files successfully Verified: 1
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: Number of warnings: 0
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: Number of errors: 0
+[2026-12-17 18:52:43] INFO    verify[usbwifi_ndis650.sys]: 
+[2026-12-17 18:52:43] INFO  Проверка подписи usbwifi_ndis650.sys (verify /pa): OK
+[2026-12-17 18:52:43] INFO  Временный PFX удалён.
+[2026-12-17 18:52:43] INFO  --- [4/5] Тестовый режим подписи (bcdedit testsigning) ---
+[2026-12-17 18:52:43] INFO  Файл C:\Users\osakadrift\wifi6-re\out\wave-c\prior_state.json уже существует — сохраняю самое первое состояние без изменений.
+[2026-12-17 18:52:43] INFO    bcdedit: Операция успешно завершена.
+[2026-12-17 18:52:43] INFO  testsigning активен в текущей загрузке: True (источник CodeIntegrity, CodeIntegrityOptions=0x82203)
+[2026-12-17 18:52:43] INFO  --- [5/5] Установка драйвера (pnputil /add-driver ... /install) ---
+[2026-12-17 18:52:43] INFO    pnputil: ╤ыєцхсэр  яЁюуЁрььр PnP (╠рщъЁюёюЇЄ)
+[2026-12-17 18:52:43] INFO    pnputil: 
+[2026-12-17 18:52:43] INFO    pnputil: ─юсрты хЄё  яръхЄ фЁрщтхЁр:  usbwifi_ndis650.inf
+[2026-12-17 18:52:43] INFO    pnputil: ╧ръхЄ фЁрщтхЁр єёях°эю фюсртыхэ.
+[2026-12-17 18:52:43] INFO    pnputil: ╬яєсышъютрээюх шь :         oem150.inf
+[2026-12-17 18:52:43] INFO    pnputil: 
+[2026-12-17 18:52:43] INFO    pnputil: ╬с∙хх ўшёыю яръхЄют фЁрщтхЁют:  1
+[2026-12-17 18:52:43] INFO    pnputil: ─юсртыхээ√х яръхЄ√ фЁрщтхЁют:  1
+[2026-12-17 18:52:43] INFO  --- Отчёты ---
+[2026-12-17 18:52:43] INFO  pnputil /enum-drivers сохранён: C:\Users\osakadrift\wifi6-re\out\wave-c\after_install_enum_drivers.txt
+[2026-12-17 18:52:43] INFO  Наш пакет в хранилище драйверов: oem150.inf (исходное имя usbwifi_ndis650.inf, версия 22.52.6.816)
+[2026-12-17 18:52:44] WARN  Устройство USB\VID_350B&PID_9612* не найдено (адаптер не подключён?).
+[2026-12-17 18:52:45] INFO  netsh wlan show drivers -> C:\Users\osakadrift\wifi6-re\out\wave-c\after_install_show_drivers.txt (код 0)
+[2026-12-17 18:52:45] INFO  ==================== ИТОГ ====================
+[2026-12-17 18:52:45] INFO  Пакет драйвера  : usbwifi_ndis650.inf 22.52.6.816 -> oem150.inf
+[2026-12-17 18:52:45] INFO  Сертификат       : CN=ZT9612 Test Patch (thumbprint B8F5E92A157B806DE6442F1C5FCA3A0CBED80E0F)
+[2026-12-17 18:52:45] INFO  Тестовый режим   : активен (testsigning=on)
+[2026-12-17 18:52:45] INFO  Файл отчёта netsh: C:\Users\osakadrift\wifi6-re\out\wave-c\after_install_show_drivers.txt
+[2026-12-17 18:52:45] INFO  Журнал           : C:\Users\osakadrift\wifi6-re\out\wave-c\sign_install.log
+[2026-12-17 18:52:45] WARN  ВНИМАНИЕ: netsh wlan show drivers пока не показывает версию 22.52.6.816 — переподключите адаптер (или перезагрузите ПК) и проверьте снова.
+[2026-12-17 18:52:45] INFO  Проверьте подключение к сети IKBFU-WiFi (WPA2-Enterprise, PEAP/MSCHAPv2) и к обычной сети WPA2-PSK.
+[2026-12-17 18:52:45] INFO  ГОТОВО: УСТАНОВКА ЗАВЕРШЕНА. Код выхода: 0

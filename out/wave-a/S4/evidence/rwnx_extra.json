@@ -1,0 +1,3269 @@
+{
+ "send_wrappers": {
+  "0x4d40": "rwnx_send_add_chanctx",
+  "0x4ee0": "rwnx_send_add_if",
+  "0x4ff0": "rwnx_send_ba_add",
+  "0x50f0": "rwnx_send_ba_del",
+  "0x5200": "rwnx_send_cancel_roc",
+  "0x52c0": "rwnx_send_cfg_rssi_req",
+  "0x537c": "rwnx_send_dbg_set_mod_filter_req",
+  "0x5450": "rwnx_send_dbg_set_sev_filter_req",
+  "0x5530": "rwnx_send_del_chanctx",
+  "0x5600": "rwnx_send_dtim_req",
+  "0x56a0": "rwnx_send_key_add",
+  "0x5860": "rwnx_send_key_del",
+  "0x5900": "rwnx_send_link_chanctx",
+  "0x59f4": "rwnx_send_msg",
+  "0x5b30": "rwnx_send_remove_if",
+  "0x5bd0": "rwnx_send_reset",
+  "0x5c60": "rwnx_send_roc",
+  "0x5d80": "rwnx_send_scan_cancel_req",
+  "0x5e60": "rwnx_send_scan_req",
+  "0x60d0": "rwnx_send_scan_state_req",
+  "0x6150": "rwnx_send_sched_chanctx",
+  "0x6250": "rwnx_send_set_beacon_int",
+  "0x6300": "rwnx_send_set_br",
+  "0x63c0": "rwnx_send_set_bss_color",
+  "0x64a0": "rwnx_send_set_bssid",
+  "0x6710": "rwnx_send_set_edca",
+  "0x67e0": "rwnx_send_set_filter",
+  "0x6930": "rwnx_send_set_idle",
+  "0x69d0": "rwnx_send_set_mode",
+  "0x6aa0": "rwnx_send_set_mu_edca",
+  "0x6b40": "rwnx_send_set_power",
+  "0x6c00": "rwnx_send_set_ps_mode",
+  "0x6ca0": "rwnx_send_set_ps_options",
+  "0x6d70": "rwnx_send_set_slottime",
+  "0x6e10": "rwnx_send_set_vif_state",
+  "0x6ee0": "rwnx_send_sta_add",
+  "0x6f70": "rwnx_send_sta_del",
+  "0x7010": "rwnx_send_sta_rc_update",
+  "0x7100": "rwnx_send_start",
+  "0x7200": "rwnx_send_sw_scan_end_req",
+  "0x7260": "rwnx_send_sw_scan_start_req",
+  "0x72c0": "rwnx_send_tim_update",
+  "0x7390": "rwnx_send_unlink_chanctx",
+  "0x7460": "rwnx_send_update_chanctx",
+  "0x7600": "rwnx_send_version_req"
+ },
+ "sae_auth_strings": [
+  {
+   "str": "rwnx_ops_set_key",
+   "rva": 690288,
+   "off": 687216,
+   "len": 16,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 8694,
+     "func": 8640
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "key_add",
+   "rva": 690320,
+   "off": 687248,
+   "len": 7,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 9392,
+     "func": 8640
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "rwnx_send_key_add",
+   "rva": 693440,
+   "off": 690368,
+   "len": 17,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 22229,
+     "func": 22176
+    },
+    {
+     "insn_rva": 22492,
+     "func": 22176
+    }
+   ],
+   "send_calls_from_funcs": {
+    "0x56a0": [
+     "rwnx_send_msg"
+    ]
+   }
+  },
+  {
+   "str": "[%s][DBG]%s: sta_idx:%d key_idx:%d inst_nbr:%d cipher:%d pairwise:%d key_len:%d",
+   "rva": 693472,
+   "off": 690400,
+   "len": 79,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 22534,
+     "func": 22176
+    },
+    {
+     "insn_rva": 128931,
+     "func": 128724
+    }
+   ],
+   "send_calls_from_funcs": {
+    "0x56a0": [
+     "rwnx_send_msg"
+    ]
+   }
+  },
+  {
+   "str": "rwnx_send_key_del",
+   "rva": 693568,
+   "off": 690496,
+   "len": 17,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 22655,
+     "func": 22624
+    }
+   ],
+   "send_calls_from_funcs": {
+    "0x5860": [
+     "rwnx_send_msg"
+    ]
+   }
+  },
+  {
+   "str": "rwnx_send_set_power",
+   "rva": 693648,
+   "off": 690576,
+   "len": 19,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 27504,
+     "func": 27456
+    }
+   ],
+   "send_calls_from_funcs": {
+    "0x6b40": [
+     "rwnx_send_msg"
+    ]
+   }
+  },
+  {
+   "str": "ztop_send_power_down_msg",
+   "rva": 695632,
+   "off": 692560,
+   "len": 24,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 32089,
+     "func": 32064
+    }
+   ],
+   "send_calls_from_funcs": {
+    "0x7d40": [
+     "rwnx_send_msg"
+    ]
+   }
+  },
+  {
+   "str": "[%s][INFO][%s][SN:%04d]tx vip frame_type:%d to %pM([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)",
+   "rva": 697632,
+   "off": 694560,
+   "len": 86,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 41623,
+     "func": 41484
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO][%s]tx key frame_type: %s(sn:%u) to %pM",
+   "rva": 697728,
+   "off": 694656,
+   "len": 49,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 42027,
+     "func": 41484
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][WARN][%s]tx key frame_type: %s(sn:%u) to %pM",
+   "rva": 697792,
+   "off": 694720,
+   "len": 49,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 41866,
+     "func": 41484
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]key_sram_index=%x",
+   "rva": 700208,
+   "off": 697136,
+   "len": 26,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 45847,
+     "func": 45704
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]key_sram_v=%x",
+   "rva": 700240,
+   "off": 697168,
+   "len": 22,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 45867,
+     "func": 45704
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]rrm edca can not parse valid vif from input params:%s power",
+   "rva": 721216,
+   "off": 718144,
+   "len": 68,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 81023,
+     "func": 80464
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]rrm sr:: idx:%d sta:%d auser:%d pkt:%d fixed:%d sr_mode:%d enable:%d present:%d disallow:%d power:%d",
+   "rva": 721296,
+   "off": 718224,
+   "len": 109,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 81241,
+     "func": 80464
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO][%s][SN:%04d]rx vip frame_type:%d to %pM from %pM ([1-4]:DHCP 5:ARP: [6-11]:EAPOL ...)",
+   "rva": 725456,
+   "off": 722384,
+   "len": 96,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 98930,
+     "func": 98804
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][WARN][%s]rx key frame_type: %s(sn:%u) to %pM from %pM",
+   "rva": 725568,
+   "off": 722496,
+   "len": 58,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 98581,
+     "func": 98304
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "auth",
+   "rva": 735584,
+   "off": 732512,
+   "len": 4,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 116914,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "deauth",
+   "rva": 735632,
+   "off": 732560,
+   "len": 6,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 116959,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]alloc set power msg fail",
+   "rva": 740752,
+   "off": 737680,
+   "len": 33,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 130957,
+     "func": 130892
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]set power msg fail",
+   "rva": 740800,
+   "off": 737728,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 131031,
+     "func": 130892
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]alloc add key msg fail",
+   "rva": 741152,
+   "off": 738080,
+   "len": 31,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 128787,
+     "func": 128724
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "ztop_msg_key_add",
+   "rva": 741200,
+   "off": 738128,
+   "len": 16,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 128954,
+     "func": 128724
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]add key fail",
+   "rva": 741232,
+   "off": 738160,
+   "len": 21,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 129016,
+     "func": 128724
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]alloc del key msg fail",
+   "rva": 741264,
+   "off": 738192,
+   "len": 31,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 129125,
+     "func": 129080
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]del key fail",
+   "rva": 741312,
+   "off": 738240,
+   "len": 21,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 129188,
+     "func": 129080
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]efuse get power_cal error",
+   "rva": 752528,
+   "off": 749456,
+   "len": 34,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 151395,
+     "func": 151328
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "power_cal:",
+   "rva": 752576,
+   "off": 749504,
+   "len": 10,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 151415,
+     "func": 151328
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO]efuse get power_cal OK",
+   "rva": 752608,
+   "off": 749536,
+   "len": 32,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 151502,
+     "func": 151328
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]efuse set power_cal parse error",
+   "rva": 752720,
+   "off": 749648,
+   "len": 40,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 151687,
+     "func": 151552
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]efuse set power_cal error",
+   "rva": 752768,
+   "off": 749696,
+   "len": 34,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 151764,
+     "func": 151552
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO]efuse set power_cal OK",
+   "rva": 752816,
+   "off": 749744,
+   "len": 32,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 151773,
+     "func": 151552
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]dump mem byte_num is lower or equal than 0.",
+   "rva": 755072,
+   "off": 752000,
+   "len": 52,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 159059,
+     "func": 158840
+    },
+    {
+     "insn_rva": 159796,
+     "func": 159572
+    },
+    {
+     "insn_rva": 160493,
+     "func": 160316
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]dump mem max byte_num [%d] should be lower than %d",
+   "rva": 755376,
+   "off": 752304,
+   "len": 59,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 160544,
+     "func": 160316
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "lower",
+   "rva": 757456,
+   "off": 754384,
+   "len": 5,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "power",
+   "rva": 761456,
+   "off": 758384,
+   "len": 5,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 164500,
+     "func": 164208
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "power_on",
+   "rva": 766912,
+   "off": 763840,
+   "len": 8,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 179148,
+     "func": 179108
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "soft power_on",
+   "rva": 766976,
+   "off": 763904,
+   "len": 13,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 179234,
+     "func": 179108
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "hard power_on",
+   "rva": 766992,
+   "off": 763920,
+   "len": 13,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 179241,
+     "func": 179108
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO]power_on mode: %s",
+   "rva": 767008,
+   "off": 763936,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 179255,
+     "func": 179108
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO]suspend state to power on",
+   "rva": 767216,
+   "off": 764144,
+   "len": 35,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 179497,
+     "func": 179108
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO]dev:%s first state to power on",
+   "rva": 767264,
+   "off": 764192,
+   "len": 40,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 179563,
+     "func": 179108
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO]dev:%s wait for auto power on...",
+   "rva": 767312,
+   "off": 764240,
+   "len": 42,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 179585,
+     "func": 179108
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][WARN]dev:%s check bit9 power_on_ready == 1 done. addr = 0x%x, val = 0x%x",
+   "rva": 767360,
+   "off": 764288,
+   "len": 77,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 179658,
+     "func": 179108
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]dev:%s power on fail",
+   "rva": 767488,
+   "off": 764416,
+   "len": 29,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 179739,
+     "func": 179108
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO]dev:%s power on success",
+   "rva": 767520,
+   "off": 764448,
+   "len": 33,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 179753,
+     "func": 179108
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][WARN]power on fail cnt:%u",
+   "rva": 768128,
+   "off": 765056,
+   "len": 30,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 180833,
+     "func": 180680
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]dev_id[%d] send power_down msg fail",
+   "rva": 769072,
+   "off": 766000,
+   "len": 44,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 181606,
+     "func": 181516
+    }
+   ],
+   "send_calls_from_funcs": {
+    "0x2c50c": [
+     "rwnx_send_reset"
+    ]
+   }
+  },
+  {
+   "str": "key->conf.flags & IEEE80211_KEY_FLAG_GENERATE_IV",
+   "rva": 776128,
+   "off": 773056,
+   "len": 48,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 207207,
+     "func": 206912
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "sdata->vif.type == NL80211_IFTYPE_P2P_DEVICE || sdata->vif.type == NL80211_IFTYPE_NAN || (sdata->vif.type == NL80211_IFTYPE_MONITOR && !sdata->vif.mu_mimo_owner && !(changed & BSS_CHANGED_TXPOWER))",
+   "rva": 776896,
+   "off": 773824,
+   "len": 197,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 227531,
+     "func": 227300
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "key_idx < -1 || key_idx > 3",
+   "rva": 787456,
+   "off": 784384,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 334246,
+     "func": 334084
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "D:\\jenkins\\workspace\\aceV100_win_daily_build\\wifi_driver\\src\\mac80211\\mac80211_windows\\key.c",
+   "rva": 787536,
+   "off": 784464,
+   "len": 92,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 334388,
+     "func": 334352
+    },
+    {
+     "insn_rva": 334856,
+     "func": 334604
+    },
+    {
+     "insn_rva": 336376,
+     "func": 335544
+    },
+    {
+     "insn_rva": 337191,
+     "func": 336776
+    },
+    {
+     "insn_rva": 337245,
+     "func": 336776
+    },
+    {
+     "insn_rva": 337679,
+     "func": 337644
+    },
+    {
+     "insn_rva": 338372,
+     "func": 338300
+    },
+    {
+     "insn_rva": 338497,
+     "func": 338300
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "(key->conf.flags & IEEE80211_KEY_FLAG_PUT_IV_SPACE) && (key->conf.flags & IEEE80211_KEY_FLAG_GENERATE_IV)",
+   "rva": 787632,
+   "off": 784560,
+   "len": 105,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 337178,
+     "func": 336776
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "(key->conf.flags & IEEE80211_KEY_FLAG_PUT_MIC_SPACE) && (key->conf.flags & IEEE80211_KEY_FLAG_GENERATE_MMIC)",
+   "rva": 787744,
+   "off": 784672,
+   "len": 108,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 337234,
+     "func": 336776
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[ERR]%s: failed to set key (%d, %pM) to hardware (%d)",
+   "rva": 787856,
+   "off": 784784,
+   "len": 53,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 337326,
+     "func": 336776
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[ERR]%s: failed to remove key (%d, %pM) from hardware (%d)",
+   "rva": 787920,
+   "off": 784848,
+   "len": 58,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 336740,
+     "func": 336428
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[WARN]Rekeying PTK for STA %pM but driver can't safely do that.",
+   "rva": 787984,
+   "off": 784912,
+   "len": 63,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 339409,
+     "func": 339176
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "new && old && new->conf.keyidx != old->conf.keyidx",
+   "rva": 788064,
+   "off": 784992,
+   "len": 50,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 338484,
+     "func": 338300
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "idx < 0 || idx >= NUM_DEFAULT_KEYS + NUM_DEFAULT_MGMT_KEYS + NUM_DEFAULT_BEACON_KEYS",
+   "rva": 788128,
+   "off": 785056,
+   "len": 84,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 336363,
+     "func": 335544
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "key->sdata || key->local",
+   "rva": 788224,
+   "off": 785152,
+   "len": 24,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 337666,
+     "func": 337644
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[DBG]%s: Limiting TX power to %d (%d - %d) dBm as advertised by %pM",
+   "rva": 790256,
+   "off": 787184,
+   "len": 67,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 352123,
+     "func": 351812
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[DBG]%s: Limiting TX power to %d dBm as advertised by %pM",
+   "rva": 790336,
+   "off": 787264,
+   "len": 57,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 352078,
+     "func": 351812
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: authenticated",
+   "rva": 790912,
+   "off": 787840,
+   "len": 23,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 352370,
+     "func": 352336
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: failed moving %pM to auth",
+   "rva": 790976,
+   "off": 787904,
+   "len": 35,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 352589,
+     "func": 352336
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: %pM unexpected authentication state: alg %d (expected %d) transact %d (expected %d)",
+   "rva": 791024,
+   "off": 787952,
+   "len": 93,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 363657,
+     "func": 363428
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: %pM denied authentication (status %d)",
+   "rva": 791120,
+   "off": 788048,
+   "len": 47,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 363798,
+     "func": 363428
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "invalid auth alg %d",
+   "rva": 791184,
+   "off": 788112,
+   "len": 19,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 363962,
+     "func": 363428
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: SAE peer confirmed",
+   "rva": 791216,
+   "off": 788144,
+   "len": 28,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 364090,
+     "func": 363428
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "PREV_AUTH_NOT_VALID",
+   "rva": 791248,
+   "off": 788176,
+   "len": 19,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 350535,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "DEAUTH_LEAVING",
+   "rva": 791280,
+   "off": 788208,
+   "len": 14,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 350527,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "CLASS2_FRAME_FROM_NONAUTH_STA",
+   "rva": 791360,
+   "off": 788288,
+   "len": 29,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 350503,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "STA_REQ_ASSOC_WITHOUT_AUTH",
+   "rva": 791456,
+   "off": 788384,
+   "len": 26,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 350646,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "DISASSOC_BAD_POWER",
+   "rva": 791488,
+   "off": 788416,
+   "len": 18,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 350638,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "GROUP_KEY_HANDSHAKE_TIMEOUT",
+   "rva": 791616,
+   "off": 788544,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 350598,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "IEEE8021X_FAILED",
+   "rva": 791808,
+   "off": 788736,
+   "len": 16,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 350716,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: deauthenticated from %pM (Reason: %u=%s)",
+   "rva": 792528,
+   "off": 789456,
+   "len": 50,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 366161,
+     "func": 365988
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: deauthenticated from %pM while associating (Reason: %u=%s)",
+   "rva": 792592,
+   "off": 789520,
+   "len": 68,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 366286,
+     "func": 365988
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "!auth_data",
+   "rva": 793984,
+   "off": 790912,
+   "len": 10,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 343811,
+     "func": 343740
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: authentication with %02x:%02x:%02x:%02x:%02x:%02x timed out",
+   "rva": 794000,
+   "off": 790928,
+   "len": 69,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 343875,
+     "func": 343740
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: send auth to %02x:%02x:%02x:%02x:%02x:%02x (try %d/%d)",
+   "rva": 794080,
+   "off": 791008,
+   "len": 64,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 344148,
+     "func": 343740
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "!ifmgd->auth_data && !ifmgd->assoc_data",
+   "rva": 794784,
+   "off": 791712,
+   "len": 39,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 360079,
+     "func": 359988
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: disconnect from AP %pM for new auth to %pM",
+   "rva": 795136,
+   "off": 792064,
+   "len": 52,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 355600,
+     "func": 355128
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: authenticate with %02x:%02x:%02x:%02x:%02x:%02x",
+   "rva": 795200,
+   "off": 792128,
+   "len": 57,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 355720,
+     "func": 355128
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: aborting authentication with %02x:%02x:%02x:%02x:%02x:%02x by local choice (Reason: %u=%s)",
+   "rva": 795872,
+   "off": 792800,
+   "len": 100,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 356197,
+     "func": 356024
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[INFO]%s: deauthenticating from %pM by local choice (Reason: %u=%s)",
+   "rva": 796064,
+   "off": 792992,
+   "len": 67,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 356595,
+     "func": 356024
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO]auth=%d, uni=%d, multi=%d, mfp=%d",
+   "rva": 809936,
+   "off": 806864,
+   "len": 43,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 481088,
+     "func": 481004
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO]the auth algo no need fill ie, auth=%d",
+   "rva": 809984,
+   "off": 806912,
+   "len": 48,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 481191,
+     "func": 481004
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "===> WLAN_CIPHER_SUITE_CCMP with SAE (WPA3-Personal)",
+   "rva": 810304,
+   "off": 807232,
+   "len": 52,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 482263,
+     "func": 481640
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]ops->deauth faile!",
+   "rva": 810496,
+   "off": 807424,
+   "len": 22,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 480670,
+     "func": 480448
+    },
+    {
+     "insn_rva": 480950,
+     "func": 480720
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]SAESemaphore released",
+   "rva": 810528,
+   "off": 807456,
+   "len": 25,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 480411,
+     "func": 480316
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]key_idx=%d",
+   "rva": 812320,
+   "off": 809248,
+   "len": 14,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 491425,
+     "func": 491352
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "===> Sec_Set_Key_Ccmp",
+   "rva": 812336,
+   "off": 809264,
+   "len": 21,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 491106,
+     "func": 491072
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]set control port failed authorized %d",
+   "rva": 812368,
+   "off": 809296,
+   "len": 46,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 489018,
+     "func": 488876
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]%s: The total MSDU size (%d) is greater than max allowed (%d), NBCnt=%d",
+   "rva": 813680,
+   "off": 810608,
+   "len": 80,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 493910,
+     "func": 493508
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]Failed to send deauth",
+   "rva": 815328,
+   "off": 812256,
+   "len": 30,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 510566,
+     "func": 510316
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO]authentication reply: STA=%02x:%02x:%02x:%02x:%02x:%02x auth_alg=%d auth_transaction=%d resp=%d (IE len=%lu) (dbg=%s)",
+   "rva": 815408,
+   "off": 812336,
+   "len": 127,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 510052,
+     "func": 509764
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]send_auth_reply: send failed",
+   "rva": 815552,
+   "off": 812480,
+   "len": 37,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 510254,
+     "func": 509764
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]handle_auth - too short payload (len=%lu)",
+   "rva": 815600,
+   "off": 812528,
+   "len": 50,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 505561,
+     "func": 505472
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]authentication: STA=%02x:%02x:%02x:%02x:%02x:%02x auth_alg=%d auth_transaction=%d status_code=%d wep=%d%s seq_ctrl=0x%x%s",
+   "rva": 815696,
+   "off": 812624,
+   "len": 130,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 505814,
+     "func": 505472
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]Unsupported authentication algorithm (%d)",
+   "rva": 815840,
+   "off": 812768,
+   "len": 50,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 505909,
+     "func": 505472
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]Station %02x:%02x:%02x:%02x:%02x:%02x not allowed to authenticate",
+   "rva": 815904,
+   "off": 812832,
+   "len": 74,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 506014,
+     "func": 505472
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]Drop repeated authentication frame seq_ctrl=0x%x",
+   "rva": 815984,
+   "off": 812912,
+   "len": 57,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 506146,
+     "func": 505472
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]authentication OK (open system)",
+   "rva": 816080,
+   "off": 813008,
+   "len": 40,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 506251,
+     "func": 505472
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]unsupported auth alg %d",
+   "rva": 816128,
+   "off": 813056,
+   "len": 32,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 506285,
+     "func": 505472
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "handle-auth",
+   "rva": 816176,
+   "off": 813104,
+   "len": 11,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 506344,
+     "func": 505472
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO]Add associated STA %02x:%02x:%02x:%02x:%02x:%02x (added_unassoc=%d auth_alg=%u reassoc=%d flags=%x",
+   "rva": 816960,
+   "off": 813888,
+   "len": 108,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 499118,
+     "func": 498464
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]Station tried to associate before authentication (aid=%d flags=0x%x)",
+   "rva": 817984,
+   "off": 814912,
+   "len": 77,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 505417,
+     "func": 504008
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]handle_deauth - too short payload (len=%lu)",
+   "rva": 818464,
+   "off": 815392,
+   "len": 52,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 506548,
+     "func": 506484
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][INFO]deauthentication: STA=%02x:%02x:%02x:%02x:%02x:%02x reason_code=%d",
+   "rva": 818528,
+   "off": 815456,
+   "len": 76,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 506609,
+     "func": 506484
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]Station %02x:%02x:%02x:%02x:%02x:%02x trying to deauthenticate, but it is not authenticated",
+   "rva": 818608,
+   "off": 815536,
+   "len": 100,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 506715,
+     "func": 506484
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]STA = %02x:%02x:%02x:%02x:%02x:%02x deauthenticated",
+   "rva": 818720,
+   "off": 815648,
+   "len": 60,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 506840,
+     "func": 506484
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]mgmt::auth",
+   "rva": 819216,
+   "off": 816144,
+   "len": 19,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 500560,
+     "func": 499900
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]mgmt::deauth",
+   "rva": 819344,
+   "off": 816272,
+   "len": 21,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 500512,
+     "func": 499900
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][DBG]%s, %d, STA %02x:%02x:%02x:%02x:%02x:%02x time out, deauth",
+   "rva": 819856,
+   "off": 816784,
+   "len": 67,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 511551,
+     "func": 511184
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "ops->add_key && (!ops->del_key || !ops->set_default_key)",
+   "rva": 820336,
+   "off": 817264,
+   "len": 56,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 515296,
+     "func": 515224
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "ops->auth && (!ops->assoc || !ops->deauth || !ops->disassoc)",
+   "rva": 820400,
+   "off": 817328,
+   "len": 60,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 515356,
+     "func": 515224
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "!rdev->ops->auth",
+   "rva": 823568,
+   "off": 820496,
+   "len": 16,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 540627,
+     "func": 539928
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "cfg80211_sme_rx_auth",
+   "rva": 823728,
+   "off": 820656,
+   "len": 20,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 545741,
+     "func": 545292
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][ERR]%s, reauth timeout",
+   "rva": 823760,
+   "off": 820688,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 545755,
+     "func": 545292
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "SAE: Unexpected auth transaction number: %u",
+   "rva": 823792,
+   "off": 820720,
+   "len": 43,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 546009,
+     "func": 545292
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "connkeys",
+   "rva": 824320,
+   "off": 821248,
+   "len": 8,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 542017,
+     "func": 541672
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]N6WriteRegRfPowerState(): Status=%x",
+   "rva": 826128,
+   "off": 823056,
+   "len": 39,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 558083,
+     "func": 558004
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]AllowedScanType %u ActiveChannelDwellTime %u PassiveChannelDwellTime %u MaximumScanTime %u",
+   "rva": 839584,
+   "off": 836512,
+   "len": 94,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 599642,
+     "func": 598512
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]Low Power Saving Status, return",
+   "rva": 839904,
+   "off": 836832,
+   "len": 35,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 595341,
+     "func": 595104
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_OID_SET_ADD_CIPHER_KEYS",
+   "rva": 841648,
+   "off": 838576,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 584642,
+     "func": 584496
+    },
+    {
+     "insn_rva": 587547,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_OID_SET_ADD_CIPHER_KEYS(): ",
+   "rva": 841680,
+   "off": 838608,
+   "len": 31,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 584920,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]WDI_TLV_CIPHER_KEY_ID 0x%x",
+   "rva": 841744,
+   "off": 838672,
+   "len": 30,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 585068,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]WDI_TLV_CIPHER_KEY_TYPE_INFO cipherAlgo 0x%x direction 0x%x static_key 0x%x cipherType 0x%x ",
+   "rva": 841776,
+   "off": 838704,
+   "len": 96,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 585132,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_OID_SET_ADD_CIPHER_KEYS():",
+   "rva": 841888,
+   "off": 838816,
+   "len": 30,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 585328,
+     "func": 584496
+    },
+    {
+     "insn_rva": 585644,
+     "func": 584496
+    },
+    {
+     "insn_rva": 585938,
+     "func": 584496
+    },
+    {
+     "insn_rva": 586298,
+     "func": 584496
+    },
+    {
+     "insn_rva": 586602,
+     "func": 584496
+    },
+    {
+     "insn_rva": 587032,
+     "func": 584496
+    },
+    {
+     "insn_rva": 587638,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_CCMP_KEY",
+   "rva": 841920,
+   "off": 838848,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 585346,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "TKIPKey ",
+   "rva": 841952,
+   "off": 838880,
+   "len": 8,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 585662,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "===> pTkipKeyMaterial ",
+   "rva": 841984,
+   "off": 838912,
+   "len": 22,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 586314,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_TKIP_KEY_INFO",
+   "rva": 842016,
+   "off": 838944,
+   "len": 32,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 586618,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]BIP key length %d",
+   "rva": 842064,
+   "off": 838992,
+   "len": 21,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 587591,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_BIP_KEY",
+   "rva": 842096,
+   "off": 839024,
+   "len": 26,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 587656,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]IHV_Common_Set_Add_Cipher_Keys(): WDI_CIPHER_ALGO_WEP40",
+   "rva": 842128,
+   "off": 839056,
+   "len": 59,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 586923,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]IHV_Common_Set_Add_Cipher_Keys(): WDI_CIPHER_ALGO_WEP104",
+   "rva": 842192,
+   "off": 839120,
+   "len": 60,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 586970,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_WEP_KEY",
+   "rva": 842256,
+   "off": 839184,
+   "len": 26,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 587050,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_CIPHER_KEY_TYPE_PAIRWISE_KEY",
+   "rva": 842288,
+   "off": 839216,
+   "len": 32,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 587363,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_CIPHER_KEY_TYPE_GROUP_KEY",
+   "rva": 842336,
+   "off": 839264,
+   "len": 29,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 587335,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_CIPHER_KEY_TYPE_IGTK",
+   "rva": 842368,
+   "off": 839296,
+   "len": 24,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 587342,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]ParseWdiAddCipherkey FAIL!! ",
+   "rva": 842432,
+   "off": 839360,
+   "len": 32,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 587938,
+     "func": 584496
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_OID_SET_DELETE_CIPHER_KEYS",
+   "rva": 842480,
+   "off": 839408,
+   "len": 30,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 590310,
+     "func": 590288
+    },
+    {
+     "insn_rva": 590354,
+     "func": 590288
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_OID_SET_DEFAULT_KEY_ID",
+   "rva": 842512,
+   "off": 839440,
+   "len": 26,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 590198,
+     "func": 590176
+    },
+    {
+     "insn_rva": 590242,
+     "func": 590176
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_OID_GET_AUTO_POWER_SAVE",
+   "rva": 842800,
+   "off": 839728,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 582358,
+     "func": 582336
+    },
+    {
+     "insn_rva": 582402,
+     "func": 582336
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_OID_SET_POWER_STATE",
+   "rva": 844336,
+   "off": 841264,
+   "len": 23,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 591026,
+     "func": 590992
+    },
+    {
+     "insn_rva": 591147,
+     "func": 590992
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]PowerState = %d, adapter num = %d",
+   "rva": 844368,
+   "off": 841296,
+   "len": 37,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 591092,
+     "func": 590992
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_OID_SET_SAE_AUTH_PARAMS",
+   "rva": 846352,
+   "off": 843280,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 593562,
+     "func": 593536
+    },
+    {
+     "insn_rva": 593848,
+     "func": 593536
+    },
+    {
+     "insn_rva": 594119,
+     "func": 593536
+    },
+    {
+     "insn_rva": 594354,
+     "func": 593536
+    },
+    {
+     "insn_rva": 594450,
+     "func": 593536
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]====> WDI_SAE_REQUEST_TYPE_COMMIT_REQUEST",
+   "rva": 846384,
+   "off": 843312,
+   "len": 45,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 594240,
+     "func": 593536
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][SAE] Unsupported GroupID: %d",
+   "rva": 846432,
+   "off": 843360,
+   "len": 33,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 594388,
+     "func": 593536
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]====> WDI_SAE_REQUEST_TYPE_CONFIRM_REQUEST",
+   "rva": 846480,
+   "off": 843408,
+   "len": 46,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 594104,
+     "func": 593536
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][SAE] Invalid SAERequestType: %d, SAEStatus: %d",
+   "rva": 846528,
+   "off": 843456,
+   "len": 51,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 594029,
+     "func": 593536
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][SAE] SAERequestType: %d, SAEStatus: %d",
+   "rva": 846592,
+   "off": 843520,
+   "len": 43,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 593955,
+     "func": 593536
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s][SAE] Invalid SAERequestType: %d",
+   "rva": 846640,
+   "off": 843568,
+   "len": 36,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 593754,
+     "func": 593536
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]invalid deauth/disassociation len: %u",
+   "rva": 846960,
+   "off": 843888,
+   "len": 41,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 633252,
+     "func": 633120
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "[%s]NdisDevicePnPEventPowerProfileChanged- PowerProfile(%d)",
+   "rva": 853568,
+   "off": 850496,
+   "len": 59,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 614719,
+     "func": 614544
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "GenerateWdiIndicationSaeAuthParamsNeeded failed with status 0x%08X",
+   "rva": 860208,
+   "off": 857136,
+   "len": 66,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 634026,
+     "func": 633836
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "MM_POWER_DOWN_REQ",
+   "rva": 869456,
+   "off": 862800,
+   "len": 17,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "MM_POWER_DOWN_CFM",
+   "rva": 869480,
+   "off": 862824,
+   "len": 17,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "MM_KEY_ADD_REQ",
+   "rva": 873856,
+   "off": 867200,
+   "len": 14,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "MM_KEY_ADD_CFM",
+   "rva": 873872,
+   "off": 867216,
+   "len": 14,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "MM_KEY_DEL_REQ",
+   "rva": 873888,
+   "off": 867232,
+   "len": 14,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "MM_KEY_DEL_CFM",
+   "rva": 873904,
+   "off": 867248,
+   "len": 14,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "MM_SET_POWER_REQ",
+   "rva": 874032,
+   "off": 867376,
+   "len": 16,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "MM_SET_POWER_CFM",
+   "rva": 874056,
+   "off": 867400,
+   "len": 16,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "eapol_1_4",
+   "rva": 874824,
+   "off": 868168,
+   "len": 9,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "eapol_2_4",
+   "rva": 874840,
+   "off": 868184,
+   "len": 9,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "eapol_3_4",
+   "rva": 874856,
+   "off": 868200,
+   "len": 9,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "eapol_4_4",
+   "rva": 874872,
+   "off": 868216,
+   "len": 9,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "eapol_group_1_2",
+   "rva": 874888,
+   "off": 868232,
+   "len": 15,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "eapol_group_2_2",
+   "rva": 874904,
+   "off": 868248,
+   "len": 15,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "deauth",
+   "rva": 874932,
+   "off": 868276,
+   "len": 6,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "power_cal",
+   "rva": 878080,
+   "off": 871424,
+   "len": 9,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_AUTH_ALGO_LIST",
+   "rva": 902880,
+   "off": 896224,
+   "len": 22,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 677947,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_POWER_STATE",
+   "rva": 903160,
+   "off": 896504,
+   "len": 19,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678128,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SET_POWER_DX_REASON",
+   "rva": 903216,
+   "off": 896560,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 680758,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SET_CIPHER_KEY_INFO",
+   "rva": 903376,
+   "off": 896720,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678235,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_DELETE_CIPHER_KEY_INFO",
+   "rva": 903408,
+   "off": 896752,
+   "len": 30,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678226,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_DEFAULT_TX_KEY_ID_PARAMETERS",
+   "rva": 903440,
+   "off": 896784,
+   "len": 36,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678217,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_OS_POWER_MANAGEMENT_FEATURES",
+   "rva": 904104,
+   "off": 897448,
+   "len": 36,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 680877,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_DISCONNECT_DEAUTH_FRAME",
+   "rva": 904264,
+   "off": 897608,
+   "len": 31,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 677853,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_GET_AUTO_POWER_SAVE",
+   "rva": 904928,
+   "off": 898272,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 679702,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_WAKE_PACKET_EAPOL_REQUEST_ID_MESSAGE",
+   "rva": 905120,
+   "off": 898464,
+   "len": 44,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678396,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_PM_PROTOCOL_OFFLOAD_80211RSN_REKEY",
+   "rva": 905312,
+   "off": 898656,
+   "len": 42,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678589,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_FT_AUTH_REQUEST",
+   "rva": 906720,
+   "off": 900064,
+   "len": 23,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 680949,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_FT_AUTH_RESPONSE",
+   "rva": 906744,
+   "off": 900088,
+   "len": 24,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 680958,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_INDICATION_TYPE",
+   "rva": 906848,
+   "off": 900192,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 680967,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_COMMIT_RESPONSE",
+   "rva": 906880,
+   "off": 900224,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 680976,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_CONFIRM_RESPONSE",
+   "rva": 906912,
+   "off": 900256,
+   "len": 28,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 680985,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_STATUS",
+   "rva": 906944,
+   "off": 900288,
+   "len": 18,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 680994,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_REQUEST_TYPE",
+   "rva": 906968,
+   "off": 900312,
+   "len": 24,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681003,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_COMMIT_REQUEST",
+   "rva": 907000,
+   "off": 900344,
+   "len": 26,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681012,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_CONFIRM_REQUEST",
+   "rva": 907032,
+   "off": 900376,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681021,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_PM_PROTOCOL_RSN_OFFLOAD_KEYS",
+   "rva": 907256,
+   "off": 900600,
+   "len": 36,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681075,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_PHY_TX_POWER_LEVEL_LIST",
+   "rva": 910472,
+   "off": 903816,
+   "len": 31,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 677491,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_FT_PMKR0NAME",
+   "rva": 910704,
+   "off": 904048,
+   "len": 20,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 680722,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_FINITE_CYCLIC_GROUP",
+   "rva": 910728,
+   "off": 904072,
+   "len": 31,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681219,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_SCALAR",
+   "rva": 910760,
+   "off": 904104,
+   "len": 18,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681228,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_ELEMENT",
+   "rva": 910784,
+   "off": 904128,
+   "len": 19,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681237,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_ANTI_CLOGGING_TOKEN",
+   "rva": 910808,
+   "off": 904152,
+   "len": 31,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681246,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_SEND_CONFIRM",
+   "rva": 910840,
+   "off": 904184,
+   "len": 24,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681255,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_SAE_CONFIRM",
+   "rva": 910872,
+   "off": 904216,
+   "len": 19,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681264,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_DISALLOWED_BSSIDS_LIST",
+   "rva": 911080,
+   "off": 904424,
+   "len": 30,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 679817,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_ALLOWED_BSSIDS_LIST",
+   "rva": 911112,
+   "off": 904456,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 679826,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_OWE_DH_IE",
+   "rva": 911144,
+   "off": 904488,
+   "len": 17,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681273,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_PMKID",
+   "rva": 911168,
+   "off": 904512,
+   "len": 13,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 679347,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_AUTHENTICATION_RESPONSE_FRAME",
+   "rva": 911336,
+   "off": 904680,
+   "len": 37,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681291,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_TKIP_KEY",
+   "rva": 911440,
+   "off": 904784,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678101,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_TKIP_MIC",
+   "rva": 911472,
+   "off": 904816,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678092,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_TYPE",
+   "rva": 911504,
+   "off": 904848,
+   "len": 23,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681300,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_RECEIVE_SEQUENCE_COUNT",
+   "rva": 911560,
+   "off": 904904,
+   "len": 41,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678262,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_CCMP_KEY",
+   "rva": 911608,
+   "off": 904952,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678253,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_GCMP_KEY",
+   "rva": 911640,
+   "off": 904984,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681318,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_TKIP_INFO",
+   "rva": 911672,
+   "off": 905016,
+   "len": 28,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678083,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_BIP_KEY",
+   "rva": 911704,
+   "off": 905048,
+   "len": 26,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678244,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_WEP_KEY",
+   "rva": 911736,
+   "off": 905080,
+   "len": 26,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678450,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_IHV_KEY",
+   "rva": 911768,
+   "off": 905112,
+   "len": 26,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681327,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_GCMP_256_KEY",
+   "rva": 911800,
+   "off": 905144,
+   "len": 31,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681336,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_BIP_GMAC_256_KEY",
+   "rva": 911832,
+   "off": 905176,
+   "len": 35,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681345,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_RSN_KEY_INFO",
+   "rva": 911976,
+   "off": 905320,
+   "len": 20,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681390,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CONFIGURED_CIPHER_KEY",
+   "rva": 912000,
+   "off": 905344,
+   "len": 29,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 681399,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_ID",
+   "rva": 912064,
+   "off": 905408,
+   "len": 21,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678065,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "WDI_TLV_CIPHER_KEY_TYPE_INFO",
+   "rva": 912088,
+   "off": 905432,
+   "len": 28,
+   "enc": "ascii",
+   "xrefs": [
+    {
+     "insn_rva": 678146,
+     "func": null
+    }
+   ],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "OID_WDI_SET_ADD_CIPHER_KEYS",
+   "rva": 1036088,
+   "off": 1029432,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "OID_WDI_SET_DELETE_CIPHER_KEYS",
+   "rva": 1036216,
+   "off": 1029560,
+   "len": 30,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "OID_WDI_SET_DEFAULT_KEY_ID",
+   "rva": 1036344,
+   "off": 1029688,
+   "len": 26,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "OID_WDI_GET_AUTO_POWER_SAVE",
+   "rva": 1036600,
+   "off": 1029944,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "OID_WDI_SET_POWER_STATE",
+   "rva": 1037496,
+   "off": 1030840,
+   "len": 23,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "OID_WDI_SET_SAE_AUTH_PARAMS",
+   "rva": 1039288,
+   "off": 1032632,
+   "len": 27,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  },
+  {
+   "str": "KeLowerIrql",
+   "rva": 2190360,
+   "off": 1068056,
+   "len": 11,
+   "enc": "ascii",
+   "xrefs": [],
+   "send_calls_from_funcs": {}
+  }
+ ]
+}

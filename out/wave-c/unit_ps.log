@@ -1,0 +1,19 @@
+dot-sourced functions from: C:\Users\osakadrift\wifi6-re\tools
+--- Get-SecureBootInfo ---
+Present=True Name=UEFISecureBootEnabled Value=0
+--- Get-TestSigningActive ---
+Active=False Source=CodeIntegrity Options=8193
+--- Find-Signtool ---
+signtool=C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+--- Get-OurCurrentUserCert ---
+certPresent=False 
+--- Get-TestsigningStored (non-elevated bcdedit) ---
+Ok=False Value= RawLen=112
+--- Get-OurDriverStorePackages on REAL pnputil /enum-drivers output ---
+real enum lines: 1218
+matched OUR packages in real store (expect 0): 0
+vendor block oem150 present in output: True
+vendor block contains 22.52.6.815: True
+--- synthetic block for OUR package (oem999.inf, usbwifi_ndis650.inf, 22.52.6.816) ---
+synthetic matched (expect 1): 1 -> oem999.inf
+guard ^oem\d+\.inf$ passes: True

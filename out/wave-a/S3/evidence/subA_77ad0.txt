@@ -1,0 +1,53 @@
+
+C:/Users/osakadrift/wifi6-re/cabs/cab1/usbwifi_ndis650.sys:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000140001000 <.text>:
+140077ad0:     	movzx	edx, cl
+140077ad3:     	mov	eax, 0x8
+140077ad8:     	cmp	edx, eax
+140077ada:     	ja	0x140077b13 <.text+0x76b13>
+140077adc:     	je	0x140077b4a <.text+0x76b4a>
+140077ade:     	sub	edx, 0x1
+140077ae1:     	je	0x140077b0d <.text+0x76b0d>
+140077ae3:     	sub	edx, 0x1
+140077ae6:     	je	0x140077b07 <.text+0x76b07>
+140077ae8:     	sub	edx, 0x2
+140077aeb:     	je	0x140077b01 <.text+0x76b01>
+140077aed:     	sub	edx, 0x1
+140077af0:     	je	0x140077afb <.text+0x76afb>
+140077af2:     	cmp	edx, 0x1
+140077af5:     	jne	0x140077b30 <.text+0x76b30>
+140077af7:     	lea	eax, [rdx + 0x5]
+140077afa:     	ret
+140077afb:     	mov	eax, 0x5
+140077b00:     	ret
+140077b01:     	mov	eax, 0x4
+140077b06:     	ret
+140077b07:     	mov	eax, 0x2
+140077b0c:     	ret
+140077b0d:     	mov	eax, 0x1
+140077b12:     	ret
+140077b13:     	mov	eax, 0x9
+140077b18:     	sub	edx, eax
+140077b1a:     	je	0x140077b4a <.text+0x76b4a>
+140077b1c:     	sub	edx, 0x1
+140077b1f:     	je	0x140077b45 <.text+0x76b45>
+140077b21:     	sub	edx, 0x1
+140077b24:     	je	0x140077b3f <.text+0x76b3f>
+140077b26:     	sub	edx, 0x1
+140077b29:     	je	0x140077b39 <.text+0x76b39>
+140077b2b:     	cmp	edx, 0x1
+140077b2e:     	je	0x140077b33 <.text+0x76b33>
+140077b30:     	xor	eax, eax
+140077b32:     	ret
+140077b33:     	mov	eax, 0xd
+140077b38:     	ret
+140077b39:     	mov	eax, 0xc
+140077b3e:     	ret
+140077b3f:     	mov	eax, 0xb
+140077b44:     	ret
+140077b45:     	mov	eax, 0xa
+140077b4a:     	ret
+140077b4b:     	int3

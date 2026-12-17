@@ -1,0 +1,30 @@
+{
+ "abs": [],
+ "xrefs": [
+  {
+   "insn_rva": 579430,
+   "insn": "lea rcx, [rip + 0x6e923]",
+   "target_rva": 1032336
+  },
+  {
+   "insn_rva": 579442,
+   "insn": "lea rdx, [rip + 0x6e9c7]",
+   "target_rva": 1032512
+  },
+  {
+   "insn_rva": 579501,
+   "insn": "lea rax, [rip + 0x6ea3c]",
+   "target_rva": 1032688
+  },
+  {
+   "insn_rva": 580301,
+   "insn": "lea rcx, [rip + 0x6e744]",
+   "target_rva": 1032728
+  },
+  {
+   "insn_rva": 580318,
+   "insn": "lea rcx, [rip + 0x6e723]",
+   "target_rva": 1032712
+  }
+ ]
+}
