@@ -5,7 +5,7 @@ PowerShell 7.5.0 (Core) и Windows PowerShell 5.1.26100.2161 (Desktop).
 Python: `python` (3.11.15, stdlib; сторонние пакеты не нужны). Все команды ниже выполнены воркером
 **без прав администратора**. Воркер НЕ выполнял `pnputil /add-driver`, `pnputil /delete-driver`,
 `bcdedit /set`, импорт/удаление сертификатов, установку/удаление драйвера, перезагрузку; в `dist\`
-ничего не писал; `cabs\`, `out\wave-a..c`, `skill\`, `docs\01-inzhenernaya-istoriya.md` не трогал.
+ничего не писал; `cabs\`, `out\wave-a..c`, `docs\01-inzhenernaya-istoriya.md` не трогал.
 
 Содержание: §1 ограничения и что записано · §2 снимок хоста до/после · §3 парсер PS 7 и 5.1 ·
 §4 установщик `-WhatIf` (релизная раскладка, PS 5.1/7, `-AllowTestSigning`, репозиторий без files\) ·

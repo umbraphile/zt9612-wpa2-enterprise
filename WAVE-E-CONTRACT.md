@@ -2,7 +2,7 @@
 
 ## Facts (orchestrator, 2026-12-17)
 
-- Repo: `C:\Users\osakadrift\wifi6-re` (git, branch main, remote `https://github.com/umbraphile/zt9612-wpa2-enterprise.git`, private). Existing: `dist\` (vendor INF with DriverVer 22.52.6.816, CatalogFile usbwifi_ndis650_patched.cat; patched sys sha256 e539ccf5…), `tools\apply_patch.py`, `tools\build_dist.py`, `tools\sign_install.ps1`, `tools\usbwifi_ndis650_patched.cdf`, `docs\01-inzhenernaya-istoriya.md`, `skill\...`, README.md.
+- Repo: `C:\Users\osakadrift\wifi6-re` (git, branch main, remote `https://github.com/umbraphile/zt9612-wpa2-enterprise.git`, private). Existing: `dist\` (vendor INF with DriverVer 22.52.6.816, CatalogFile usbwifi_ndis650_patched.cat; patched sys sha256 e539ccf5…), `tools\apply_patch.py`, `tools\build_dist.py`, `tools\sign_install.ps1`, `tools\usbwifi_ndis650_patched.cdf`, `docs\01-inzhenernaya-istoriya.md`, README.md.
 - IMPORTANT: on the owner's host the owner ran `tools\sign_install.ps1`, so the files currently in `dist\` are likely ALREADY test-signed in place (their sha256 differs from e539ccf5, embedded Authenticode present). The release must ship PRISTINE unsigned files: rebuild them from `cabs\cab1\usbwifi_ndis650.sys` via `tools\build_dist.py` (or `tools\apply_patch.py`) into a fresh work dir and verify sha256(sys)==e539ccf5…f6d (or rebuild clean dist + check). Do NOT modify the host's installed driver, do NOT run pnputil/bcdedit/cert imports, do NOT delete host certs.
 - No code-signing certificate with private key exists on the host (checked CurrentUser\My / LocalMachine\My). No EV token. Therefore Microsoft attestation signing cannot be executed here; Wave E prepares everything for submission and an installer that works with both an attestation-signed package (trusted catalog → no test mode) and the current test-signed build (optional test-mode path), plus publishes the release on GitHub (private repo) via API (token handled by orchestrator; do not call GitHub yourself).
 - Tools: PowerShell 7 at `C:\Program Files\PowerShell\7\pwsh.exe` (scripts must also parse in PS 5.1: test with `powershell.exe` or Parser), `makecab.exe` at C:\Windows\System32\makecab.exe, `signtool.exe` under `C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\`, `expand.exe` for cab listing. python: repo `.venv\Scripts\python.exe` or `python`.
@@ -35,7 +35,7 @@
 
 ## Rules
 
-- Only write under `C:\Users\osakadrift\wifi6-re\installer\`, `tools\`, `docs\`, `out\wave-e\`, `dist-release\`, `dist-ms\`. Do NOT modify `cabs\`, `out\wave-a..c`, `skill\`, `docs\01-inzhenernaya-istoriya.md`.
+- Only write under `C:\Users\osakadrift\wifi6-re\installer\`, `tools\`, `docs\`, `out\wave-e\`, `dist-release\`, `dist-ms\`. Do NOT modify `cabs\`, `out\wave-a..c`, `docs\01-inzhenernaya-istoriya.md`.
 - No system changes: no pnputil /add-driver or /delete-driver on the host, no bcdedit, no cert store imports/removals, no driver install/uninstall, no reboots. Signing with a cert is NOT needed for tests (don't create certs in CurrentUser\My — use temp deleted cert? No: don't touch certificate stores at all; verify by syntax/parse/WhatIf and by reusing log examples from out\wave-c\VERIFY.md for signtool behavior).
 - Scripts: Russian user-facing text, but filenames ASCII. Must parse in PowerShell 5.1 and PS 7. `-WhatIf` path must never touch system.
 - Report in Russian in final JSON: вердикт, метрики (counts/sizes/sha), файлы, что_не_вышло.

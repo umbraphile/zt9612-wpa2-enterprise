@@ -19,7 +19,6 @@
 | **Читать с нуля** (как устроен WDI-драйвер, как искали, что нашли, как подписали и поставили) | [`docs/01-inzhenernaya-istoriya.md`](docs/01-inzhenernaya-istoriya.md) |
 | Подпись: почему тестовая и что нужно для настоящей (attestation, EV, альтернативы) | [`docs/02-podpis-MS-attestation.md`](docs/02-podpis-MS-attestation.md) |
 | Обращение в вендор ZTOP (EN + 中文) с описанием бага и фикса | [`docs/03-obraschenie-v-vendor.md`](docs/03-obraschenie-v-vendor.md) |
-| Скилл по реверс-инжинирингу драйверов и прошивок (тот же, что в Hermes) | [`skill/binary-driver-reverse-engineering/SKILL.md`](skill/binary-driver-reverse-engineering/SKILL.md) |
 | **Установщик для пользователей** (Trusted/Test-режимы, откат) | [`installer/README-RU.txt`](installer/README-RU.txt), [`installer/Install-ZT9612-WPA2E.ps1`](installer/Install-ZT9612-WPA2E.ps1), [`installer/Uninstall-ZT9612-WPA2E.ps1`](installer/Uninstall-ZT9612-WPA2E.ps1) |
 | Релизная сборка (zip для пользователей, CAB для attestation, RELEASE-NOTES) | [`dist-release/`](dist-release/), [`out/wave-e/VERIFY.md`](out/wave-e/VERIFY.md) |
 | Пакет для установки (наша сборка 22.52.6.816) и инструкция владельцу | [`dist/README-RU.md`](dist/README-RU.md), [`dist/PATCH-NOTES.md`](dist/PATCH-NOTES.md) |
@@ -71,7 +70,6 @@ powershell -ExecutionPolicy Bypass -File dist\uninstall_patched.ps1   # и пе�
 
 ```
 docs/                       01 — инженерная история; 02 — подпись MS и альтернативы; 03 — обращение в вендор
-skill/binary-driver-reverse-engineering/   скилл реверс-инжиниринга (SKILL.md + references/)
 installer/                  Install/Uninstall-ZT9612-WPA2E.ps1, install.cmd/uninstall.cmd, README-RU.txt
 dist-release/               ZT9612-WPA2E-1.0.0.zip (+.sha256), RELEASE-NOTES.md, attestation.cab, ATTESTATION-README.txt
 dist/                       пакет драйвера: .sys, .inf, .cat, README-RU, PATCH-NOTES, uninstall_patched.ps1
@@ -89,4 +87,4 @@ FRAME.md, WAVE-*-CONTRACT.md, SHA256_IN.txt   постановка и контр
 
 ## Окружение, в котором получены числа
 
-Windows 11 x64, git-bash (MSYS), Python 3.14 + `.venv` (capstone 5.0.9, pefile 2024.8.26), LLVM (`llvm-objdump`, `llvm-readobj`), PowerShell 7.5, Windows Kits 10 (`makecat`, `signtool` 10.0.26100.0), `expand` для CAB. Все URL рисёрча — в `skill/binary-driver-reverse-engineering/references/sources.md`.
+Windows 11 x64, git-bash (MSYS), Python 3.14 + `.venv` (capstone 5.0.9, pefile 2024.8.26), LLVM (`llvm-objdump`, `llvm-readobj`), PowerShell 7.5, Windows Kits 10 (`makecat`, `signtool` 10.0.26100.0), `expand` для CAB.

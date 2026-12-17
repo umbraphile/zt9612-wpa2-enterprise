@@ -422,4 +422,3 @@ Windows загружает драйверы ядра только с валид�
 | `dist\` | Пропатченный пакет, README-RU.md, PATCH-NOTES.md, uninstall_patched.ps1 |
 | `tools\` | `apply_patch.py`, `build_dist.py`, `sign_install.ps1`, `.cdf` |
 | `docs\` | Эта история и справочники |
-| `skill\` | Скилл по реверс-инжинирингу драйверов и прошивок (тот же, что в Hermes) |
