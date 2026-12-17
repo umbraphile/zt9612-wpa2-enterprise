@@ -1,0 +1,4 @@
+CurrentUser\My: 13
+LocalMachine\My: 1
+LocalMachine\Root: 89
+LocalMachine\TrustedPublisher: 12

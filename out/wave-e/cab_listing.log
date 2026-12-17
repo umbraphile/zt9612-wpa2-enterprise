@@ -1,0 +1,17 @@
+$ expand.exe -D dist-release\ZT9612-WPA2E-attestation.cab
+Служебная программа распаковки файлов Microsoft (R)
+(c) Корпорация Майкрософт (Microsoft Corporation). Все права защищены.
+
+dist-release/zt9612-wpa2e-attestation.cab: usbwifi_ndis650.inf
+dist-release/zt9612-wpa2e-attestation.cab: usbwifi_ndis650.sys
+dist-release/zt9612-wpa2e-attestation.cab: usbwifi_ndis650_patched.cat
+
+всего файлов 3 .
+expand -D exit=0
+
+$ python -c "parse CFFILE names"
+size 493775 sig b'MSCF'
+sha256 cbae3d8829c30d4c60b7163e8905f060ed514462eb76f0396d32245ea62f627a
+CFFILE: ZT9612WPA2E\usbwifi_ndis650.inf size 6717 folders_idx 0
+CFFILE: ZT9612WPA2E\usbwifi_ndis650.sys size 1091048 folders_idx 0
+CFFILE: ZT9612WPA2E\usbwifi_ndis650_patched.cat size 716 folders_idx 0

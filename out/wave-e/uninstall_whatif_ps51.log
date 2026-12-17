@@ -1,0 +1,20 @@
+[2026-12-17 22:45:11] INFO  ==============================================================================
+[2026-12-17 22:45:11] INFO  Uninstall-ZT9612-WPA2E.ps1  WhatIf=True
+[2026-12-17 22:45:11] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 5.1.26100.2161 (Desktop)
+[2026-12-17 22:45:28] INFO  ==================== ПЛАН УДАЛЕНИЯ (-WhatIf). Ничего не выполняется. ====================
+[2026-12-17 22:45:28] INFO  Права администратора : нет (реальное удаление требует администратора)
+[2026-12-17 22:45:28] INFO  Каталог данных       : C:\ProgramData\ZT9612-WPA2E (в -WhatIf не создаётся)
+[2026-12-17 22:45:28] INFO  Найти в хранилище    : пакет(ы) oem150.inf (usbwifi_ndis650.inf 22.52.6.816) -> pnputil /delete-driver <oemNNN.inf> /uninstall /force
+[2026-12-17 22:45:28] INFO  prior_state.json     : есть=False (C:\ProgramData\ZT9612-WPA2E\prior_state.json)
+[2026-12-17 22:45:28] INFO    testsigning не меняется (prior_state.json отсутствует — установщик не сохранял исходное состояние)
+[2026-12-17 22:45:28] INFO  Сертификаты 'CN=ZT9612 Test Patch' : найдены в LocalMachine\Root (B8F5E92A157B806DE6442F1C5FCA3A0CBED80E0F); LocalMachine\TrustedPublisher (B8F5E92A157B806DE6442F1C5FCA3A0CBED80E0F)
+[2026-12-17 22:45:28] INFO  Подписанные копии    : work\=False; stage\=False
+[2026-12-17 22:45:28] INFO  Адаптер ZT9612       : найден (1 шт.)
+[2026-12-17 22:45:28] INFO  Шаги удаления:
+[2026-12-17 22:45:28] INFO    1. для каждого пакета usbwifi_ndis650.inf версии 22.52.6.816: pnputil /delete-driver <oemNNN.inf> /uninstall /force
+[2026-12-17 22:45:28] INFO    2. если prior_state.json есть: bcdedit /set testsigning on|off (значение ДО установки)
+[2026-12-17 22:45:28] INFO    3. удалить сертификат 'CN=ZT9612 Test Patch' по отпечатку из Cert:\LocalMachine\Root, Cert:\LocalMachine\TrustedPublisher, Cert:\CurrentUser\My
+[2026-12-17 22:45:28] INFO    4. удалить подписанные копии в %ProgramData%\ZT9612-WPA2E\work\ и stage\ (prior_state.json и журналы остаются)
+[2026-12-17 22:45:28] INFO    5. итог + «перезагрузите ПК»; код выхода 0 (6 при ошибке любого шага)
+[2026-12-17 22:45:28] INFO  РЕЖИМ -WhatIf: никаких изменений не внесено. Код выхода: 0
+EXITCODE=0

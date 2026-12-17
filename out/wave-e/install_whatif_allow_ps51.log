@@ -1,0 +1,37 @@
+[2026-12-17 22:44:00] INFO  ==============================================================================
+[2026-12-17 22:44:00] INFO  Install-ZT9612-WPA2E.ps1  WhatIf=True AllowTestSigning=True Force=False
+[2026-12-17 22:44:00] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 5.1.26100.2161 (Desktop)
+[2026-12-17 22:44:00] INFO  ОС x64: True; папка скрипта: C:\Users\osakadrift\AppData\Local\hermes\cache\scratch\wave-e-test\ZT9612-WPA2E-1.0.0
+[2026-12-17 22:45:06] INFO  ==================== ПЛАН УСТАНОВКИ (-WhatIf). Ничего не выполняется. ====================
+[2026-12-17 22:45:06] INFO  Скрипт               : C:\Users\osakadrift\AppData\Local\hermes\cache\scratch\wave-e-test\ZT9612-WPA2E-1.0.0\Install-ZT9612-WPA2E.ps1
+[2026-12-17 22:45:06] INFO  Параметры            : AllowTestSigning=True; Force=False
+[2026-12-17 22:45:06] INFO  Папка files\         : C:\Users\osakadrift\AppData\Local\hermes\cache\scratch\wave-e-test\ZT9612-WPA2E-1.0.0\files
+[2026-12-17 22:45:06] INFO  Каталог данных       : C:\ProgramData\ZT9612-WPA2E (в -WhatIf не создаётся)
+[2026-12-17 22:45:06] INFO  Права администратора : нет
+[2026-12-17 22:45:06] INFO  ОС x64               : да
+[2026-12-17 22:45:06] INFO  Файлы пакета         : sys=True; inf=True; cat 'usbwifi_ndis650_patched.cat'=True
+[2026-12-17 22:45:06] INFO  sha256(sys)          : e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+[2026-12-17 22:45:06] INFO                         совпадает с эталоном тестовой сборки (e539ccf5...b3b6d)
+[2026-12-17 22:45:06] INFO  INF                  : DriverVer='12/17/2026,22.52.6.816' (ожидается '12/17/2026,22.52.6.816': True); CatalogFile='usbwifi_ndis650_patched.cat' (ожидается 'usbwifi_ndis650_patched.cat': True)
+[2026-12-17 22:45:06] INFO  Каталог 'usbwifi_ndis650_patched.cat': Status=NotSigned; Signer=''
+[2026-12-17 22:45:06] INFO  Режим                : ТЕСТОВЫЙ (каталог не подписан Microsoft) -> нужен -AllowTestSigning, тестовый режим подписи и перезагрузка
+[2026-12-17 22:45:06] INFO  Secure Boot          : UEFISecureBootEnabled=0
+[2026-12-17 22:45:06] INFO  Адаптер: 'USB 802.11AX Wireless Adapter' | Status=OK | Class=Net | Problem=CM_PROB_NONE | InstanceId=USB\VID_350B&PID_9612\B40418000012
+[2026-12-17 22:45:06] INFO    драйвер сейчас: Version=22.52.6.816; InfPath=oem150.inf; Provider='ZTOP Microelectronics Corporation'
+[2026-12-17 22:45:06] INFO  В хранилище драйверов: пакет вендора usbwifi_ndis650.inf не найден (или версия не распознана)
+[2026-12-17 22:45:06] INFO  В хранилище драйверов: НАШ пакет уже установлен: oem150.inf 22.52.6.816
+[2026-12-17 22:45:06] INFO  
+[2026-12-17 22:45:06] INFO  Шаги (ТЕСТОВЫЙ РЕЖИМ, -AllowTestSigning указан):
+[2026-12-17 22:45:06] INFO    1. Проверки: администратор; ОС x64; Secure Boot выключен (иначе код 3); файлы files\; INF DriverVer=12/17/2026,22.52.6.816
+[2026-12-17 22:45:06] INFO    2. sha256(sys) должен быть e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d (иначе код 2)
+[2026-12-17 22:45:06] INFO    3. Предупреждение о тестовом режиме (водяной знак, снижение защиты ядра) + подтверждение (обходится -Force)
+[2026-12-17 22:45:06] INFO    4. Сертификат кода подписи 'CN=ZT9612 Test Patch' в Cert:\CurrentUser\My (создать или переиспользовать)
+[2026-12-17 22:45:06] INFO       открытая часть -> C:\ProgramData\ZT9612-WPA2E\ZT9612-Test-Patch.cer; импорт в Cert:\LocalMachine\Root и Cert:\LocalMachine\TrustedPublisher
+[2026-12-17 22:45:06] INFO    5. КОПИИ файлов в C:\ProgramData\ZT9612-WPA2E\work подписываются signtool /fd sha256 (временный PFX удаляется; файлы в files\ не меняются)
+[2026-12-17 22:45:06] INFO       повторный запуск переиспользует уже подписанные копии (без повторной подписи)
+[2026-12-17 22:45:06] INFO    6. C:\ProgramData\ZT9612-WPA2E\prior_state.json сохраняется (если ещё нет): исходное testsigning, отпечаток сертификата, версия пакета
+[2026-12-17 22:45:06] INFO    7. bcdedit /set testsigning on; если тестовый режим не активен в текущей загрузке -> "ТРЕБУЕТСЯ ПЕРЕЗАГРУЗКА", код 10 (этап 1/2)
+[2026-12-17 22:45:06] INFO    8. (после перезагрузки, этап 2/2) pnputil /add-driver C:\ProgramData\ZT9612-WPA2E\work\usbwifi_ndis650.inf /install
+[2026-12-17 22:45:06] INFO    9. проверка: пакет usbwifi_ndis650.inf 22.52.6.816 в хранилище; версия драйвера устройства = 22.52.6.816; итог, код 0 (или 5)
+[2026-12-17 22:45:06] INFO  РЕЖИМ -WhatIf: никаких изменений не внесено. Код выхода: 0
+EXITCODE=0

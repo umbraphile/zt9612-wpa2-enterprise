@@ -1,0 +1,53 @@
+== verify_release_zip.py ==
+zip    : C:\Users\osakadrift\wifi6-re\dist-release\ZT9612-WPA2E-1.0.0.zip
+size   : 522736 bytes
+sha256 : f3246bab26742d9933914c1a3fed70aae338ada7587ea6416717f3e698e44029
+sha256 file: f3246bab26742d9933914c1a3fed70aae338ada7587ea6416717f3e698e44029  ZT9612-WPA2E-1.0.0.zip
+sha256 file matches zip: YES
+
+-- entries --
+name                                                             size  date_time           sha256
+ZT9612-WPA2E-1.0.0/Install-ZT9612-WPA2E.ps1                     61013  2026-12-17-00-00-00 c260a6dc77fb2d3801f8ea3d92730db93d47756e7f7c0082670d6b68a22a320d
+ZT9612-WPA2E-1.0.0/Uninstall-ZT9612-WPA2E.ps1                   22400  2026-12-17-00-00-00 b8ce195fd4543b7a0edbf11cd2d465f4200197008b04446b01ea405c24c91505
+ZT9612-WPA2E-1.0.0/install.cmd                                    377  2026-12-17-00-00-00 314fa5d932a5c348939278d825995733827a460323c26ef8745eb244ce46126f
+ZT9612-WPA2E-1.0.0/uninstall.cmd                                  379  2026-12-17-00-00-00 7be5497f64046ab574ecf8bc0c8f4f8ea56f86fd82acebe9ec4e19711f4c62a0
+ZT9612-WPA2E-1.0.0/README-RU.txt                                11021  2026-12-17-00-00-00 d3519b9706962cece6325963695002096d7905262e5a171723722d793d11db10
+ZT9612-WPA2E-1.0.0/files/usbwifi_ndis650.sys                  1091048  2026-12-17-00-00-00 e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+ZT9612-WPA2E-1.0.0/files/usbwifi_ndis650.inf                     6717  2026-12-17-00-00-00 eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9
+ZT9612-WPA2E-1.0.0/files/usbwifi_ndis650_patched.cat              716  2026-12-17-00-00-00 8a148180e1ab414f43711de39fb6df628823085d59762a8c3125014747d63e5c
+ZT9612-WPA2E-1.0.0/SHA256SUMS.txt                                 706  2026-12-17-00-00-00 f1f3235218657e0fbda38c9aaa4d1d45065f4e647f7badb3d2b4ce878e953f66
+entries: 9 (directories: 0)
+
+layout check: missing=[] extra=[] -> OK
+
+-- SHA256SUMS.txt content --
+c260a6dc77fb2d3801f8ea3d92730db93d47756e7f7c0082670d6b68a22a320d  Install-ZT9612-WPA2E.ps1
+b8ce195fd4543b7a0edbf11cd2d465f4200197008b04446b01ea405c24c91505  Uninstall-ZT9612-WPA2E.ps1
+314fa5d932a5c348939278d825995733827a460323c26ef8745eb244ce46126f  install.cmd
+7be5497f64046ab574ecf8bc0c8f4f8ea56f86fd82acebe9ec4e19711f4c62a0  uninstall.cmd
+d3519b9706962cece6325963695002096d7905262e5a171723722d793d11db10  README-RU.txt
+e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d  files/usbwifi_ndis650.sys
+eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9  files/usbwifi_ndis650.inf
+8a148180e1ab414f43711de39fb6df628823085d59762a8c3125014747d63e5c  files/usbwifi_ndis650_patched.cat
+-- end SHA256SUMS.txt --
+  sums check Install-ZT9612-WPA2E.ps1                 OK
+  sums check Uninstall-ZT9612-WPA2E.ps1               OK
+  sums check install.cmd                              OK
+  sums check uninstall.cmd                            OK
+  sums check README-RU.txt                            OK
+  sums check files/usbwifi_ndis650.sys                OK
+  sums check files/usbwifi_ndis650.inf                OK
+  sums check files/usbwifi_ndis650_patched.cat        OK
+SHA256SUMS.txt covers 8 files; all match archive: YES
+SHA256SUMS.txt coverage complete: YES
+
+-- payload checks --
+sys sha256 = e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d  == e539ccf5...b3b6d: YES
+inf sha256 = eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9  == eca79bc7...915c9: YES
+cat size   = 716 bytes (makecat, sha256 8a148180e1ab414f43711de39fb6df628823085d59762a8c3125014747d63e5c)
+inf DriverVer 12/17/2026,22.52.6.816 in inf: True
+inf CatalogFile = usbwifi_ndis650_patched.cat in inf: True
+Get-AuthenticodeSignature(sys) = HashMismatch | signer=CN=Microsoft Windows Hardware Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+Get-AuthenticodeSignature(cat) = NotSigned | signer=<none>
+
+RESULT: OK

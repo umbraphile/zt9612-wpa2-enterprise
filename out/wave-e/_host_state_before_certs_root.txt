@@ -1,0 +1,240 @@
+Root "Доверенные корневые центры сертификации"
+================ Сертификат 0 ================
+Серийный номер: 1de1679891abe54e81bbdf3fb8beca8c
+Поставщик: CN=XBL Client IPsec Issuing CA
+ NotBefore: 16.09.2013 4:11
+ NotAfter: 21.09.2028 4:11
+Субъект: CN=XBL Client IPsec Issuing CA
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): ebe112f56d5fe0ba23289319c89d7784a10ceb61
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 1 ================
+Серийный номер: 1753e36a60a8f7a04c0b5e4c78fc2b14
+Поставщик: CN=GlobalSign
+ NotBefore: 03.06.2016 22:08
+ NotAfter: 01.01.2040 1:59
+Субъект: CN=GlobalSign
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): e493a91c78062e5871b282493a7bd40db67f697e
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 2 ================
+Серийный номер: 79ad16a14aa0a5ad4c7358f407132e65
+Поставщик: CN=Microsoft Root Certificate Authority, DC=microsoft, DC=com
+ NotBefore: 10.05.2001 1:19
+ NotAfter: 10.05.2021 1:28
+Субъект: CN=Microsoft Root Certificate Authority, DC=microsoft, DC=com
+Версия ЦС: V0.0
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): cdd4eeae6000ac7f40c3802c171e30148030c072
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 3 ================
+Серийный номер: 00
+Поставщик: CN=Thawte Timestamping CA, OU=Thawte Certification, O=Thawte, L=Durbanville, S=Western Cape, C=ZA
+ NotBefore: 01.01.1997 2:00
+ NotAfter: 01.01.2021 1:59
+Субъект: CN=Thawte Timestamping CA, OU=Thawte Certification, O=Thawte, L=Durbanville, S=Western Cape, C=ZA
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): be36a4562fb2ee05dbb3d32323adf445084ed656
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 4 ================
+Серийный номер: 6fcd3b36b98e29a8493c946652846894
+Поставщик: CN=ZT9612 Test Patch
+ NotBefore: 17.12.2026 18:41
+ NotAfter: 17.12.2028 18:51
+Субъект: CN=ZT9612 Test Patch
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): b8f5e92a157b806de6442f1c5fca3a0cbed80e0f
+Нет информации о поставщике ключа
+  Поставщик = Microsoft Software Key Storage Provider
+  Простое имя контейнера: te-f5b4e268-eba3-4705-92dd-c9000e1bfb0a
+  Уникальное имя контейнера: 2f8e1b75ccd355b6ee1ea062bf3c2505_20f53137-ccac-4536-b00f-f3e97b713b26
+  ОШИБКА: отсутствует свойство сопоставления ключа: CERT_KEY_IDENTIFIER_PROP_ID
+Закрытый ключ НЕ подлежит экспорту в формате обычного текста
+Тест шифрования пройден
+
+================ Сертификат 5 ================
+Серийный номер: 079a142b6c64fcb747f2d128ff19c8f8
+Поставщик: CN=USBHostDriver(Test003)
+ NotBefore: 01.01.2007 9:00
+ NotAfter: 01.01.2099 9:00
+Субъект: CN=USBHostDriver(Test003)
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): b1a014eab85e99467a8164d1f8a4095900365668
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 6 ================
+Серийный номер: cd7323f74aae3c894c51308f78f87026
+Поставщик: CN=GlobalSign256
+ NotBefore: 03.11.2016 20:17
+ NotAfter: 01.01.2040 1:59
+Субъект: CN=GlobalSign256
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): ae8126140f732ed7377be30580daee7d669f1552
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 7 ================
+Серийный номер: c1008b3c3c8811d13ef663ecdf40
+Поставщик: CN=Microsoft Root Authority, OU=Microsoft Corporation, OU=Copyright (c) 1997 Microsoft Corp.
+ NotBefore: 10.01.1997 9:00
+ NotAfter: 31.12.2020 9:00
+Субъект: CN=Microsoft Root Authority, OU=Microsoft Corporation, OU=Copyright (c) 1997 Microsoft Corp.
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): a43489159a520f0d93d032ccaf37e7fe20a8b419
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 8 ================
+Серийный номер: 0f6b552f9ebf907b0f6629a9bdf4d8ce
+Поставщик: CN=Symantec Enterprise Mobile Root for Microsoft, O=Symantec Corporation, C=US
+ NotBefore: 15.03.2012 2:00
+ NotAfter: 15.03.2032 1:59
+Субъект: CN=Symantec Enterprise Mobile Root for Microsoft, O=Symantec Corporation, C=US
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): 92b46c76e13054e104f230517e6e504d43ab10b5
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 9 ================
+Серийный номер: 3f8bc8b5fc9fb29643b569d66c42e144
+Поставщик: CN=Microsoft Root Certificate Authority 2011, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+ NotBefore: 23.03.2011 0:05
+ NotAfter: 23.03.2036 0:13
+Субъект: CN=Microsoft Root Certificate Authority 2011, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+Версия ЦС: V0.0
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): 8f43288ad272f3103b6fb1428485ea3014c0bcfe
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 10 ================
+Серийный номер: 01
+Поставщик: CN=Microsoft Authenticode(tm) Root Authority, O=MSFT, C=US
+ NotBefore: 01.01.1995 10:00
+ NotAfter: 01.01.2000 1:59
+Субъект: CN=Microsoft Authenticode(tm) Root Authority, O=MSFT, C=US
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): 7f88cd7223f3c813818c994614a89c99fa3b5247
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 11 ================
+Серийный номер: 4b6f9d94f5c0ac48a692c187ab61b5d0
+Поставщик: CN=XBL Server IPsec Issuing CA
+ NotBefore: 16.09.2013 4:11
+ NotAfter: 21.09.2028 4:11
+Субъект: CN=XBL Server IPsec Issuing CA
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): 645984515ab9fb7ae8065b9ddb0e908f8e870ed5
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 12 ================
+Серийный номер: 28cc3a25bfba44ac449a9b586b4339aa
+Поставщик: CN=Microsoft Root Certificate Authority 2010, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+ NotBefore: 23.06.2010 23:57
+ NotAfter: 24.06.2035 0:04
+Субъект: CN=Microsoft Root Certificate Authority 2010, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+Версия ЦС: V0.0
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): 3b1efd3a66ea28b16697394703a72ca340a05bd5
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 13 ================
+Серийный номер: 153875e1647ed1b047b4efaf41128245
+Поставщик: CN=Microsoft ECC TS Root Certificate Authority 2018, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+ NotBefore: 27.02.2018 22:51
+ NotAfter: 27.02.2043 23:00
+Субъект: CN=Microsoft ECC TS Root Certificate Authority 2018, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+Версия ЦС: V0.0
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): 31f9fc8ba3805986b721ea7295c65b3a44534274
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 14 ================
+Серийный номер: 01
+Поставщик: OU=Copyright (c) 1997 Microsoft Corp., OU=Microsoft Time Stamping Service Root, OU=Microsoft Corporation, O=Microsoft Trust Network
+ NotBefore: 13.05.1997 18:12
+ NotAfter: 31.12.1999 1:59
+Субъект: OU=Copyright (c) 1997 Microsoft Corp., OU=Microsoft Time Stamping Service Root, OU=Microsoft Corporation, O=Microsoft Trust Network
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): 245c97df7514e7cf2df8be72ae957b9e04741e85
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 15 ================
+Серийный номер: 7ea80af3572f17e2
+Поставщик: CN=Carbon Crew CA, OU=Certificate Authority, O=Carbon Crew Productions, C=US
+ NotBefore: 21.06.2024 22:49
+ NotAfter: 21.06.2069 22:49
+Субъект: CN=Carbon Crew CA, OU=Certificate Authority, O=Carbon Crew Productions, C=US
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): 220b355c8e2836825d7689c934731eeb296d816f
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 16 ================
+Серийный номер: 4a19d2388c82591ca55d735f155ddca3
+Поставщик: OU=NO LIABILITY ACCEPTED, (c)97 VeriSign, Inc., OU=VeriSign Time Stamping Service Root, OU=VeriSign, Inc., O=VeriSign Trust Network
+ NotBefore: 12.05.1997 2:00
+ NotAfter: 08.01.2004 1:59
+Субъект: OU=NO LIABILITY ACCEPTED, (c)97 VeriSign, Inc., OU=VeriSign Time Stamping Service Root, OU=VeriSign, Inc., O=VeriSign Trust Network
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): 18f7c1fcc3090203fd5baa2f861a754976c8dd25
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 17 ================
+Серийный номер: 14982666dc7ccd8f4053677bb999ec85
+Поставщик: CN=Microsoft ECC Product Root Certificate Authority 2018, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+ NotBefore: 27.02.2018 22:42
+ NotAfter: 27.02.2043 22:50
+Субъект: CN=Microsoft ECC Product Root Certificate Authority 2018, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+Версия ЦС: V0.0
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): 06f1aa330b927b753a40e68cdf22e34bcbef3352
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+
+================ Сертификат 18 ================
+Серийный номер: 2fd67a432293329045e953343ee27466
+Поставщик: CN=Microsoft Time Stamp Root Certificate Authority 2014, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+ NotBefore: 23.10.2014 0:08
+ NotAfter: 23.10.2039 0:15
+Субъект: CN=Microsoft Time Stamp Root Certificate Authority 2014, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+Версия ЦС: V0.0
+Подпись соответствует открытому ключу
+Корневой сертификат: субъект совпадает с поставщиком
+Хеш сертификата(sha1): 0119e81be9a14cd8e22f40ac118c687ecba3f4d8
+Нет информации о поставщике ключа
+Не удается найти сертификат и закрытый ключ для расшифровки.
+CertUtil: -store — команда успешно выполнена.

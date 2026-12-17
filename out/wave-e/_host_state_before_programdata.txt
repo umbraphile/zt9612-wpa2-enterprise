@@ -1,0 +1,2 @@
+ls: cannot access '/c/ProgramData/ZT9612-WPA2E': No such file or directory
+ABSENT

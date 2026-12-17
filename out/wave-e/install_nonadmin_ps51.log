@@ -1,0 +1,6 @@
+[2026-12-17 22:45:10] INFO  ==============================================================================
+[2026-12-17 22:45:10] INFO  Install-ZT9612-WPA2E.ps1  WhatIf=False AllowTestSigning=False Force=False
+[2026-12-17 22:45:10] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 5.1.26100.2161 (Desktop)
+[2026-12-17 22:45:10] INFO  ОС x64: True; папка скрипта: C:\Users\osakadrift\AppData\Local\hermes\cache\scratch\wave-e-test\ZT9612-WPA2E-1.0.0
+[2026-12-17 22:45:10] ERROR ОШИБКА: требуются права администратора. Нажмите правой кнопкой на install.cmd -> «Запуск от имени администратора» (или запустите PowerShell от имени администратора) и повторите. Код выхода: 2
+EXITCODE=2

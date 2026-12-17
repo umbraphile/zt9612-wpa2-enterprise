@@ -1,0 +1,6 @@
+[2026-12-17 22:55:58] INFO  ==============================================================================
+[2026-12-17 22:55:58] INFO  sign_cab_ev.ps1  WhatIf=True
+[2026-12-17 22:55:58] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 5.1.26100.2161 (Desktop)
+[2026-12-17 22:55:58] ERROR ОШИБКА: укажите сертификат: -CertSubject "Company Name" или -CertThumbprint <hex>.
+[2026-12-17 22:55:58] INFO  Код выхода: 2
+EXITCODE=2

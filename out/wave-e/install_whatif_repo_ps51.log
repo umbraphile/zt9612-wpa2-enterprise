@@ -1,0 +1,27 @@
+[2026-12-17 22:45:47] INFO  ==============================================================================
+[2026-12-17 22:45:47] INFO  Install-ZT9612-WPA2E.ps1  WhatIf=True AllowTestSigning=False Force=False
+[2026-12-17 22:45:47] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 5.1.26100.2161 (Desktop)
+[2026-12-17 22:45:47] INFO  ОС x64: True; папка скрипта: C:\Users\osakadrift\wifi6-re\installer
+[2026-12-17 22:46:54] INFO  ==================== ПЛАН УСТАНОВКИ (-WhatIf). Ничего не выполняется. ====================
+[2026-12-17 22:46:54] INFO  Скрипт               : C:\Users\osakadrift\wifi6-re\installer\Install-ZT9612-WPA2E.ps1
+[2026-12-17 22:46:54] INFO  Параметры            : AllowTestSigning=False; Force=False
+[2026-12-17 22:46:54] INFO  Папка files\         : C:\Users\osakadrift\wifi6-re\installer\files
+[2026-12-17 22:46:54] INFO  Каталог данных       : C:\ProgramData\ZT9612-WPA2E (в -WhatIf не создаётся)
+[2026-12-17 22:46:54] INFO  Права администратора : нет
+[2026-12-17 22:46:54] INFO  ОС x64               : да
+[2026-12-17 22:46:54] INFO  Файлы пакета         : sys=False; inf=False; cat 'usbwifi_ndis650_patched.cat'=False
+[2026-12-17 22:46:54] INFO  INF                  : DriverVer='' (ожидается '12/17/2026,22.52.6.816': False); CatalogFile='' (ожидается 'usbwifi_ndis650_patched.cat': False)
+[2026-12-17 22:46:54] INFO  Каталог 'usbwifi_ndis650_patched.cat': Status=<нет файла>; Signer=''
+[2026-12-17 22:46:54] INFO  Режим                : ТЕСТОВЫЙ (каталог не подписан Microsoft) -> нужен -AllowTestSigning, тестовый режим подписи и перезагрузка
+[2026-12-17 22:46:54] INFO  Secure Boot          : UEFISecureBootEnabled=0
+[2026-12-17 22:46:54] INFO  Адаптер: 'USB 802.11AX Wireless Adapter' | Status=OK | Class=Net | Problem=CM_PROB_NONE | InstanceId=USB\VID_350B&PID_9612\B40418000012
+[2026-12-17 22:46:54] INFO    драйвер сейчас: Version=22.52.6.816; InfPath=oem150.inf; Provider='ZTOP Microelectronics Corporation'
+[2026-12-17 22:46:54] INFO  В хранилище драйверов: пакет вендора usbwifi_ndis650.inf не найден (или версия не распознана)
+[2026-12-17 22:46:54] INFO  В хранилище драйверов: НАШ пакет уже установлен: oem150.inf 22.52.6.816
+[2026-12-17 22:46:54] INFO  
+[2026-12-17 22:46:54] INFO  Шаги (каталог НЕ подписан Microsoft, -AllowTestSigning НЕ указан):
+[2026-12-17 22:46:54] INFO    1. Будет ОТКАЗ с кодом 2: установка недоверенного пакета без -AllowTestSigning запрещена.
+[2026-12-17 22:46:54] INFO    2. Чтобы поставить тестовую сборку: запустите с параметром -AllowTestSigning (перезагрузка, водяной знак тестового режима).
+[2026-12-17 22:46:54] INFO    3. Для обычной установки без тестового режима нужен пакет с каталогом, подписанным Microsoft (docs/02-podpis-MS-attestation.md).
+[2026-12-17 22:46:54] INFO  РЕЖИМ -WhatIf: никаких изменений не внесено. Код выхода: 0
+EXITCODE=0

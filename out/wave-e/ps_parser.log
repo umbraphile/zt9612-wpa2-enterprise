@@ -1,0 +1,12 @@
+=== PowerShell 7.5.0 (Core)
+installer\Install-ZT9612-WPA2E.ps1         tokens= 6402 errors=0
+installer\Uninstall-ZT9612-WPA2E.ps1       tokens= 2727 errors=0
+tools\sign_cab_ev.ps1                      tokens= 1418 errors=0
+tools\sign_install.ps1                     tokens= 5205 errors=0
+TOTAL ERRORS: 0
+=== PowerShell 5.1.26100.2161 (Desktop)
+installer\Install-ZT9612-WPA2E.ps1         tokens= 6402 errors=0
+installer\Uninstall-ZT9612-WPA2E.ps1       tokens= 2727 errors=0
+tools\sign_cab_ev.ps1                      tokens= 1418 errors=0
+tools\sign_install.ps1                     tokens= 5205 errors=0
+TOTAL ERRORS: 0

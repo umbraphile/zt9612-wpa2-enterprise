@@ -1,0 +1,50 @@
+== build_release.py ==
+root      : C:\Users\osakadrift\wifi6-re
+version   : 1.0.0
+out dir   : C:\Users\osakadrift\wifi6-re\dist-release
+== pristine driver package build ==
+build dir            : C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_release_nq2axv3w\pkg
+vendor input sys     : C:\Users\osakadrift\wifi6-re\cabs\cab1\usbwifi_ndis650.sys (1091048 bytes, sha256 b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4)
+patched sys          : C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_release_nq2axv3w\pkg\usbwifi_ndis650.sys (1091048 bytes, sha256 e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d) [OK]
+sys PE security dir  : offset=0x106000 size=0x45E8 (stale embedded vendor signature block)
+Get-AuthenticodeSignature(sys) : HashMismatch
+built inf            : C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_release_nq2axv3w\pkg\usbwifi_ndis650.inf (6717 bytes, sha256 eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9) [OK]
+makecat              : C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makecat.exe
+  makecat: opened:    usbwifi_ndis650_patched.cdf
+  makecat:     attribute: OSAttr
+  makecat: processing: <HASH>usbwifi_ndis650.inf
+  makecat:     attribute: File
+  makecat: processing: <HASH>usbwifi_ndis650.sys
+  makecat:     attribute: File
+  makecat: Succeeded
+built cat            : C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_release_nq2axv3w\pkg\usbwifi_ndis650_patched.cat (716 bytes, sha256 88d474a02f44bf95eae5f8e034012b2b1c13259c5db18d925d5390c0f100e7ac)
+  catalog check member usbwifi_ndis650.inf (UTF-16LE)                   : YES
+  catalog check member usbwifi_ndis650.sys (UTF-16LE)                   : YES
+  catalog check sha256(inf) = eca79bc7405c0ac0...                       : YES
+  catalog check Authenticode PE sha256(sys) = 9db92f7bbd9d79d6...       : YES
+  catalog check PE digest == expected 9db92f7bbd9d79d6...               : YES
+Get-AuthenticodeSignature(cat) : NotSigned
+zip written          : C:\Users\osakadrift\wifi6-re\dist-release\ZT9612-WPA2E-1.0.0.zip
+zip size             : 522739 bytes
+zip sha256           : 25c9ee66ec7a652ef5b5f0fe1fe9670ebdb50836acf186d4b974ebd00ed72238
+sha256 file          : C:\Users\osakadrift\wifi6-re\dist-release\ZT9612-WPA2E-1.0.0.zip.sha256 (25c9ee66ec7a652ef5b5f0fe1fe9670ebdb50836acf186d4b974ebd00ed72238  ZT9612-WPA2E-1.0.0.zip)
+release notes        : C:\Users\osakadrift\wifi6-re\dist-release\RELEASE-NOTES.md (9610 bytes)
+
+== release summary ==
+pristine sys sha256  : e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+pristine inf sha256  : eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9
+pristine cat sha256  : 88d474a02f44bf95eae5f8e034012b2b1c13259c5db18d925d5390c0f100e7ac (makecat, unsigned, rebuilt each run)
+  Install-ZT9612-WPA2E.ps1                             61013  c260a6dc77fb2d3801f8ea3d92730db93d47756e7f7c0082670d6b68a22a320d
+  Uninstall-ZT9612-WPA2E.ps1                           22400  b8ce195fd4543b7a0edbf11cd2d465f4200197008b04446b01ea405c24c91505
+  install.cmd                                            377  314fa5d932a5c348939278d825995733827a460323c26ef8745eb244ce46126f
+  uninstall.cmd                                          379  7be5497f64046ab574ecf8bc0c8f4f8ea56f86fd82acebe9ec4e19711f4c62a0
+  README-RU.txt                                        11021  d3519b9706962cece6325963695002096d7905262e5a171723722d793d11db10
+  files/usbwifi_ndis650.sys                          1091048  e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+  files/usbwifi_ndis650.inf                             6717  eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9
+  files/usbwifi_ndis650_patched.cat                      716  88d474a02f44bf95eae5f8e034012b2b1c13259c5db18d925d5390c0f100e7ac
+  SHA256SUMS.txt                                         706  915804747826f1a14cb0ec44192f097b03a547359fa3e0af6b5d2b973a65a3a2
+zip  : C:\Users\osakadrift\wifi6-re\dist-release\ZT9612-WPA2E-1.0.0.zip
+size : 522739 bytes
+sha256: 25c9ee66ec7a652ef5b5f0fe1fe9670ebdb50836acf186d4b974ebd00ed72238
+
+BUILD RELEASE OK

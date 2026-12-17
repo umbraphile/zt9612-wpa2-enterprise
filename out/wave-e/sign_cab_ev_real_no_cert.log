@@ -1,0 +1,12 @@
+[2026-12-17 22:55:59] INFO  ==============================================================================
+[2026-12-17 22:55:59] INFO  sign_cab_ev.ps1  WhatIf=False
+[2026-12-17 22:55:59] INFO  Хост: DESKTOP-2KT8AHN / osakadrift   PowerShell 5.1.26100.2161 (Desktop)
+[2026-12-17 22:55:59] INFO  CAB: C:\Users\osakadrift\wifi6-re\dist-release\ZT9612-WPA2E-attestation.cab (493775 байт)
+[2026-12-17 22:55:59] INFO  sha256(CAB до подписи): cbae3d8829c30d4c60b7163e8905f060ed514462eb76f0396d32245ea62f627a
+[2026-12-17 22:55:59] INFO  signtool: C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe
+[2026-12-17 22:55:59] ERROR СЕРТИФИКАТ НЕ НАЙДЕН: в Cert:\CurrentUser\My и Cert:\LocalMachine\My нет сертификата с закрытым ключом по запросу -CertSubject "Example Company LLC".
+[2026-12-17 22:55:59] WARN  Это ожидаемо на машине без сертификата кода подписи (EV-токен/сертификат не установлен).
+[2026-12-17 22:55:59] WARN  Для подписи нужен держатель EV-сертификата: вставьте токен, установите сертификат в личное хранилище и повторите.
+[2026-12-17 22:55:59] INFO  Ожидаемая команда: "C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\signtool.exe" sign /s MY /n "Example Company LLC" /fd sha256 /tr http://timestamp.digicert.com /td sha256 /v "C:\Users\osakadrift\wifi6-re\dist-release\ZT9612-WPA2E-attestation.cab"
+[2026-12-17 22:55:59] INFO  Код выхода: 4
+EXITCODE=4

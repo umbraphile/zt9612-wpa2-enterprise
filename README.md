@@ -4,12 +4,24 @@
 
 **Результат.** Адаптер подключается к сети университета `IKBFU-WiFi` (WPA2-Enterprise, PEAP+MSCHAPv2, CCMP), обычные сети (Open, WPA2-Personal) работают как раньше. Патч — две правки в драйвере (переход в code cave в int3-паддинге и 42 байта кода): включён внутренний тип авторизации `NETWORK_EAP` в CCMP-ветке connect и запись AKM 802.1X (`00-0F-AC:01`). Пропатченный бинарь: sha256 `e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d`.
 
+## Релиз 1.0.0 — ТЕСТОВАЯ ПОДПИСЬ
+
+> **Внимание: в релизе 1.0.0 драйвер не имеет действующей подписи Microsoft.** Установка возможна только в тестовом режиме подписи Windows: установщик требует явный флаг `-AllowTestSigning`, создаёт самоподписанный сертификат, включает `bcdedit /set testsigning on` (Secure Boot должен быть выключен), требуется перезагрузка; в углу появляется водяной знак «Тестовый режим», ядро перестаёт проверять подписи драйверов. После отката (`uninstall.cmd`) всё возвращается.
+>
+> Почему так: родной каталог вендора подписан Microsoft (Windows Hardware Compatibility Publisher) и привязан к хешам исходных файлов — после патча он недействителен; attestation-подпись Microsoft требует EV-сертификата (его нет); Azure Trusted Signing kernel-драйверы не подписывает. Подробно, с альтернативами: [`docs/02-podpis-MS-attestation.md`](docs/02-podpis-MS-attestation.md). Официальный свежий WHQL-драйвер вендора (пакет v590, `usbwifi_ndis650.sys` 22.52.11.979) баг не чинит — гейт на месте (RVA `0x75ee2`), проверено байтами. Вендору отправлено техническое обращение с просьбой выпустить подписанный фикс: [`docs/03-obraschenie-v-vendor.md`](docs/03-obraschenie-v-vendor.md).
+>
+> Релиз: GitHub Release `v1.0.0` → `ZT9612-WPA2E-1.0.0.zip` (522 736 Б, sha256 `f3246bab26742d9933914c1a3fed70aae338ada7587ea6416717f3e698e44029`); пересборка из исходников: `python tools\build_release.py --version 1.0.0`. Установка: распаковать архив → ПКМ по `install.cmd` → «Запуск от имени администратора» → `install.cmd -AllowTestSigning` (или `Install-ZT9612-WPA2E.ps1 -AllowTestSigning` из PowerShell от администратора); после перезагрузки — повторить для фазы 2/2. Когда в `files\` окажутся файлы с валидным Microsoft-подписанным каталогом (после attestation), установщик сам перейдёт в доверенный режим: без `bcdedit`, без сертификатов, без тестовой перезагрузки.
+
 ## Куда смотреть
 
 | Что | Где |
 |---|---|
 | **Читать с нуля** (как устроен WDI-драйвер, как искали, что нашли, как подписали и поставили) | [`docs/01-inzhenernaya-istoriya.md`](docs/01-inzhenernaya-istoriya.md) |
+| Подпись: почему тестовая и что нужно для настоящей (attestation, EV, альтернативы) | [`docs/02-podpis-MS-attestation.md`](docs/02-podpis-MS-attestation.md) |
+| Обращение в вендор ZTOP (EN + 中文) с описанием бага и фикса | [`docs/03-obraschenie-v-vendor.md`](docs/03-obraschenie-v-vendor.md) |
 | Скилл по реверс-инжинирингу драйверов и прошивок (тот же, что в Hermes) | [`skill/binary-driver-reverse-engineering/SKILL.md`](skill/binary-driver-reverse-engineering/SKILL.md) |
+| **Установщик для пользователей** (Trusted/Test-режимы, откат) | [`installer/README-RU.txt`](installer/README-RU.txt), [`installer/Install-ZT9612-WPA2E.ps1`](installer/Install-ZT9612-WPA2E.ps1), [`installer/Uninstall-ZT9612-WPA2E.ps1`](installer/Uninstall-ZT9612-WPA2E.ps1) |
+| Релизная сборка (zip для пользователей, CAB для attestation, RELEASE-NOTES) | [`dist-release/`](dist-release/), [`out/wave-e/VERIFY.md`](out/wave-e/VERIFY.md) |
 | Пакет для установки (наша сборка 22.52.6.816) и инструкция владельцу | [`dist/README-RU.md`](dist/README-RU.md), [`dist/PATCH-NOTES.md`](dist/PATCH-NOTES.md) |
 | Детерминированный патч + самопроверка | [`tools/apply_patch.py`](tools/apply_patch.py) (`--self-test`) |
 | Установка/откат (запускает владелец от админа) | [`tools/sign_install.ps1`](tools/sign_install.ps1), [`dist/uninstall_patched.ps1`](dist/uninstall_patched.ps1) |
@@ -58,8 +70,10 @@ powershell -ExecutionPolicy Bypass -File dist\uninstall_patched.ps1   # и пе�
 ## Структура репозитория
 
 ```
-docs/                       инженерная история (главный документ), источник для чтения
+docs/                       01 — инженерная история; 02 — подпись MS и альтернативы; 03 — обращение в вендор
 skill/binary-driver-reverse-engineering/   скилл реверс-инжиниринга (SKILL.md + references/)
+installer/                  Install/Uninstall-ZT9612-WPA2E.ps1, install.cmd/uninstall.cmd, README-RU.txt
+dist-release/               ZT9612-WPA2E-1.0.0.zip (+.sha256), RELEASE-NOTES.md, attestation.cab, ATTESTATION-README.txt
 dist/                       пакет драйвера: .sys, .inf, .cat, README-RU, PATCH-NOTES, uninstall_patched.ps1
 tools/                      apply_patch.py, build_dist.py, sign_install.ps1, .cdf, orch_accept_a.py
 cabs/                       распакованные CAB из auto_load.exe (входные вендорские файлы, только чтение)

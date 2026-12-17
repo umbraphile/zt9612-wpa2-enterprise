@@ -1,0 +1,237 @@
+== build_release.py ==
+root      : C:\Users\osakadrift\wifi6-re
+version   : 1.0.0
+out dir   : C:\Users\osakadrift\wifi6-re\dist-release
+== pristine driver package build ==
+build dir            : C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_release_w1e2a7ob\pkg
+vendor input sys     : C:\Users\osakadrift\wifi6-re\cabs\cab1\usbwifi_ndis650.sys (1091048 bytes, sha256 b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4)
+patched sys          : C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_release_w1e2a7ob\pkg\usbwifi_ndis650.sys (1091048 bytes, sha256 e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d) [OK]
+sys PE security dir  : offset=0x106000 size=0x45E8 (stale embedded vendor signature block)
+Get-AuthenticodeSignature(sys) : HashMismatch
+built inf            : C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_release_w1e2a7ob\pkg\usbwifi_ndis650.inf (6717 bytes, sha256 eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9) [OK]
+makecat              : C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makecat.exe
+  makecat: opened:    usbwifi_ndis650_patched.cdf
+  makecat:     attribute: OSAttr
+  makecat: processing: <HASH>usbwifi_ndis650.inf
+  makecat:     attribute: File
+  makecat: processing: <HASH>usbwifi_ndis650.sys
+  makecat:     attribute: File
+  makecat: Succeeded
+built cat            : C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_release_w1e2a7ob\pkg\usbwifi_ndis650_patched.cat (716 bytes, sha256 8a148180e1ab414f43711de39fb6df628823085d59762a8c3125014747d63e5c)
+  catalog check member usbwifi_ndis650.inf (UTF-16LE)                   : YES
+  catalog check member usbwifi_ndis650.sys (UTF-16LE)                   : YES
+  catalog check sha256(inf) = eca79bc7405c0ac0...                       : YES
+  catalog check Authenticode PE sha256(sys) = 9db92f7bbd9d79d6...       : YES
+  catalog check PE digest == expected 9db92f7bbd9d79d6...               : YES
+Get-AuthenticodeSignature(cat) : NotSigned
+zip written          : C:\Users\osakadrift\wifi6-re\dist-release\ZT9612-WPA2E-1.0.0.zip
+zip size             : 522736 bytes
+zip sha256           : f3246bab26742d9933914c1a3fed70aae338ada7587ea6416717f3e698e44029
+sha256 file          : C:\Users\osakadrift\wifi6-re\dist-release\ZT9612-WPA2E-1.0.0.zip.sha256 (f3246bab26742d9933914c1a3fed70aae338ada7587ea6416717f3e698e44029  ZT9612-WPA2E-1.0.0.zip)
+release notes        : C:\Users\osakadrift\wifi6-re\dist-release\RELEASE-NOTES.md (9610 bytes)
+
+== release summary ==
+pristine sys sha256  : e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+pristine inf sha256  : eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9
+pristine cat sha256  : 8a148180e1ab414f43711de39fb6df628823085d59762a8c3125014747d63e5c (makecat, unsigned, rebuilt each run)
+  Install-ZT9612-WPA2E.ps1                             61013  c260a6dc77fb2d3801f8ea3d92730db93d47756e7f7c0082670d6b68a22a320d
+  Uninstall-ZT9612-WPA2E.ps1                           22400  b8ce195fd4543b7a0edbf11cd2d465f4200197008b04446b01ea405c24c91505
+  install.cmd                                            377  314fa5d932a5c348939278d825995733827a460323c26ef8745eb244ce46126f
+  uninstall.cmd                                          379  7be5497f64046ab574ecf8bc0c8f4f8ea56f86fd82acebe9ec4e19711f4c62a0
+  README-RU.txt                                        11021  d3519b9706962cece6325963695002096d7905262e5a171723722d793d11db10
+  files/usbwifi_ndis650.sys                          1091048  e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+  files/usbwifi_ndis650.inf                             6717  eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9
+  files/usbwifi_ndis650_patched.cat                      716  8a148180e1ab414f43711de39fb6df628823085d59762a8c3125014747d63e5c
+  SHA256SUMS.txt                                         706  f1f3235218657e0fbda38c9aaa4d1d45065f4e647f7badb3d2b4ce878e953f66
+zip  : C:\Users\osakadrift\wifi6-re\dist-release\ZT9612-WPA2E-1.0.0.zip
+size : 522736 bytes
+sha256: f3246bab26742d9933914c1a3fed70aae338ada7587ea6416717f3e698e44029
+
+== --attestation: building Microsoft attestation CAB ==
+== build_attestation.py ==
+root      : C:\Users\osakadrift\wifi6-re
+ms dir    : C:\Users\osakadrift\wifi6-re\dist-ms\ZT9612-WPA2E
+out dir   : C:\Users\osakadrift\wifi6-re\dist-release
+== pristine driver package build ==
+build dir            : C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_attestation_n8e0mamd\pkg
+vendor input sys     : C:\Users\osakadrift\wifi6-re\cabs\cab1\usbwifi_ndis650.sys (1091048 bytes, sha256 b2c49fb30abe84a59a0f8d04fab17d296a7ab7fce155870e5939872c210034f4)
+patched sys          : C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_attestation_n8e0mamd\pkg\usbwifi_ndis650.sys (1091048 bytes, sha256 e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d) [OK]
+sys PE security dir  : offset=0x106000 size=0x45E8 (stale embedded vendor signature block)
+Get-AuthenticodeSignature(sys) : HashMismatch
+built inf            : C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_attestation_n8e0mamd\pkg\usbwifi_ndis650.inf (6717 bytes, sha256 eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9) [OK]
+makecat              : C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\x64\makecat.exe
+  makecat: opened:    usbwifi_ndis650_patched.cdf
+  makecat:     attribute: OSAttr
+  makecat: processing: <HASH>usbwifi_ndis650.inf
+  makecat:     attribute: File
+  makecat: processing: <HASH>usbwifi_ndis650.sys
+  makecat:     attribute: File
+  makecat: Succeeded
+built cat            : C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_attestation_n8e0mamd\pkg\usbwifi_ndis650_patched.cat (716 bytes, sha256 21b532d312f572936330c693573553de3bce0dcecf2c04f93279de6d31eefd42)
+  catalog check member usbwifi_ndis650.inf (UTF-16LE)                   : YES
+  catalog check member usbwifi_ndis650.sys (UTF-16LE)                   : YES
+  catalog check sha256(inf) = eca79bc7405c0ac0...                       : YES
+  catalog check Authenticode PE sha256(sys) = 9db92f7bbd9d79d6...       : YES
+  catalog check PE digest == expected 9db92f7bbd9d79d6...               : YES
+Get-AuthenticodeSignature(cat) : NotSigned
+ms payload: C:\Users\osakadrift\wifi6-re\dist-ms\ZT9612-WPA2E\usbwifi_ndis650.inf      6717  sha256 eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9
+ms payload: C:\Users\osakadrift\wifi6-re\dist-ms\ZT9612-WPA2E\usbwifi_ndis650.sys   1091048  sha256 e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d
+ms payload: C:\Users\osakadrift\wifi6-re\dist-ms\ZT9612-WPA2E\usbwifi_ndis650_patched.cat       716  sha256 21b532d312f572936330c693573553de3bce0dcecf2c04f93279de6d31eefd42
+
+[makecab]
+ddf: C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_attestation_n8e0mamd\cab\ZT9612-WPA2E-attestation.ddf
+  | ; DDF for makecab (generated by tools\build_attestation.py)
+  | ; Microsoft attestation signing submission CAB: all payload files live in one subfolder,
+  | ; no files at the cab root, absolute drive-letter paths only (no UNC).
+  | .OPTION EXPLICIT
+  | .Set Cabinet=on
+  | .Set Compress=on
+  | .Set CompressionType=MSZIP
+  | .Set CabinetNameTemplate=ZT9612-WPA2E-attestation.cab
+  | .Set MaxDiskSize=0
+  | .Set DiskDirectory1=C:\Users\OSAKAD~1\AppData\Local\Temp\zt9612_attestation_n8e0mamd\cab
+  | .Set DestinationDir=ZT9612WPA2E
+  | C:\Users\osakadrift\wifi6-re\dist-ms\ZT9612-WPA2E\usbwifi_ndis650.inf
+  | C:\Users\osakadrift\wifi6-re\dist-ms\ZT9612-WPA2E\usbwifi_ndis650.sys
+  | C:\Users\osakadrift\wifi6-re\dist-ms\ZT9612-WPA2E\usbwifi_ndis650_patched.cat
+  makecab: Cabinet Maker - Lossless Data Compression Tool
+  makecab: 
+  makecab: Parsing directives
+  makecab: Parsing directives (ZT9612-WPA2E-attestation.ddf: 1 lines)
+  makecab: 1,098,481 bytes in 3 files                                
+  makecab: Executing directives
+  makecab:   0.00% - ZT9612WPA2E\usbwifi_ndis650.inf (1 of 3)
+  makecab:   0.00% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:   2.98% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:   5.97% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:   8.95% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  11.93% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  14.92% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  17.90% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  20.88% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  23.86% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  26.85% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  29.83% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  32.81% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  35.80% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  38.78% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  41.76% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  44.75% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  47.73% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  50.71% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  53.69% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  56.68% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  59.66% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  62.64% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  65.63% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  68.61% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  71.59% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  74.58% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  77.56% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  80.54% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  83.52% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  86.51% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  89.49% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  92.47% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  95.46% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  98.44% - ZT9612WPA2E\usbwifi_ndis650.sys (2 of 3)
+  makecab:  98.44% - ZT9612WPA2E\usbwifi_ndis650_patched.cat (3 of 3)
+  makecab: 100.00% - ZT9612WPA2E\usbwifi_ndis650_patched.cat (3 of 3)
+  makecab:   0.00% [flushing current folder]                         
+  makecab:   3.26% [flushing current folder]
+  makecab:   7.04% [flushing current folder]
+  makecab:  10.73% [flushing current folder]
+  makecab:  14.45% [flushing current folder]
+  makecab:  17.85% [flushing current folder]
+  makecab:  21.58% [flushing current folder]
+  makecab:  25.23% [flushing current folder]
+  makecab:  29.24% [flushing current folder]
+  makecab:  33.07% [flushing current folder]
+  makecab:  36.84% [flushing current folder]
+  makecab:  40.59% [flushing current folder]
+  makecab:  44.54% [flushing current folder]
+  makecab:  48.51% [flushing current folder]
+  makecab:  52.54% [flushing current folder]
+  makecab:  56.53% [flushing current folder]
+  makecab:  60.44% [flushing current folder]
+  makecab:  64.29% [flushing current folder]
+  makecab:  67.76% [flushing current folder]
+  makecab:  71.37% [flushing current folder]
+  makecab:  75.15% [flushing current folder]
+  makecab:  77.54% [flushing current folder]
+  makecab:  79.61% [flushing current folder]
+  makecab:  80.94% [flushing current folder]
+  makecab:  82.52% [flushing current folder]
+  makecab:  84.34% [flushing current folder]
+  makecab:  85.94% [flushing current folder]
+  makecab:  88.25% [flushing current folder]
+  makecab:  90.24% [flushing current folder]
+  makecab:  91.85% [flushing current folder]
+  makecab:  92.05% [flushing current folder]
+  makecab:  92.20% [flushing current folder]
+  makecab:  93.78% [flushing current folder]
+  makecab:  97.30% [flushing current folder]
+  makecab:  99.91% [flushing current folder]
+  makecab:   0.03% [flushing current folder]
+  makecab:   6.67% [flushing current folder]
+  makecab:  13.30% [flushing current folder]
+  makecab:  19.94% [flushing current folder]
+  makecab:  26.58% [flushing current folder]
+  makecab:  33.21% [flushing current folder]
+  makecab:  39.85% [flushing current folder]
+  makecab:  46.49% [flushing current folder]
+  makecab:  53.13% [flushing current folder]
+  makecab:  59.76% [flushing current folder]
+  makecab:  66.40% [flushing current folder]
+  makecab:  73.04% [flushing current folder]
+  makecab:  79.67% [flushing current folder]
+  makecab:  86.31% [flushing current folder]
+  makecab:  92.95% [flushing current folder]
+  makecab:  99.58% [flushing current folder]
+  makecab: 100.00% [flushing current folder]
+  makecab: Total files:              3      
+  makecab: Bytes before:     1,098,481
+  makecab: Bytes after:        493,307
+  makecab: After/Before:            44.91% compression
+  makecab: Time:                     0.12 seconds ( 0 hr  0 min  0.12 sec)
+  makecab: Throughput:            8939.46 Kb/second
+cab: C:\Users\osakadrift\wifi6-re\dist-release\ZT9612-WPA2E-attestation.cab (493775 bytes, sha256 cbae3d8829c30d4c60b7163e8905f060ed514462eb76f0396d32245ea62f627a)
+
+[cab stored paths (CFFILE names, parsed from the CAB itself)]
+  stored path: ZT9612WPA2E\usbwifi_ndis650.inf
+  stored path: ZT9612WPA2E\usbwifi_ndis650.sys
+  stored path: ZT9612WPA2E\usbwifi_ndis650_patched.cat
+  check usbwifi_ndis650.inf                           in subfolder ZT9612WPA2E\ : YES
+  check usbwifi_ndis650.sys                           in subfolder ZT9612WPA2E\ : YES
+  check usbwifi_ndis650_patched.cat                   in subfolder ZT9612WPA2E\ : YES
+
+[expand -D (listing; expand prints base names only, paths are verified above and by extraction)]
+Служебная программа распаковки файлов Microsoft (R)
+(c) Корпорация Майкрософт (Microsoft Corporation). Все права защищены.
+
+c:\users\osakadrift\wifi6-re\dist-release\zt9612-wpa2e-attestation.cab: usbwifi_ndis650.inf
+c:\users\osakadrift\wifi6-re\dist-release\zt9612-wpa2e-attestation.cab: usbwifi_ndis650.sys
+c:\users\osakadrift\wifi6-re\dist-release\zt9612-wpa2e-attestation.cab: usbwifi_ndis650_patched.cat
+
+всего файлов 3 .
+  expand -D lists usbwifi_ndis650.inf            : YES
+  expand -D lists usbwifi_ndis650.sys            : YES
+  expand -D lists usbwifi_ndis650_patched.cat    : YES
+cab paths OK: 3 files, all under ZT9612WPA2E\, none at root
+
+[expand -F:* sha256 cross-check]
+  ZT9612WPA2E\usbwifi_ndis650.inf                    6717  sha256 eca79bc7405c0ac09f0e9e74556e180dad39c95ccd62d78b1da6521c190915c9  == dist-ms (OK)
+  ZT9612WPA2E\usbwifi_ndis650.sys                 1091048  sha256 e539ccf59fa336ef4db86b334a14198b5656bf1a95b5d419b39ace78bedc3b6d  == dist-ms (OK)
+  ZT9612WPA2E\usbwifi_ndis650_patched.cat             716  sha256 21b532d312f572936330c693573553de3bce0dcecf2c04f93279de6d31eefd42  == dist-ms (OK)
+  payload files at cab root: none (OK)
+
+readme: C:\Users\osakadrift\wifi6-re\dist-release\ATTESTATION-README.txt (8163 bytes)
+
+== attestation summary ==
+ms dir : C:\Users\osakadrift\wifi6-re\dist-ms\ZT9612-WPA2E (3 files)
+cab    : C:\Users\osakadrift\wifi6-re\dist-release\ZT9612-WPA2E-attestation.cab
+size   : 493775 bytes
+sha256 : cbae3d8829c30d4c60b7163e8905f060ed514462eb76f0396d32245ea62f627a
+BUILD ATTESTATION OK
+
+BUILD RELEASE OK
